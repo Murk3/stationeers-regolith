@@ -254,7 +254,7 @@ namespace Murk.Regolith.Patches
             var s = OxygenCandles.For(__instance.ReferenceId);
             string text = Loc.T("RegolithCandleContents", "Sodium chlorate {0:0.#} of {1:0}, iron {2:0.#} of {3:0}", s.Chlorate, OxygenCandles.ChlorateCap, s.Iron, OxygenCandles.IronCap);
             if (s.Lit) text += s.Outside ? Loc.T("RegolithCandleBurningOutside", "\nBurning in the open: oxygen and heat lost") : Loc.T("RegolithCandleBurning", "\nBurning: giving {0:0.#} mol of oxygen an hour.", s.LastRate * OxygenCandles.NetOxygenPerChlorate * 3600f);
-            else if (s.Chlorate > 0f && s.Iron <= 0f) text += Loc.T("RegolithCandleNoIron", "Iron Ingots required (1 per 10 chlorate)");
+            else if (s.Chlorate > 0f && s.Iron <= 0f) text += "\n" + Loc.T("RegolithCandleNoIron", "Iron Ingots required (1 per 10 chlorate)");
             else if (s.Chlorate <= 0f) text += Loc.T("RegolithCandleLoadHint", "\nSodium Chlorate and Iron Ingots required");
             RegolithText.Append(ref __result, text);
         }

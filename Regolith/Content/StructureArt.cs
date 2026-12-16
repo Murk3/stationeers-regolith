@@ -179,7 +179,7 @@ namespace Murk.Regolith.Content
                 foreach (var (sx, nx) in new[] { (1f, "XP"), (-1f, "XN") }) foreach (var (sy, ny) in new[] { (1f, "YP"), (-1f, "YN") })
                     Part(nx + ny, sx > 0f ? 1f + grown : -1f, sx > 0f ? reach + grown : -reach, sy > 0f ? 1f + grown : -1f, sy > 0f ? reach + grown : -reach);
                 if (st.GetComponent<Murk.Regolith.Patches.WallFlanges>() == null) st.gameObject.AddComponent<Murk.Regolith.Patches.WallFlanges>();
-                Plugin.Log.LogInfo($"[Regolith] Corner strips: {st.PrefabName} carries {4 * cells} strips and 4 corner blocks, hidden until another cast wall meets that edge.");
+                Plugin.Debug($"Corner strips: {st.PrefabName} carries {4 * cells} strips and 4 corner blocks, hidden until another cast wall meets that edge.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Corner strips for {st?.PrefabName} not added: {e.GetType().Name}: {e.Message}"); }
         }
@@ -283,7 +283,7 @@ namespace Murk.Regolith.Content
                     foreach (var old in state.Colliders) if (old != null) UnityEngine.Object.DestroyImmediate(old);
                     state.Colliders = copies;
                 }
-                Plugin.Log.LogInfo($"[Regolith] Cast wreck: {st.PrefabName} shows Broken_{objName} when destroyed ({mesh.triangles.Length / 3} triangles, bars {bars}), collision {(copies.Count > 0 ? $"copied from the piece ({copies.Count} colliders)" : "the footprint box (the piece had no solid collider to copy)")}.");
+                Plugin.Debug($"Cast wreck: {st.PrefabName} shows Broken_{objName} when destroyed ({mesh.triangles.Length / 3} triangles, bars {bars}), collision {(copies.Count > 0 ? $"copied from the piece ({copies.Count} colliders)" : "the footprint box (the piece had no solid collider to copy)")}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Cast wreck for {st?.PrefabName} not added: {e.GetType().Name}: {e.Message}"); }
         }
@@ -412,7 +412,7 @@ namespace Murk.Regolith.Content
                     }
                     if (moved) sealedPoints++;
                 }
-                Plugin.Log.LogInfo($"[Regolith] Piece {st.PrefabName}: drawn {Seal * 1000f:0} mm past its cell on {(axes == 3 ? "all six sides" : "its four edges")} to close the joints ({sealedPoints} of {drawn.Length} points moved; true size {pb.size.x:0.000} x {pb.size.y:0.000} x {pb.size.z:0.000}, {frame}).");
+                Plugin.Debug($"Piece {st.PrefabName}: drawn {Seal * 1000f:0} mm past its cell on {(axes == 3 ? "all six sides" : "its four edges")} to close the joints ({sealedPoints} of {drawn.Length} points moved; true size {pb.size.x:0.000} x {pb.size.y:0.000} x {pb.size.z:0.000}, {frame}).");
             }
             foreach (var mf in filters)
             {
@@ -458,7 +458,7 @@ namespace Murk.Regolith.Content
                         var mcol = host.AddComponent<MeshCollider>();
                         mcol.convex = true; mcol.sharedMesh = cm; mcol.sharedMaterial = material;
                     }
-                    Plugin.Log.LogInfo($"[Regolith] Piece {st.PrefabName}: compound collider of {colliderParts.Count} convex parts on '{host.name}' (turned {turnedToFit}, reversed {reverse}, shift {shift:0.00}).");
+                    Plugin.Debug($"Piece {st.PrefabName}: compound collider of {colliderParts.Count} convex parts on '{host.name}' (turned {turnedToFit}, reversed {reverse}, shift {shift:0.00}).");
                 }
                 else if (solid.Count > 0)
                 {

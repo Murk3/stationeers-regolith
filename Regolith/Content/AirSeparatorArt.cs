@@ -47,7 +47,7 @@ namespace Murk.Regolith.Content
             MachineArt.MoveConnection(st, "Data", "None", new Vector3(0f, 0f, -0.86f), Vector3.forward);
             MachineArt.MoveConnection(st, "Power", "None", new Vector3(0.5f, 0f, -0.86f), Vector3.forward);
             if (st is SmallGrid grid)
-                Plugin.Log.LogInfo($"[Regolith] {st.PrefabName} connections after the art: {string.Join("; ", System.Linq.Enumerable.Select(grid.OpenEnds, c => c == null ? "none" : $"{c.ConnectionType}/{c.ConnectionRole} {(c.Transform != null ? st.transform.InverseTransformPoint(c.Transform.position).ToString("0.00") : "no transform")}"))}.");
+                Plugin.Debug($"{st.PrefabName} connections after the art: {string.Join("; ", System.Linq.Enumerable.Select(grid.OpenEnds, c => c == null ? "none" : $"{c.ConnectionType}/{c.ConnectionRole} {(c.Transform != null ? st.transform.InverseTransformPoint(c.Transform.position).ToString("0.00") : "no transform")}"))}.");
 
             // The fan: the vanilla Powered Vent Large turns its fan by script at 360 degrees a second while on and powered; so does this.
             MachineArt.AddSpinner(st, "AirSeparator_Fan", FanPivot, Vector3.right, 360f);

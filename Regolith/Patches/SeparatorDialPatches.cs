@@ -1,3 +1,4 @@
+using Assets.Scripts.UI;
 using System;
 using System.IO;
 using System.Linq;
@@ -124,7 +125,18 @@ namespace Murk.Regolith.Patches
                 action.AppendStateMessage(GameStrings.DeviceManualInputWindow);
                 if (!labeller.OnOff) { __result = action.Fail(GameStrings.DeviceNotOn); return false; }
                 if (!labeller.IsOperable) { __result = action.Fail(GameStrings.DeviceNoPower); return false; }
-                if (doAction && __instance is ISetable setable) labeller.Set(setable,LogicType.Setting);
+                if (doAction && labeller.ParentSlot != null && labeller.ParentSlot.Parent.HasAuthority
+                    && InputWindow.ShowInputPanel(string.Format(InterfaceStrings.SetThingValue, __instance.DisplayName), now.ToString("0"), __instance, labeller, 32))
+                {
+                    // the game's own Labeller input takes only an ISetable, which the Sorter this is built on is not
+                    var target = __instance;
+                    InputWindow.OnSubmit += (string input, string input2) =>
+                    {
+                        if (!double.TryParse(input, out var percent)) return;
+                        if (GameManager.RunSimulation) MagneticSeparator.SetField(target, (float)percent);
+                        else new Assets.Scripts.Networking.SetLogicFromClient { LogicId = target.ReferenceId, LogicType = LogicType.Setting, Value = percent }.SendToServer();
+                    };
+                }
                 __result = action.Succeed();
                 return false;
             }

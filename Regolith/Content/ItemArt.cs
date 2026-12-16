@@ -239,7 +239,7 @@ namespace Murk.Regolith.Content
                         foreach (var normalProp in new[] { "_Normal", "_BumpMap", "_NormalMap", "_SpecMap", "_Thickness" }) // the last two are the ice shader's: its own specular and thickness maps, laid out for the donor too
                             if (copy.HasProperty(normalProp) && copy.GetTexture(normalProp) != null) { copy.SetTexture(normalProp, null); cleared.Add(normalProp); }
                         var ob = own.bounds.size;
-                        Plugin.Log.LogInfo($"[Regolith] Art: {name} wears its own mesh ({own.vertexCount} vertices, {ob.x:F3} x {ob.y:F3} x {ob.z:F3} m) on {source.PrefabName}'s material (shader {m.shader.name}); maps of the donor's shape cleared: {(cleared.Count > 0 ? string.Join(", ", cleared) : "none found")}.");
+                        Plugin.Debug($"Art: {name} wears its own mesh ({own.vertexCount} vertices, {ob.x:F3} x {ob.y:F3} x {ob.z:F3} m) on {source.PrefabName}'s material (shader {m.shader.name}); maps of the donor's shape cleared: {(cleared.Count > 0 ? string.Join(", ", cleared) : "none found")}.");
                     }
                     // The borrowed material can carry the vanilla item's own colour in a colour property (the ice shader glows with it where
                     // light comes through: Magnesium Sulphate on the Nitrice lump showed green in the shade). Any clearly coloured property
@@ -360,7 +360,7 @@ namespace Murk.Regolith.Content
                 FitHighlight(prefab);
                 var png = Path.Combine(Folder, name + ".png");
                 if (File.Exists(png)) ApplyThumbnail(prefab, png);
-                Plugin.Log.LogInfo($"[Regolith] Ingot art: {name} wears {source.PrefabName}'s ingot in colour {colour} (that ingot's own colour {was}); icon {(File.Exists(png) ? "ours" : "MISSING")}.");
+                Plugin.Debug($"Ingot art: {name} wears {source.PrefabName}'s ingot in colour {colour} (that ingot's own colour {was}); icon {(File.Exists(png) ? "ours" : "MISSING")}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Ingot art for {prefab.PrefabName} not applied: {e.Message}"); }
         }

@@ -24,7 +24,7 @@ Ce sont trois hydrates du sulfate de calcium. La chaleur retire l'eau ; l'eau d
 - Le chlorure de calcium (anhydre) fait office d'accélérateur de prise dans le béton.
 
 {HEADER:L'Usine de préfabrication}
-Placez un moule sur la gaine de l'{THING:StructureRegolithPrecastPlant} pour choisir le produit (dalle, dalle à fenêtre, rampe, bloc, plusieurs tailles de bloc). Chacun peut être coulé avec un liant différent. Pour un bloc :
+Placez un moule sur la gaine de l'{THING:StructureRegolithPrecastPlant} pour choisir le produit (dalle, dalle à fenêtre, rampe ou bloc ; toutes les tailles de fondation se construisent avec le même kit de bloc). Chacun peut être coulé avec un liant différent. Pour un bloc :
 - Portland : ciment Portland, gravier, sable et eau, avec un peu de chlorure de calcium anhydre comme accélérateur.
 - Chaux-pouzzolane : chaux vive, pouzzolane, gravier, sable et eau.
 - Géopolymère : argile calcinée, silicate de sodium, hydroxyde de sodium, gravier et sable, avec un peu d'eau, durci à chaud.

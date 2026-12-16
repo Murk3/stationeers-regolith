@@ -91,14 +91,14 @@ namespace Murk.Regolith.Patches
                     return sent;
                 }
             }
-            if (RockCrusher.Is(m)) return DrainArray(m, RockCrusher.For(m), RockCrusher.Outputs);
+            if (RockCrusher.Is(m)) return DrainArray(m, RockCrusher.For(m), RockCrusher.Outputs) || RockCrusher.DrainAdditive(m, Send);
             if (Trommel.Is(m)) return DrainArray(m, Trommel.For(m), Trommel.Outputs);
             if (PrecastPlant.Is(m))
             {
                 var s = PrecastPlant.For(m);
                 lock (s)
                 {
-                    if (s.JobLeft > 0f) return true; // let the batch finish first
+                    if (s.JobLeft > 0f) return (m.OnOff && m.Powered) || DrainNames(m, s.Pending); // let a running batch finish first; a stopped one gives up only what is already made
                     if (DrainNames(m, s.Pending)) return true;
                     if (s.Mould != null) { PrecastPlant.AddPending(s, s.Mould, 1f); s.Mould = null; return true; }
                     // Ingredients that are items (not the water and sulphur held in moles).
@@ -116,7 +116,8 @@ namespace Murk.Regolith.Patches
             foreach (var key in held.Keys.ToList())
             {
                 float have = held[key];
-                if (have < 1f) { if (have < 0.5f) { held.Remove(key); continue; } held[key] = have = 1f; } // a partial stack of half an item or more leaves as one item
+                if (have < 0.999f) continue; // a part item stays in the machine: rounding it up would make matter out of nothing
+                if (have < 1f) held[key] = have = 1f; // parts that add up to one must not stick just short of it
                 var prefab = Prefab.Find<DynamicThing>(key);
                 if (prefab == null) { held.Remove(key); continue; }
                 held[key] = have - Send(m, prefab, have);
@@ -130,7 +131,8 @@ namespace Murk.Regolith.Patches
             foreach (var key in held.Keys.ToList())
             {
                 float have = held[key];
-                if (have < 1f) { if (have < 0.5f) { held.Remove(key); continue; } held[key] = have = 1f; }
+                if (have < 0.999f) continue;
+                if (have < 1f) held[key] = have = 1f;
                 var prefab = Prefab.Find<DynamicThing>(Animator.StringToHash(key));
                 if (prefab == null) { held.Remove(key); continue; }
                 held[key] = have - Send(m, prefab, have);
@@ -143,7 +145,8 @@ namespace Murk.Regolith.Patches
         {
             for (int i = 0; i < names.Length && i < totals.Length; i++)
             {
-                if (totals[i] < 1f) { if (totals[i] < 0.5f) { totals[i] = 0f; continue; } totals[i] = 1f; }
+                if (totals[i] < 0.999f) continue;
+                if (totals[i] < 1f) totals[i] = 1f;
                 var prefab = Prefab.Find<DynamicThing>(Animator.StringToHash(names[i]));
                 if (prefab == null) { totals[i] = 0f; continue; }
                 totals[i] -= Send(m, prefab, totals[i]);

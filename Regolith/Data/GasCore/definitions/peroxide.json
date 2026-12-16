@@ -146,8 +146,8 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 24,
-      "traderSellPricePer100Moles": 30.0
+      "traderBuyPricePer100Moles": 1354,
+      "traderSellPricePer100Moles": 1692.0
     }
   },
   {
@@ -297,8 +297,8 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 1106,
-      "traderSellPricePer100Moles": 1383.0
+      "traderBuyPricePer100Moles": 1354,
+      "traderSellPricePer100Moles": 1692.0
     }
   }
 ]

@@ -151,7 +151,7 @@
     }
   },
   {
-    "id": "fire-clinker-with-clay",
+    "id": "fire-clinker-with-clay", "first": true,
     "input": "ItemRegolithClay",
     "with": {
       "ItemRegolithQuicklime": 2.56
@@ -198,7 +198,7 @@
   {
     "id": "decompose-sodium-chlorate",
     "input": "ItemRegolithSodiumChlorate",
-    "minKelvin": 573,
+    "minKelvin": 673,
     "rate": 0.3,
     "enthalpy": -42955,
     "gasOut": {
@@ -1680,6 +1680,24 @@
     }
   },
   {
+    "id": "absorb-ammonia-diammonium-phosphate",
+    "gasOnly": true, "excess": {"gas": "regolith:ammonia", "over": "regolith:liquid_phosphoric_acid", "ratio": 1.9},
+    "group": "absorber",
+    "minKelvin": 275,
+    "maxKelvin": 360,
+    "rampKelvin": 20,
+    "rate": 5,
+    "enthalpy": -150000,
+    "gasIn": {
+      "regolith:liquid_phosphoric_acid": 1.0,
+      "regolith:ammonia": 2.0,
+      "Water": 12.64
+    },
+    "gasOut": {
+      "regolith:diammonium_phosphate_solution": 1.0
+    }
+  },
+  {
     "id": "absorb-ammonia-monoammonium-phosphate",
     "gasOnly": true,
     "group": "absorber",
@@ -1695,24 +1713,6 @@
     },
     "gasOut": {
       "regolith:monoammonium_phosphate_solution": 1.0
-    }
-  },
-  {
-    "id": "absorb-ammonia-diammonium-phosphate",
-    "gasOnly": true,
-    "group": "absorber",
-    "minKelvin": 275,
-    "maxKelvin": 360,
-    "rampKelvin": 20,
-    "rate": 5,
-    "enthalpy": -150000,
-    "gasIn": {
-      "regolith:liquid_phosphoric_acid": 1.0,
-      "regolith:ammonia": 2.0,
-      "Water": 12.64
-    },
-    "gasOut": {
-      "regolith:diammonium_phosphate_solution": 1.0
     }
   },
   {
@@ -1770,6 +1770,7 @@
     "group": "absorber",
     "rampKelvin": 10
   },
+  {"id": "neutralise-hydrochloric-acid-with-caustic", "minKelvin": 275, "maxKelvin": 340, "rate": 5, "enthalpy": -130700, "gasIn": {"HydrochloricAcid": 1.0, "regolith:sodium_hydroxide_solution": 1.0, "Water": 5.961}, "gasOut": {"regolith:sodium_chloride_solution": 1.0}, "gasOnly": true, "group": "absorber", "rampKelvin": 10},
   {
     "id": "absorb-hydrogen-chloride",
     "minKelvin": 275,
@@ -2000,7 +2001,7 @@
     }
   },
   {
-    "id": "melt-soda-lime-glass",
+    "id": "melt-soda-lime-glass", "first": true,
     "input": "ItemRegolithSand",
     "with": {
       "ItemRegolithSodiumCarbonate": 0.294,
@@ -2269,7 +2270,6 @@
   {"id": "hydrochloric-acid-membrane-cell", "group": "membrane", "gasOnly": true, "minKelvin": 353, "maxKelvin": 380, "rampKelvin": 10, "rate": 0.03, "enthalpy": 385940, "gasIn": {"LiquidHydrochloricAcid": 2.0}, "gasOut": {"halogens:chlorine": 1.0, "Hydrogen": 1.0}},
   {"id": "bosch-carbon", "group": "catalytic", "gasOnly": true, "minKelvin": 800, "maxKelvin": 950, "rampKelvin": 60, "rate": 0.2, "enthalpy": -90200, "gasIn": {"CarbonDioxide": 1.0, "Hydrogen": 2.0}, "gasOut": {"Steam": 2.0}, "solidOut": {"ItemCoalOre": 0.12011}, "catalyst": {"ItemIronIngot": {"activity": 1.0, "life": 183}}, "maxKPa": 3000},
   {"id": "corona-ozone", "group": "corona", "gasOnly": true, "minKelvin": 250, "maxKelvin": 320, "rampKelvin": 10, "rate": 0.004, "enthalpy": 2764685, "gasIn": {"Oxygen": 3.0}, "gasOut": {"Ozone": 2.0}, "conversionCap": {"gas": "Ozone", "of": ["Oxygen"], "max": 0.069}},
-  {"id": "neutralise-hydrochloric-acid-with-caustic", "minKelvin": 275, "maxKelvin": 340, "rate": 5, "enthalpy": -130700, "gasIn": {"HydrochloricAcid": 1.0, "regolith:sodium_hydroxide_solution": 1.0, "Water": 5.961}, "gasOut": {"regolith:sodium_chloride_solution": 1.0}, "gasOnly": true, "group": "absorber", "rampKelvin": 10},
   {"id": "causticise-soda-ash-with-slaked-lime", "group": "absorber", "input": "ItemRegolithSlakedLime", "minKelvin": 275, "maxKelvin": 373, "rate": 0.3, "enthalpy": -6802, "gasIn": {"regolith:sodium_carbonate_solution": 1.3497}, "gasOut": {"regolith:sodium_hydroxide_solution": 2.4294, "regolith:sodium_carbonate_solution": 0.135, "Water": 28.326}, "solidOut": {"ItemRegolithLimestone": 1.2157, "ItemRegolithSlakedLime": 0.1}},
   {"id": "roast-vanadiferous-magnetite", "input": "ItemRegolithVanadiferousMagnetite", "with": {"ItemRegolithSodiumCarbonate": 0.0087412}, "minKelvin": 1073, "rate": 0.3, "enthalpy": -53057, "gasIn": {"Oxygen": 0.11489}, "gasOut": {"CarbonDioxide": 0.0082472}, "solidOut": {"ItemRegolithRoastedVanadiumOre": 1.0419}},
   {"id": "precipitate-ammonium-metavanadate", "group": "precipitation", "gasOnly": true, "minKelvin": 288, "maxKelvin": 308, "rate": 0.2, "enthalpy": 0, "gasIn": {"regolith:sodium_metavanadate_solution": 1.0, "regolith:ammonium_sulphate_solution": 0.55}, "gasOut": {"regolith:sodium_sulphate_solution": 0.43841, "regolith:ammonium_sulphate_solution": 0.056561, "regolith:sodium_metavanadate_solution": 0.019312, "Water": 19.301}, "solidOut": {"ItemRegolithWetAmmoniumMetavanadate": 1.1464}},

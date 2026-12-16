@@ -199,6 +199,7 @@ namespace Murk.Regolith.Patches
         private static void Prefix(Recycler __instance, DynamicThing thing)
         {
             if (thing == null || thing.PrefabName == null || !AutolatheExtras.Needs.TryGetValue(thing.PrefabName, out var need)) return;
+            if (thing is Stackable husk && husk.Quantity <= 0) return; // the game recycles a stack once more when it is empty, to destroy it
             var store = AutolatheExtras.For(__instance);
             lock (store) foreach (var n in need) { store.TryGetValue(n.Key, out var have); store[n.Key] = have + n.Value * RecycleRatio; }
         }

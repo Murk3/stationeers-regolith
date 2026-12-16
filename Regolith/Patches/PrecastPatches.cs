@@ -421,7 +421,6 @@ namespace Murk.Regolith.Patches
         }
     }
 
-    [HarmonyPatch(typeof(Thing), nameof(Thing.GetPassiveTooltip))]
     /// <summary>
     /// What curing gives off into the room around the plant, as it happens (spread over the curing time): concrete is exothermic and loses a little water as vapour;
     /// hot-mixed marscrete gives off a little sulphur dioxide and hydrogen sulphide from the molten sulphur. All of it is tunable ("precast" section of yields.json).
@@ -465,6 +464,7 @@ namespace Murk.Regolith.Patches
         }
     }
 
+    [HarmonyPatch(typeof(Thing), nameof(Thing.GetPassiveTooltip))]
     internal static class PrecastTooltipPatch
     {
         private static void Postfix(Thing __instance, ref PassiveTooltip __result)

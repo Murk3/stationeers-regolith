@@ -48,7 +48,7 @@ namespace Murk.Regolith.Content
             if (st is Assets.Scripts.Objects.Pipes.DeviceInputOutput ports)
             {
                 string At(Connection c) => c == null ? "none" : c.Transform == null ? "no transform" : $"{c.ConnectionType}/{c.ConnectionRole} {st.transform.InverseTransformPoint(c.Transform.position):0.00}";
-                Plugin.Log.LogInfo($"[Regolith] {st.PrefabName} device connection fields after the moves: Input {At(ports.InputConnection)}; Input2 {At(ports.InputConnection2)}; Output {At(ports.OutputConnection)}; Output2 {At(ports.OutputConnection2)}.");
+                Plugin.Debug($"{st.PrefabName} device connection fields after the moves: Input {At(ports.InputConnection)}; Input2 {At(ports.InputConnection2)}; Output {At(ports.OutputConnection)}; Output2 {At(ports.OutputConnection2)}.");
             }
             // Collision in the machine's shape: vessel (on the root's own box), pedestal, charge hopper and bin housing, door housing, bonnet, saddles.
             MachineArt.SetCollision(st, Box(-0.49f, 0.53f, 0.10f, 0.82f, -0.30f, 0.42f), Box(-0.30f, 0.30f, -0.60f, 0.42f, highPressure ? 0.30f : 0.37f, 0.70f),

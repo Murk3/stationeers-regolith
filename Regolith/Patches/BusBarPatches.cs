@@ -49,7 +49,8 @@ namespace Murk.Regolith.Patches
                 go.transform.SetParent(st.transform, false);
                 go.transform.localPosition = at;
                 go.layer = template.Collider.gameObject.layer; go.tag = template.Collider.gameObject.tag;
-                var box = go.AddComponent<BoxCollider>(); box.center = zoneOffset; box.size = size;   // zoneOffset: the click zone relative to the slot (the item hangs below its origin) box.isTrigger = template.Collider.isTrigger;
+                var box = go.AddComponent<BoxCollider>(); box.center = zoneOffset; box.size = size;   // zoneOffset: the click zone relative to the slot (the item hangs below its origin)
+                box.isTrigger = template.Collider.isTrigger;;
                 var slot = new Slot
                 {
                     Type = SlotClass, SpecificTypePrefabHashes = (int[])Hashes.Clone(), Location = go.transform, Collider = box, Size = size,

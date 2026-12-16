@@ -105,7 +105,6 @@ ICE (new since 0.1.25). waterIce, carbonDioxideIce, methaneIce, sulphurDioxideIc
 
 NAMES WITH NO ITEM OR NO MACHINE OUTPUT become tailings (waste):
   - silicate and ironOxide have no item.
-  - spodumene has an item but neither the Trommel nor the Rock Crusher outputs it yet.
   - perchlorate comes only from soil (the Rock Crusher has no output for it).
   - nativeSulphur comes only from rock (the Trommel has none). It is never seeded into soil.
 A mineral with no output still counts in the split, so it takes its share of the mineral fraction as tailings.
@@ -263,6 +262,8 @@ The log says what was made and at what price:
 
   [Regolith] Ceres Stone (ItemRegolithStone_ceres, world 'Ceres'): traders sell it at 0.6; the price worked out from what it crushes into is 0.52.
 
+The price is what a trader charges on your own world. Players on any other world pay 10 % more for it.
+
 If you set "price" below the worked-out figure, players can buy your Stone, crush it and sell the output for easy money. Water ice counts at 0.3 a mole, so an icy rock is worth several times a dry one.
 
 One Stone per profile. A "stone" block on one of the eight worlds Regolith already sells (Mars2, Lunar, Venus, Vulcan, Europa, Mimas, Titan, Antarctica) is ignored.
@@ -278,7 +279,7 @@ The list is changed as the game generates vein clusters, so terrain generated be
 
 RECIPES
 -------
-Regolith/Recipes/kiln.json is a list of recipes. The file Regolith ships (Regolith/Recipes/kiln.json in the mod folder) has 146 working examples of every kind; copy one. The main fields:
+Regolith/Recipes/kiln.json is a list of recipes. The file Regolith ships (Regolith/Recipes/kiln.json in the mod folder) has working examples of every kind; copy one. The main fields:
 
   id             a unique name; a later recipe with the same id replaces the earlier one.
                  Its display name is the language key RegolithRecipe_<id>; without one the id is tidied up.

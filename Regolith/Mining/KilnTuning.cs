@@ -22,7 +22,6 @@ namespace Murk.Regolith.Mining
         /// <summary>Limestone items the kiln will hold before it stops taking more.</summary>
         public static float ChargeCap = 60f;
         /// <summary>Quicklime items that build up before the kiln ejects a stack (any remainder is ejected once the charge is used up).</summary>
-        public static float EmitBatch = 10f;
         /// <summary>Pressure difference between the chamber and outside that the kiln is rated for, kPa. The Furnace is 60,795.</summary>
         public static float RatingKPa = 2000f;
         /// <summary>Default rating of machines built on the Advanced Furnace body: the vanilla Furnace's own 60,795 kPa. Only the two kilns are the lighter 2,000 kPa vessels.</summary>
@@ -113,7 +112,7 @@ namespace Murk.Regolith.Mining
                     case "calcineEnthalpyPerMole": CalcineEnthalpyPerMole = kv.Value; break;
                     case "fuelCap": FuelCap = kv.Value; break;
                     case "chargeCap": ChargeCap = kv.Value; break;
-                    case "emitBatch": EmitBatch = kv.Value; break;
+                    case "emitBatch": break; // no longer used: output waits for a full stack or 30 seconds (Patches/FullStacks.cs)
                     case "ratingKPa": RatingKPa = kv.Value; break;
                     case "heavyRatingKPa": HeavyRatingKPa = kv.Value; break;
                     case "electrolyserRatingKPa": ElectrolyserRatingKPa = kv.Value; break;

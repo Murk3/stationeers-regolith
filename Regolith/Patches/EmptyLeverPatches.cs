@@ -65,7 +65,7 @@ namespace Murk.Regolith.Patches
                     Parent = st, Collider = box, Action = InteractableType.Button5, Bounds = new Bounds(Vector3.zero, size), // in the collider's own space (row 37)
                     StringKey = "", JoinInProgressSync = false, CanKeyInteract = false, Layer = template.Layer, KeyMap = "",
                 });
-                Plugin.Log.LogInfo($"[Regolith] Emptying lever added to {st.PrefabName}: pivot {SourcePivot + shift:0.000}, click zone on the grip at {SourceGrip + shift:0.000} size {size:0.00}, riding on the lever (local {zone.transform.localPosition:0.000}, lever scale {lever.localScale:0.00}, lever rotation {lever.localEulerAngles:0}); interactables now {st.Interactables.Count}.");
+                Plugin.Debug($"Emptying lever added to {st.PrefabName}: pivot {SourcePivot + shift:0.000}, click zone on the grip at {SourceGrip + shift:0.000} size {size:0.00}, riding on the lever (local {zone.transform.localPosition:0.000}, lever scale {lever.localScale:0.00}, lever rotation {lever.localEulerAngles:0}); interactables now {st.Interactables.Count}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Emptying lever not added to {st?.PrefabName}: {e.GetType().Name}: {e.Message}"); }
         }

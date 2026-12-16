@@ -85,11 +85,16 @@ namespace Murk.Regolith.Patches
         private static bool Prefix(Sorter __instance)
         {
             if (!MagneticSeparator.Is(__instance)) return true;
-            if (!__instance.OnOff || !__instance.Powered) return false;
+            if (!FullStacks.MayPutOut(__instance, __instance.OnOff, __instance.Powered)) return false;
 
-            TakeInput(__instance);
+            if (__instance.OnOff) TakeInput(__instance);
             if (__instance.IsNextExportReady) EmitFirst(__instance);
             if (__instance.IsNextExport2Ready) EmitSecond(__instance);
+            if (!__instance.OnOff)
+            {
+                if (__instance.CanBeginExport2) OnServer.Interact(__instance.InteractExport2, 1); // the Sorter opens this door only while it is on
+                if (__instance.IsNextExportReady && __instance.IsNextExport2Ready && __instance.ExportSlot.Occupant == null && __instance.ExportSlot2.Occupant == null) FullStacks.Finished(__instance);
+            }
             if (__instance.CanBeginExport) OnServer.Interact(__instance.InteractExport, 1);
             return false;
         }

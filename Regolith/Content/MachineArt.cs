@@ -792,7 +792,7 @@ namespace Murk.Regolith.Content
                         done.Add(byDesign ? $"draw data {bi} designed" : $"draw data {bi} to {fraction:0.00}");
                     }
                 }
-                Plugin.Log.LogInfo($"[Regolith] Machine art: {st.PrefabName} construction stages from our body: {(done.Count > 0 ? string.Join("; ", done) : "none found")} ({st.BuildStates?.Count ?? 0} build states); {dropped} floating triangles dropped{(pickedNote.Count > 0 ? "; " + string.Join("; ", pickedNote) : "")}.");
+                Plugin.Debug($"Machine art: {st.PrefabName} construction stages from our body: {(done.Count > 0 ? string.Join("; ", done) : "none found")} ({st.BuildStates?.Count ?? 0} build states); {dropped} floating triangles dropped{(pickedNote.Count > 0 ? "; " + string.Join("; ", pickedNote) : "")}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Machine art: construction stages for {st?.PrefabName} not made: {e.GetType().Name}: {e.Message}"); }
         }
@@ -894,7 +894,7 @@ namespace Murk.Regolith.Content
                 port.PivotA = pivotA; port.PivotB = pivotB; port.SwingA = swingA; port.SwingB = swingB; port.DropAt = chuteCell;
                 if (port.LeafA != null) { port.ClosedPosA = port.LeafA.localPosition; port.ClosedRotA = port.LeafA.localRotation; }
                 if (port.LeafB != null) { port.ClosedPosB = port.LeafB.localPosition; port.ClosedRotB = port.LeafB.localRotation; }
-                Plugin.Log.LogInfo($"[Regolith] Export added to {st.PrefabName}: slot {port.SlotIndex} ({action}) at {slotAt:0.00}; connection {port.ConnectionIndex} of {grid.OpenEnds.Count} (Chute/Output, {how}) at {connGo.transform.localPosition:0.00} facing {intoMachine:0.0}; door leaves {(port.LeafA != null ? leafA : "MISSING " + leafA)}, {(port.LeafB != null ? leafB : "MISSING " + leafB)}.");
+                Plugin.Debug($"Export added to {st.PrefabName}: slot {port.SlotIndex} ({action}) at {slotAt:0.00}; connection {port.ConnectionIndex} of {grid.OpenEnds.Count} (Chute/Output, {how}) at {connGo.transform.localPosition:0.00} facing {intoMachine:0.0}; door leaves {(port.LeafA != null ? leafA : "MISSING " + leafA)}, {(port.LeafB != null ? leafB : "MISSING " + leafB)}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Machine art: export not added to {st?.PrefabName}: {e.GetType().Name}: {e.Message}"); }
         }
@@ -963,7 +963,7 @@ namespace Murk.Regolith.Content
                     else c.transform.position = root.TransformPoint(root.InverseTransformPoint(c.transform.position) + shift);
                     zones.Add($"{zone.Action} on '{c.name}' {zoneWas[i]:0.00} -> {ZoneCentre(c):0.00}");
                 }
-                Plugin.Log.LogInfo($"[Regolith] Machine art: {st.PrefabName} parts moved by {shift:0.00}: {string.Join(", ", moved)}; {slots} slot locations with them; click zones: {(zones.Count > 0 ? string.Join(", ", zones) : "none near")}{(missing.Count > 0 ? "; NOT FOUND: " + string.Join(", ", missing) : "")}.");
+                Plugin.Debug($"Machine art: {st.PrefabName} parts moved by {shift:0.00}: {string.Join(", ", moved)}; {slots} slot locations with them; click zones: {(zones.Count > 0 ? string.Join(", ", zones) : "none near")}{(missing.Count > 0 ? "; NOT FOUND: " + string.Join(", ", missing) : "")}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Machine art: parts of {st?.PrefabName} not moved: {e.GetType().Name}: {e.Message}"); }
         }
@@ -1095,7 +1095,7 @@ namespace Murk.Regolith.Content
                     if (any) r.sharedMaterials = mats;
                 }
                 st.PaintableMaterial = colour;
-                Plugin.Log.LogInfo($"[Regolith] Machine art: {st.PrefabName} default colour {old.name} -> {colour.name} ({slots} renderer slots).");
+                Plugin.Debug($"Machine art: {st.PrefabName} default colour {old.name} -> {colour.name} ({slots} renderer slots).");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Machine art: default colour of {st?.PrefabName} not changed: {e.GetType().Name}: {e.Message}"); }
         }
@@ -1237,7 +1237,7 @@ namespace Murk.Regolith.Content
                     var tr = target.GetComponent<MeshRenderer>(); if (tr != null) tr.sharedMaterials = mats;
                     made.Add($"state {state} on '{target.name}': {verts.Count / 3} triangles, {gone} removed, {scorched} scorched, {doubledCount} doubled");
                 }
-                Plugin.Log.LogInfo($"[Regolith] Wreck of {st.PrefabName} ({(string)rec["mode"]}): {string.Join("; ", made)}.");
+                Plugin.Debug($"Wreck of {st.PrefabName} ({(string)rec["mode"]}): {string.Join("; ", made)}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Wreck of {st?.PrefabName} not made: {e.GetType().Name}: {e.Message}"); }
         }
@@ -1265,7 +1265,7 @@ namespace Murk.Regolith.Content
                             return $"{g.name} (mesh {(mf != null && mf.sharedMesh != null ? mf.sharedMesh.name + " " + mf.sharedMesh.vertexCount + "v" : "none")}; materials {(r != null ? string.Join("/", r.sharedMaterials.Select(m => m == null ? "none" : m.name)) : "none")})";
                         }))));
                     }
-                Plugin.Log.LogInfo($"[Regolith] Broken states of {st.PrefabName} ({st.GetType().Name}, wreckage {(st is IWreckage ? "IWreckage" : "none")}, indestructible {st.Indestructable}): {(parts.Count > 0 ? string.Join("; ", parts) : "NONE: it is removed outright when destroyed")}.");
+                Plugin.Debug($"Broken states of {st.PrefabName} ({st.GetType().Name}, wreckage {(st is IWreckage ? "IWreckage" : "none")}, indestructible {st.Indestructable}): {(parts.Count > 0 ? string.Join("; ", parts) : "NONE: it is removed outright when destroyed")}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Broken states of {st?.PrefabName} not read: {e.GetType().Name}: {e.Message}"); }
         }
@@ -1290,7 +1290,7 @@ namespace Murk.Regolith.Content
                     }
                 if (old.Collider != null) old.Collider.enabled = false;
                 grid.OpenEnds.Remove(old);
-                Plugin.Log.LogInfo($"[Regolith] Machine art: {st.PrefabName} connection {type}/{role} removed (fields cleared: {(cleared.Count > 0 ? string.Join(", ", cleared) : "none")}); connections now {grid.OpenEnds.Count}.");
+                Plugin.Debug($"Machine art: {st.PrefabName} connection {type}/{role} removed (fields cleared: {(cleared.Count > 0 ? string.Join(", ", cleared) : "none")}); connections now {grid.OpenEnds.Count}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Machine art: connection {type}/{role} of {st?.PrefabName} not removed: {e.GetType().Name}: {e.Message}"); }
         }
@@ -1312,7 +1312,7 @@ namespace Murk.Regolith.Content
                 if (first != null) { first.center = boxes[0].center; first.size = boxes[0].size; start = 1; }
                 var go = new GameObject("RegolithCollision"); go.transform.SetParent(st.transform, false); go.layer = st.gameObject.layer;
                 for (int i = start; i < boxes.Length; i++) { var bc = go.AddComponent<BoxCollider>(); bc.center = boxes[i].center; bc.size = boxes[i].size; }
-                Plugin.Log.LogInfo($"[Regolith] Machine art: {st.PrefabName} collision replaced: {boxes.Length} boxes ({(first != null ? "the first on the root's own box collider" : "no root box collider: all on a child")}), {own.Count - (first != null ? 1 : 0)} donor colliders switched off, layer {LayerMask.LayerToName(go.layer)}.");
+                Plugin.Debug($"Machine art: {st.PrefabName} collision replaced: {boxes.Length} boxes ({(first != null ? "the first on the root's own box collider" : "no root box collider: all on a child")}), {own.Count - (first != null ? 1 : 0)} donor colliders switched off, layer {LayerMask.LayerToName(go.layer)}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Machine art: collision of {st?.PrefabName} not replaced: {e.GetType().Name}: {e.Message}"); }
         }
@@ -1368,7 +1368,7 @@ namespace Murk.Regolith.Content
                 go.transform.localRotation = Quaternion.LookRotation(intoMachine, Vector3.up);
                 var collider = go.GetComponent<Collider>();
                 grid.OpenEnds.Add(new Connection(grid) { ConnectionType = type, ConnectionRole = role, Transform = go.transform, Collider = collider });
-                Plugin.Log.LogInfo($"[Regolith] Added connection on {st.PrefabName} ({st.GetType().Name}): {type}/{role} at {at:0.00} facing {intoMachine:0.0}, cursor target '{name}' copied from {template.PrefabName}'s '{source.Collider.name}' (layer {LayerMask.LayerToName(go.layer)}, tag {go.tag}, collider {(collider != null ? collider.GetType().Name : "none")}); connections now {grid.OpenEnds.Count}: {string.Join(", ", grid.OpenEnds.Select(c => c.ConnectionType + "/" + c.ConnectionRole))}.");
+                Plugin.Debug($"Added connection on {st.PrefabName} ({st.GetType().Name}): {type}/{role} at {at:0.00} facing {intoMachine:0.0}, cursor target '{name}' copied from {template.PrefabName}'s '{source.Collider.name}' (layer {LayerMask.LayerToName(go.layer)}, tag {go.tag}, collider {(collider != null ? collider.GetType().Name : "none")}); connections now {grid.OpenEnds.Count}: {string.Join(", ", grid.OpenEnds.Select(c => c.ConnectionType + "/" + c.ConnectionRole))}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Added connection for {st?.PrefabName} failed: {e.GetType().Name}: {e.Message}"); }
         }
@@ -1474,7 +1474,7 @@ namespace Murk.Regolith.Content
                     if (was != null) { now.ToolExit = was.ToolExit; now.ExitQuantity = was.ExitQuantity; now.ExitTime = was.ExitTime; }
                     st.BuildStates[i + 1].Tool = now;
                 }
-                Plugin.Log.LogInfo($"[Regolith] Stage tools: {st.PrefabName}: " + string.Join(" | ", st.BuildStates.Select((b, i) =>
+                Plugin.Debug($"Stage tools: {st.PrefabName}: " + string.Join(" | ", st.BuildStates.Select((b, i) =>
                     $"{i}: {b.Tool?.ToolEntry?.PrefabName ?? "none"} x{b.Tool?.EntryQuantity} + {b.Tool?.ToolEntry2?.PrefabName ?? "-"} x{b.Tool?.EntryQuantity2}, out with {b.Tool?.ToolExit?.PrefabName ?? "-"}")));
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Stage tools for {st?.PrefabName} not set: {e.GetType().Name}: {e.Message}"); }
@@ -1494,7 +1494,7 @@ namespace Murk.Regolith.Content
                     var centre = root.InverseTransformPoint(c is BoxCollider b ? c.transform.TransformPoint(b.center) : c.transform.position);
                     return $"{i.Action} '{c.name}' {centre:0.00}{(c is BoxCollider b2 ? $" size {Vector3.Scale(b2.size, c.transform.lossyScale):0.00}" : "")}";
                 }
-                Plugin.Log.LogInfo($"[Regolith] Click zones of {st.PrefabName}: {string.Join(" | ", st.Interactables.Select(Zone))}. Slots: " +
+                Plugin.Debug($"Click zones of {st.PrefabName}: {string.Join(" | ", st.Interactables.Select(Zone))}. Slots: " +
                     string.Join(" | ", st.Slots.Select((s, k) => $"{k} {s?.Type} {(s?.Location != null ? root.InverseTransformPoint(s.Location.position).ToString("0.00") : "no place")}")) +
                     ". Connections: " + string.Join(" | ", (st is SmallGrid grid && grid.OpenEnds != null ? grid.OpenEnds : new List<Connection>()).Select(c => $"{c.ConnectionType}/{c.ConnectionRole} {(c.Transform != null ? root.InverseTransformPoint(c.Transform.position).ToString("0.00") : "-")}")));
             }
@@ -1541,7 +1541,7 @@ namespace Murk.Regolith.Content
                     }
                 }
                 Walk(st.transform);
-                Plugin.Log.LogInfo($"[Regolith] Finished-only parts: {st.PrefabName}: {added.Count} now shown only when finished ({string.Join(", ", added)})" +
+                Plugin.Debug($"Finished-only parts: {st.PrefabName}: {added.Count} now shown only when finished ({string.Join(", ", added)})" +
                     (skipped.Count > 0 ? $"; LEFT VISIBLE in every stage because a build collider is on them: {string.Join(", ", skipped)}" : ""));
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Finished-only parts of {st?.PrefabName} not set: {e.GetType().Name}: {e.Message}"); }
@@ -1886,7 +1886,7 @@ namespace Murk.Regolith.Content
                     if (st.BuildStates == null) continue;
                     string Item(Item i, int q) => i == null ? "-" : (q > 0 ? $"{q} x {i.PrefabName}" : $"tool {i.PrefabName}");
                     var rows = st.BuildStates.Select((b, i) => b?.Tool == null ? $"{i}: none" : $"{i}: needs {Item(b.Tool.ToolEntry, b.Tool.EntryQuantity)} + {Item(b.Tool.ToolEntry2, b.Tool.EntryQuantity2)} for {b.Tool.EntryTime:0} s; leaving it uses {(b.Tool.ToolExit != null ? b.Tool.ToolExit.PrefabName : "-")} x{b.Tool.ExitQuantity}");
-                    Plugin.Log.LogInfo($"[Regolith] Build stages of {st.PrefabName}: {string.Join(" | ", rows)}; wreck states {st.BrokenBuildStates?.Count ?? 0}.");
+                    Plugin.Debug($"Build stages of {st.PrefabName}: {string.Join(" | ", rows)}; wreck states {st.BrokenBuildStates?.Count ?? 0}.");
                 }
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Build stage listing failed: {e.GetType().Name}: {e.Message}"); }
@@ -1956,7 +1956,7 @@ namespace Murk.Regolith.Content
                     list.Add(new BrokenBuildState { BuildState = bs, TotalReagentMixture = new Reagents.ReagentMixture() });
                 }
                 st.BrokenBuildStates = list;
-                Plugin.Log.LogInfo($"[Regolith] Broken states: {st.PrefabName} now has {count} (BrokenState00..): empty meshes, solid box {st.Bounds.size:0.0}, clearing tool {(fin.Tool?.ToolExit != null ? fin.Tool.ToolExit.PrefabName : "none")}.");
+                Plugin.Debug($"Broken states: {st.PrefabName} now has {count} (BrokenState00..): empty meshes, solid box {st.Bounds.size:0.0}, clearing tool {(fin.Tool?.ToolExit != null ? fin.Tool.ToolExit.PrefabName : "none")}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Broken states for {st?.PrefabName} not added: {e.GetType().Name}: {e.Message}"); }
         }
@@ -1988,7 +1988,7 @@ namespace Murk.Regolith.Content
                     colliderNote = $"collider layer {LayerMask.LayerToName(go.layer)} (copied from '{(body != null ? body.name : "root")}')";
                 }
                 st.GridBounds = new GridBounds(st);
-                Plugin.Log.LogInfo($"[Regolith] Footprint probe {st.PrefabName}: Bounds {was.center:0.00}/{was.size:0.00} -> {box.center:0.00}/{box.size:0.00}; GridSize {st.GridSize}; cells before: {before}; after: {Cells(st.GridBounds)}; {colliderNote}.");
+                Plugin.Debug($"Footprint probe {st.PrefabName}: Bounds {was.center:0.00}/{was.size:0.00} -> {box.center:0.00}/{box.size:0.00}; GridSize {st.GridSize}; cells before: {before}; after: {Cells(st.GridBounds)}; {colliderNote}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Footprint probe for {st?.PrefabName} failed: {e.GetType().Name}: {e.Message}"); }
         }
@@ -2113,7 +2113,7 @@ namespace Murk.Regolith.Content
                     light.type = LightType.Point; light.range = lightRange; light.intensity = lightIntensity; light.color = lightColour ?? new Color(1f, 0.45f, 0.12f);
                     light.shadows = LightShadows.None; light.enabled = false;
                 }
-                Plugin.Log.LogInfo($"[Regolith] Indicator '{name}' ({kind}, {colour}) added to {st.PrefabName} at {centre:0.000}, size {size:0.000}, starting material {(start != null ? start.name : "none")}.");
+                Plugin.Debug($"Indicator '{name}' ({kind}, {colour}) added to {st.PrefabName} at {centre:0.000}, size {size:0.000}, starting material {(start != null ? start.name : "none")}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Indicator for {st?.PrefabName} not added: {e.GetType().Name}: {e.Message}"); }
         }
@@ -2129,7 +2129,7 @@ namespace Murk.Regolith.Content
                 int zones = 0;
                 foreach (var i in st.Interactables)
                     if (i != null && i.Action == action && i.Collider != null) { i.Collider.enabled = false; zones++; }
-                Plugin.Log.LogInfo($"[Regolith] Control {action} removed from {st.PrefabName}: {meshes.Length} meshes blanked, {zones} click zones switched off.");
+                Plugin.Debug($"Control {action} removed from {st.PrefabName}: {meshes.Length} meshes blanked, {zones} click zones switched off.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Control {action} on {st?.PrefabName} not removed: {e.GetType().Name}: {e.Message}"); }
         }

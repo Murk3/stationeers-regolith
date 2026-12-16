@@ -247,7 +247,7 @@
 		<RecordThing>
 			<Key>StructureRegolithAirSeparator</Key>
 			<Value>Spurengasabscheider</Value>
-			<Description>Saugt die Luft vor sich an (draußen oder die eines Raums) durch einen großen Einlass und leitet sie durch die eingesetzten Gasfilter: Was die Filter fangen, verlässt das Gerät über den Filteranschluss, alles andere über den Abfallanschluss, der irgendwohin zum Entsorgen verrohrt werden muss. Draußen arbeitet er mit den Spurengasen der Welt (der Mars hat Argon; die meisten Welten haben wenig), daher braucht er viel Luft und viel Energie. Argon wird von der Kroll-Retorte (die auch Helium nimmt) und den Elektroreaktoren benötigt; drucke Argonfilter an einem GasCore Filter Bender.</Description>
+			<Description>Saugt die Luft vor sich an (draußen oder die eines Raums) durch einen großen Einlass und leitet sie durch die eingesetzten Gasfilter: Was die Filter fangen, verlässt das Gerät über den Filteranschluss, alles andere über den Abfallanschluss, der irgendwohin zum Entsorgen verrohrt werden muss. Draußen arbeitet er mit den Spurengasen der Welt (der Mars hat Argon; die meisten Welten haben wenig), daher braucht er viel Luft und viel Energie. Argon wird von der Kroll-Retorte verwendet (die auch Helium nimmt); drucke Argonfilter an einem GasCore Filter Bender.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithBusBar</Key>
@@ -332,7 +332,7 @@
 		<RecordThing>
 			<Key>StructureRegolithElectricKiln</Key>
 			<Value>Elektro-Brennofen</Value>
-			<Description>Ein Brennofen, der mit Strom statt mit Brennstoff beheizt wird. Hält eine eingestellte Temperatur, hat eigene Gaspumpen und kann Erze reduzieren, wenn er mit Wasserstoff oder Kohlenmonoxid beschickt wird. Braucht ein schweres Kabel. Die Heizung läuft nur, wenn etwas in der Kammer ist: Gas einleiten oder Eis einfüllen, das darin schmilzt. ENERGIE: Spitze bei 20 kW beim Aufheizen (er zieht das nur, solange er unter seiner eingestellten Temperatur liegt, das Halten der Wärme kostet also weniger). Ein normales Kabel trägt 5 kW, also nimm ein schweres Kabel oder besser; bei schwacher Versorgung bleibt die Maschine ohne Strom und meldet das. Brennt außerdem Thermit (Eisenerz und Aluminiumbarren) oberhalb von 1.270 K und führt den thermischen Claus-Schritt und die unkatalysierten Schwefeldioxid-Reduktionen (Wasserstoff oder Methan, bei 1.000 K und darüber) als frühe Route aus: Sie setzen nur etwa 65 % des Schwefeldioxids um, während das Bett eines Katalytischen Konverters weiter geht.</Description>
+			<Description>Ein Brennofen, der mit Strom statt mit Brennstoff beheizt wird. Hält eine eingestellte Temperatur, hat eigene Gaspumpen und kann Erze reduzieren, wenn er mit Wasserstoff oder Kohlenmonoxid beschickt wird. Braucht ein schweres Kabel. Die Heizung läuft nur, wenn etwas in der Kammer ist: Gas einleiten oder Eis einfüllen, das darin schmilzt. ENERGIE: Spitze bei 20 kW beim Aufheizen (er zieht das nur, solange er unter seiner eingestellten Temperatur liegt, das Halten der Wärme kostet also weniger). Ein normales Kabel trägt 5 kW, also nimm ein schweres Kabel oder besser; bei schwacher Versorgung bleibt die Maschine ohne Strom und meldet das. Brennt außerdem Thermit (Eisenerz und Aluminiumbarren) oberhalb von 1.270 K und führt den thermischen Claus-Schritt und die unkatalysierten Schwefeldioxid-Reduktionen (mit Wasserstoff ab 1.000 K, mit Methan ab 1.100 K) als frühe Route aus: Sie setzen nur etwa 65 % des Schwefeldioxids um, während das Bett eines Katalytischen Konverters weiter geht.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithElectricKiln</Key>
@@ -397,7 +397,7 @@
 		<RecordThing>
 			<Key>ItemRegolithSodium</Key>
 			<Value>Natrium</Value>
-			<Description>Weiches, silbriges Metall, hergestellt durch Elektrolyse von geschmolzenem Halit in einem Schmelzflusselektrolyseur, mit Calciumchlorid als Schmelzhilfe (Downs-Zelle). Es reagiert heftig mit Wasser: Brenne es mit Dampf im Brennofen zu Natriumhydroxid und Wasserstoff. Liegt es dort, wo flüssiges Wasser ist, wird es zu Natriumhydroxidlösung und Wasserstoff, mit Hitze und einem Funken, die den Wasserstoff bei vorhandenem Sauerstoff entzünden.</Description>
+			<Description>Weiches, silbriges Metall, hergestellt durch Elektrolyse von geschmolzenem Halit in einem Schmelzflusselektrolyseur, mit Calciumchlorid als Schmelzhilfe (Downs-Zelle). Es reagiert heftig mit Wasser: Brenne es mit Dampf im Brennofen bei 400 bis 453 K zu Natriumhydroxid und Wasserstoff. Liegt es dort, wo flüssiges Wasser ist, wird es zu Natriumhydroxidlösung und Wasserstoff, mit Hitze und einem Funken, die den Wasserstoff bei vorhandenem Sauerstoff entzünden.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithSodiumHydroxide</Key>
@@ -482,7 +482,7 @@
 		<RecordThing>
 			<Key>ItemRegolithSodiumNitrate</Key>
 			<Value>Natriumnitrat</Value>
-			<Description>Weißes Salz, aus Natriumnitratlösung eingedampft, die aus Salpetersäure und Natronlauge, Soda oder Natron entsteht. Ein Laugungsbehälter löst es wieder. In Wirklichkeit ein Stickstoffdünger und starkes Oxidationsmittel; seine Zersetzung durch Hitze ist nicht nachgebildet.</Description>
+			<Description>Weißes Salz, aus Natriumnitratlösung eingedampft, die aus Salpetersäure und Natronlauge, Soda oder Natron entsteht. Ein Laugungsbehälter löst es wieder. In Wirklichkeit ein Stickstoffdünger und starkes Oxidationsmittel. Im Brennofen zersetzt es sich ab 873 K zu Natriumnitrit und Sauerstoff.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithMonosodiumPhosphate</Key>
@@ -1252,7 +1252,7 @@
 		<RecordThing>
 			<Key>ItemRegolithAluminateSinter</Key>
 			<Value>Aluminat-Sinter</Value>
-			<Description>Graubraune gesinterte Brocken aus Calciumaluminat und Calciumsilikat, hergestellt durch Brennen von Anorthit mit Branntkalk im Brennofen bei 1.570 K oder mehr. Laug ihn im Laugungsbehälter mit Natriumcarbonat-Lösung zu Natriumaluminat-Lauge aus.</Description>
+			<Description>Graubraune gesinterte Brocken aus Calciumaluminat und Calciumsilikat, hergestellt durch Brennen von Anorthit mit Branntkalk im Brennofen bei 1.573 bis 1.673 K. Laug ihn im Laugungsbehälter mit Natriumcarbonat-Lösung zu Natriumaluminat-Lauge aus.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithAluminiumHydroxide</Key>
@@ -1287,7 +1287,7 @@
 		<RecordThing>
 			<Key>StructureRegolithRockCrusher</Key>
 			<Value>Gesteinsbrecher</Value>
-			<Description>Bricht Gestein zu Schotter, Sand und etwas Abgängen. Gib ihm Gestein auf einer Rutsche; andere Gegenstände laufen direkt durch. Klinker wird nur gemahlen, solange der Brecher Gips oder Anhydrit enthält (1 je 19 Klinker); ohne läuft der Klinker durch.</Description>
+			<Description>Bricht Gestein zu Schotter, Sand und etwas Abgängen. Beschicke ihn über eine Rutsche. Er mahlt außerdem Sand zu Puzzolan, Siliziumerz zu Sand und Klinker zu Zement. Zugeführter Gips oder Anhydrit wird als Zusatz für den Zement behalten (1 je 19 Klinker); ohne läuft der Klinker ungemahlen durch.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithRockCrusher</Key>
@@ -1307,7 +1307,7 @@
 		<RecordThing>
 			<Key>StructureRegolithBasicKiln</Key>
 			<Value>Einfacher Brennofen</Value>
-			<Description>Ein kohlebefeuerter Schachtofen für Wärmebehandlung im festen Zustand wie das Kalzinieren von Kalkstein. Kein Stromanschluss: Seine Wärme kommt vom Kohlenstoff, den er verbrennt. Mit Schwefelwasserstoff und Sauerstoff beschickt brennt er auch Schwefeldioxid ab und führt den thermischen Claus-Schritt aus, und mit Wasserstoff oder Methan reduziert er Schwefeldioxid zu Schwefeldampf (etwa 65 % Umsatz), sodass Schwefel schon vor einem Konverter möglich ist.</Description>
+			<Description>Ein kohlebefeuerter Schachtofen für Wärmebehandlung im festen Zustand wie das Kalzinieren von Kalkstein. Kein Stromanschluss: Seine Wärme kommt vom Kohlenstoff, den er verbrennt. Mit Schwefelwasserstoff und Sauerstoff beschickt verbrennt er auch den Schwefelwasserstoff zu Schwefeldioxid und führt den thermischen Claus-Schritt aus, und mit Wasserstoff oder Methan reduziert er Schwefeldioxid zu Schwefeldampf (etwa 65 % Umsatz), sodass Schwefel schon vor einem Konverter möglich ist.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithBasicKiln</Key>
@@ -1317,7 +1317,7 @@
 		<RecordThing>
 			<Key>StructureRegolithSpoilTip</Key>
 			<Value>Halde</Value>
-			<Description>Gibt Abgänge von einer Rutsche aus und baut daraus einen Haufen echten Geländes auf, ein Voxel pro Gegenstand. Erreicht die Halde den Auslass, löst die Kippe aus und verriegelt sich: die Halde abgraben, dann entriegeln.</Description>
+			<Description>Gibt Abgänge von einer Rutsche aus und baut daraus einen Haufen echten Geländes auf, 100 Gegenstände je Voxel. Erreicht die Halde den Auslass, löst die Kippe aus und verriegelt sich: die Halde abgraben, dann entriegeln.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithSpoilTip</Key>
@@ -1337,7 +1337,7 @@
 		<RecordThing>
 			<Key>StructureRegolithCrystalliser</Key>
 			<Value>Kristallisator</Value>
-			<Description>Kocht Sole trocken. Das Wasser verlässt ihn als Dampf am Gasausgang, und das Salz fällt als Gegenstände unter die Maschine. Das Sieden ruht, solange das Dampfrohr über dem am Rad eingestellten Druck liegt und solange der Hebel offen ist. Lithiumcarbonatsole wartet auf die mitgekommene Sodasole und Natriumsulfat- oder Salzsole und kommt als feuchtes Carbonat heraus, das sie mitnimmt. ENERGIE: 5 kW beim Kochen von Sole, das Meiste, was ein normales Kabel trägt.</Description>
+			<Description>Kocht Sole trocken. Das Wasser verlässt ihn als Dampf am Gasausgang, und das Salz kommt als Gegenstände am Rutschenausgang an der Seite heraus. Das Sieden ruht, solange das Dampfrohr über dem am Rad eingestellten Druck liegt und solange der Hebel offen ist. Lithiumcarbonatsole wartet auf die mitgekommene Sodasole und Natriumsulfat- oder Salzsole und kommt als feuchtes Carbonat heraus, das sie mitnimmt. ENERGIE: 5 kW beim Kochen von Sole, das Meiste, was ein normales Kabel trägt.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithCrystalliser</Key>
@@ -1347,7 +1347,7 @@
 		<RecordThing>
 			<Key>StructureRegolithPrecipitationTank</Key>
 			<Value>Fällungstank</Value>
-			<Description>Ein gerührter, elektrisch beheizter Behälter, in dem ein Feststoff aus einer Lösung ausgefällt wird. Speise Lösung und Reagenz in die beiden Flüssigkeitseingänge an der Rückseite; der Feststoff verlässt den Tank über die Rutsche unten an der Seite, die Mutterlauge über den Flüssigkeitsausgang. Entstehende Gase verlassen ihn durch den Entlüfter oben. Der Entlüfter braucht nur bei einer gasenden Reaktion ein Rohr. Ein Gaseingang unten an der Seite versorgt eine Reaktion, die ein Gas verbraucht; auch er braucht nur dann ein Rohr. Das Rad stellt die gehaltene Temperatur ein; der Hebel entleert den Tank. Jede Reaktion läuft nur in ihrem eigenen Temperaturfenster: das Rad einige Grad über dem Minimum einstellen. LEISTUNG: höchstens 5 kW insgesamt beim Heizen und Rühren (Rühren 0,1 kW, die Heizung den Rest), das Meiste, was ein normales Kabel trägt; die Heizung gibt je Watt so viel Wärme wie ein Rohrheizer. Baue ihn eine Stufe über dem Boden.</Description>
+			<Description>Ein gerührter, elektrisch beheizter Behälter, in dem ein Feststoff aus einer Lösung ausgefällt wird. Speise Lösung und Reagenz in die beiden Flüssigkeitseingänge an der Rückseite; der Feststoff verlässt den Tank über die Rutsche unten an der Seite, die Mutterlauge über den Flüssigkeitsausgang. Entstehende Gase verlassen ihn durch den Entlüfter oben. Der Entlüfter braucht nur bei einer gasenden Reaktion ein Rohr. Ein Gaseingang unten an der Seite versorgt eine Reaktion, die ein Gas verbraucht; auch er braucht nur dann ein Rohr. Das Rad stellt die gehaltene Temperatur ein, von 268 bis 373 K; der Hebel entleert den Tank. Jede Reaktion läuft nur in ihrem eigenen Temperaturfenster: das Rad einige Grad über dem Minimum einstellen. Er hat nur eine Heizung und kann nicht kühlen: Für eine Reaktion, die es kalt will, muss die Lösung kalt ankommen oder der Tank an einem kalten Ort stehen. LEISTUNG: höchstens 5 kW insgesamt beim Heizen und Rühren (Rühren 0,1 kW, die Heizung den Rest), das Meiste, was ein normales Kabel trägt; die Heizung gibt je Watt so viel Wärme wie ein Rohrheizer. Baue ihn eine Stufe über dem Boden.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithPrecipitationTank</Key>
@@ -1387,7 +1387,7 @@
 		<RecordThing>
 			<Key>StructureRegolithNutrientDoser</Key>
 			<Value>Nährstoffdosierer</Value>
-			<Description>Ein Düngerbehälter im Nebenschluss für eine Flüssigkeitsleitung: ohne Strom. Unter den Deckel kommt ein Stapel eines Salzes: Kalisalpeter, Calciumnitrat (mit Kristallwasser oder wasserfrei), Mono- oder Diammoniumphosphat, Kaliumsulfat, Sylvin, Magnesiumsulfat, Kieserit oder Epsomit. Er löst das Salz im Wasser der Leitung, höchstens 5 g je Sekunde, bis das Wasser die Düngestärke dieses Salzes hat (Kalisalpeter 0,71, Calciumnitrat 0,575 als trockenes Salz, Monoammoniumphosphat 0,058, Diammoniumphosphat 0,066, Kaliumsulfat 0,26, Sylvin 0,22, Magnesiumsulfat 0,12 g je Liter). Pflanzkästen nehmen den Dünger mit dem Wasser auf, das sie trinken; eine volle Düngung braucht Stickstoff, Phosphor und Kalium, also Kalisalpeter und ein Ammoniumphosphat in zwei Dosierern. Ebenso Calciumnitrat, Kaliumsulfat oder Sylvin und ein Ammoniumphosphat in drei. Der knappste der drei bestimmt den Nutzen: bis zu einem Viertel schnelleres Wachstum und 1,5 mehr Ernte. Zu viel Salz oder andere Stoffe im Wasser schaden den Pflanzen, und was sie nicht aufnehmen, bleibt und reichert sich an. Gedüngtes Wasser ist nicht trinkbar.</Description>
+			<Description>Ein Düngerbehälter im Nebenschluss für eine Flüssigkeitsleitung: ohne Strom. Unter den Deckel kommt ein Stapel eines Salzes: Kalisalpeter, Calciumnitrat (mit Kristallwasser oder wasserfrei), Mono- oder Diammoniumphosphat, Kaliumsulfat, Sylvin, Magnesiumsulfat, Kieserit, Epsomit, Ammoniumnitrat oder Ammoniumchlorid. Er löst das Salz im Wasser der Leitung, höchstens 5 g je Sekunde, bis das Wasser die Düngestärke dieses Salzes hat (Kalisalpeter 0,71, Calciumnitrat 0,575 als trockenes Salz, Monoammoniumphosphat 0,058, Diammoniumphosphat 0,066, Kaliumsulfat 0,26, Sylvin 0,22, Magnesiumsulfat 0,12, Ammoniumnitrat 0,09, Ammoniumchlorid 0,06 g je Liter). Pflanzkästen nehmen den Dünger mit dem Wasser auf, das sie trinken; eine volle Düngung braucht Stickstoff, Phosphor und Kalium, also Kalisalpeter und ein Ammoniumphosphat in zwei Dosierern. Ebenso Calciumnitrat, Kaliumsulfat oder Sylvin und ein Ammoniumphosphat in drei. Der knappste der drei bestimmt den Nutzen: bis zu einem Viertel schnelleres Wachstum und 1,5 mehr Ernte. Zu viel Salz oder andere Stoffe im Wasser schaden den Pflanzen, und was sie nicht aufnehmen, bleibt und reichert sich an. Gedüngtes Wasser ist nicht trinkbar.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithNutrientDoser</Key>
@@ -1559,7 +1559,7 @@
 		<RecordThing>
 			<Key>ItemRegolithAmmoniumMetavanadate</Key>
 			<Value>Ammoniummetavanadat</Value>
-			<Description>NH4VO3, ein blassgelbes Pulver, das sich kaum in Wasser löst. Kalzinieren Sie es bei 723 K oder mehr zu Vanadiumpentoxid und Ammoniak. Giftig, beim Einatmen schlimmer als die meisten Vanadiumsalze.</Description>
+			<Description>NH4VO3, ein blassgelbes Pulver, das sich kaum in Wasser löst. Kalzinieren Sie es bei 723 bis 900 K zu Vanadiumpentoxid und Ammoniak. Giftig, beim Einatmen schlimmer als die meisten Vanadiumsalze.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithVanadiumPentoxide</Key>
@@ -1634,7 +1634,7 @@
 		<RecordThing>
 			<Key>StructureRegolithChlorinator</Key>
 			<Value>Chlorierungsreaktor</Value>
-			<Description>Stellt Titantetrachlorid her. Rutil und Kohlenstoff gehen auf der Rutsche hinein, Chlor am Gaseinlass; bei 1.100 K und darüber gibt er Tetrachloriddampf und Kohlenmonoxid am Gasausgang ab. Kühle diesen Strom in einer Kondensationskammer unter 409 K, um flüssiges Tetrachlorid für die Kroll-Retorte zu erhalten. Nicht umgesetztes Material verlässt ihn auf der Rutsche. Logik: Mode liefert 0 aus, 1 Leerlauf, 2 Aufheizen, 3 Reaktion. TemperatureSetting legt die Bettemperatur fest. Lies Temperature, Pressure und die Werte des Ausgangsrohrs für den Dampf. ENERGIE: Spitze bei 20 kW, während das Bett heizt. Ein normales Kabel trägt 5 kW, also nimm ein schweres Kabel oder besser. Gebaut aus Stahlblechen; ein echter Chlorierungsreaktor ist ein ausgemauerter Stahlmantel.</Description>
+			<Description>Stellt Titantetrachlorid her. Rutil und Kohlenstoff gehen auf der Rutsche hinein, Chlor am Gaseinlass; bei 1.100 bis 1.323 K und höchstens 400 kPa gibt er Tetrachloriddampf und Kohlenmonoxid am Gasausgang ab. Kühle diesen Strom in einer Kondensationskammer unter 409 K, um flüssiges Tetrachlorid für die Kroll-Retorte zu erhalten. Nicht umgesetztes Material verlässt ihn auf der Rutsche. Logik: Mode liefert 0 aus, 1 Leerlauf, 2 Aufheizen, 3 Reaktion. TemperatureSetting legt die Bettemperatur fest. Lies Temperature, Pressure und die Werte des Ausgangsrohrs für den Dampf. ENERGIE: Spitze bei 20 kW, während das Bett heizt. Ein normales Kabel trägt 5 kW, also nimm ein schweres Kabel oder besser. Gebaut aus Stahlblechen; ein echter Chlorierungsreaktor ist ein ausgemauerter Stahlmantel.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithChlorinator</Key>
@@ -1659,7 +1659,7 @@
 		<RecordThing>
 			<Key>StructureRegolithLeadAcidBattery</Key>
 			<Value>Blei-Säure-Batterie</Value>
-			<Description>Eine stationäre Blei-Säure-Bank: billig aus Blei und Eisen zu drucken, und voll mit Säure speichert sie mehr als eine Station Batterie, tut aber nichts, bis Schwefelsäure in ihr ist. Leite Schwefelsäure an ihren Flüssigkeitsanschluss, dann füllt sie sich selbst (50 mol sind eine volle Bank); unter einem Zehntel Füllung ist sie tot, und ihre Kapazität skaliert mit der enthaltenen Säure. Um eine abzubauen, ziehe ihren Entleerungshebel: Die Säure wird über denselben Anschluss zurück in das Rohr gepumpt. Die Logistik ist aufwendiger als bei einer Station Batterie, aber mit viel Säure ist es ein billiger Weg, Speicher in Masse zu produzieren.</Description>
+			<Description>Eine stationäre Blei-Säure-Bank: billig aus Blei und Eisen zu drucken, und voll mit Säure speichert sie mehr als eine Station Batterie, tut aber nichts, bis Schwefelsäure in ihr ist. Leite Schwefelsäure an ihren Flüssigkeitsanschluss, dann füllt sie sich selbst, solange sie eingeschaltet ist (50 mol sind eine volle Bank); unter einem Zehntel Füllung ist sie tot, und ihre Kapazität skaliert mit der enthaltenen Säure. Um eine abzubauen, ziehe ihren Entleerungshebel: Die Säure wird über denselben Anschluss zurück in das Rohr gepumpt. Die Logistik ist aufwendiger als bei einer Station Batterie, aber mit viel Säure ist es ein billiger Weg, Speicher in Masse zu produzieren.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithHighPressureConverter</Key>
@@ -1689,7 +1689,7 @@
 		<RecordThing>
 			<Key>StructureRegolithClausConverter</Key>
 			<Value>Katalytischer Konverter</Value>
-			<Description>Ein Festbett-Katalysereaktor für Gasphasenreaktionen, die einen festen Katalysator brauchen: Heißes Gas strömt über ein Bett aus Katalysatorpellets und reagiert. Er hat keine Heizung: Wärme das Gas vorher mit einem Wärmetauscher oder Rohrheizkörper (die meisten dieser Reaktionen geben selbst Wärme ab). Das Bett fasst NUR EINE Sorte Katalysator gleichzeitig: Gib ihn in den Behälter, und um die Reaktion zu wechseln, leere zuerst das Bett mit dem Hebel. Der Katalysator verschleißt langsam, während Gas durchströmt, und ohne ihn stoppt die Reaktion. Tonerde: die Claus-Reaktion (Schwefelwasserstoff und Schwefeldioxid zu Schwefel). Nickel: die Sabatier-Reaktion (Kohlendioxid und Wasserstoff zu Methan) und das Cracken von Methan zu Wasserstoff und Kohlenstoff (das Bett verkokt, verschleißt also schneller). Kupfer: Schwefeldioxid, durch Kohlenmonoxid reduziert, und das Deacon-Verfahren (Salzsäure und Sauerstoff zu Chlor). Kobalterz: Schwefeldioxid oder Schwefeldampf, durch Wasserstoff oder Methan reduziert. Eisenerz: die Wassergas-Shift-Reaktion (Kohlenmonoxid und Dampf zu Wasserstoff). Eisenbarren: die Boudouard-Reaktion (Kohlenmonoxid zu Kohlenstoff und Kohlendioxid, kühler und unter Druck). Das Verbrennen von Schwefelwasserstoff zu Schwefeldioxid und der thermische Claus-Schritt brauchen keinen Katalysator und laufen auch im Brennofen. Die Produkte verlassen ihn als Gas am Ausgang; Kohlenstoff verlässt ihn als Kohle. ENERGIE: nur eine kleine Steuerlast.</Description>
+			<Description>Ein Festbett-Katalysereaktor für Gasphasenreaktionen, die einen festen Katalysator brauchen: Heißes Gas strömt über ein Bett aus Katalysatorpellets und reagiert. Er hat keine Heizung: Wärme das Gas vorher mit einem Wärmetauscher oder Rohrheizkörper (die meisten dieser Reaktionen geben selbst Wärme ab). Das Bett fasst NUR EINE Sorte Katalysator gleichzeitig: Gib ihn in den Behälter, und um die Reaktion zu wechseln, leere zuerst das Bett mit dem Hebel. Der Katalysator verschleißt langsam, während Gas durchströmt, und ohne ihn stoppt die Reaktion. Tonerde: die Claus-Reaktion (Schwefelwasserstoff und Schwefeldioxid zu Schwefel). Nickel: die Sabatier-Reaktion (Kohlendioxid und Wasserstoff zu Methan) und das Cracken von Methan zu Wasserstoff und Kohlenstoff (das Bett verkokt, verschleißt also schneller). Kupfer: Schwefeldioxid, durch Kohlenmonoxid reduziert, und das Deacon-Verfahren (Salzsäure und Sauerstoff zu Chlor). Kobalterz: Schwefeldioxid, durch Wasserstoff oder Methan reduziert, und Schwefeldampf mit Wasserstoff zu Schwefelwasserstoff. Eisenerz: die Wassergas-Shift-Reaktion (Kohlenmonoxid und Dampf zu Wasserstoff). Eisenbarren: die Boudouard-Reaktion (Kohlenmonoxid zu Kohlenstoff und Kohlendioxid, kühler und unter Druck). Das Verbrennen von Schwefelwasserstoff zu Schwefeldioxid und der thermische Claus-Schritt brauchen keinen Katalysator und laufen auch im Brennofen. Die Produkte verlassen ihn als Gas am Ausgang; Kohlenstoff verlässt ihn als Kohle. ENERGIE: nur eine kleine Steuerlast.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMagneticSeparator</Key>
@@ -1726,7 +1726,7 @@
 			<Key>StructureRegolithTitaniumPipeStraight</Key>
 			<Value>Rohr (gerade) (Titan)</Value>
 			<Description>Das erste, was ein Stationeer lernt, ist, dass er allein ist. Das zweite ist, dass Rohre Gas speichern.
-Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Einfache Rohre können einem Druck von bis zu 60 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
+Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Titanrohre können einem Druck von bis zu etwa 180 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithTitaniumPipeLiquidStraight</Key>
@@ -1807,7 +1807,7 @@ Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und könne
 			<Key>StructureRegolithTitaniumPipeCorner</Key>
 			<Value>Rohr (Ecke) (Titan)</Value>
 			<Description>Das erste, was ein Stationeer lernt, ist, dass er allein ist. Das zweite ist, dass Rohre Gas speichern.
-Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Einfache Rohre können einem Druck von bis zu 60 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
+Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Titanrohre können einem Druck von bis zu etwa 180 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithTitaniumPipeLiquidCorner</Key>
@@ -1828,7 +1828,7 @@ Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und könne
 			<Key>StructureRegolithTitaniumPipeTJunction</Key>
 			<Value>Rohr (T-Abzweigung) (Titan)</Value>
 			<Description>Das erste, was ein Stationeer lernt, ist, dass er allein ist. Das zweite ist, dass Rohre Gas speichern.
-Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Einfache Rohre können einem Druck von bis zu 60 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
+Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Titanrohre können einem Druck von bis zu etwa 180 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithTitaniumPipeLiquidTJunction</Key>
@@ -1849,7 +1849,7 @@ Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und könne
 			<Key>StructureRegolithTitaniumPipeCrossJunction</Key>
 			<Value>Rohr (Kreuzung) (Titan)</Value>
 			<Description>Das erste, was ein Stationeer lernt, ist, dass er allein ist. Das zweite ist, dass Rohre Gas speichern.
-Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Einfache Rohre können einem Druck von bis zu 60 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
+Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Titanrohre können einem Druck von bis zu etwa 180 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithTitaniumPipeLiquidCrossJunction</Key>
@@ -1870,7 +1870,7 @@ Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und könne
 			<Key>StructureRegolithTitaniumPipeCrossJunction3</Key>
 			<Value>Rohr (3-Wege-Ecke) (Titan)</Value>
 			<Description>Das erste, was ein Stationeer lernt, ist, dass er allein ist. Das zweite ist, dass Rohre Gas speichern.
-Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Einfache Rohre können einem Druck von bis zu 60 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
+Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Titanrohre können einem Druck von bis zu etwa 180 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithTitaniumPipeLiquidCrossJunction3</Key>
@@ -1906,7 +1906,7 @@ Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und könne
 			<Key>StructureRegolithTitaniumPipeCrossJunction5</Key>
 			<Value>Rohr (5-Wege-Verzweigung) (Titan)</Value>
 			<Description>Das erste, was ein Stationeer lernt, ist, dass er allein ist. Das zweite ist, dass Rohre Gas speichern.
-Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Einfache Rohre können einem Druck von bis zu 60 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
+Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Titanrohre können einem Druck von bis zu etwa 180 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithTitaniumPipeLiquidCrossJunction5</Key>
@@ -1927,7 +1927,7 @@ Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und könne
 			<Key>StructureRegolithTitaniumPipeCrossJunction6</Key>
 			<Value>Rohr (6-Wege-Verzweigung) (Titan)</Value>
 			<Description>Das erste, was ein Stationeer lernt, ist, dass er allein ist. Das zweite ist, dass Rohre Gas speichern.
-Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Einfache Rohre können einem Druck von bis zu 60 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
+Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und können mit einer Vielzahl von Geräten und Strukturen verbunden werden. Titanrohre können einem Druck von bis zu etwa 180 MPa standhalten. Darüber hinaus werden die Dinge "interessant". Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithTitaniumPipeLiquidCrossJunction6</Key>
@@ -2182,9 +2182,9 @@ Rohre verteilen ihren Inhalt gleichmäßig über das gesamte Netzwerk und könne
 		<RecordThing>
 			<Key>ItemRegolithTitaniumGasCanisterEmpty</Key>
 			<Value>Kanister (Titan)</Value>
-			<Description>Der tragbare {SLOT:GasCanister} ist die {LINK:Stationeers;Stationeer's} Grundeinheit der {LINK:GasPage;Gas} Lieferung. Mit einer Bewertung für einen Standarddruck von 8000kPa (80 Atmosphären) können leere Gaskanister an einem 
+			<Description>Der tragbare {SLOT:GasCanister} ist die {LINK:Stationeers;Stationeer's} Grundeinheit der {LINK:GasPage;Gas} Lieferung. Mit einer Bewertung für den dreifachen Druck eines Standardkanisters können leere Gaskanister an einem 
 {THING:DynamicGasCanisterAir} oder {THING:StructureGasTankStorage} nachgefüllt werden.
-Achte darauf, den Druck nicht über 10MPa zu erhöhen, sonst könnte es "knallen". Enthält 64 l Gas. Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
+Achte darauf, den Druck nicht über seine Grenze zu erhöhen, sonst könnte es "knallen". Enthält 64 l Gas. Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithTitaniumLiquidCanisterEmpty</Key>
@@ -2194,7 +2194,7 @@ Achte darauf, den Druck nicht über 10MPa zu erhöhen, sonst könnte es "knallen
 		<RecordThing>
 			<Key>DynamicRegolithTitaniumGasCanisterEmpty</Key>
 			<Value>Tragbarer Gastank (Titan)</Value>
-			<Description>Tragbare Gastanks speichern Gas. Um sie aufzufüllen, schraubst du sie an einen {THING:ItemTankConnector} und verbindest sie dann mit einem Netzwerk. Vermeide es, den Druck auf über 10 MPa zu erhöhen, sonst passieren schlimme Dinge. Wenn er voll ist, kannst du einen {THING:ItemGasCanisterEmpty} nachfüllen, indem du ihn an den gestreiften Teil des Tanks anschließt. Oder du kannst das Ventil mit der variablen Durchflussrate des Tanks in einen Raum entlüften und eine Atmosphäre schaffen. Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
+			<Description>Tragbare Gastanks speichern Gas. Um sie aufzufüllen, schraubst du sie an einen {THING:ItemTankConnector} und verbindest sie dann mit einem Netzwerk. Vermeide es, den Druck über seine Grenze zu erhöhen, das Dreifache eines normalen tragbaren Tanks, sonst passieren schlimme Dinge. Wenn er voll ist, kannst du einen {THING:ItemGasCanisterEmpty} nachfüllen, indem du ihn an den gestreiften Teil des Tanks anschließt. Oder du kannst das Ventil mit der variablen Durchflussrate des Tanks in einen Raum entlüften und eine Atmosphäre schaffen. Aus Titan: hält den dreifachen Druck des Standardteils.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>DynamicRegolithTitaniumGasTankAdvanced</Key>
@@ -2241,7 +2241,7 @@ Unter der Oberflächenschicht besteht der Boden aus {THING:ItemRegolithStone}, u
 - Erde: Siebe Erdkanister und Schmutzkanister in einem {THING:StructureRegolithTrommel}. Er macht Sand, Schotter, die eigenen Minerale der Erde und Abgänge.
 - Abgänge: Kippe sie auf eine {THING:StructureRegolithSpoilTip}, die einen Haufen echten Geländes aufbaut.
 - Eisenerz und Ilmenit verstecken sich in Abgängen, Sand und Schotter: Ein {THING:StructureRegolithMagneticSeparator} zieht sie heraus.
-- Eis und gediegener Schwefel in Gestein und Boden sammeln sich beim Brechen und Sieben: 50 mol ergeben ein Eisstück.
+- Eis in Gestein und Boden sammelt sich beim Brechen und Sieben: 50 mol ergeben ein Eisstück. Gediegener Schwefel im Gestein kommt aus dem {THING:StructureRegolithRockCrusher} als {THING:ItemRegolithNativeSulphur}.
 - Gediegener Schwefel wächst auf Mars, Venus und Vulkan auch als Adern im Boden, gelbe Kristalle im Gestein; baue sie ab wie Eisadern. Auf Venus und Vulkan beginnt ein abgebauter Haufen sofort zu schmelzen: ab in einen Beutel.
 
 Was jede Welt enthält und wie viel, steht auf der Seite {LINK:RegolithMineralsPage;Minerale nach Welt}. Die eigene Seite jedes Minerals sagt, wo es vorkommt.
@@ -2273,7 +2273,7 @@ Was jede Welt enthält und wie viel, steht auf der Seite {LINK:RegolithMineralsP
 Jedes Gerät mit Rohren oder einer inneren Atmosphäre, aus dem Spiel oder von Regolith, kann das Verhältnis oder die Mol eines beliebigen Gases oder einer Flüssigkeit melden, Vanilla oder aus einer Mod, mit einem Slot-Lesebefehl: ls r0 d0 HASH("regolith:ammonia") 101. Jede Gas- und Flüssigkeitsseite zeigt ihren Hash. Die vollständige Liste der Codes und warum der Hash zuerst kommt stehen auf {LINK:RegolithLogicPage;der Logik-Seite}.
 
 {HEADER:Die Rezepte lesen}
-Eine Temperatur, die bei einem Brennofenrezept angegeben ist, ist die niedrigste, bei der es läuft; manche Reaktionen werden durch ihr eigenes Produktgas gebremst, sodass eine heißere Kammer oder ein niedrigerer Druck dieses Gases sie schneller macht. Mengen sind auf diesen Seiten nicht aufgeführt: Die Tooltips der Maschinen und die Rezeptdaten enthalten die genauen Mengen. Die Zusammensetzungen des Bodens sind erste Entwürfe und können sich ändern.
+Ist bei einem Brennofenrezept nur eine Temperatur angegeben, ist es die niedrigste, bei der es läuft; ist ein Bereich angegeben, stoppt das Rezept außerhalb des Bereichs. Manche Reaktionen werden durch ihr eigenes Produktgas gebremst, sodass eine heißere Kammer oder ein niedrigerer Druck dieses Gases sie schneller macht. Mengen sind auf diesen Seiten nicht aufgeführt: Die Tooltips der Maschinen und die Rezeptdaten enthalten die genauen Mengen. Die Zusammensetzungen des Bodens sind erste Entwürfe und können sich ändern.
 			</Text>
 		</StationpediaPage>
 		<StationpediaPage>
@@ -2293,33 +2293,33 @@ Hauptbestandteile: Silikatgestein (Boden 55 %, Gestein 79 %); Eisenoxid (Boden
 - {THING:ItemRegolithAugite}: Boden 3,0 %, Gestein 0,75 %
 - {THING:ItemRegolithOlivine}: Boden 2,0 %, Gestein 0,50 %
 - {THING:ItemRegolithOrthopyroxene}: Boden 2,0 %, Gestein 0,50 %
-- {THING:ItemRegolithPyrite}: Gestein 2,0 %
 - {THING:ItemRegolithHalite}: Boden 2,0 %
+- {THING:ItemRegolithPyrite}: Gestein 2,0 %
 - {THING:ItemRegolithBassanite}: Boden 1,5 %, Gestein 0,38 %
 - {THING:ItemRegolithOrthoclase}: Boden 1,2 %, Gestein 0,30 %
 - {THING:ItemRegolithSiderite}: Boden 1,0 %, Gestein 0,25 %
 - {THING:ItemRegolithAlunite}: Boden 0,40 %, Gestein 0,80 %
 - {THING:ItemRegolithNativeSulphur}: Gestein 1,0 %
 - {THING:ItemRegolithPerchlorate}: Boden 0,80 %
-- {THING:ItemRegolithJarosite}: Boden 0,60 %, Gestein 0,15 % (Spuren)
 - Kohle (Kohlenstoff): Boden 0,60 %, Gestein 0,15 % (Spuren)
+- {THING:ItemRegolithJarosite}: Boden 0,60 %, Gestein 0,15 % (Spuren)
 - {THING:ItemRegolithLimestone}: Boden 0,20 %, Gestein 0,50 %
-- {THING:ItemRegolithGreigite}: Boden 0,40 %, Gestein 0,10 % (Spuren)
-- {THING:ItemRegolithMarcasite}: Boden 0,40 %, Gestein 0,10 % (Spuren)
 - {THING:ItemRegolithBorax}: Boden 0,40 %, Gestein 0,10 % (Spuren)
-- {THING:ItemRegolithSerpentine}: Boden 0,40 %, Gestein 0,10 % (Spuren)
-- {THING:ItemRegolithMagnesite}: Boden 0,40 %, Gestein 0,10 % (Spuren)
+- {THING:ItemRegolithGreigite}: Boden 0,40 %, Gestein 0,10 % (Spuren)
 - {THING:ItemRegolithKieserite}: Boden 0,40 %, Gestein 0,10 % (Spuren)
+- {THING:ItemRegolithMagnesite}: Boden 0,40 %, Gestein 0,10 % (Spuren)
+- {THING:ItemRegolithMarcasite}: Boden 0,40 %, Gestein 0,10 % (Spuren)
+- {THING:ItemRegolithSerpentine}: Boden 0,40 %, Gestein 0,10 % (Spuren)
 - Nickelerz: Boden 0,24 %, Gestein 0,15 %
 - {THING:ItemRegolithApatite}: Boden 0,30 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithFluorite}: Boden 0,15 %, Gestein 0,20 %
-- {THING:ItemRegolithVanadiferousMagnetite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithChalcopyrite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
+- {THING:ItemRegolithVanadiferousMagnetite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithBornite}: Boden 0,10 %, Gestein unter 0,1 % (Spuren)
 - Kupfererz: Boden unter 0,1 %
 - {THING:ItemRegolithLautarite}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
-- {THING:ItemRegolithSphalerite}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithMalachite}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
+- {THING:ItemRegolithSphalerite}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithSpodumene}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithSodiumBromide}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithLithiumCarbonate}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
@@ -2331,18 +2331,19 @@ Hauptbestandteile: Silikatgestein (Boden 77 %, Gestein 69 %); Eisenoxid (Boden
 - {THING:ItemRegolithAnorthite}: Boden 8,0 %, Gestein 14 %
 - {THING:ItemRegolithIlmenite}: Boden 3,0 %, Gestein 5,0 %
 - {THING:ItemRegolithAlbite}: Boden 2,0 %, Gestein 0,50 %
-- {THING:ItemRegolithOlivine}: Boden 2,0 %, Gestein 0,50 %
 - {THING:ItemRegolithAugite}: Boden 2,0 %, Gestein 0,50 %
+- {THING:ItemRegolithOlivine}: Boden 2,0 %, Gestein 0,50 %
 - {THING:ItemRegolithOrthopyroxene}: Boden 2,0 %, Gestein 0,50 %
 - {THING:ItemRegolithTroilite}: Boden 1,0 %, Gestein 1,0 %
+- Eisen-Nickel-Metall, als {THING:ItemDirtyOre} (in der Zentrifuge trennen): Boden 0,50 %, Gestein 0,12 %
 - {THING:ItemRegolithPyrrhotite}: Boden 0,50 %, Gestein 0,12 % (Spuren)
 - {THING:ItemRegolithVanadiferousMagnetite}: Boden 0,30 %, Gestein unter 0,1 % (Spuren)
 - Nickelerz: Boden 0,18 %, Gestein 0,12 %
 - {THING:ItemRegolithApatite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithFluorite}: Boden unter 0,1 %, Gestein 0,15 %
 - {THING:ItemRegolithPentlandite}: Boden 0,10 %, Gestein unter 0,1 % (Spuren)
-- {THING:ItemRegolithChalcopyrite}: Boden unter 0,1 %, Gestein unter 0,1 %
 - {THING:ItemRegolithBornite}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
+- {THING:ItemRegolithChalcopyrite}: Boden unter 0,1 %, Gestein unter 0,1 %
 - Kupfererz: Gestein unter 0,1 %
 - {THING:ItemRegolithSpodumene}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
 
@@ -2376,17 +2377,17 @@ Hauptbestandteile: Silikatgestein (Boden 72 %, Gestein 77 %); Eisenoxid (Boden
 - {THING:ItemRegolithCalciumSulphide}: Boden 2,0 %, Gestein 0,50 %
 - {THING:ItemRegolithNiningerite}: Boden 2,0 %, Gestein 0,50 %
 - {THING:ItemRegolithOlivine}: Boden 2,0 %, Gestein 0,50 %
-- {THING:ItemRegolithAugite}: Boden 1,0 %, Gestein 0,25 %
 - Kohle (Kohlenstoff): Boden 1,0 %, Gestein 0,25 %
+- {THING:ItemRegolithAugite}: Boden 1,0 %, Gestein 0,25 %
 - Kupfererz: Boden 0,45 %, Gestein 0,60 %
 - {THING:ItemRegolithPyrrhotite}: Boden 0,50 %, Gestein 0,12 % (Spuren)
 - Nickelerz: Boden 0,24 %, Gestein 0,30 %
 - {THING:ItemRegolithFluorite}: Boden 0,12 %, Gestein 0,30 %
 - {THING:ItemRegolithBornite}: Boden 0,30 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithPentlandite}: Boden 0,30 %, Gestein unter 0,1 % (Spuren)
-- {THING:ItemRegolithSphalerite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
-- {THING:ItemRegolithChalcopyrite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithApatite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
+- {THING:ItemRegolithChalcopyrite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
+- {THING:ItemRegolithSphalerite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
 - Silbererz: Boden unter 0,1 %, Gestein unter 0,1 %
 - Golderz: Boden unter 0,1 %, Gestein unter 0,1 %
 - {THING:ItemRegolithSpodumene}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
@@ -2429,8 +2430,8 @@ Hauptbestandteile: Silikatgestein (Boden 10 %, Gestein 6,0 %); Wassereis (Bode
 - {THING:ItemRegolithAmmoniumSulphate}: Boden 4,0 %, Gestein 4,0 %
 - {THING:ItemRegolithMethaneClathrate}: Boden 2,2 %, Gestein 4,4 %
 - {THING:ItemRegolithClay}: Boden 3,0 %, Gestein 2,0 %
-- {THING:ItemRegolithNiter}: Boden 3,0 %, Gestein 1,0 %
 - {THING:ItemRegolithAmmoniumChloride}: Boden 2,0 %, Gestein 2,0 %
+- {THING:ItemRegolithNiter}: Boden 3,0 %, Gestein 1,0 %
 - {THING:ItemRegolithAmmoniaHydrate}: Gestein 3,0 %
 - {THING:ItemRegolithHalite}: Boden 0,50 %, Gestein 0,50 %
 - {THING:ItemRegolithPyrrhotite}: Boden 0,30 %, Gestein unter 0,1 % (Spuren)
@@ -2450,16 +2451,16 @@ Hauptbestandteile: Silikatgestein (Boden 47 %, Gestein 47 %); Eisenoxid (Boden
 - {THING:ItemRegolithDolomite}: Gestein 2,0 %
 - {THING:ItemRegolithMagnetite}: Gestein 1,0 %
 - {THING:ItemRegolithSiderite}: Boden 0,80 %, Gestein 0,20 %
-- {THING:ItemRegolithPyrrhotite}: Boden 0,40 %, Gestein 0,10 %
 - {THING:ItemRegolithMarcasite}: Boden 0,40 %, Gestein 0,10 % (Spuren)
+- {THING:ItemRegolithPyrrhotite}: Boden 0,40 %, Gestein 0,10 %
 - {THING:ItemRegolithSylvite}: Boden 0,40 %, Gestein 0,10 % (Spuren)
 - {THING:ItemRegolithBorax}: Boden 0,30 %, Gestein unter 0,1 % (Spuren)
-- {THING:ItemRegolithVanadiferousMagnetite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithMalachite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithSpodumene}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
+- {THING:ItemRegolithVanadiferousMagnetite}: Boden 0,20 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithLautarite}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
-- {THING:ItemRegolithSphalerite}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
 - {THING:ItemRegolithLithiumCarbonate}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
+- {THING:ItemRegolithSphalerite}: Boden unter 0,1 %, Gestein unter 0,1 % (Spuren)
 			</Text>
 		</StationpediaPage>
 		<StationpediaPage>
@@ -2530,7 +2531,7 @@ Das sind drei Hydrate von Calciumsulfat. Hitze nimmt Wasser weg; Wasser im Laugu
 - Calciumchlorid (wasserfrei) wirkt als Abbindebeschleuniger im Beton.
 
 {HEADER:Das Fertigteilwerk}
-Stecke eine Gussform auf die Rutsche des {THING:StructureRegolithPrecastPlant}, um das Produkt zu wählen (Platte, Fensterplatte, Rampe, Block, mehrere Blockgrößen). Jedes kann aus einem anderen Bindemittel gegossen werden. Für einen Block:
+Stecke eine Gussform auf die Rutsche des {THING:StructureRegolithPrecastPlant}, um das Produkt zu wählen (Platte, Fensterplatte, Rampe oder Block; jede Fundamentgröße wird aus demselben Block-Bausatz gebaut). Jedes kann aus einem anderen Bindemittel gegossen werden. Für einen Block:
 - Portland: Portlandzement, Schotter, Sand und Wasser, mit etwas wasserfreiem Calciumchlorid als Beschleuniger.
 - Kalk-Puzzolan: Branntkalk, Puzzolan, Schotter, Sand und Wasser.
 - Geopolymer: kalzinierter Ton, Natriumsilikat, Natriumhydroxid, Schotter und Sand, mit etwas Wasser, heiß ausgehärtet.
@@ -2577,14 +2578,14 @@ Natron-Kalk-Glas: Sand, Soda und Kalkstein, im Brennofen über 1.573 K geschmolz
 {HEADER:Chlor und Natrium}
 - Elektrolyse von Halit im {THING:StructureRegolithElectrolyser}, über 873 K: Natrium und Chlorgas (die Downs-Zelle).
 - Das Deacon-Verfahren in einem katalytischen Konverter: 4 HCl + O2 ergibt 2 Cl2 + 2 H2O, 620 bis 760 K, über Kupfer (der echte Katalysator).
-- Natrium + Dampf im Brennofen ergibt Ätznatron (Natriumhydroxid) und Wasserstoff.
+- Natrium + Dampf im Brennofen bei 400 bis 453 K ergibt Ätznatron (Natriumhydroxid) und Wasserstoff.
 
 {HEADER:Ätznatron und Chlorprodukte}
 Im Gasabsorber:
 - Chlor + Natriumhydroxid-Lösung ergibt Bleichlauge (275 bis 310 K).
 - Natriumchlorat-Lösung am Wassereingang des Electrolyzer des Spiels ergibt Natriumperchlorat-Lösung und Wasserstoff (NaClO3 + H2O ergibt NaClO4 + H2); der Wasserstoff verlässt die Maschine am Gasausgang, die Lösung am Flüssigkeitsausgang, falls vorhanden, sonst geht sie zurück ins Eingangsrohr. Der Kristallisator trocknet sie zu {THING:ItemRegolithSodiumPerchlorate}, das ein Brennofen über 763 K in Sauerstoff und Salz zerlegt (NaClO4 ergibt NaCl + 2 O2).
 - Natriumsulfatlösung am Eingang des Electrolyzers des Spiels, mit einem Rohr am zweiten Eingang der Maschine, wird in Schwefelsäure und Ätznatron gespalten: Na2SO4 + 3 H2O ergibt H2SO4 + 2 NaOH + H2 + 1/2 O2. Die Säure geht mit dem Wasser, das die Lösung abgibt, ins erste Eingangsrohr zurück, die Natronlauge ins zweite Eingangsrohr, und Wasserstoff und Sauerstoff verlassen den Gasausgang gemeinsam. Es braucht etwa 493 kJ je Mol Natriumsulfat (die Neutralisationswärme rückwärts, plus das Spalten eines Mols Wasser); eine echte Zelle braucht etwa 1.325 kJ, der Rest geht als Spannung und Wärme verloren, und liefert 20 bis 29 % Säure und 15 bis 30 % Ätznatron, wo hier reine Säure entsteht. Die beschichteten Elektroden und die Ionenaustauschermembran sind nicht nachgebildet. Ohne Rohr am zweiten Eingang tut die Maschine, was sie vorher tat.
-- Lithiumhydroxid: Ein {THING:StructureRegolithPrecipitationTank} gibt zwischen 268 und 283 K aus Lithiumsulfat-Lösung, Natronlauge und Wasser eine Lithiumhydroxid-Lösung und {THING:ItemRegolithGlaubersSalt}; ein {THING:StructureRegolithLeachTank} stellt die Lösung aus Löschkalk, Lithiumcarbonat und viel Wasser her. Der Kristallisator liefert {THING:ItemRegolithLithiumHydroxideMonohydrate}, ein Brennofen trocknet es zu {THING:ItemRegolithLithiumHydroxide}, das im {THING:StructureRegolithGasAbsorber} Kohlendioxid aufnimmt. Natriumaluminat-Lösung gibt im Fällungstank bei 328 bis 348 K die Hälfte ihres Aluminiums als feuchtes Hydroxid; den Rest führt man zurück.
+- Lithiumhydroxid: Ein {THING:StructureRegolithPrecipitationTank} gibt zwischen 268 und 283 K aus Lithiumsulfat-Lösung, Natronlauge und Wasser eine Lithiumhydroxid-Lösung und {THING:ItemRegolithGlaubersSalt} (der Tank hat nur eine Heizung und kann nicht kühlen: die Lösung muss kalt ankommen oder der Tank muss an einem kalten Ort stehen); ein {THING:StructureRegolithLeachTank} stellt die Lösung aus Löschkalk, Lithiumcarbonat und viel Wasser her. Der Kristallisator liefert {THING:ItemRegolithLithiumHydroxideMonohydrate}, ein Brennofen trocknet es zu {THING:ItemRegolithLithiumHydroxide}, das im {THING:StructureRegolithGasAbsorber} Kohlendioxid aufnimmt. Natriumaluminat-Lösung gibt im Fällungstank bei 328 bis 348 K die Hälfte ihres Aluminiums als feuchtes Hydroxid; den Rest führt man zurück.
 - {THING:StructureRegolithCo2Rack}: ein passiver Wandrahmen. Mit {THING:ItemRegolithLithiumHydroxide} oder {THING:ItemRegolithSodiumPeroxide} darauf benutzen (bis 10, immer nur eine Sorte); er entzieht der Luft um sich Kohlendioxid, drinnen wie draußen. Lithiumhydroxid (2 LiOH + CO2 ergibt Li2CO3 + H2O) gibt Dampf und Wärme ab und liefert {THING:ItemRegolithLithiumCarbonate} zurück; Natriumperoxid (2 Na2O2 + 2 CO2 ergibt 2 Na2CO3 + O2) gibt Sauerstoff und Wärme ab und liefert {THING:ItemRegolithSodiumCarbonate} zurück.
 - {THING:StructureRegolithOxygenCandle}: ein wiederverwendbarer Sauerstoffkerzen-Brenner, ohne Strom und Daten. Bis zu 10 {THING:ItemRegolithSodiumChlorate} und 1 Eisenbarren darauf benutzen und den Zünder drücken. Einmal gezündet brennt er von selbst und lässt sich nicht stoppen: 2 NaClO3 ergibt 2 NaCl + 3 O2, das Eisen (3 Fe + 2 O2 ergibt Fe3O4) brennt als Brennstoff mit; eine volle Ladung dauert etwa 5 Minuten, gibt Sauerstoff und etwa 1,1 MJ Wärme ab, und die Flamme entzündet brennbare Luft. Er hinterlässt {THING:ItemRegolithHalite} und {THING:ItemRegolithMagnetite}.
 - Bleichlauge zerfällt ab 343 K, wo immer sie ist: 3 NaOCl ergibt NaClO3 + 2 NaCl, als Natriumchlorat- und Natriumchloridlösung. Das geht langsam: bei 343 K ist die Hälfte nach etwa 30 Stunden weg, bei 373 K nach 2 Stunden.
@@ -2599,7 +2600,7 @@ Im Gasabsorber:
 
 {HEADER:Soda}
 Zwei echte Routen, beide hier:
-- Leblanc: Natriumsulfat (aus Hargreaves) wird im Brennofen über 1.273 K mit Kohlenstoff zu Natriumsulfid reduziert; mit Branntkalk und Kohlendioxid über 1.223 K wird daraus Rohsoda. Laug die Rohsoda im Laugungsbehälter aus: Sodalösung kommt heraus, Calciumsulfid bleibt zurück. Calciumsulfid ergibt mit HCl Schwefelwasserstoff und speist den Claus-Prozess.
+- Leblanc: Natriumsulfat (aus Hargreaves) wird im Brennofen über 1.273 K mit Kohlenstoff zu Natriumsulfid reduziert; mit Branntkalk und Kohlendioxid bei 1.223 bis 1.273 K wird daraus Rohsoda. Laug die Rohsoda im Laugungsbehälter aus: Sodalösung kommt heraus, Calciumsulfid bleibt zurück. Calciumsulfid ergibt mit HCl Schwefelwasserstoff und speist den Claus-Prozess.
 - Solvay: Natriumchlorid-Sole + Ammoniak + Kohlendioxid im Gasabsorber ergibt feuchtes Natriumhydrogencarbonat und Ammoniumchlorid-Lösung. Wasche es mit Wasser in einem Bandfilter (kalt genügt; etwa ein Zehntel löst sich und geht verloren) und trockne den Filterkuchen; ungewaschen getrocknet wird es roh und muss in einem Laugungsbehälter befeuchtet und gewaschen werden. Kalziniere das Hydrogencarbonat über 450 K zu Soda. Das Ammoniak wird aus dem Ammoniumchlorid mit Branntkalk zurückgewonnen (420 bis 600 K).
 Soda und Soda-Monohydrat lösen sich im Laugungsbehälter mit Wasser wieder zu Sodalösung.
 Soda ist das Flussmittel für Glas und die Grundlage für Natriumsilikat (Soda + Sand über 1.273 K), das Wasserglas, das in Geopolymerbeton verwendet wird.
@@ -2673,7 +2674,7 @@ Sand mit Kohlenstoff im Brennofen über 1.973 K ergibt Siliziumbarren und Kohlen
 {HEADER:Aluminium}
 Aluminium wird aus Tonerde gemacht, und Tonerde hat mehrere Routen, jede aus einem anderen Gestein:
 - Ton: Backe ihn über 873 K zu kalziniertem Ton und laug ihn dann in einem {THING:StructureRegolithLeachTank} mit Salzsäure (ergibt Aluminiumchlorid-Sole) oder Schwefelsäure (Aluminiumsulfat) aus. Gewinne das Salz im Kristallisator zurück und röste es dann: Aluminiumchlorid ergibt über 1.173 K Tonerde und Chlorwasserstoff; Aluminiumsulfat ergibt über 1.100 K Tonerde, Schwefeldioxid und Dampf.
-- Anorthit: Laug ihn mit Salzsäure zu Aluminiumchlorid- und Calciumchlorid-Solen aus; oder sintere ihn mit Branntkalk bei 1.573 K zu Aluminat-Sinter und laug diesen mit Natriumcarbonat-Lösung aus. In einem Fällungstank unter 360 K fällt diese Lauge dann mit Wasser und mit Kohlendioxid am Gaseingang feuchtes Aluminiumhydroxid aus. Wasche es in einem Bandfilter mit mindestens 343 K warmem Wasser, trockne es und kalziniere es über 573 K zu Tonerde.
+- Anorthit: Laug ihn mit Salzsäure zu Aluminiumchlorid- und Calciumchlorid-Solen aus; oder sintere ihn mit Branntkalk bei 1.573 bis 1.673 K zu Aluminat-Sinter und laug diesen mit Natriumcarbonat-Lösung aus. In einem Fällungstank unter 360 K fällt diese Lauge dann mit Wasser und mit Kohlendioxid am Gaseingang feuchtes Aluminiumhydroxid aus. Wasche es in einem Bandfilter mit mindestens 343 K warmem Wasser, trockne es und kalziniere es über 573 K zu Tonerde.
 - Alunit: Röste ihn über 1.100 K zu geröstetem Alunit und laug ihn dann mit Wasser aus: Tonerde plus Kaliumsulfat-Lösung.
 - Albit und Orthoklas: heiß mit Schwefelsäure zu Aluminiumsulfat aufschließen; Siliciumdioxid bleibt zurück.
 Dann der {THING:StructureRegolithElectrolyser}: Tonerde und Kohlenstoff mit etwas Kryolith als Flussmittel ergeben über 1.200 K Aluminium und Kohlendioxid (Hall-Héroult). Setze zuerst eine Stromschiene ein; sie verschleißt, während die Zelle läuft. Ohne Kryolith läuft die Zelle mit 40 % Geschwindigkeit. Kryolith wird im Brennofen bei 573 bis 1.000 K aus Tonerde, Halit und Fluorwasserstoff hergestellt (der aus Fluorit und Schwefelsäure kommt).
@@ -2686,7 +2687,7 @@ Dann der {THING:StructureRegolithElectrolyser}: Tonerde und Kohlenstoff mit etwa
 
 {HEADER:Titan}
 - Ilmenit ergibt Rutil und Eisenschwamm, entweder bei 1.273 K mit Kohlenstoff geschmolzen oder bei 1.073 bis 1.473 K mit Wasserstoff reduziert.
-- Chlorierungsreaktor: Rutil, Kohlenstoff und Chlorgas ergeben über 1.100 K Titantetrachlorid-Dampf und Kohlenmonoxid. Kühle den Strom in einer Kondensationskammer unter 409 K, um die Flüssigkeit zu erhalten.
+- Chlorierungsreaktor: Rutil, Kohlenstoff und Chlorgas ergeben bei 1.100 bis 1.323 K und höchstens 400 kPa Titantetrachlorid-Dampf und Kohlenmonoxid. Kühle den Strom in einer Kondensationskammer unter 409 K, um die Flüssigkeit zu erhalten.
 - Kroll-Retorte: Das Tetrachlorid wird mit Magnesiumbarren unter Argon oder Helium reduziert: Titanschwamm und Magnesiumchlorid. Das Magnesiumchlorid geht zurück zum Elektrolyseur, das Magnesium wird also im Kreislauf geführt. Argon kommt vom Spurengasabscheider; Helium vom Händler tut es ebenso. Der Schwamm verlässt die Retorte erst nach einem 20 Sekunden langen Vakuumbacken (unter 2 kPa) und wird zu Titanbarren geschmolzen (zwei aus jedem Stück Schwamm).
 - Titanbarren stecken in der Auskleidung: Katalytischer Hochdruckkonverter.
 
@@ -2700,7 +2701,7 @@ Dann der {THING:StructureRegolithElectrolyser}: Tonerde und Kohlenstoff mit etwa
 - Rösten mit Soda im Ofen bei 1.073 K oder mehr mit Sauerstoff: V2O3 + Na2CO3 + O2 ergibt 2 NaVO3 + CO2, und der Magnetit wird zu rotbraunem Eisenoxid. Die echte Röstung braucht mehr Soda, setzt nur 65 bis 85 % des Vanadiums um und wird von einer Reinigung von Chrom, Kieselsäure und Tonerde gefolgt; nichts davon ist nachgebildet.
 - Laugen Sie die Röstung mit Wasser im Laugungsbehälter aus: Natriummetavanadatlösung, das Eisenoxid bleibt als Eisenerz zurück.
 - Fällen: Natriummetavanadatlösung mit Ammoniumsulfatlösung ergibt im Fällungstank (288 bis 308 K) Ammoniummetavanadat; im Bandfilter waschen.
-- Ammoniummetavanadat im Ofen bei 723 K oder mehr kalzinieren: Vanadiumpentoxid, Ammoniak (zur Wiederverwendung) und Dampf.
+- Ammoniummetavanadat im Ofen bei 723 bis 900 K kalzinieren: Vanadiumpentoxid, Ammoniak (zur Wiederverwendung) und Dampf.
 - Der Katalysator: Vanadiumpentoxid, mit Sand gebrannt (673 K), als 7 % auf Siliziumdioxid. Er ist das Katalysatorbett der Säureanlage (Kontaktverfahren) und der Reaktion von Stickstoffmonoxid mit Ammoniak. Der echte Katalysator trägt auch einen Promotor aus Kalium- oder Cäsiumsulfat, der hier fehlt.
 - Vanadiumpentoxid, Ammoniummetavanadat und der Katalysatorstaub sind beim Einatmen giftig.
 			</Text>

@@ -24,7 +24,7 @@ Das sind drei Hydrate von Calciumsulfat. Hitze nimmt Wasser weg; Wasser im Laugu
 - Calciumchlorid (wasserfrei) wirkt als Abbindebeschleuniger im Beton.
 
 {HEADER:Das Fertigteilwerk}
-Stecke eine Gussform auf die Rutsche des {THING:StructureRegolithPrecastPlant}, um das Produkt zu wählen (Platte, Fensterplatte, Rampe, Block, mehrere Blockgrößen). Jedes kann aus einem anderen Bindemittel gegossen werden. Für einen Block:
+Stecke eine Gussform auf die Rutsche des {THING:StructureRegolithPrecastPlant}, um das Produkt zu wählen (Platte, Fensterplatte, Rampe oder Block; jede Fundamentgröße wird aus demselben Block-Bausatz gebaut). Jedes kann aus einem anderen Bindemittel gegossen werden. Für einen Block:
 - Portland: Portlandzement, Schotter, Sand und Wasser, mit etwas wasserfreiem Calciumchlorid als Beschleuniger.
 - Kalk-Puzzolan: Branntkalk, Puzzolan, Schotter, Sand und Wasser.
 - Geopolymer: kalzinierter Ton, Natriumsilikat, Natriumhydroxid, Schotter und Sand, mit etwas Wasser, heiß ausgehärtet.

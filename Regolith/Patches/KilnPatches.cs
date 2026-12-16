@@ -62,6 +62,7 @@ namespace Murk.Regolith.Patches
             [JsonIgnore] public bool BusInstalled, BusPresent; public float BusCondition, BusWearPending, BusLife = 7200f, BusPenalty = 0.35f; // Electrolyser bus bar (BusBarPatches.cs)
             [JsonIgnore] public float Reacted;                                                              // moles (or items) reacted per second on the last tick, for the logic Mode readout
             [JsonIgnore] public float MeltWatts;                                                            // Kroll Retort: melting electrodes power drawn on the last tick
+            [JsonProperty("baked")] public bool Baked;                                                      // Kroll Retort: the sponge inside has had its vacuum bake
             [JsonIgnore] public float CastClock;                                                            // Kroll Retort: seconds the next ingot has been casting
             [JsonIgnore] public float HeaterWatts;                                                          // Electric Kiln: heater power drawn on the last tick
             [JsonIgnore] public float HeatShort;                                                            // joules this tick's reactions needed and the chamber did not hold: the heater pays them
@@ -562,6 +563,7 @@ namespace Murk.Regolith.Patches
             foreach (var r in list)
             {
                 if (r.MinRating > rating) continue; // a recipe that needs a high-pressure vessel runs only in a machine rated for it (ammonia synthesis)
+                if (r.Excess != null && Gases.Moles(atmosphere, r.Excess.Gas) < r.Excess.Ratio * Gases.Moles(atmosphere, r.Excess.Over)) continue;
                 float kPa = atmosphere.PressureGassesAndLiquids.ToFloat();
                 if (kPa < r.MinKPa || kPa > r.MaxKPa) continue; // outside the recipe's pressure window the reaction does not run
                 float ramp = Mathf.Max(1f, r.RampKelvin);
@@ -625,6 +627,31 @@ namespace Murk.Regolith.Patches
             return perItem <= 0f ? float.PositiveInfinity : Mathf.Max(0f, Gases.Moles(a, rule.Gas) - rule.Ratio * Gases.Moles(a, rule.Over)) / perItem;
         }
 
+        /// <summary>The ingredients held for recipes marked to go first, while each of those has all it needs in the charge; null when there are none.</summary>
+        private static HashSet<int> Reserved(Kiln.State state, string group)
+        {
+            HashSet<int> held = null;
+            foreach (var hash in state.Charges.Keys)
+                foreach (var r in KilnRecipes.ForInput(group, hash))
+                {
+                    if (!r.First || !(state.Charges[hash] > 1e-3f)) continue;
+                    bool all = true;
+                    foreach (var w in r.WithHashes) if (!state.Charges.TryGetValue(w.Key, out var stock) || !(stock > 1e-3f)) { all = false; break; }
+                    if (!all) continue;
+                    if (held == null) held = new HashSet<int>();
+                    held.Add(hash);
+                    foreach (var w in r.WithHashes) held.Add(w.Key);
+                }
+            return held;
+        }
+
+        private static bool Takes(KilnRecipe r, HashSet<int> reserved)
+        {
+            if (reserved.Contains(r.InputHash)) return true;
+            foreach (var w in r.WithHashes) if (reserved.Contains(w.Key)) return true;
+            return false;
+        }
+
         /// <summary>
         /// Run every recipe that has charge: taking or giving its heat, releasing its gases at the chamber temperature, with the rate falling
         /// to zero as the limiting gas reaches its equilibrium pressure.
@@ -642,11 +669,13 @@ namespace Murk.Regolith.Patches
             float t = atmosphere.Temperature.ToFloat();
             float chamberKPa = atmosphere.PressureGassesAndLiquids.ToFloat();
             float done = 0f;
+            var reserved = Reserved(state, group);
 
             foreach (var hash in new List<int>(state.Charges.Keys))
             {
                 foreach (var r in KilnRecipes.ForInput(group, hash))
                 {
+                if (reserved != null && !r.First && Takes(r, reserved)) continue;
                 float items = state.Charges.TryGetValue(hash, out var cur) ? cur : 0f;
                 if (items <= 0f || t < r.MinKelvin || t > r.MaxKelvin || chamberKPa < r.MinKPa || chamberKPa > r.MaxKPa) continue;
                 bool airTight = true;
@@ -968,7 +997,7 @@ namespace Murk.Regolith.Patches
                 case Assets.Scripts.Objects.Motherboards.LogicType.Fuel: value = s.Fuel; return true;                       // carbon items in the buffer
                 case Assets.Scripts.Objects.Motherboards.LogicType.Combustion: value = s.Lit ? 1 : 0; return true;          // 1 while the fuel is burning
                 case Assets.Scripts.Objects.Motherboards.LogicType.Reagents: value = s.ChargeTotal; return true;            // items waiting to react
-                case Assets.Scripts.Objects.Motherboards.LogicType.CompletionRatio: value = Mathf.Clamp01(s.PendingBest / Mathf.Max(1f, KilnTuning.EmitBatch)); return true; // progress to the next quicklime batch
+                case Assets.Scripts.Objects.Motherboards.LogicType.CompletionRatio: value = NextOut(kiln, s); return true; // how near the kiln is to putting out its next stack
                 case Assets.Scripts.Objects.Motherboards.LogicType.Stress:                                                   // pressure difference as a fraction of the rating
                     value = kiln.InternalAtmosphere != null ? KilnSafety.Delta(kiln) / KilnTuning.BurstFor(kiln) : 0; return true;
             }
@@ -976,6 +1005,25 @@ namespace Murk.Regolith.Patches
             if (Kiln.IsElectric(kiln) && ReactorRead(kiln, s, type, out value)) return true;
             value = 0;
             return false;
+        }
+
+        private static float NextOut(FurnaceBase kiln, Kiln.State s)
+        {
+            int sponge = kiln.PrefabHash == Kiln.KrollHash ? Animator.StringToHash(ContentRegistry.TitaniumSpongeName) : 0;
+            int ingot = sponge != 0 ? Animator.StringToHash(ContentRegistry.TitaniumIngotName) : 0;
+            float best = 0f;
+            lock (s)
+            {
+                bool crowded = s.PendingTotal >= KilnTuning.ChargeCap;
+                foreach (var kv in s.Pending)
+                {
+                    if (kv.Value < 1f || kv.Key == sponge && sponge != 0) continue;
+                    float p = kv.Key == ingot && ingot != 0 ? Mathf.Clamp01(s.CastClock / Mathf.Max(0.01f, KilnTuning.CastSeconds))
+                            : crowded ? 1f : FullStacks.Progress(kiln, kv.Key, kv.Value);
+                    if (p > best) best = p;
+                }
+            }
+            return best;
         }
 
         /// <summary>

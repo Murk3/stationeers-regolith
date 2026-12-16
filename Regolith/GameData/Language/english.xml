@@ -247,7 +247,7 @@
 		<RecordThing>
 			<Key>StructureRegolithAirSeparator</Key>
 			<Value>Trace Gas Capture</Value>
-			<Description>Draws in the air in front of it (outside, or a room's) through a large intake vent and runs it through the gas filters fitted in it: what the filters catch leaves by the filtered port, everything else by the waste port, which must be piped to somewhere to dump it. Outside, it works from the world's trace gases (Mars has argon; most worlds have little), so it needs a lot of air and a lot of power. Argon is needed by the Kroll Retort (which also takes helium) and the electric reactors; print argon filters at a GasCore Filter Bender.</Description>
+			<Description>Draws in the air in front of it (outside, or a room's) through a large intake vent and runs it through the gas filters fitted in it: what the filters catch leaves by the filtered port, everything else by the waste port, which must be piped to somewhere to dump it. Outside, it works from the world's trace gases (Mars has argon; most worlds have little), so it needs a lot of air and a lot of power. Argon is used by the Kroll Retort (which also takes helium); print argon filters at a GasCore Filter Bender.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithBusBar</Key>
@@ -332,7 +332,7 @@
 		<RecordThing>
 			<Key>StructureRegolithElectricKiln</Key>
 			<Value>Electric Kiln</Value>
-			<Description>A kiln heated by electricity instead of burning fuel. Holds a set temperature, has its own gas pumps, and can reduce ores when fed hydrogen or carbon monoxide. Needs a heavy cable. The heater only runs with something in the chamber: pipe gas in, or feed it ice, which melts there. POWER: peaks at 20 kW while it heats (it only draws that while below its set temperature, so holding heat costs less). A normal cable carries 5 kW, so use a heavy cable or better; on a weak supply the machine stays unpowered and says so. Also fires thermite (iron ore and aluminium ingots) above 1,270 K, and runs the thermal Claus step and the uncatalysed sulphur dioxide reductions (hydrogen or methane, at 1,000 K and above) as an early route: they convert only about 65 percent of the sulphur dioxide, where a Catalytic Converter's bed goes further.</Description>
+			<Description>A kiln heated by electricity instead of burning fuel. Holds a set temperature, has its own gas pumps, and can reduce ores when fed hydrogen or carbon monoxide. Needs a heavy cable. The heater only runs with something in the chamber: pipe gas in, or feed it ice, which melts there. POWER: peaks at 20 kW while it heats (it only draws that while below its set temperature, so holding heat costs less). A normal cable carries 5 kW, so use a heavy cable or better; on a weak supply the machine stays unpowered and says so. Also fires thermite (iron ore and aluminium ingots) above 1,270 K, and runs the thermal Claus step and the uncatalysed sulphur dioxide reductions (with hydrogen from 1,000 K, with methane from 1,100 K) as an early route: they convert only about 65 percent of the sulphur dioxide, where a Catalytic Converter's bed goes further.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithElectricKiln</Key>
@@ -397,7 +397,7 @@
 		<RecordThing>
 			<Key>ItemRegolithSodium</Key>
 			<Value>Sodium</Value>
-			<Description>Soft, silvery metal made by electrolysing molten halite in a Molten-Salt Electrolyser, with calcium chloride to help it melt (the Downs cell). It reacts violently with water: left lying where there is liquid water it turns to sodium hydroxide solution and hydrogen, with heat and a spark that set the hydrogen alight where there is oxygen. In a kiln, fire it with steam for dry sodium hydroxide.</Description>
+			<Description>Soft, silvery metal made by electrolysing molten halite in a Molten-Salt Electrolyser, with calcium chloride to help it melt (the Downs cell). It reacts violently with water: left lying where there is liquid water it turns to sodium hydroxide solution and hydrogen, with heat and a spark that set the hydrogen alight where there is oxygen. In a kiln, fire it with steam at 400 to 453 K for dry sodium hydroxide.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithSodiumHydroxide</Key>
@@ -482,7 +482,7 @@
 		<RecordThing>
 			<Key>ItemRegolithSodiumNitrate</Key>
 			<Value>Sodium Nitrate</Value>
-			<Description>White salt boiled out of Sodium Nitrate Solution, which is made by mixing nitric acid with caustic soda, soda ash or baking soda. A Leach Tank dissolves it again. In reality a nitrogen fertiliser and a strong oxidiser; its breaking down by heat is not modelled.</Description>
+			<Description>White salt boiled out of Sodium Nitrate Solution, which is made by mixing nitric acid with caustic soda, soda ash or baking soda. A Leach Tank dissolves it again. In reality a nitrogen fertiliser and a strong oxidiser. In a kiln from 873 K it breaks down into Sodium Nitrite and oxygen.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithMonosodiumPhosphate</Key>
@@ -1252,7 +1252,7 @@
 		<RecordThing>
 			<Key>ItemRegolithAluminateSinter</Key>
 			<Value>Aluminate Sinter</Value>
-			<Description>Grey-brown sintered lumps of calcium aluminate and calcium silicate, made by firing Anorthite with Quicklime in a kiln at 1,570 K or more. Leach it with sodium carbonate solution in a Leach Tank for sodium aluminate liquor.</Description>
+			<Description>Grey-brown sintered lumps of calcium aluminate and calcium silicate, made by firing Anorthite with Quicklime in a kiln at 1,573 to 1,673 K. Leach it with sodium carbonate solution in a Leach Tank for sodium aluminate liquor.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithAluminiumHydroxide</Key>
@@ -1287,7 +1287,7 @@
 		<RecordThing>
 			<Key>StructureRegolithRockCrusher</Key>
 			<Value>Rock Crusher</Value>
-			<Description>Crushes Stone into gravel, sand and a little tailings. Feed it Stone on a chute; other items pass straight through. Clinker is only ground while the crusher holds gypsum or anhydrite (1 per 19 clinker); without it the clinker passes through.</Description>
+			<Description>Crushes Stone into gravel, sand and a little tailings. Feed it on a chute. It also grinds Sand into Pozzolan, Silicon Ore into Sand, and clinker into cement. Gypsum or anhydrite fed in is kept as the cement additive (1 per 19 clinker); without it the clinker passes through unground.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithRockCrusher</Key>
@@ -1307,7 +1307,7 @@
 		<RecordThing>
 			<Key>StructureRegolithBasicKiln</Key>
 			<Value>Basic Kiln</Value>
-			<Description>A coal-fired shaft kiln for solid-state heat treatment such as calcining limestone. No power connection: its heat comes from the carbon it burns. Fed with hydrogen sulphide and oxygen it also burns off sulphur dioxide and runs the thermal Claus step, and with hydrogen or methane it reduces sulphur dioxide to sulphur vapour (about 65 percent conversion), so sulphur is possible before a converter.</Description>
+			<Description>A coal-fired shaft kiln for solid-state heat treatment such as calcining limestone. No power connection: its heat comes from the carbon it burns. Fed with hydrogen sulphide and oxygen it also burns the hydrogen sulphide to sulphur dioxide and runs the thermal Claus step, and with hydrogen or methane it reduces sulphur dioxide to sulphur vapour (about 65 percent conversion), so sulphur is possible before a converter.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithBasicKiln</Key>
@@ -1317,7 +1317,7 @@
 		<RecordThing>
 			<Key>StructureRegolithSpoilTip</Key>
 			<Value>Spoil Tip</Value>
-			<Description>Discharges tailings from a chute and builds a heap of real terrain with them, one voxel per item. When the heap reaches the outlet the tip trips and locks: dig the heap away, then unlock it.</Description>
+			<Description>Discharges tailings from a chute and builds a heap of real terrain with them, 100 items to the voxel. When the heap reaches the outlet the tip trips and locks: dig the heap away, then unlock it.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithSpoilTip</Key>
@@ -1337,7 +1337,7 @@
 		<RecordThing>
 			<Key>StructureRegolithCrystalliser</Key>
 			<Value>Crystalliser</Value>
-			<Description>Boils brine dry. The water leaves as steam on the gas output and the salt drops out as items under the machine. Boiling stops while the steam pipe is above the pressure set on the wheel, and while the lever is open. Lithium carbonate brine waits for the soda brine and the sodium sulphate or salt brine that came with it, and comes out as wet carbonate carrying them. POWER: 5 kW while boiling brine, the most a normal cable carries.</Description>
+			<Description>Boils brine dry. The water leaves as steam on the gas output and the salt leaves as items by the chute outlet on its side. Boiling stops while the steam pipe is above the pressure set on the wheel, and while the lever is open. Lithium carbonate brine waits for the soda brine and the sodium sulphate or salt brine that came with it, and comes out as wet carbonate carrying them. POWER: 5 kW while boiling brine, the most a normal cable carries.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithCrystalliser</Key>
@@ -1347,7 +1347,7 @@
 		<RecordThing>
 			<Key>StructureRegolithPrecipitationTank</Key>
 			<Value>Precipitation Tank</Value>
-			<Description>A stirred, electrically heated vessel for precipitating a solid out of a liquor. Feed the liquor and the reagent into the two liquid inlets at the back; the solid leaves by the chute low on the side and the mother liquor by the liquid outlet. Gases given off leave by the vent on top. The vent only needs a pipe for a reaction that gives off gas. A gas inlet low on the side feeds a reaction that takes a gas; it too only needs a pipe for such a reaction. The wheel sets the temperature it holds; the lever drains the tank. Each reaction runs only inside its own temperature window: set the wheel a few degrees above its lowest. POWER: at most 5 kW in all while heating and stirring (stirring 0.1 kW, the heater the rest), the most a normal cable carries; the heater gives the same heat per watt as a Pipe Heater. Place it one step above the floor.</Description>
+			<Description>A stirred, electrically heated vessel for precipitating a solid out of a liquor. Feed the liquor and the reagent into the two liquid inlets at the back; the solid leaves by the chute low on the side and the mother liquor by the liquid outlet. Gases given off leave by the vent on top. The vent only needs a pipe for a reaction that gives off gas. A gas inlet low on the side feeds a reaction that takes a gas; it too only needs a pipe for such a reaction. The wheel sets the temperature it holds, from 268 to 373 K; the lever drains the tank. Each reaction runs only inside its own temperature window: set the wheel a few degrees above its lowest. It only has a heater and cannot cool: for a reaction that wants it cold, the liquor must arrive cold or the tank must stand somewhere cold. POWER: at most 5 kW in all while heating and stirring (stirring 0.1 kW, the heater the rest), the most a normal cable carries; the heater gives the same heat per watt as a Pipe Heater. Place it one step above the floor.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithPrecipitationTank</Key>
@@ -1387,7 +1387,7 @@
 		<RecordThing>
 			<Key>StructureRegolithNutrientDoser</Key>
 			<Value>Nutrient Doser</Value>
-			<Description>A bypass fertiliser tank for a liquid pipe: no power. Load one stack of one salt under the lid: niter, calcium nitrate (with its water or anhydrous), monoammonium or diammonium phosphate, potassium sulphate, sylvite, magnesium sulphate, kieserite or epsomite. It dissolves the salt into the pipe's water, at most 5 g a second, until the water holds that salt's feed strength (niter 0.71, calcium nitrate 0.575 of the dry salt, monoammonium phosphate 0.058, diammonium phosphate 0.066, potassium sulphate 0.26, sylvite 0.22, magnesium sulphate 0.12 g per litre). Planters take the feed up with the water they drink; a full feed needs nitrogen, phosphorus and potassium, so niter and one ammonium phosphate, in two dosers. So do calcium nitrate, potassium sulphate or sylvite, and an ammonium phosphate, in three. The scarcest of the three sets the benefit: up to a quarter faster growth and 1.5 more harvest. Too much salt, or other chemicals in the water, harm plants, and what they do not take up stays and builds up. Dosed water is not fit to drink.</Description>
+			<Description>A bypass fertiliser tank for a liquid pipe: no power. Load one stack of one salt under the lid: niter, calcium nitrate (with its water or anhydrous), monoammonium or diammonium phosphate, potassium sulphate, sylvite, magnesium sulphate, kieserite, epsomite, ammonium nitrate or ammonium chloride. It dissolves the salt into the pipe's water, at most 5 g a second, until the water holds that salt's feed strength (niter 0.71, calcium nitrate 0.575 of the dry salt, monoammonium phosphate 0.058, diammonium phosphate 0.066, potassium sulphate 0.26, sylvite 0.22, magnesium sulphate 0.12, ammonium nitrate 0.09, ammonium chloride 0.06 g per litre). Planters take the feed up with the water they drink; a full feed needs nitrogen, phosphorus and potassium, so niter and one ammonium phosphate, in two dosers. So do calcium nitrate, potassium sulphate or sylvite, and an ammonium phosphate, in three. The scarcest of the three sets the benefit: up to a quarter faster growth and 1.5 more harvest. Too much salt, or other chemicals in the water, harm plants, and what they do not take up stays and builds up. Dosed water is not fit to drink.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithNutrientDoser</Key>
@@ -1559,7 +1559,7 @@
 		<RecordThing>
 			<Key>ItemRegolithAmmoniumMetavanadate</Key>
 			<Value>Ammonium Metavanadate</Value>
-			<Description>NH4VO3, a pale yellow powder that hardly dissolves in water. Calcine it at 723 K or more for vanadium pentoxide and ammonia. Toxic, and worse than most vanadium salts when breathed.</Description>
+			<Description>NH4VO3, a pale yellow powder that hardly dissolves in water. Calcine it at 723 to 900 K for vanadium pentoxide and ammonia. Toxic, and worse than most vanadium salts when breathed.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithVanadiumPentoxide</Key>
@@ -1634,7 +1634,7 @@
 		<RecordThing>
 			<Key>StructureRegolithChlorinator</Key>
 			<Value>Chlorinator</Value>
-			<Description>Makes titanium tetrachloride. Rutile and carbon go in on the chute, chlorine on the gas inlet; at 1,100 K and above it gives off tetrachloride vapour and carbon monoxide on the gas outlet. Cool that stream in a Condensation Chamber below 409 K to get liquid tetrachloride for the Kroll Retort. Unreacted material leaves on the chute. Logic: Mode reads 0 off, 1 idle, 2 heating, 3 reacting. TemperatureSetting sets the bed target. Read Temperature, Pressure and the output pipe values for the vapour. POWER: peaks at 20 kW while the bed heats. A normal cable carries 5 kW, so use a heavy cable or better. Built with steel sheets; a real chlorinator is a brick-lined steel shell.</Description>
+			<Description>Makes titanium tetrachloride. Rutile and carbon go in on the chute, chlorine on the gas inlet; at 1,100 to 1,323 K and at most 400 kPa it gives off tetrachloride vapour and carbon monoxide on the gas outlet. Cool that stream in a Condensation Chamber below 409 K to get liquid tetrachloride for the Kroll Retort. Unreacted material leaves on the chute. Logic: Mode reads 0 off, 1 idle, 2 heating, 3 reacting. TemperatureSetting sets the bed target. Read Temperature, Pressure and the output pipe values for the vapour. POWER: peaks at 20 kW while the bed heats. A normal cable carries 5 kW, so use a heavy cable or better. Built with steel sheets; a real chlorinator is a brick-lined steel shell.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithChlorinator</Key>
@@ -1659,7 +1659,7 @@
 		<RecordThing>
 			<Key>StructureRegolithLeadAcidBattery</Key>
 			<Value>Lead-Acid Battery</Value>
-			<Description>A static lead-acid bank: cheap to print from lead and iron, and full of acid it stores more than a Station Battery, but it does nothing until it has sulphuric acid in it. Pipe sulphuric acid to its liquid port and it fills itself (50 mol is a full bank); below a tenth full it is dead, and its capacity scales with the acid it holds. To take one apart, pull its emptying lever: the acid is pumped back out of the same port into the pipe. Logistics are heavier than a Station Battery's, but with plenty of acid it is a cheap way to mass-produce storage.</Description>
+			<Description>A static lead-acid bank: cheap to print from lead and iron, and full of acid it stores more than a Station Battery, but it does nothing until it has sulphuric acid in it. Pipe sulphuric acid to its liquid port and, while it is switched on, it fills itself (50 mol is a full bank); below a tenth full it is dead, and its capacity scales with the acid it holds. To take one apart, pull its emptying lever: the acid is pumped back out of the same port into the pipe. Logistics are heavier than a Station Battery's, but with plenty of acid it is a cheap way to mass-produce storage.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithHighPressureConverter</Key>
@@ -1689,7 +1689,7 @@
 		<RecordThing>
 			<Key>StructureRegolithClausConverter</Key>
 			<Value>Catalytic Converter</Value>
-			<Description>A fixed-bed catalytic reactor for gas-phase reactions that need a solid catalyst: hot gas passes over a bed of catalyst pellets and reacts. It has no heater: warm the gas first with a heat exchanger or pipe heater (most of these reactions give off heat themselves). The bed holds ONE kind of catalyst at a time: feed it into the bin, and to change reaction empty the bed with the lever first. The catalyst wears away slowly as gas passes, and with none left the reaction stops. Alumina: the Claus reaction (hydrogen sulphide and sulphur dioxide to sulphur). Nickel: the Sabatier reaction (carbon dioxide and hydrogen to methane), and cracking methane to hydrogen and carbon (the bed cokes, so it wears faster). Copper: sulphur dioxide reduced by carbon monoxide, and the Deacon process (hydrochloric acid and oxygen to chlorine). Cobalt ore: sulphur dioxide or sulphur vapour reduced by hydrogen or methane. Iron ore: the water-gas shift (carbon monoxide and steam to hydrogen). Iron ingot: the Boudouard reaction (carbon monoxide to carbon and carbon dioxide, cooler and at pressure). Burning hydrogen sulphide to sulphur dioxide and the thermal Claus step need no catalyst, and also run in a kiln. The products leave as gas on the output; carbon leaves as Coal. POWER: a small control load only.</Description>
+			<Description>A fixed-bed catalytic reactor for gas-phase reactions that need a solid catalyst: hot gas passes over a bed of catalyst pellets and reacts. It has no heater: warm the gas first with a heat exchanger or pipe heater (most of these reactions give off heat themselves). The bed holds ONE kind of catalyst at a time: feed it into the bin, and to change reaction empty the bed with the lever first. The catalyst wears away slowly as gas passes, and with none left the reaction stops. Alumina: the Claus reaction (hydrogen sulphide and sulphur dioxide to sulphur). Nickel: the Sabatier reaction (carbon dioxide and hydrogen to methane), and cracking methane to hydrogen and carbon (the bed cokes, so it wears faster). Copper: sulphur dioxide reduced by carbon monoxide, and the Deacon process (hydrochloric acid and oxygen to chlorine). Cobalt ore: sulphur dioxide reduced by hydrogen or methane, and sulphur vapour with hydrogen to hydrogen sulphide. Iron ore: the water-gas shift (carbon monoxide and steam to hydrogen). Iron ingot: the Boudouard reaction (carbon monoxide to carbon and carbon dioxide, cooler and at pressure). Burning hydrogen sulphide to sulphur dioxide and the thermal Claus step need no catalyst, and also run in a kiln. The products leave as gas on the output; carbon leaves as Coal. POWER: a small control load only.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMagneticSeparator</Key>
@@ -2185,7 +2185,7 @@
 		<RecordThing>
 			<Key>DynamicRegolithTitaniumGasCanisterEmpty</Key>
 			<Value>Titanium Portable Gas Tank</Value>
-			<Description>Portable gas tanks store gas. To refill one, bolt it to a {THING:ItemTankConnector}, then connect it to a pipe network. Try to avoid pushing it above 10 MPa, or bad things happen. Once it's full, you can refill a {THING:ItemGasCanisterEmpty} by attaching it to the tank's striped section. Or you could vent the tank's variable flow rate valve into a room and create an atmosphere. Titanium: holds three times the pressure of the standard piece.</Description>
+			<Description>Portable gas tanks store gas. To refill one, bolt it to a {THING:ItemTankConnector}, then connect it to a pipe network. Try to avoid pushing it above its limit, three times a standard portable tank's, or bad things happen. Once it's full, you can refill a {THING:ItemGasCanisterEmpty} by attaching it to the tank's striped section. Or you could vent the tank's variable flow rate valve into a room and create an atmosphere. Titanium: holds three times the pressure of the standard piece.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>DynamicRegolithTitaniumGasTankAdvanced</Key>
@@ -2232,7 +2232,7 @@ Under the surface layer the ground is {THING:ItemRegolithStone}, and the surface
 - Soil: screen Soil Cans and Dirt Canisters in a {THING:StructureRegolithTrommel}. It makes sand, gravel, the soil's own minerals and tailings.
 - Tailings: dump them on a {THING:StructureRegolithSpoilTip}, which builds a heap of real terrain.
 - Iron ore and ilmenite hide in tailings, sand and gravel: a {THING:StructureRegolithMagneticSeparator} pulls them out.
-- Ice and native sulphur held in rock and soil add up as you crush and screen: 50 mol makes one ice item.
+- Ice held in rock and soil adds up as you crush and screen: 50 mol makes one ice item. Native sulphur held in rock comes out of the {THING:StructureRegolithRockCrusher} as {THING:ItemRegolithNativeSulphur} items.
 - Native sulphur also grows as veins in the ground on Mars, Venus and Vulcan, yellow crystals in rock; mine them like ice veins. On Venus and Vulcan a mined pile starts melting at once: get it into a pack.
 
 What each world holds, and how much, is on the {LINK:RegolithMineralsPage;minerals by world} page. Each mineral's own page says where it is found.
@@ -2264,7 +2264,7 @@ What each world holds, and how much, is on the {LINK:RegolithMineralsPage;minera
 Any device with pipes or an internal atmosphere, the game's own or Regolith's, can report the ratio or the moles of any gas or liquid, vanilla or modded, with one slot read: ls r0 d0 HASH("regolith:ammonia") 101. Every gas and liquid page shows its hash. The full list of codes, and why the hash comes first, are on {LINK:RegolithLogicPage;the logic page}.
 
 {HEADER:Reading the recipes}
-A temperature given for a kiln recipe is the lowest it will run at; some reactions are held back by their own product gas, so a hotter chamber or a lower pressure of that gas makes them faster. Quantities are not listed in these pages: the machines' tooltips and the recipe data have the exact amounts. The ground compositions are first drafts and may change.
+Where one temperature is given for a kiln recipe, it is the lowest it will run at; where a range is given, the recipe stops outside the range. Some reactions are held back by their own product gas, so a hotter chamber or a lower pressure of that gas makes them faster. Quantities are not listed in these pages: the machines' tooltips and the recipe data have the exact amounts. The ground compositions are first drafts and may change.
 			</Text>
 		</StationpediaPage>
 		<StationpediaPage>
@@ -2284,33 +2284,33 @@ Bulk: silicate rock (soil 55%, rock 79%); iron oxide (soil 17%, rock 15%); silic
 - {THING:ItemRegolithAugite}: soil 3.0%, rock 0.75%
 - {THING:ItemRegolithOlivine}: soil 2.0%, rock 0.50%
 - {THING:ItemRegolithOrthopyroxene}: soil 2.0%, rock 0.50%
-- {THING:ItemRegolithPyrite}: rock 2.0%
 - {THING:ItemRegolithHalite}: soil 2.0%
+- {THING:ItemRegolithPyrite}: rock 2.0%
 - {THING:ItemRegolithBassanite}: soil 1.5%, rock 0.38%
 - {THING:ItemRegolithOrthoclase}: soil 1.2%, rock 0.30%
 - {THING:ItemRegolithSiderite}: soil 1.0%, rock 0.25%
 - {THING:ItemRegolithAlunite}: soil 0.40%, rock 0.80%
 - {THING:ItemRegolithNativeSulphur}: rock 1.0%
 - {THING:ItemRegolithPerchlorate}: soil 0.80%
-- {THING:ItemRegolithJarosite}: soil 0.60%, rock 0.15% (trace)
 - coal (carbon): soil 0.60%, rock 0.15% (trace)
+- {THING:ItemRegolithJarosite}: soil 0.60%, rock 0.15% (trace)
 - {THING:ItemRegolithLimestone}: soil 0.20%, rock 0.50%
-- {THING:ItemRegolithGreigite}: soil 0.40%, rock 0.10% (trace)
-- {THING:ItemRegolithMarcasite}: soil 0.40%, rock 0.10% (trace)
 - {THING:ItemRegolithBorax}: soil 0.40%, rock 0.10% (trace)
-- {THING:ItemRegolithSerpentine}: soil 0.40%, rock 0.10% (trace)
-- {THING:ItemRegolithMagnesite}: soil 0.40%, rock 0.10% (trace)
+- {THING:ItemRegolithGreigite}: soil 0.40%, rock 0.10% (trace)
 - {THING:ItemRegolithKieserite}: soil 0.40%, rock 0.10% (trace)
+- {THING:ItemRegolithMagnesite}: soil 0.40%, rock 0.10% (trace)
+- {THING:ItemRegolithMarcasite}: soil 0.40%, rock 0.10% (trace)
+- {THING:ItemRegolithSerpentine}: soil 0.40%, rock 0.10% (trace)
 - nickel ore: soil 0.24%, rock 0.15%
 - {THING:ItemRegolithApatite}: soil 0.30%, rock under 0.1% (trace)
 - {THING:ItemRegolithFluorite}: soil 0.15%, rock 0.20%
-- {THING:ItemRegolithVanadiferousMagnetite}: soil 0.20%, rock under 0.1% (trace)
 - {THING:ItemRegolithChalcopyrite}: soil 0.20%, rock under 0.1% (trace)
+- {THING:ItemRegolithVanadiferousMagnetite}: soil 0.20%, rock under 0.1% (trace)
 - {THING:ItemRegolithBornite}: soil 0.10%, rock under 0.1% (trace)
 - copper ore: soil under 0.1%
 - {THING:ItemRegolithLautarite}: soil under 0.1%, rock under 0.1% (trace)
-- {THING:ItemRegolithSphalerite}: soil under 0.1%, rock under 0.1% (trace)
 - {THING:ItemRegolithMalachite}: soil under 0.1%, rock under 0.1% (trace)
+- {THING:ItemRegolithSphalerite}: soil under 0.1%, rock under 0.1% (trace)
 - {THING:ItemRegolithSpodumene}: soil under 0.1%, rock under 0.1% (trace)
 - {THING:ItemRegolithSodiumBromide}: soil under 0.1%, rock under 0.1% (trace)
 - {THING:ItemRegolithLithiumCarbonate}: soil under 0.1%, rock under 0.1% (trace)
@@ -2322,18 +2322,19 @@ Bulk: silicate rock (soil 77%, rock 69%); iron oxide (soil 10%, rock 10%); silic
 - {THING:ItemRegolithAnorthite}: soil 8.0%, rock 14%
 - {THING:ItemRegolithIlmenite}: soil 3.0%, rock 5.0%
 - {THING:ItemRegolithAlbite}: soil 2.0%, rock 0.50%
-- {THING:ItemRegolithOlivine}: soil 2.0%, rock 0.50%
 - {THING:ItemRegolithAugite}: soil 2.0%, rock 0.50%
+- {THING:ItemRegolithOlivine}: soil 2.0%, rock 0.50%
 - {THING:ItemRegolithOrthopyroxene}: soil 2.0%, rock 0.50%
 - {THING:ItemRegolithTroilite}: soil 1.0%, rock 1.0%
+- iron-nickel metal, as {THING:ItemDirtyOre} (split it in the Centrifuge): soil 0.50%, rock 0.12%
 - {THING:ItemRegolithPyrrhotite}: soil 0.50%, rock 0.12% (trace)
 - {THING:ItemRegolithVanadiferousMagnetite}: soil 0.30%, rock under 0.1% (trace)
 - nickel ore: soil 0.18%, rock 0.12%
 - {THING:ItemRegolithApatite}: soil 0.20%, rock under 0.1% (trace)
 - {THING:ItemRegolithFluorite}: soil under 0.1%, rock 0.15%
 - {THING:ItemRegolithPentlandite}: soil 0.10%, rock under 0.1% (trace)
-- {THING:ItemRegolithChalcopyrite}: soil under 0.1%, rock under 0.1%
 - {THING:ItemRegolithBornite}: soil under 0.1%, rock under 0.1% (trace)
+- {THING:ItemRegolithChalcopyrite}: soil under 0.1%, rock under 0.1%
 - copper ore: rock under 0.1%
 - {THING:ItemRegolithSpodumene}: soil under 0.1%, rock under 0.1% (trace)
 
@@ -2367,17 +2368,17 @@ Bulk: silicate rock (soil 72%, rock 77%); iron oxide (soil 13%, rock 12%); silic
 - {THING:ItemRegolithCalciumSulphide}: soil 2.0%, rock 0.50%
 - {THING:ItemRegolithNiningerite}: soil 2.0%, rock 0.50%
 - {THING:ItemRegolithOlivine}: soil 2.0%, rock 0.50%
-- {THING:ItemRegolithAugite}: soil 1.0%, rock 0.25%
 - coal (carbon): soil 1.0%, rock 0.25%
+- {THING:ItemRegolithAugite}: soil 1.0%, rock 0.25%
 - copper ore: soil 0.45%, rock 0.60%
 - {THING:ItemRegolithPyrrhotite}: soil 0.50%, rock 0.12% (trace)
 - nickel ore: soil 0.24%, rock 0.30%
 - {THING:ItemRegolithFluorite}: soil 0.12%, rock 0.30%
 - {THING:ItemRegolithBornite}: soil 0.30%, rock under 0.1% (trace)
 - {THING:ItemRegolithPentlandite}: soil 0.30%, rock under 0.1% (trace)
-- {THING:ItemRegolithSphalerite}: soil 0.20%, rock under 0.1% (trace)
-- {THING:ItemRegolithChalcopyrite}: soil 0.20%, rock under 0.1% (trace)
 - {THING:ItemRegolithApatite}: soil 0.20%, rock under 0.1% (trace)
+- {THING:ItemRegolithChalcopyrite}: soil 0.20%, rock under 0.1% (trace)
+- {THING:ItemRegolithSphalerite}: soil 0.20%, rock under 0.1% (trace)
 - silver ore: soil under 0.1%, rock under 0.1%
 - gold ore: soil under 0.1%, rock under 0.1%
 - {THING:ItemRegolithSpodumene}: soil under 0.1%, rock under 0.1% (trace)
@@ -2420,8 +2421,8 @@ Bulk: silicate rock (soil 10%, rock 6.0%); water ice (soil 53%, rock 62%); silic
 - {THING:ItemRegolithAmmoniumSulphate}: soil 4.0%, rock 4.0%
 - {THING:ItemRegolithMethaneClathrate}: soil 2.2%, rock 4.4%
 - {THING:ItemRegolithClay}: soil 3.0%, rock 2.0%
-- {THING:ItemRegolithNiter}: soil 3.0%, rock 1.0%
 - {THING:ItemRegolithAmmoniumChloride}: soil 2.0%, rock 2.0%
+- {THING:ItemRegolithNiter}: soil 3.0%, rock 1.0%
 - {THING:ItemRegolithAmmoniaHydrate}: rock 3.0%
 - {THING:ItemRegolithHalite}: soil 0.50%, rock 0.50%
 - {THING:ItemRegolithPyrrhotite}: soil 0.30%, rock under 0.1% (trace)
@@ -2441,16 +2442,16 @@ Bulk: silicate rock (soil 47%, rock 47%); iron oxide (soil 6.0%, rock 10%); wate
 - {THING:ItemRegolithDolomite}: rock 2.0%
 - {THING:ItemRegolithMagnetite}: rock 1.0%
 - {THING:ItemRegolithSiderite}: soil 0.80%, rock 0.20%
-- {THING:ItemRegolithPyrrhotite}: soil 0.40%, rock 0.10%
 - {THING:ItemRegolithMarcasite}: soil 0.40%, rock 0.10% (trace)
+- {THING:ItemRegolithPyrrhotite}: soil 0.40%, rock 0.10%
 - {THING:ItemRegolithSylvite}: soil 0.40%, rock 0.10% (trace)
 - {THING:ItemRegolithBorax}: soil 0.30%, rock under 0.1% (trace)
-- {THING:ItemRegolithVanadiferousMagnetite}: soil 0.20%, rock under 0.1% (trace)
 - {THING:ItemRegolithMalachite}: soil 0.20%, rock under 0.1% (trace)
 - {THING:ItemRegolithSpodumene}: soil 0.20%, rock under 0.1% (trace)
+- {THING:ItemRegolithVanadiferousMagnetite}: soil 0.20%, rock under 0.1% (trace)
 - {THING:ItemRegolithLautarite}: soil under 0.1%, rock under 0.1% (trace)
-- {THING:ItemRegolithSphalerite}: soil under 0.1%, rock under 0.1% (trace)
 - {THING:ItemRegolithLithiumCarbonate}: soil under 0.1%, rock under 0.1% (trace)
+- {THING:ItemRegolithSphalerite}: soil under 0.1%, rock under 0.1% (trace)
 			</Text>
 		</StationpediaPage>
 		<StationpediaPage>
@@ -2521,7 +2522,7 @@ These are three hydrates of calcium sulphate. Heat takes water off; water in a L
 - Calcium chloride (anhydrous) works as a set accelerator in concrete.
 
 {HEADER:The Precast Plant}
-Fit a mould on the {THING:StructureRegolithPrecastPlant} chute to choose the product (slab, window slab, ramp, block, several block sizes). Each can be cast from a different binder. For one block:
+Fit a mould on the {THING:StructureRegolithPrecastPlant} chute to choose the product (slab, window slab, ramp or block; every foundation size is built from the one Block kit). Each can be cast from a different binder. For one block:
 - Portland: Portland cement, gravel, sand and water, with a little anhydrous calcium chloride as accelerator.
 - Lime-pozzolan: quicklime, pozzolan, gravel, sand and water.
 - Geopolymer: calcined clay, sodium silicate, sodium hydroxide, gravel and sand, with a little water, cured hot.
@@ -2568,14 +2569,14 @@ Soda-lime glass: sand, soda ash and limestone melted above 1,573 K in a kiln giv
 {HEADER:Chlorine and sodium}
 - Electrolysis of halite in the {THING:StructureRegolithElectrolyser}, above 873 K: sodium and chlorine gas (the Downs cell).
 - The Deacon process in a catalytic converter: 4 HCl + O2 gives 2 Cl2 + 2 H2O, 620 to 760 K, over copper (the real catalyst).
-- Sodium + steam in a kiln gives caustic soda (sodium hydroxide) and hydrogen.
+- Sodium + steam in a kiln at 400 to 453 K gives caustic soda (sodium hydroxide) and hydrogen.
 
 {HEADER:Caustic soda and chlorine products}
 In the Gas Absorber:
 - Chlorine + sodium hydroxide solution gives bleach solution (275 to 310 K).
 - Sodium chlorate solution on the water input of the game's Electrolyzer gives sodium perchlorate solution and hydrogen (NaClO3 + H2O gives NaClO4 + H2); the hydrogen leaves on the gas outlet and the solution on the machine's liquid outlet if it has one, otherwise back into the input pipe. The Crystalliser dries it to {THING:ItemRegolithSodiumPerchlorate}, which a kiln above 763 K breaks down into oxygen and salt (NaClO4 gives NaCl + 2 O2).
 - Sodium sulphate solution on the input of the game's Electrolyzer, with a pipe on the machine's second input, splits into sulphuric acid and caustic soda: Na2SO4 + 3 H2O gives H2SO4 + 2 NaOH + H2 + 1/2 O2. The acid goes back into the first input pipe with the water the solution gives up, the sodium hydroxide solution goes into the second input pipe, and hydrogen and oxygen leave together on the gas outlet. It takes about 493 kJ a mole of sodium sulphate (the neutralisation heat run backwards, plus splitting a mole of water); a real cell needs about 1,325 kJ, the rest lost as voltage and heat, and makes 20 to 29 % acid and 15 to 30 % caustic soda where this makes pure acid. The coated electrodes and the ion-exchange membrane are not modelled. Without a pipe on the second input the machine does what it did before.
-- Lithium hydroxide: a {THING:StructureRegolithPrecipitationTank} between 268 and 283 K gives lithium hydroxide solution and {THING:ItemRegolithGlaubersSalt} from lithium sulphate solution, sodium hydroxide solution and water; a {THING:StructureRegolithLeachTank} makes the solution from slaked lime and lithium carbonate with much water. The Crystalliser gives {THING:ItemRegolithLithiumHydroxideMonohydrate}, a kiln dries it to {THING:ItemRegolithLithiumHydroxide}, which takes up carbon dioxide in a {THING:StructureRegolithGasAbsorber}. Sodium aluminate solution at 328 to 348 K in the Precipitation Tank gives half its aluminium as wet hydroxide and leaves the rest to send round again.
+- Lithium hydroxide: a {THING:StructureRegolithPrecipitationTank} between 268 and 283 K gives lithium hydroxide solution and {THING:ItemRegolithGlaubersSalt} from lithium sulphate solution, sodium hydroxide solution and water (the tank only has a heater and cannot cool, so the liquor must arrive cold or the tank must stand somewhere cold); a {THING:StructureRegolithLeachTank} makes the solution from slaked lime and lithium carbonate with much water. The Crystalliser gives {THING:ItemRegolithLithiumHydroxideMonohydrate}, a kiln dries it to {THING:ItemRegolithLithiumHydroxide}, which takes up carbon dioxide in a {THING:StructureRegolithGasAbsorber}. Sodium aluminate solution at 328 to 348 K in the Precipitation Tank gives half its aluminium as wet hydroxide and leaves the rest to send round again.
 - {THING:StructureRegolithCo2Rack}: a passive wall frame. Use {THING:ItemRegolithLithiumHydroxide} or {THING:ItemRegolithSodiumPeroxide} on it (up to 10, one kind at a time); it takes carbon dioxide out of the air around it, indoors or out. Lithium hydroxide (2 LiOH + CO2 gives Li2CO3 + H2O) releases water vapour and heat and hands back {THING:ItemRegolithLithiumCarbonate}; sodium peroxide (2 Na2O2 + 2 CO2 gives 2 Na2CO3 + O2) releases oxygen and heat and hands back {THING:ItemRegolithSodiumCarbonate}.
 - {THING:StructureRegolithOxygenCandle}: a reusable oxygen candle burner, no power or data. Use up to 10 {THING:ItemRegolithSodiumChlorate} and 1 iron ingot on it and press its igniter. Once lit it burns by itself and cannot be stopped: 2 NaClO3 gives 2 NaCl + 3 O2, with the iron (3 Fe + 2 O2 gives Fe3O4) burning as the fuel, about 5 minutes for a full charge, giving oxygen and about 1.1 MJ of heat, and its flame sets off flammable air. It leaves {THING:ItemRegolithHalite} and {THING:ItemRegolithMagnetite}.
 - Bleach breaks down from 343 K, wherever it is: 3 NaOCl gives NaClO3 + 2 NaCl, as sodium chlorate and sodium chloride solutions. It is slow: half is gone in about 30 hours at 343 K and 2 hours at 373 K.
@@ -2590,7 +2591,7 @@ In the Gas Absorber:
 
 {HEADER:Soda ash}
 Two real routes, both here:
-- Leblanc: sodium sulphate (from Hargreaves) is reduced with carbon in a kiln above 1,273 K to sodium sulphide; with quicklime and carbon dioxide above 1,223 K that becomes black ash. Leach the black ash in a Leach Tank: soda solution comes out, calcium sulphide is left. Calcium sulphide gives hydrogen sulphide with HCl and feeds the Claus process.
+- Leblanc: sodium sulphate (from Hargreaves) is reduced with carbon in a kiln above 1,273 K to sodium sulphide; with quicklime and carbon dioxide at 1,223 to 1,273 K that becomes black ash. Leach the black ash in a Leach Tank: soda solution comes out, calcium sulphide is left. Calcium sulphide gives hydrogen sulphide with HCl and feeds the Claus process.
 - Solvay: sodium chloride brine + ammonia + carbon dioxide in the Gas Absorber gives wet sodium bicarbonate and ammonium chloride solution. Wash it with water on a Belt Filter (cold will do; about a tenth dissolves and is lost) and dry the filter cake; dried unwashed it becomes crude, which has to be wetted in a Leach Tank and washed. Calcine the bicarbonate above 450 K to soda ash. The ammonia is recovered from the ammonium chloride with quicklime (420 to 600 K).
 Soda ash and soda monohydrate dissolve in a Leach Tank with water, back into soda solution.
 Soda ash is the flux for glass and the base for sodium silicate (soda ash + sand above 1,273 K), the water glass used in geopolymer concrete.
@@ -2664,7 +2665,7 @@ Sand with carbon in a kiln above 1,973 K gives silicon ingots and carbon monoxid
 {HEADER:Aluminium}
 Aluminium is made from alumina, and alumina has several routes, each from a different rock:
 - Clay: bake above 873 K to calcined clay, then leach it in a {THING:StructureRegolithLeachTank} with hydrochloric acid (giving aluminium chloride brine) or sulphuric acid (aluminium sulphate). Recover the salt in the Crystalliser, then roast it: aluminium chloride above 1,173 K gives alumina and hydrogen chloride; aluminium sulphate above 1,100 K gives alumina, sulphur dioxide and steam.
-- Anorthite: leach with hydrochloric acid for aluminium chloride and calcium chloride brines; or sinter it with quicklime at 1,573 K to aluminate sinter and leach that with sodium carbonate solution. In a Precipitation Tank held below 360 K, with water and with carbon dioxide on its gas inlet, that liquor then drops wet aluminium hydroxide. Wash it on a Belt Filter with water at 343 K or more, dry it, and calcine it above 573 K to alumina.
+- Anorthite: leach with hydrochloric acid for aluminium chloride and calcium chloride brines; or sinter it with quicklime at 1,573 to 1,673 K to aluminate sinter and leach that with sodium carbonate solution. In a Precipitation Tank held below 360 K, with water and with carbon dioxide on its gas inlet, that liquor then drops wet aluminium hydroxide. Wash it on a Belt Filter with water at 343 K or more, dry it, and calcine it above 573 K to alumina.
 - Alunite: roast above 1,100 K to roasted alunite, then leach it with water: alumina plus potassium sulphate solution.
 - Albite and orthoclase: digest hot with sulphuric acid for aluminium sulphate; silica is left.
 Then the {THING:StructureRegolithElectrolyser}: alumina and carbon with a little cryolite as flux give aluminium and carbon dioxide above 1,200 K (Hall-Heroult). Fit a bus bar first; it wears while the cell runs. Without cryolite the cell runs at 40 percent speed. Cryolite is made in a kiln at 573 to 1,000 K from alumina, halite and hydrogen fluoride (which comes from fluorite and sulphuric acid).
@@ -2677,7 +2678,7 @@ Then the {THING:StructureRegolithElectrolyser}: alumina and carbon with a little
 
 {HEADER:Titanium}
 - Ilmenite gives rutile and sponge iron, either smelted with carbon at 1,273 K or reduced with hydrogen at 1,073 to 1,473 K.
-- Chlorinator: rutile, carbon and chlorine gas, above 1,100 K, give titanium tetrachloride vapour and carbon monoxide. Cool the stream below 409 K in a Condensation Chamber for the liquid.
+- Chlorinator: rutile, carbon and chlorine gas, at 1,100 to 1,323 K and at most 400 kPa, give titanium tetrachloride vapour and carbon monoxide. Cool the stream below 409 K in a Condensation Chamber for the liquid.
 - Kroll Retort: the tetrachloride is reduced with magnesium ingots under argon or helium: titanium sponge and magnesium chloride. The magnesium chloride goes back to the Electrolyser, so the magnesium is recycled. Argon comes from the Trace Gas Capture unit; a trader's helium does the same job. The sponge leaves only after a 20 second vacuum bake (under 2 kPa), and is melted into titanium ingots (two from each item of sponge).
 - Titanium ingots go into the lining of the High-Pressure Catalytic Converter.
 
@@ -2691,7 +2692,7 @@ Then the {THING:StructureRegolithElectrolyser}: alumina and carbon with a little
 - Roast with soda ash, in a kiln at 1,073 K or more with oxygen: V2O3 + Na2CO3 + O2 gives 2 NaVO3 + CO2, and the magnetite turns to red-brown iron oxide. The real roast uses more soda ash, converts only 65 to 85 % of the vanadium and is followed by a clean-up of chromium, silica and alumina; none of that is modelled.
 - Leach the roast with water in a Leach Tank: sodium metavanadate solution, and the iron oxide left behind as iron ore.
 - Precipitate: sodium metavanadate solution with ammonium sulphate solution gives ammonium metavanadate in a Precipitation Tank (288 to 308 K); wash it in a Belt Filter.
-- Calcine the ammonium metavanadate in a kiln at 723 K or more: vanadium pentoxide, ammonia (to recycle) and steam.
+- Calcine the ammonium metavanadate in a kiln at 723 to 900 K: vanadium pentoxide, ammonia (to recycle) and steam.
 - The catalyst: vanadium pentoxide fired with sand (673 K) as 7 % on silica. It is the catalyst bed of the Acid Plant (contact process) and of the nitric oxide and ammonia reaction. The real catalyst also carries a potassium or caesium sulphate promoter, which is left out.
 - Vanadium pentoxide, ammonium metavanadate and the catalyst dust are toxic when breathed.
 			</Text>

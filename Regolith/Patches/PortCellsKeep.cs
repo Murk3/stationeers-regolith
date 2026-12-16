@@ -20,7 +20,7 @@ namespace Murk.Regolith.Patches
         {
             if (!(__instance is Device device) || !MachineArt.Ours(device)) return;
             if (MachineArt.AddPortCells(device, out _, out var missing) > 0 && Logged.Add(device.PrefabName))
-                Plugin.Log.LogInfo($"[Regolith] Port cells added again after the game rebuilt {device.PrefabName}: {string.Join("; ", missing)}.");
+                Plugin.Debug($"Port cells added again after the game rebuilt {device.PrefabName}: {string.Join("; ", missing)}.");
         }
     }
 }

@@ -8,6 +8,9 @@ step (kiln, leach tank, precipitation tank, absorber, catalytic converter), 40 %
 plant, corona generator, high-pressure converter). Where several steps make the same thing the cheapest sets the price, so no step earns more than
 its margin and the dearer routes earn less or lose. Margins compound along a chain.
 
+One exception: a cast kit that Portland cement and cheaper mixes both make is priced so that casting it from bought Portland cement breaks even. Priced
+off its cheapest mix, Portland lost up to 30 %. The price is halfway on purpose: the lime-pozzolan mix earns well over a simple step's margin from it.
+
 Not counted: power, time, catalyst wear. Water is free and a vented vanilla gas earns nothing.
 
     python Tools/make_prices.py            work out the prices and write Tools/prices.json
@@ -19,6 +22,17 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace('\\', '/
 SIMPLE, PROCESS, HEAVY = 0.15, 0.25, 0.40
 SPREAD = 0.8   # a trader pays this share of what they charge
 KILN_MARGIN = {'electrolyser': HEAVY, 'membrane': HEAVY, 'kroll': HEAVY, 'chlorinator': HEAVY, 'acid': HEAVY, 'corona': HEAVY}
+
+
+# What a player can turn into something else for nothing but water, heat or cold is one thing as far as prices go: otherwise they buy the cheap form
+# and sell the dear one. A gas and its liquid; hydrogen iodide and the acid it makes in water.
+SAME = {'regolith:liquid_' + x: 'regolith:' + x for x in ('hydrogen_sulphide', 'ammonia', 'hydrogen_peroxide', 'nitric_acid', 'nitric_oxide',
+        'nitrogen_dioxide', 'sulphur_dioxide', 'sulphuric_acid', 'titanium_tetrachloride')}
+SAME['regolith:sulphur_vapour'] = 'regolith:liquid_sulphur'
+SAME['regolith:hydroiodic_acid'] = 'regolith:hydroiodic_acid_solution'
+# Water turns these back into phosphoric acid: moles of it from one mole of each.
+TIMES = {'regolith:liquid_pyrophosphoric_acid': 2.0, 'regolith:liquid_metaphosphoric_acid': 1.0}
+PHOSPHORIC = 'regolith:liquid_phosphoric_acid'
 
 
 def read(path):
@@ -77,8 +91,15 @@ def base_tables():
 def steps():
     out = []
 
+    def one(d):
+        same = {}
+        for k, q in dict(d).items():
+            k = SAME.get(k, k)
+            same[k] = same.get(k, 0) + q
+        return same
+
     def add(name, margin, ins, outs):
-        ins, outs = dict(ins), dict(outs)
+        ins, outs = one(ins), one(outs)
         for k in set(ins) & set(outs):   # what a step recycles is neither bought nor sold
             both = min(ins[k], outs[k])
             ins[k] -= both
@@ -201,6 +222,16 @@ def steps():
     for n, ins in printed.items():
         if ins:
             add('print ' + n, SIMPLE, ins, {n: 1.0})
+    # a kit that Portland and other mixes both make is priced from Portland alone, at break-even
+    casts = [s for s in out if s['name'].startswith('cast ')]
+    portland = {k for s in casts if s['name'].endswith(' / portland') for k in s['out']}
+    other = {k for s in casts if not s['name'].endswith(' / portland') for k in s['out']}
+    for s in casts:
+        if set(s['out']) & portland & other:
+            if s['name'].endswith(' / portland'):
+                s['margin'] = 0.0
+            else:
+                s['alt'] = True   # does not set the price
     return out
 
 
@@ -220,8 +251,9 @@ def solve():
         fixed[k] = p
     for k in WATER:
         fixed[k] = 0.0
-    all_steps = steps()
-    made = {k for s in all_steps for k in s['out']} - set(fixed)
+    every_step = steps()
+    all_steps = [s for s in every_step if not s.get('alt')]   # the steps that set prices
+    made = {k for s in every_step for k in s['out']} - set(fixed)
     guess = dict(base_fluids)
     guess.update(items)
     price = dict(fixed)
@@ -310,7 +342,7 @@ def solve():
         pay = (target - other) / s['out'][k]
         if 0 < pay < items[k] * SPREAD and other < 0.5 * target:
             caps[k] = min(caps.get(k, items[k] * SPREAD), pay)
-    return items, group, base_fluids, fixed, made, price, all_steps
+    return items, group, base_fluids, fixed, made, price, every_step
 
 
 def tidy(x):
@@ -362,7 +394,7 @@ def check(trial=None):
                 sell.pop(k, None)
             else:
                 sell[k] = v / 100.0
-    bands = {'money printer': [], 'on target or under': [], 'loses': [], 'cannot be scored': []}
+    bands = {'money printer': [], 'cheaper concrete mix': [], 'on target or under': [], 'loses': [], 'cannot be scored': []}
     for s in all_steps:
         cost = unknown = 0
         for k, q in s['in'].items():
@@ -382,9 +414,20 @@ def check(trial=None):
         rev = sum(q * buy.get(k, 0) for k, q in s['out'].items() if k not in WATER and k not in VANILLA_GAS)
         m = rev / cost - 1
         key = 'money printer' if m > s['margin'] + 0.06 and rev - cost > 0.05 else 'loses' if m < -0.005 else 'on target or under'
+        if key == 'money printer' and s.get('alt'):
+            key = 'cheaper concrete mix'
         bands[key].append((m, s['name'], s['margin'], cost, rev))
     for k, v in bands.items():
         print('%-20s %3d' % (k, len(v)))
+    loops = []
+    forms = [(k, c, 1.0) for k, c in SAME.items()] + [(k, PHOSPHORIC, n) for k, n in TIMES.items()]
+    for k, c, n in forms:   # n moles of c come from one of k, and back
+        for a, b, per in ((k, c, n), (c, k, 1.0 / n)):
+            if a in sell and b in buy and buy[b] * per > sell[a] + 1e-9:
+                loops.append('  buy %s at %.2f a lot, sell as %s for %.2f' % (a, sell[a] * 100, b, buy[b] * per * 100))
+    print('\nBuying one form and selling another at a profit: %s' % ('none' if not loops else len(loops)))
+    for line in loops:
+        print(line)
     print('\nSteps that earn more than their margin:')
     for m, name, margin, cost, rev in sorted(bands['money printer'], reverse=True):
         print('  %-66s %+6.0f%% (meant %2.0f%%)  pay %8.2f  get %8.2f' % (name[:66], m * 100, margin * 100, cost, rev))
@@ -400,7 +443,8 @@ if __name__ == '__main__':
             if k not in fixed and k in price:
                 out['items'][k] = tidy(price[k])
         for k in sorted(base_fluids):
-            v = price.get(k, base_fluids[k])
+            c = SAME.get(k, k)
+            v = price.get(PHOSPHORIC, base_fluids[PHOSPHORIC]) * TIMES[k] if k in TIMES else price.get(c, base_fluids[c])
             out['fluids'][k] = tidy(v * 100)
         unpriced = sorted(k for k in items if k not in fixed and k not in price)
         for k in unpriced:

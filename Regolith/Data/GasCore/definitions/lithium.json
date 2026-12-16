@@ -141,7 +141,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 301,
+      "traderBuyPricePer100Moles": 324,
       "traderSellPricePer100Moles": null
     }
   }

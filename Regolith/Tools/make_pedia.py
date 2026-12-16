@@ -37,7 +37,7 @@ LANGS = {
         richer=' Richer in deep-mining regions with {0}.',
         ores={'Iron': 'iron ore', 'Silicon': 'silicon ore', 'Copper': 'copper ore', 'Gold': 'gold ore', 'Silver': 'silver ore', 'Lead': 'lead ore', 'Nickel': 'nickel ore', 'Cobalt': 'cobalt ore', 'Hydrocarbon': 'coal', 'Uranium': 'uranium ore', 'Ice': 'ice'},
         trace_ores={'copperOre': 'copper ore', 'leadOre': 'lead ore', 'nickelOre': 'nickel ore', 'silverOre': 'silver ore', 'goldOre': 'gold ore', 'cobaltOre': 'cobalt ore'},
-        coal='coal (carbon)',
+        coal='coal (carbon)', iron_nickel='iron-nickel metal, as {THING:ItemDirtyOre} (split it in the Centrifuge)',
         page_key='Key', title='Regolith: minerals by world',
         intro="What each world's ground holds. Soil is screened in a {THING:StructureRegolithTrommel}; rock (Stone) is crushed in a {THING:StructureRegolithRockCrusher}. Figures are the share of the soil or rock composition as set in the world profile. They are first drafts and may change. A mineral marked trace is only seeded in small amounts. Deep-mining regions of some ores are richer in some minerals: each mineral's own page says which. Every page starts at {LINK:RegolithGuidePage;the guide}.",
         absent="Not found on any world yet (the items and their recipes exist, but no world's ground carries them so far): {0}.",
@@ -54,7 +54,7 @@ LANGS = {
         richer=" Plus riche dans les régions d'extraction profonde contenant {0}.",
         ores={'Iron': 'du minerai de fer', 'Silicon': 'du minerai de silicium', 'Copper': 'du minerai de cuivre', 'Gold': "du minerai d'or", 'Silver': "du minerai d'argent", 'Lead': 'du minerai de plomb', 'Nickel': 'du minerai de nickel', 'Cobalt': 'du minerai de cobalt', 'Hydrocarbon': 'du charbon', 'Uranium': "du minerai d'uranium", 'Ice': 'de la glace'},
         trace_ores={'copperOre': 'minerai de cuivre', 'leadOre': 'minerai de plomb', 'nickelOre': 'minerai de nickel', 'silverOre': "minerai d'argent", 'goldOre': "minerai d'or", 'cobaltOre': 'minerai de cobalt'},
-        coal='charbon (carbone)',
+        coal='charbon (carbone)', iron_nickel='métal fer-nickel, sous forme de {THING:ItemDirtyOre} (à séparer dans la centrifugeuse)',
         title='Regolith : minéraux par monde',
         intro="Ce que contient le sol de chaque monde. La terre est criblée dans un {THING:StructureRegolithTrommel} ; la roche (Pierre) est concassée dans un {THING:StructureRegolithRockCrusher}. Les chiffres donnent la part de chaque minéral dans la composition du sol ou de la roche, telle que définie dans le profil du monde. Ce sont des premières versions, susceptibles de changer. Un minéral marqué « traces » n'est présent qu'en petites quantités. Les régions d'extraction profonde de certains minerais sont plus riches en certains minéraux : la page de chaque minéral l'indique. Chaque page part du {LINK:RegolithGuidePage;guide}.",
         absent="Pas encore présents sur un monde (les objets et leurs recettes existent, mais le sol d'aucun monde ne les contient pour l'instant) : {0}.",
@@ -71,7 +71,7 @@ LANGS = {
         richer=' Reicher in Tiefbau-Regionen mit {0}.',
         ores={'Iron': 'Eisenerz', 'Silicon': 'Siliziumerz', 'Copper': 'Kupfererz', 'Gold': 'Golderz', 'Silver': 'Silbererz', 'Lead': 'Bleierz', 'Nickel': 'Nickelerz', 'Cobalt': 'Kobalterz', 'Hydrocarbon': 'Kohle', 'Uranium': 'Uranerz', 'Ice': 'Eis'},
         trace_ores={'copperOre': 'Kupfererz', 'leadOre': 'Bleierz', 'nickelOre': 'Nickelerz', 'silverOre': 'Silbererz', 'goldOre': 'Golderz', 'cobaltOre': 'Kobalterz'},
-        coal='Kohle (Kohlenstoff)',
+        coal='Kohle (Kohlenstoff)', iron_nickel='Eisen-Nickel-Metall, als {THING:ItemDirtyOre} (in der Zentrifuge trennen)',
         title='Regolith: Minerale nach Welt',
         intro='Was der Boden jeder Welt enthält. Erdboden wird in einer {THING:StructureRegolithTrommel} gesiebt; Gestein (Stein) wird in einem {THING:StructureRegolithRockCrusher} gebrochen. Die Zahlen geben den Anteil an der Zusammensetzung von Boden oder Gestein an, wie im Weltprofil festgelegt. Es sind erste Entwürfe, die sich noch ändern können. Ein Mineral mit „Spuren“ kommt nur in kleinen Mengen vor. Tiefbau-Regionen bestimmter Erze sind reicher an manchen Mineralen: Die Seite des jeweiligen Minerals nennt sie. Jede Seite beginnt beim {LINK:RegolithGuidePage;Leitfaden}.',
         absent='Noch auf keiner Welt zu finden (die Gegenstände und ihre Rezepte gibt es, aber bisher enthält der Boden keiner Welt sie): {0}.',
@@ -88,7 +88,7 @@ LANGS = {
         richer=' Más abundante en regiones de minería profunda con {0}.',
         ores={'Iron': 'mineral de hierro', 'Silicon': 'mineral de silicio', 'Copper': 'mineral de cobre', 'Gold': 'mineral de oro', 'Silver': 'mineral de plata', 'Lead': 'mineral de plomo', 'Nickel': 'mineral de níquel', 'Cobalt': 'mineral de cobalto', 'Hydrocarbon': 'carbón', 'Uranium': 'mineral de uranio', 'Ice': 'hielo'},
         trace_ores={'copperOre': 'mineral de cobre', 'leadOre': 'mineral de plomo', 'nickelOre': 'mineral de níquel', 'silverOre': 'mineral de plata', 'goldOre': 'mineral de oro', 'cobaltOre': 'mineral de cobalto'},
-        coal='carbón (carbono)',
+        coal='carbón (carbono)', iron_nickel='metal de hierro y níquel, como {THING:ItemDirtyOre} (sepárelo en la centrifugadora)',
         title='Regolith: minerales por mundo',
         intro='Lo que contiene el suelo de cada mundo. La tierra se criba en una {THING:StructureRegolithTrommel}; la roca (Piedra) se tritura en una {THING:StructureRegolithRockCrusher}. Las cifras son la parte de cada mineral en la composición del suelo o de la roca, tal como se define en el perfil del mundo. Son primeros borradores y pueden cambiar. Un mineral marcado como «trazas» solo aparece en pequeñas cantidades. Las regiones de minería profunda de algunos minerales son más ricas en ciertos minerales: la página de cada mineral lo indica. Cada página parte de la {LINK:RegolithGuidePage;guía}.',
         absent='Aún no se encuentran en ningún mundo (los objetos y sus recetas existen, pero por ahora el suelo de ningún mundo los contiene): {0}.',
@@ -256,7 +256,9 @@ def minerals_page(occ, profiles, species_items, names, L):
             if sp in BULK:
                 continue
             tot = (e.get('soil') or 0) + (e.get('rock') or 0)
-            if sp in species_items:
+            if sp == 'ironNickel':   # the game's Dirty Ore, so it has no item of ours
+                label = L['iron_nickel']
+            elif sp in species_items:
                 key = species_items[sp]
                 if key.startswith('ItemRegolith'):
                     label = '{THING:' + key + '}'
@@ -273,7 +275,7 @@ def minerals_page(occ, profiles, species_items, names, L):
             soil, rock = e.get('soil'), e.get('rock')
             t = ', '.join(x for x in (f"{L['soil']} {pct(soil, L)}" if soil else '', f"{L['rock']} {pct(rock, L)}" if rock else '') if x)
             rows.append((tot, f'- {label}: {t}' + (f" ({L['trace']})" if e.get('seed') and tot < 0.01 else '')))
-        lines += [line for _, line in sorted(rows, key=lambda x: -x[0])]
+        lines += [line for _, line in sorted(rows, key=lambda x: (-x[0], x[1]))]
         if w in vein_worlds(profiles):
             lines.append('- ' + L['vein_line'] + (L['vein_hot'] if env.get('climate') == 'hot' else ''))
         lines.append('')
@@ -287,7 +289,7 @@ def parse_page(text):
 
 
 # the game's own items a page may name (they are not in the mod's language files)
-VANILLA_THINGS = {'ItemIronIngot', 'ItemCopperIngot', 'ItemNickelIngot', 'ItemLeadIngot', 'ItemSilverIngot', 'ItemGoldIngot', 'ItemSiliconIngot', 'ItemGlassSheets'}
+VANILLA_THINGS = {'ItemIronIngot', 'ItemCopperIngot', 'ItemNickelIngot', 'ItemLeadIngot', 'ItemSilverIngot', 'ItemGoldIngot', 'ItemSiliconIngot', 'ItemGlassSheets', 'ItemDirtyOre'}
 
 
 def validate(body, key, thing_keys, page_keys):

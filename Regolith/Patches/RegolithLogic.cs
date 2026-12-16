@@ -81,7 +81,7 @@ namespace Murk.Regolith.Patches
             if (type == LogicType.Open)
             {
                 if (SpoilTip.Is(thing)) { value = SpoilTip.For(thing).Tripped ? 0 : 1; return true; }
-                if (Emptiable(thing)) { value = RegolithPurge.IsOpen(thing) ? 1 : 0; return true; }
+                if (Emptiable(thing)) { value = RegolithPurge.IsOpen(thing) || (LeverStays(thing) && thing.IsOpen) ? 1 : 0; return true; }
             }
 
             // Vanilla logic notes (checked against the game's code): ImportQuantity and ExportQuantity are DEPRECATED there; the donor bodies report cumulative
@@ -258,9 +258,17 @@ namespace Murk.Regolith.Patches
                 return false;
             }
             if (!Emptiable(t)) return true;
-            if (value >= 0.5) RegolithPurge.Request(t); else RegolithPurge.Cancel(t);
+            if (value >= 0.5) RegolithPurge.Request(t);
+            else
+            {
+                RegolithPurge.Cancel(t);
+                if (LeverStays(t) && t.IsOpen) OnServer.Interact(t.InteractOpen, 0);
+            }
             return false;
         }
+
+        /// <summary>Machines whose lever stays over until it is put back (it pauses the boiling, or drains the tank).</summary>
+        private static bool LeverStays(Thing t) => Crystalliser.Is(t) || PrecipitationTank.Is(t);
 
         private static void SetPostfix(object __instance, LogicType logicType, double value)
         {

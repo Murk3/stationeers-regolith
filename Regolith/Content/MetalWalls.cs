@@ -161,7 +161,7 @@ namespace Murk.Regolith.Content
                 RepairWith(st, sheets, each);
 
                 if (size > 1) Widen(st);
-                Plugin.Log.LogInfo($"[Regolith] {name}: {kPa:0} kPa, health {metal.Health:0}; kit x{each} then {metal.Sheets} x{each}; finish {(material != null ? material.shader.name : "the donor's")}.");
+                Plugin.Debug($"{name}: {kPa:0} kPa, health {metal.Health:0}; kit x{each} then {metal.Sheets} x{each}; finish {(material != null ? material.shader.name : "the donor's")}.");
             });
         }
 
@@ -335,7 +335,7 @@ namespace Murk.Regolith.Content
             open.BlockAir = false; open.AlwaysBlockAir = false;
             pane.SetActive(false);
             st.BuildStates = new List<BuildState> { states[0], open, glazed };
-            Plugin.Log.LogInfo($"[Regolith] {st.PrefabName}: glazed with 1 {glass.PrefabName}; opening {2f * half:0.00} m; glass material {(glassMaterial != null ? glassMaterial.name : "none")}.");
+            Plugin.Debug($"{st.PrefabName}: glazed with 1 {glass.PrefabName}; opening {2f * half:0.00} m; glass material {(glassMaterial != null ? glassMaterial.name : "none")}.");
         }
 
         // ---- titanium doors -----------------------------------------------------------------------------------------------------------
@@ -545,7 +545,7 @@ namespace Murk.Regolith.Content
                     var shown = st.BrokenBuildStates != null && st.BrokenBuildStates.Count > 0 ? st.BrokenBuildStates[0].BuildState.LinkedGameObjects.FirstOrDefault() : null;
                     if (shown?.GetComponent<MeshFilter>() is MeshFilter filter) filter.sharedMesh = LoadAsDrawn("Broken_" + model);
                 }
-                Plugin.Log.LogInfo($"[Regolith] {name}: {st.maxPressureDelta:0} kPa, health {metal.Health:0}, {st.BuildStates?.Count} build states, wreck {(st.BrokenBuildStates?.Count ?? 0)}.");
+                Plugin.Debug($"{name}: {st.maxPressureDelta:0} kPa, health {metal.Health:0}, {st.BuildStates?.Count} build states, wreck {(st.BrokenBuildStates?.Count ?? 0)}.");
             });
         }
     }

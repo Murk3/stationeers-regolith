@@ -62,7 +62,7 @@ Full reference: WORLD-MODDING.txt. No code needed, only a JSON file in your own 
    Ices (ice items, taken out first): waterIce carbonDioxideIce methaneIce sulphurDioxideIce nitrogenIce.   Ice minerals: methaneClathrate ammoniaHydrate.
    Bulk (no item): silicate ironOxide.   Ores for a region: Iron Silicon Copper Gold Silver
    Lead Nickel Cobalt Hydrocarbon Uranium Ice.   Names are case sensitive.
-   Not collected yet: spodumene (neither machine outputs it), perchlorate in rock, nativeSulphur in soil.
+   Not collected yet: perchlorate in rock, nativeSulphur in soil.
 
 7. CHECK IT
    Log: "[Regolith] Profile 'YourId' loaded" and "[Regolith] Region X on YourId computed ..." (it lists what

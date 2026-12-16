@@ -302,8 +302,8 @@ namespace Murk.Regolith.Patches
                     foreach (var p in state.Pending.ToList())
                     {
                         float v = p.Value;
-                        // A part item is rounded up once the tank is empty, except a re-wetted Wet X: that would make matter that could be dried and re-wetted round and round. It waits for the next one.
-                        if (done && v >= 0.5f && v < 1f && !Precipitates.TryGetWet(p.Key, out _)) { state.Pending[p.Key] = v = 1f; }
+                        // A part item waits for the next batch: rounding it up would make matter out of nothing.
+                        if (done && v >= 0.999f && v < 1f) state.Pending[p.Key] = v = 1f;
                         if (!FullStacks.Waits(machine, p.Key, v) && v >= 1f && v > items) { items = v; product = p.Key; }
                     }
                 }

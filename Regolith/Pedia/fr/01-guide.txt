@@ -9,7 +9,7 @@ Sous la couche de surface, le sol est de la {THING:ItemRegolithStone}, et la sur
 - Terre : criblez les Bidons de terre et les Réservoirs de terre dans un {THING:StructureRegolithTrommel}. Il produit du sable, du gravier, les minéraux propres à la terre et des résidus.
 - Résidus : déversez-les sur un {THING:StructureRegolithSpoilTip}, qui bâtit un tas de terrain réel.
 - Le minerai de fer et l'ilménite se cachent dans les résidus, le sable et le gravier : un {THING:StructureRegolithMagneticSeparator} les en extrait.
-- La glace et le soufre natif contenus dans la roche et le sol s’additionnent au concassage et au criblage : 50 mol font un morceau de glace.
+- La glace contenue dans la roche et le sol s’additionne au concassage et au criblage : 50 mol font un morceau de glace. Le soufre natif contenu dans la roche sort du {THING:StructureRegolithRockCrusher} sous forme d'objets {THING:ItemRegolithNativeSulphur}.
 - Le soufre natif pousse aussi en veines dans le sol de Mars, de Vénus et de Vulcain, des cristaux jaunes dans la roche ; minez-les comme des veines de glace. Sur Vénus et Vulcain, un tas miné commence à fondre aussitôt : mettez-le dans un sac.
 
 Ce que chaque monde contient, et en quelle quantité, se trouve sur la page {LINK:RegolithMineralsPage;minéraux par monde}. La page propre à chaque minéral indique où il se trouve.
@@ -41,4 +41,4 @@ Ce que chaque monde contient, et en quelle quantité, se trouve sur la page {LIN
 Tout appareil muni de tuyaux ou d'une atmosphère interne, du jeu ou de Regolith, peut indiquer le ratio ou les moles de n'importe quel gaz ou liquide, vanilla ou ajouté, avec une seule lecture d'emplacement : ls r0 d0 HASH("regolith:ammonia") 101. Chaque page de gaz et de liquide affiche son hachage. La liste complète des codes, et pourquoi le hachage vient en premier, sont sur {LINK:RegolithLogicPage;la page de logique}.
 
 {HEADER:Lire les recettes}
-Une température donnée pour une recette de four est la plus basse à laquelle elle tournera ; certaines réactions sont freinées par leur propre gaz produit, donc une chambre plus chaude ou une pression plus faible de ce gaz les rend plus rapides. Les quantités ne sont pas indiquées dans ces pages : les info-bulles des machines et les données des recettes donnent les quantités exactes. Les compositions du sol sont des premières ébauches et peuvent changer.
+Quand une seule température est donnée pour une recette de four, c'est la plus basse à laquelle elle tournera ; quand une plage est donnée, la recette s'arrête en dehors de la plage. Certaines réactions sont freinées par leur propre gaz produit, donc une chambre plus chaude ou une pression plus faible de ce gaz les rend plus rapides. Les quantités ne sont pas indiquées dans ces pages : les info-bulles des machines et les données des recettes donnent les quantités exactes. Les compositions du sol sont des premières ébauches et peuvent changer.

@@ -138,7 +138,7 @@ namespace Murk.Regolith.Patches
             if (_thing == null || _thing.ReferenceId == 0L || _battery == null || Time.time < _next) return; // the prefab and the placement ghost have no state
             _next = Time.time + 1f;
             var s = LeadAcid.For(_thing);
-            if (!RegolithPurge.IsOpen(_thing))
+            if (!RegolithPurge.IsOpen(_thing) && _battery.OnOff) // switched off, a drained bank stays drained
             {
                 float space; lock (s) space = LeadAcidTuning.AcidMoles - s.Acid;
                 if (space > 0.01f)

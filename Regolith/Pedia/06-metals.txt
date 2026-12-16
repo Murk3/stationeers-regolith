@@ -16,7 +16,7 @@ Sand with carbon in a kiln above 1,973 K gives silicon ingots and carbon monoxid
 {HEADER:Aluminium}
 Aluminium is made from alumina, and alumina has several routes, each from a different rock:
 - Clay: bake above 873 K to calcined clay, then leach it in a {THING:StructureRegolithLeachTank} with hydrochloric acid (giving aluminium chloride brine) or sulphuric acid (aluminium sulphate). Recover the salt in the Crystalliser, then roast it: aluminium chloride above 1,173 K gives alumina and hydrogen chloride; aluminium sulphate above 1,100 K gives alumina, sulphur dioxide and steam.
-- Anorthite: leach with hydrochloric acid for aluminium chloride and calcium chloride brines; or sinter it with quicklime at 1,573 K to aluminate sinter and leach that with sodium carbonate solution. In a Precipitation Tank held below 360 K, with water and with carbon dioxide on its gas inlet, that liquor then drops wet aluminium hydroxide. Wash it on a Belt Filter with water at 343 K or more, dry it, and calcine it above 573 K to alumina.
+- Anorthite: leach with hydrochloric acid for aluminium chloride and calcium chloride brines; or sinter it with quicklime at 1,573 to 1,673 K to aluminate sinter and leach that with sodium carbonate solution. In a Precipitation Tank held below 360 K, with water and with carbon dioxide on its gas inlet, that liquor then drops wet aluminium hydroxide. Wash it on a Belt Filter with water at 343 K or more, dry it, and calcine it above 573 K to alumina.
 - Alunite: roast above 1,100 K to roasted alunite, then leach it with water: alumina plus potassium sulphate solution.
 - Albite and orthoclase: digest hot with sulphuric acid for aluminium sulphate; silica is left.
 Then the {THING:StructureRegolithElectrolyser}: alumina and carbon with a little cryolite as flux give aluminium and carbon dioxide above 1,200 K (Hall-Heroult). Fit a bus bar first; it wears while the cell runs. Without cryolite the cell runs at 40 percent speed. Cryolite is made in a kiln at 573 to 1,000 K from alumina, halite and hydrogen fluoride (which comes from fluorite and sulphuric acid).
@@ -29,7 +29,7 @@ Then the {THING:StructureRegolithElectrolyser}: alumina and carbon with a little
 
 {HEADER:Titanium}
 - Ilmenite gives rutile and sponge iron, either smelted with carbon at 1,273 K or reduced with hydrogen at 1,073 to 1,473 K.
-- Chlorinator: rutile, carbon and chlorine gas, above 1,100 K, give titanium tetrachloride vapour and carbon monoxide. Cool the stream below 409 K in a Condensation Chamber for the liquid.
+- Chlorinator: rutile, carbon and chlorine gas, at 1,100 to 1,323 K and at most 400 kPa, give titanium tetrachloride vapour and carbon monoxide. Cool the stream below 409 K in a Condensation Chamber for the liquid.
 - Kroll Retort: the tetrachloride is reduced with magnesium ingots under argon or helium: titanium sponge and magnesium chloride. The magnesium chloride goes back to the Electrolyser, so the magnesium is recycled. Argon comes from the Trace Gas Capture unit; a trader's helium does the same job. The sponge leaves only after a 20 second vacuum bake (under 2 kPa), and is melted into titanium ingots (two from each item of sponge).
 - Titanium ingots go into the lining of the High-Pressure Catalytic Converter.
 
@@ -43,6 +43,6 @@ Then the {THING:StructureRegolithElectrolyser}: alumina and carbon with a little
 - Roast with soda ash, in a kiln at 1,073 K or more with oxygen: V2O3 + Na2CO3 + O2 gives 2 NaVO3 + CO2, and the magnetite turns to red-brown iron oxide. The real roast uses more soda ash, converts only 65 to 85 % of the vanadium and is followed by a clean-up of chromium, silica and alumina; none of that is modelled.
 - Leach the roast with water in a Leach Tank: sodium metavanadate solution, and the iron oxide left behind as iron ore.
 - Precipitate: sodium metavanadate solution with ammonium sulphate solution gives ammonium metavanadate in a Precipitation Tank (288 to 308 K); wash it in a Belt Filter.
-- Calcine the ammonium metavanadate in a kiln at 723 K or more: vanadium pentoxide, ammonia (to recycle) and steam.
+- Calcine the ammonium metavanadate in a kiln at 723 to 900 K: vanadium pentoxide, ammonia (to recycle) and steam.
 - The catalyst: vanadium pentoxide fired with sand (673 K) as 7 % on silica. It is the catalyst bed of the Acid Plant (contact process) and of the nitric oxide and ammonia reaction. The real catalyst also carries a potassium or caesium sulphate promoter, which is left out.
 - Vanadium pentoxide, ammonium metavanadate and the catalyst dust are toxic when breathed.

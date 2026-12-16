@@ -32,8 +32,8 @@ namespace Murk.Regolith.Patches
                 if (cursor == null || !(CursorManager.CursorThing is Structure target) || target.PrefabName == null) return;
                 if (RoadSnap.IsRoad(cursor)) return; // a road ghost never face-mounts, and RoadSnap needs the aimed road where it really is
                 if (!target.PrefabName.StartsWith("StructureRegolith")) return;
-                // a cast 2x2 wall extends +x and +y from its first face; a foundation or road extends +x and +z
-                bool wall = WallFaces.IsLarge(target) && (target.PrefabName.Contains("Concrete") || target.PrefabName.Contains("Marscrete"));
+                // a 2x2 wall, cast or metal, extends +x and +y from its first face; a foundation or road extends +x and +z
+                bool wall = WallFaces.IsLarge(target);
                 var m = Size.Match(target.PrefabName);
                 if (!wall && !m.Success) return;
                 int across = wall ? 2 : int.Parse(m.Groups[1].Value), along = wall ? 2 : int.Parse(m.Groups[2].Value);

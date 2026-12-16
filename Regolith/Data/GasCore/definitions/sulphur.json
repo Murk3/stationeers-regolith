@@ -143,8 +143,8 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 8.0,
-      "traderSellPricePer100Moles": 10.0
+      "traderBuyPricePer100Moles": 11,
+      "traderSellPricePer100Moles": 13.3
     }
   },
   {
@@ -257,8 +257,8 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 1.08,
-      "traderSellPricePer100Moles": 1.35
+      "traderBuyPricePer100Moles": 1.41,
+      "traderSellPricePer100Moles": 1.76
     }
   },
   {
@@ -331,8 +331,8 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 6.4,
-      "traderSellPricePer100Moles": 8.0
+      "traderBuyPricePer100Moles": 1.41,
+      "traderSellPricePer100Moles": 1.76
     }
   },
   {
@@ -445,8 +445,8 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 6.7,
-      "traderSellPricePer100Moles": 8.37
+      "traderBuyPricePer100Moles": 7.0,
+      "traderSellPricePer100Moles": 8.79
     }
   },
   {
@@ -519,8 +519,8 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 8.0,
-      "traderSellPricePer100Moles": 10.0
+      "traderBuyPricePer100Moles": 7.0,
+      "traderSellPricePer100Moles": 8.79
     }
   }
 ]

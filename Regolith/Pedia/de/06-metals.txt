@@ -16,7 +16,7 @@ Sand mit Kohlenstoff im Brennofen über 1.973 K ergibt Siliziumbarren und Kohlen
 {HEADER:Aluminium}
 Aluminium wird aus Tonerde gemacht, und Tonerde hat mehrere Routen, jede aus einem anderen Gestein:
 - Ton: Backe ihn über 873 K zu kalziniertem Ton und laug ihn dann in einem {THING:StructureRegolithLeachTank} mit Salzsäure (ergibt Aluminiumchlorid-Sole) oder Schwefelsäure (Aluminiumsulfat) aus. Gewinne das Salz im Kristallisator zurück und röste es dann: Aluminiumchlorid ergibt über 1.173 K Tonerde und Chlorwasserstoff; Aluminiumsulfat ergibt über 1.100 K Tonerde, Schwefeldioxid und Dampf.
-- Anorthit: Laug ihn mit Salzsäure zu Aluminiumchlorid- und Calciumchlorid-Solen aus; oder sintere ihn mit Branntkalk bei 1.573 K zu Aluminat-Sinter und laug diesen mit Natriumcarbonat-Lösung aus. In einem Fällungstank unter 360 K fällt diese Lauge dann mit Wasser und mit Kohlendioxid am Gaseingang feuchtes Aluminiumhydroxid aus. Wasche es in einem Bandfilter mit mindestens 343 K warmem Wasser, trockne es und kalziniere es über 573 K zu Tonerde.
+- Anorthit: Laug ihn mit Salzsäure zu Aluminiumchlorid- und Calciumchlorid-Solen aus; oder sintere ihn mit Branntkalk bei 1.573 bis 1.673 K zu Aluminat-Sinter und laug diesen mit Natriumcarbonat-Lösung aus. In einem Fällungstank unter 360 K fällt diese Lauge dann mit Wasser und mit Kohlendioxid am Gaseingang feuchtes Aluminiumhydroxid aus. Wasche es in einem Bandfilter mit mindestens 343 K warmem Wasser, trockne es und kalziniere es über 573 K zu Tonerde.
 - Alunit: Röste ihn über 1.100 K zu geröstetem Alunit und laug ihn dann mit Wasser aus: Tonerde plus Kaliumsulfat-Lösung.
 - Albit und Orthoklas: heiß mit Schwefelsäure zu Aluminiumsulfat aufschließen; Siliciumdioxid bleibt zurück.
 Dann der {THING:StructureRegolithElectrolyser}: Tonerde und Kohlenstoff mit etwas Kryolith als Flussmittel ergeben über 1.200 K Aluminium und Kohlendioxid (Hall-Héroult). Setze zuerst eine Stromschiene ein; sie verschleißt, während die Zelle läuft. Ohne Kryolith läuft die Zelle mit 40 % Geschwindigkeit. Kryolith wird im Brennofen bei 573 bis 1.000 K aus Tonerde, Halit und Fluorwasserstoff hergestellt (der aus Fluorit und Schwefelsäure kommt).
@@ -29,7 +29,7 @@ Dann der {THING:StructureRegolithElectrolyser}: Tonerde und Kohlenstoff mit etwa
 
 {HEADER:Titan}
 - Ilmenit ergibt Rutil und Eisenschwamm, entweder bei 1.273 K mit Kohlenstoff geschmolzen oder bei 1.073 bis 1.473 K mit Wasserstoff reduziert.
-- Chlorierungsreaktor: Rutil, Kohlenstoff und Chlorgas ergeben über 1.100 K Titantetrachlorid-Dampf und Kohlenmonoxid. Kühle den Strom in einer Kondensationskammer unter 409 K, um die Flüssigkeit zu erhalten.
+- Chlorierungsreaktor: Rutil, Kohlenstoff und Chlorgas ergeben bei 1.100 bis 1.323 K und höchstens 400 kPa Titantetrachlorid-Dampf und Kohlenmonoxid. Kühle den Strom in einer Kondensationskammer unter 409 K, um die Flüssigkeit zu erhalten.
 - Kroll-Retorte: Das Tetrachlorid wird mit Magnesiumbarren unter Argon oder Helium reduziert: Titanschwamm und Magnesiumchlorid. Das Magnesiumchlorid geht zurück zum Elektrolyseur, das Magnesium wird also im Kreislauf geführt. Argon kommt vom Spurengasabscheider; Helium vom Händler tut es ebenso. Der Schwamm verlässt die Retorte erst nach einem 20 Sekunden langen Vakuumbacken (unter 2 kPa) und wird zu Titanbarren geschmolzen (zwei aus jedem Stück Schwamm).
 - Titanbarren stecken in der Auskleidung: Katalytischer Hochdruckkonverter.
 
@@ -43,6 +43,6 @@ Dann der {THING:StructureRegolithElectrolyser}: Tonerde und Kohlenstoff mit etwa
 - Rösten mit Soda im Ofen bei 1.073 K oder mehr mit Sauerstoff: V2O3 + Na2CO3 + O2 ergibt 2 NaVO3 + CO2, und der Magnetit wird zu rotbraunem Eisenoxid. Die echte Röstung braucht mehr Soda, setzt nur 65 bis 85 % des Vanadiums um und wird von einer Reinigung von Chrom, Kieselsäure und Tonerde gefolgt; nichts davon ist nachgebildet.
 - Laugen Sie die Röstung mit Wasser im Laugungsbehälter aus: Natriummetavanadatlösung, das Eisenoxid bleibt als Eisenerz zurück.
 - Fällen: Natriummetavanadatlösung mit Ammoniumsulfatlösung ergibt im Fällungstank (288 bis 308 K) Ammoniummetavanadat; im Bandfilter waschen.
-- Ammoniummetavanadat im Ofen bei 723 K oder mehr kalzinieren: Vanadiumpentoxid, Ammoniak (zur Wiederverwendung) und Dampf.
+- Ammoniummetavanadat im Ofen bei 723 bis 900 K kalzinieren: Vanadiumpentoxid, Ammoniak (zur Wiederverwendung) und Dampf.
 - Der Katalysator: Vanadiumpentoxid, mit Sand gebrannt (673 K), als 7 % auf Siliziumdioxid. Er ist das Katalysatorbett der Säureanlage (Kontaktverfahren) und der Reaktion von Stickstoffmonoxid mit Ammoniak. Der echte Katalysator trägt auch einen Promotor aus Kalium- oder Cäsiumsulfat, der hier fehlt.
 - Vanadiumpentoxid, Ammoniummetavanadat und der Katalysatorstaub sind beim Einatmen giftig.

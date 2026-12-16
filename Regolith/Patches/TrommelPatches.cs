@@ -63,7 +63,7 @@ namespace Murk.Regolith.Patches
             ContentRegistry.PyriteName, ContentRegistry.TroiliteName, ContentRegistry.LimestoneName, ContentRegistry.PerchlorateName,
             ContentRegistry.AnorthiteName, ContentRegistry.IlmeniteName, "ItemCopperOre", "ItemLeadOre", "ItemNickelOre", "ItemSilverOre", "ItemGoldOre", "ItemCobaltOre", ContentRegistry.FluoriteName,
             ContentRegistry.AluniteName, "ItemCoalOre",
-            ContentRegistry.ChalcopyriteName, ContentRegistry.BorniteName, ContentRegistry.MalachiteName, ContentRegistry.GalenaName, ContentRegistry.PentlanditeName, ContentRegistry.NiterName, ContentRegistry.AmmoniumSulphateName, ContentRegistry.AmmoniumChlorideName, ContentRegistry.ApatiteName, ContentRegistry.KieseriteName, ContentRegistry.JarositeName, ContentRegistry.MagnetiteName, ContentRegistry.OlivineName, ContentRegistry.AugiteName, ContentRegistry.LithiumCarbonateName, ContentRegistry.OrthopyroxeneName, ContentRegistry.SerpentineName, ContentRegistry.MagnesiteName, ContentRegistry.DolomiteName, ContentRegistry.SylviteName, ContentRegistry.LautariteName, ContentRegistry.SodiumBromideName, ContentRegistry.PyrrhotiteName, ContentRegistry.GreigiteName, ContentRegistry.MarcasiteName, ContentRegistry.SideriteName, ContentRegistry.AlbiteName, ContentRegistry.OrthoclaseName, ContentRegistry.BoraxName, ContentRegistry.NiningeriteName, ContentRegistry.BassaniteName, ContentRegistry.CalciumSulphideName, ContentRegistry.MethaneClathrateName, ContentRegistry.AmmoniaHydrateName, "ItemSiliconOre", Mining.Minerals.DirtyOre, ContentRegistry.SodiumSulphateName, ContentRegistry.GlaubersSaltName, ContentRegistry.BischofiteName, ContentRegistry.VanadiferousMagnetiteName, ContentRegistry.SphaleriteName,
+            ContentRegistry.ChalcopyriteName, ContentRegistry.BorniteName, ContentRegistry.MalachiteName, ContentRegistry.GalenaName, ContentRegistry.PentlanditeName, ContentRegistry.NiterName, ContentRegistry.AmmoniumSulphateName, ContentRegistry.AmmoniumChlorideName, ContentRegistry.ApatiteName, ContentRegistry.KieseriteName, ContentRegistry.JarositeName, ContentRegistry.MagnetiteName, ContentRegistry.OlivineName, ContentRegistry.AugiteName, ContentRegistry.LithiumCarbonateName, ContentRegistry.OrthopyroxeneName, ContentRegistry.SerpentineName, ContentRegistry.MagnesiteName, ContentRegistry.DolomiteName, ContentRegistry.SylviteName, ContentRegistry.LautariteName, ContentRegistry.SodiumBromideName, ContentRegistry.PyrrhotiteName, ContentRegistry.GreigiteName, ContentRegistry.MarcasiteName, ContentRegistry.SideriteName, ContentRegistry.AlbiteName, ContentRegistry.OrthoclaseName, ContentRegistry.BoraxName, ContentRegistry.NiningeriteName, ContentRegistry.BassaniteName, ContentRegistry.CalciumSulphideName, ContentRegistry.MethaneClathrateName, ContentRegistry.AmmoniaHydrateName, "ItemSiliconOre", Mining.Minerals.DirtyOre, ContentRegistry.SodiumSulphateName, ContentRegistry.GlaubersSaltName, ContentRegistry.BischofiteName, ContentRegistry.VanadiferousMagnetiteName, ContentRegistry.SphaleriteName, ContentRegistry.SpodumeneName,
         };
     }
 
@@ -73,11 +73,16 @@ namespace Murk.Regolith.Patches
         private static bool Prefix(Sorter __instance)
         {
             if (!Trommel.Is(__instance)) return true;
-            if (!__instance.OnOff || !__instance.Powered) return false;
+            if (!FullStacks.MayPutOut(__instance, __instance.OnOff, __instance.Powered)) return false;
 
-            TakeInput(__instance);
+            if (__instance.OnOff) TakeInput(__instance);
             if (__instance.IsNextExportReady) Emit(__instance, 0, __instance.ExportSlot, __instance.ExportConnection); // sand, undersize
             if (__instance.IsNextExport2Ready) EmitOversize(__instance);                                              // gravel, tailings
+            if (!__instance.OnOff)
+            {
+                if (__instance.CanBeginExport2) OnServer.Interact(__instance.InteractExport2, 1); // the Sorter opens this door only while it is on
+                if (__instance.IsNextExportReady && __instance.IsNextExport2Ready && __instance.ExportSlot.Occupant == null && __instance.ExportSlot2.Occupant == null) FullStacks.Finished(__instance);
+            }
             if (__instance.CanBeginExport) OnServer.Interact(__instance.InteractExport, 1);
             return false; // Output2's own tick still runs and opens its door
         }

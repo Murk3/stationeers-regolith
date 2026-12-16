@@ -24,7 +24,7 @@ Son tres hidratos del sulfato de calcio. El calor quita agua; el agua en un Tanq
 - El cloruro de calcio (anhidro) funciona como acelerador de fraguado en el hormigón.
 
 {HEADER:La Planta de prefabricados}
-Coloque un molde en la tolva de la {THING:StructureRegolithPrecastPlant} para elegir el producto (losa, losa con ventana, rampa, bloque, varios tamaños de bloque). Cada uno puede colarse con un aglomerante distinto. Para un bloque:
+Coloque un molde en la tolva de la {THING:StructureRegolithPrecastPlant} para elegir el producto (losa, losa con ventana, rampa o bloque; todos los tamaños de cimiento se construyen con el mismo kit de bloque). Cada uno puede colarse con un aglomerante distinto. Para un bloque:
 - Portland: cemento Portland, grava, arena y agua, con un poco de cloruro de calcio anhidro como acelerador.
 - Cal y puzolana: cal viva, puzolana, grava, arena y agua.
 - Geopolímero: arcilla calcinada, silicato de sodio, hidróxido de sodio, grava y arena, con un poco de agua, curado en caliente.

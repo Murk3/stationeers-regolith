@@ -247,7 +247,7 @@
 		<RecordThing>
 			<Key>StructureRegolithAirSeparator</Key>
 			<Value>Captura de gases traza</Value>
-			<Description>Aspira el aire que tiene delante (el exterior o el de una sala) por una gran rejilla de admisión y lo hace pasar por los filtros de gas instalados: lo que retienen los filtros sale por el puerto filtrado, y todo lo demás por el puerto de residuos, que debe conectarse por tubo a algún lugar donde descargarlo. En el exterior trabaja con los gases traza del mundo (Marte tiene argón; la mayoría de los mundos tienen poco), así que necesita mucho aire y mucha energía. El argón lo necesitan la Retorta Kroll (que también admite helio) y los reactores eléctricos; imprima filtros de argón en un GasCore Filter Bender.</Description>
+			<Description>Aspira el aire que tiene delante (el exterior o el de una sala) por una gran rejilla de admisión y lo hace pasar por los filtros de gas instalados: lo que retienen los filtros sale por el puerto filtrado, y todo lo demás por el puerto de residuos, que debe conectarse por tubo a algún lugar donde descargarlo. En el exterior trabaja con los gases traza del mundo (Marte tiene argón; la mayoría de los mundos tienen poco), así que necesita mucho aire y mucha energía. El argón lo usa la Retorta Kroll (que también admite helio); imprima filtros de argón en un GasCore Filter Bender.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithBusBar</Key>
@@ -332,7 +332,7 @@
 		<RecordThing>
 			<Key>StructureRegolithElectricKiln</Key>
 			<Value>Horno eléctrico</Value>
-			<Description>Un horno calentado con electricidad en lugar de quemar combustible. Mantiene una temperatura fijada, tiene sus propias bombas de gas y puede reducir minerales si se le alimenta con hidrógeno o monóxido de carbono. Necesita un cable grueso. El calentador solo funciona si hay algo en la cámara: introduzca gas o aliméntelo con hielo, que se funde allí. ENERGÍA: llega a 20 kW mientras calienta (solo consume eso mientras está por debajo de su temperatura fijada, así que mantener el calor cuesta menos). Un cable normal soporta 5 kW, así que use un cable grueso o mejor; con un suministro débil la máquina queda sin energía y lo indica. También cuece termita (mineral de hierro y lingotes de aluminio) por encima de 1.270 K, y realiza la etapa Claus térmica y las reducciones de dióxido de azufre sin catalizador (con hidrógeno o metano, a 1.000 K o más) como ruta temprana: solo convierten cerca del 65 % del dióxido de azufre, mientras que el lecho de un Convertidor catalítico llega más lejos.</Description>
+			<Description>Un horno calentado con electricidad en lugar de quemar combustible. Mantiene una temperatura fijada, tiene sus propias bombas de gas y puede reducir minerales si se le alimenta con hidrógeno o monóxido de carbono. Necesita un cable grueso. El calentador solo funciona si hay algo en la cámara: introduzca gas o aliméntelo con hielo, que se funde allí. ENERGÍA: llega a 20 kW mientras calienta (solo consume eso mientras está por debajo de su temperatura fijada, así que mantener el calor cuesta menos). Un cable normal soporta 5 kW, así que use un cable grueso o mejor; con un suministro débil la máquina queda sin energía y lo indica. También cuece termita (mineral de hierro y lingotes de aluminio) por encima de 1.270 K, y realiza la etapa Claus térmica y las reducciones de dióxido de azufre sin catalizador (con hidrógeno desde 1.000 K, con metano desde 1.100 K) como ruta temprana: solo convierten cerca del 65 % del dióxido de azufre, mientras que el lecho de un Convertidor catalítico llega más lejos.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithElectricKiln</Key>
@@ -397,7 +397,7 @@
 		<RecordThing>
 			<Key>ItemRegolithSodium</Key>
 			<Value>Sodio</Value>
-			<Description>Metal blando y plateado obtenido por electrólisis de halita fundida en un Electrolizador de sales fundidas, con cloruro de calcio para ayudar a fundirla (la celda Downs). Reacciona violentamente con el agua: tirado donde hay agua líquida se convierte en solución de hidróxido de sodio e hidrógeno, con calor y una chispa que prenden el hidrógeno si hay oxígeno. En un horno, cuézalo con vapor para obtener hidróxido de sodio seco.</Description>
+			<Description>Metal blando y plateado obtenido por electrólisis de halita fundida en un Electrolizador de sales fundidas, con cloruro de calcio para ayudar a fundirla (la celda Downs). Reacciona violentamente con el agua: tirado donde hay agua líquida se convierte en solución de hidróxido de sodio e hidrógeno, con calor y una chispa que prenden el hidrógeno si hay oxígeno. En un horno, cuézalo con vapor a 400-453 K para obtener hidróxido de sodio seco.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithSodiumHydroxide</Key>
@@ -482,7 +482,7 @@
 		<RecordThing>
 			<Key>ItemRegolithSodiumNitrate</Key>
 			<Value>Nitrato de sodio</Value>
-			<Description>Sal blanca obtenida al hervir la solución de nitrato de sodio, que se hace mezclando ácido nítrico con sosa cáustica, carbonato o bicarbonato de sodio. Un tanque de lixiviación la vuelve a disolver. En la realidad es un abono nitrogenado y un oxidante fuerte; su descomposición por calor no está modelada.</Description>
+			<Description>Sal blanca obtenida al hervir la solución de nitrato de sodio, que se hace mezclando ácido nítrico con sosa cáustica, carbonato o bicarbonato de sodio. Un tanque de lixiviación la vuelve a disolver. En la realidad es un abono nitrogenado y un oxidante fuerte. En un horno, desde 873 K, se descompone en nitrito de sodio y oxígeno.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithMonosodiumPhosphate</Key>
@@ -1252,7 +1252,7 @@
 		<RecordThing>
 			<Key>ItemRegolithAluminateSinter</Key>
 			<Value>Sínter de aluminato</Value>
-			<Description>Terrones sinterizados pardo grisáceo de aluminato de calcio y silicato de calcio, obtenidos cociendo anortita con cal viva en un horno a 1.570 K o más. Lixívielo con solución de carbonato de sodio en un Tanque de lixiviación para obtener licor de aluminato de sodio.</Description>
+			<Description>Terrones sinterizados pardo grisáceo de aluminato de calcio y silicato de calcio, obtenidos cociendo anortita con cal viva en un horno a 1.573-1.673 K. Lixívielo con solución de carbonato de sodio en un Tanque de lixiviación para obtener licor de aluminato de sodio.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithAluminiumHydroxide</Key>
@@ -1287,7 +1287,7 @@
 		<RecordThing>
 			<Key>StructureRegolithRockCrusher</Key>
 			<Value>Trituradora de roca</Value>
-			<Description>Tritura Piedra en grava, arena y un poco de estériles. Alimente con Piedra por una tolva; los demás objetos pasan de largo. El clínker solo se muele mientras la trituradora tenga yeso o anhidrita (1 por cada 19 de clínker); sin ellos pasa sin moler.</Description>
+			<Description>Tritura Piedra en grava, arena y un poco de estériles. Aliméntela por una tolva. También muele la arena a puzolana, el mineral de silicio a arena y el clínker a cemento. El yeso o la anhidrita que se introduzcan se guardan como aditivo del cemento (1 por cada 19 de clínker); sin ellos el clínker pasa sin moler.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithRockCrusher</Key>
@@ -1307,7 +1307,7 @@
 		<RecordThing>
 			<Key>StructureRegolithBasicKiln</Key>
 			<Value>Horno básico</Value>
-			<Description>Un horno de cuba alimentado con carbón para tratamiento térmico en estado sólido, como la calcinación de caliza. Sin conexión eléctrica: su calor procede del carbono que quema. Alimentado con sulfuro de hidrógeno y oxígeno también quema dióxido de azufre y realiza la etapa Claus térmica, y con hidrógeno o metano reduce el dióxido de azufre a vapor de azufre (cerca del 65 % de conversión), de modo que es posible obtener azufre antes de tener un convertidor.</Description>
+			<Description>Un horno de cuba alimentado con carbón para tratamiento térmico en estado sólido, como la calcinación de caliza. Sin conexión eléctrica: su calor procede del carbono que quema. Alimentado con sulfuro de hidrógeno y oxígeno también quema el sulfuro de hidrógeno a dióxido de azufre y realiza la etapa Claus térmica, y con hidrógeno o metano reduce el dióxido de azufre a vapor de azufre (cerca del 65 % de conversión), de modo que es posible obtener azufre antes de tener un convertidor.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithBasicKiln</Key>
@@ -1317,7 +1317,7 @@
 		<RecordThing>
 			<Key>StructureRegolithSpoilTip</Key>
 			<Value>Escombrera</Value>
-			<Description>Descarga estériles desde una tolva y con ellos levanta un montón de terreno real, un vóxel por objeto. Cuando el montón llega a la salida, el vertedero se dispara y se bloquea: retire el montón y desbloquéelo.</Description>
+			<Description>Descarga estériles desde una tolva y con ellos levanta un montón de terreno real, 100 objetos por vóxel. Cuando el montón llega a la salida, el vertedero se dispara y se bloquea: retire el montón y desbloquéelo.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithSpoilTip</Key>
@@ -1337,7 +1337,7 @@
 		<RecordThing>
 			<Key>StructureRegolithCrystalliser</Key>
 			<Value>Cristalizador</Value>
-			<Description>Hierve la salmuera hasta secarla. El agua sale como vapor por la salida de gas y la sal cae como objetos bajo la máquina. La ebullición se detiene mientras el tubo de vapor supere la presión fijada en la rueda y mientras la palanca esté abierta. La salmuera de carbonato de litio espera la salmuera de sosa y la de sulfato o de sal que vinieron con ella, y sale como carbonato húmedo que las arrastra. ENERGÍA: 5 kW mientras hierve salmuera, lo máximo que soporta un cable normal.</Description>
+			<Description>Hierve la salmuera hasta secarla. El agua sale como vapor por la salida de gas y la sal sale como objetos por la salida de tolva en el lateral. La ebullición se detiene mientras el tubo de vapor supere la presión fijada en la rueda y mientras la palanca esté abierta. La salmuera de carbonato de litio espera la salmuera de sosa y la de sulfato o de sal que vinieron con ella, y sale como carbonato húmedo que las arrastra. ENERGÍA: 5 kW mientras hierve salmuera, lo máximo que soporta un cable normal.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithCrystalliser</Key>
@@ -1347,7 +1347,7 @@
 		<RecordThing>
 			<Key>StructureRegolithPrecipitationTank</Key>
 			<Value>Tanque de precipitación</Value>
-			<Description>Un recipiente agitado y calentado eléctricamente para precipitar un sólido de un licor. Introduce el licor y el reactivo por las dos entradas de líquido de atrás; el sólido sale por el conducto bajo en el lateral y el licor madre por la salida de líquido. Los gases desprendidos salen por el respiradero de arriba. El respiradero solo necesita tubo en una reacción que desprenda gas. Una entrada de gas en la parte baja del lateral alimenta una reacción que consuma un gas; tampoco necesita tubo salvo para ella. La rueda fija la temperatura que mantiene; la palanca vacía el tanque. Cada reacción solo ocurre dentro de su propio intervalo de temperatura: ajuste la rueda unos grados por encima del mínimo. POTENCIA: como máximo 5 kW en total al calentar y agitar (agitación 0,1 kW, el calefactor el resto), lo máximo que soporta un cable normal; el calefactor da por vatio el mismo calor que un calentador de tubería. Colócalo un nivel por encima del suelo.</Description>
+			<Description>Un recipiente agitado y calentado eléctricamente para precipitar un sólido de un licor. Introduce el licor y el reactivo por las dos entradas de líquido de atrás; el sólido sale por el conducto bajo en el lateral y el licor madre por la salida de líquido. Los gases desprendidos salen por el respiradero de arriba. El respiradero solo necesita tubo en una reacción que desprenda gas. Una entrada de gas en la parte baja del lateral alimenta una reacción que consuma un gas; tampoco necesita tubo salvo para ella. La rueda fija la temperatura que mantiene, de 268 a 373 K; la palanca vacía el tanque. Cada reacción solo ocurre dentro de su propio intervalo de temperatura: ajuste la rueda unos grados por encima del mínimo. Solo tiene calefactor y no puede enfriar: para una reacción que lo quiera frío, el licor debe llegar frío o el tanque debe estar en un lugar frío. POTENCIA: como máximo 5 kW en total al calentar y agitar (agitación 0,1 kW, el calefactor el resto), lo máximo que soporta un cable normal; el calefactor da por vatio el mismo calor que un calentador de tubería. Colócalo un nivel por encima del suelo.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithPrecipitationTank</Key>
@@ -1387,7 +1387,7 @@
 		<RecordThing>
 			<Key>StructureRegolithNutrientDoser</Key>
 			<Value>Dosificador de nutrientes</Value>
-			<Description>Un depósito de abono en derivación para una tubería de líquido: sin electricidad. Cargue bajo la tapa una pila de una sola sal: nitro, nitrato de calcio (hidratado o anhidro), fosfato monoamónico o diamónico, sulfato de potasio, silvina, sulfato de magnesio, kieserita o epsomita. Disuelve la sal en el agua de la tubería, como máximo 5 g por segundo, hasta la concentración de abonado de esa sal (nitro 0,71, nitrato de calcio 0,575 de sal seca, fosfato monoamónico 0,058, fosfato diamónico 0,066, sulfato de potasio 0,26, silvina 0,22, sulfato de magnesio 0,12 g por litro). Las jardineras toman el abono con el agua que beben; un abonado completo necesita nitrógeno, fósforo y potasio: nitro y un fosfato de amonio, en dos dosificadores. También nitrato de calcio, sulfato de potasio o silvina y un fosfato de amonio, en tres. El más escaso de los tres fija el beneficio: hasta un cuarto más de crecimiento y 1,5 de cosecha más. Demasiada sal, u otras sustancias en el agua, dañan las plantas, y lo que no absorben se queda y se acumula. El agua abonada no es potable.</Description>
+			<Description>Un depósito de abono en derivación para una tubería de líquido: sin electricidad. Cargue bajo la tapa una pila de una sola sal: nitro, nitrato de calcio (hidratado o anhidro), fosfato monoamónico o diamónico, sulfato de potasio, silvina, sulfato de magnesio, kieserita, epsomita, nitrato de amonio o cloruro de amonio. Disuelve la sal en el agua de la tubería, como máximo 5 g por segundo, hasta la concentración de abonado de esa sal (nitro 0,71, nitrato de calcio 0,575 de sal seca, fosfato monoamónico 0,058, fosfato diamónico 0,066, sulfato de potasio 0,26, silvina 0,22, sulfato de magnesio 0,12, nitrato de amonio 0,09, cloruro de amonio 0,06 g por litro). Las jardineras toman el abono con el agua que beben; un abonado completo necesita nitrógeno, fósforo y potasio: nitro y un fosfato de amonio, en dos dosificadores. También nitrato de calcio, sulfato de potasio o silvina y un fosfato de amonio, en tres. El más escaso de los tres fija el beneficio: hasta un cuarto más de crecimiento y 1,5 de cosecha más. Demasiada sal, u otras sustancias en el agua, dañan las plantas, y lo que no absorben se queda y se acumula. El agua abonada no es potable.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithNutrientDoser</Key>
@@ -1559,7 +1559,7 @@
 		<RecordThing>
 			<Key>ItemRegolithAmmoniumMetavanadate</Key>
 			<Value>Metavanadato de amonio</Value>
-			<Description>NH4VO3, un polvo amarillo pálido que casi no se disuelve en agua. Calcínelo a 723 K o más para obtener pentóxido de vanadio y amoníaco. Tóxico, y peor que la mayoría de las sales de vanadio al respirarlo.</Description>
+			<Description>NH4VO3, un polvo amarillo pálido que casi no se disuelve en agua. Calcínelo a 723-900 K para obtener pentóxido de vanadio y amoníaco. Tóxico, y peor que la mayoría de las sales de vanadio al respirarlo.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithVanadiumPentoxide</Key>
@@ -1634,7 +1634,7 @@
 		<RecordThing>
 			<Key>StructureRegolithChlorinator</Key>
 			<Value>Clorador</Value>
-			<Description>Produce tetracloruro de titanio. El rutilo y el carbono entran por la tolva y el cloro por la entrada de gas; a 1.100 K o más desprende vapor de tetracloruro y monóxido de carbono por la salida de gas. Enfríe esa corriente en una Cámara de condensación por debajo de 409 K para obtener tetracloruro líquido para la Retorta Kroll. El material sin reaccionar sale por la tolva. Lógica: Mode da 0 apagado, 1 inactivo, 2 calentando, 3 reaccionando. TemperatureSetting fija la temperatura objetivo del lecho. Lea Temperature, Pressure y los valores del tubo de salida para el vapor. ENERGÍA: llega a 20 kW mientras el lecho se calienta. Un cable normal soporta 5 kW, así que use un cable grueso o mejor. Se construye con láminas de acero; un clorador real es una carcasa de acero revestida de ladrillo.</Description>
+			<Description>Produce tetracloruro de titanio. El rutilo y el carbono entran por la tolva y el cloro por la entrada de gas; de 1.100 a 1.323 K y a 400 kPa como máximo desprende vapor de tetracloruro y monóxido de carbono por la salida de gas. Enfríe esa corriente en una Cámara de condensación por debajo de 409 K para obtener tetracloruro líquido para la Retorta Kroll. El material sin reaccionar sale por la tolva. Lógica: Mode da 0 apagado, 1 inactivo, 2 calentando, 3 reaccionando. TemperatureSetting fija la temperatura objetivo del lecho. Lea Temperature, Pressure y los valores del tubo de salida para el vapor. ENERGÍA: llega a 20 kW mientras el lecho se calienta. Un cable normal soporta 5 kW, así que use un cable grueso o mejor. Se construye con láminas de acero; un clorador real es una carcasa de acero revestida de ladrillo.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithChlorinator</Key>
@@ -1659,7 +1659,7 @@
 		<RecordThing>
 			<Key>StructureRegolithLeadAcidBattery</Key>
 			<Value>Batería de plomo-ácido</Value>
-			<Description>Un banco estático de plomo-ácido: barato de imprimir con plomo y hierro, y lleno de ácido almacena más que una Batería de estación, pero no hace nada hasta que tiene ácido sulfúrico dentro. Conecte ácido sulfúrico por tubo a su puerto de líquido y se llena sola (50 mol es un banco lleno); por debajo de una décima parte llena está muerta, y su capacidad es proporcional al ácido que contiene. Para desmontar una, tire de su palanca de vaciado: el ácido se bombea de vuelta por el mismo puerto al tubo. La logística es más pesada que la de una Batería de estación, pero con mucho ácido es una manera barata de producir almacenamiento en masa.</Description>
+			<Description>Un banco estático de plomo-ácido: barato de imprimir con plomo y hierro, y lleno de ácido almacena más que una Batería de estación, pero no hace nada hasta que tiene ácido sulfúrico dentro. Conecte ácido sulfúrico por tubo a su puerto de líquido y, mientras esté encendida, se llena sola (50 mol es un banco lleno); por debajo de una décima parte llena está muerta, y su capacidad es proporcional al ácido que contiene. Para desmontar una, tire de su palanca de vaciado: el ácido se bombea de vuelta por el mismo puerto al tubo. La logística es más pesada que la de una Batería de estación, pero con mucho ácido es una manera barata de producir almacenamiento en masa.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithHighPressureConverter</Key>
@@ -1689,7 +1689,7 @@
 		<RecordThing>
 			<Key>StructureRegolithClausConverter</Key>
 			<Value>Convertidor catalítico</Value>
-			<Description>Un reactor catalítico de lecho fijo para reacciones en fase gaseosa que requieren un catalizador sólido: el gas caliente pasa sobre un lecho de gránulos de catalizador y reacciona. No tiene calentador: caliente antes el gas con un intercambiador de calor o un calentador de tubo (la mayoría de estas reacciones desprenden calor por sí mismas). El lecho contiene UN solo tipo de catalizador a la vez: introdúzcalo en el contenedor y, para cambiar de reacción, vacíe antes el lecho con la palanca. El catalizador se desgasta lentamente al pasar el gas, y sin él la reacción se detiene. Alúmina: la reacción de Claus (sulfuro de hidrógeno y dióxido de azufre a azufre). Níquel: la reacción de Sabatier (dióxido de carbono e hidrógeno a metano) y el craqueo de metano a hidrógeno y carbono (el lecho se coquiza, así que se desgasta más rápido). Cobre: dióxido de azufre reducido por monóxido de carbono, y el proceso Deacon (ácido clorhídrico y oxígeno a cloro). Mineral de cobalto: dióxido de azufre o vapor de azufre reducido por hidrógeno o metano. Mineral de hierro: la conversión de gas de agua (monóxido de carbono y vapor a hidrógeno). Lingote de hierro: la reacción de Boudouard (monóxido de carbono a carbono y dióxido de carbono, más frío y a presión). Quemar sulfuro de hidrógeno a dióxido de azufre y la etapa Claus térmica no necesitan catalizador, y también se realizan en un horno. Los productos salen como gas por la salida; el carbono sale como Carbón. ENERGÍA: solo una pequeña carga de control.</Description>
+			<Description>Un reactor catalítico de lecho fijo para reacciones en fase gaseosa que requieren un catalizador sólido: el gas caliente pasa sobre un lecho de gránulos de catalizador y reacciona. No tiene calentador: caliente antes el gas con un intercambiador de calor o un calentador de tubo (la mayoría de estas reacciones desprenden calor por sí mismas). El lecho contiene UN solo tipo de catalizador a la vez: introdúzcalo en el contenedor y, para cambiar de reacción, vacíe antes el lecho con la palanca. El catalizador se desgasta lentamente al pasar el gas, y sin él la reacción se detiene. Alúmina: la reacción de Claus (sulfuro de hidrógeno y dióxido de azufre a azufre). Níquel: la reacción de Sabatier (dióxido de carbono e hidrógeno a metano) y el craqueo de metano a hidrógeno y carbono (el lecho se coquiza, así que se desgasta más rápido). Cobre: dióxido de azufre reducido por monóxido de carbono, y el proceso Deacon (ácido clorhídrico y oxígeno a cloro). Mineral de cobalto: dióxido de azufre reducido por hidrógeno o metano, y vapor de azufre con hidrógeno a sulfuro de hidrógeno. Mineral de hierro: la conversión de gas de agua (monóxido de carbono y vapor a hidrógeno). Lingote de hierro: la reacción de Boudouard (monóxido de carbono a carbono y dióxido de carbono, más frío y a presión). Quemar sulfuro de hidrógeno a dióxido de azufre y la etapa Claus térmica no necesitan catalizador, y también se realizan en un horno. Los productos salen como gas por la salida; el carbono sale como Carbón. ENERGÍA: solo una pequeña carga de control.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMagneticSeparator</Key>
@@ -2232,7 +2232,7 @@ Bajo la capa superficial el terreno es {THING:ItemRegolithStone}, y la superfici
 - Suelo: cribe Latas de tierra y Recipientes de residuos en un {THING:StructureRegolithTrommel}. Produce arena, grava, los minerales propios del suelo y estériles.
 - Estériles: viértalos en una {THING:StructureRegolithSpoilTip}, que levanta un montón de terreno real.
 - El mineral de hierro y la ilmenita se esconden en los estériles, la arena y la grava: un {THING:StructureRegolithMagneticSeparator} los extrae.
-- El hielo y el azufre nativo de la roca y el suelo se acumulan al triturar y cribar: 50 mol forman un trozo de hielo.
+- El hielo de la roca y el suelo se acumula al triturar y cribar: 50 mol forman un trozo de hielo. El azufre nativo de la roca sale de la {THING:StructureRegolithRockCrusher} como objetos de {THING:ItemRegolithNativeSulphur}.
 - El azufre nativo también crece como vetas en el terreno de Marte, Venus y Vulcano, cristales amarillos en la roca; mínelas como las vetas de hielo. En Venus y Vulcano un montón extraído empieza a fundirse al instante: guárdelo en una mochila.
 
 Lo que contiene cada mundo, y en qué cantidad, está en la página de {LINK:RegolithMineralsPage;minerales por mundo}. La página de cada mineral indica dónde se encuentra.
@@ -2264,7 +2264,7 @@ Lo que contiene cada mundo, y en qué cantidad, está en la página de {LINK:Reg
 Cualquier dispositivo con tuberías o una atmósfera interna, del juego o de Regolith, puede informar de la proporción o los moles de cualquier gas o líquido, vanilla o de un mod, con una sola lectura de ranura: ls r0 d0 HASH("regolith:ammonia") 101. Cada página de gas y de líquido muestra su hash. La lista completa de códigos, y por qué el hash va primero, están en {LINK:RegolithLogicPage;la página de lógica}.
 
 {HEADER:Cómo leer las recetas}
-La temperatura indicada para una receta de horno es la más baja a la que funcionará; algunas reacciones son frenadas por su propio gas producto, así que una cámara más caliente o una presión menor de ese gas las hace más rápidas. En estas páginas no se indican las cantidades: las descripciones emergentes de las máquinas y los datos de las recetas tienen las cantidades exactas. Las composiciones del terreno son primeros borradores y pueden cambiar.
+Cuando se indica una sola temperatura para una receta de horno, es la más baja a la que funcionará; cuando se indica un intervalo, la receta se detiene fuera de él. Algunas reacciones son frenadas por su propio gas producto, así que una cámara más caliente o una presión menor de ese gas las hace más rápidas. En estas páginas no se indican las cantidades: las descripciones emergentes de las máquinas y los datos de las recetas tienen las cantidades exactas. Las composiciones del terreno son primeros borradores y pueden cambiar.
 			</Text>
 		</StationpediaPage>
 		<StationpediaPage>
@@ -2284,33 +2284,33 @@ Componentes principales: roca silicatada (suelo 55 %, roca 79 %); óxido de hi
 - {THING:ItemRegolithAugite}: suelo 3,0 %, roca 0,75 %
 - {THING:ItemRegolithOlivine}: suelo 2,0 %, roca 0,50 %
 - {THING:ItemRegolithOrthopyroxene}: suelo 2,0 %, roca 0,50 %
-- {THING:ItemRegolithPyrite}: roca 2,0 %
 - {THING:ItemRegolithHalite}: suelo 2,0 %
+- {THING:ItemRegolithPyrite}: roca 2,0 %
 - {THING:ItemRegolithBassanite}: suelo 1,5 %, roca 0,38 %
 - {THING:ItemRegolithOrthoclase}: suelo 1,2 %, roca 0,30 %
 - {THING:ItemRegolithSiderite}: suelo 1,0 %, roca 0,25 %
 - {THING:ItemRegolithAlunite}: suelo 0,40 %, roca 0,80 %
 - {THING:ItemRegolithNativeSulphur}: roca 1,0 %
 - {THING:ItemRegolithPerchlorate}: suelo 0,80 %
-- {THING:ItemRegolithJarosite}: suelo 0,60 %, roca 0,15 % (trazas)
 - carbón (carbono): suelo 0,60 %, roca 0,15 % (trazas)
+- {THING:ItemRegolithJarosite}: suelo 0,60 %, roca 0,15 % (trazas)
 - {THING:ItemRegolithLimestone}: suelo 0,20 %, roca 0,50 %
-- {THING:ItemRegolithGreigite}: suelo 0,40 %, roca 0,10 % (trazas)
-- {THING:ItemRegolithMarcasite}: suelo 0,40 %, roca 0,10 % (trazas)
 - {THING:ItemRegolithBorax}: suelo 0,40 %, roca 0,10 % (trazas)
-- {THING:ItemRegolithSerpentine}: suelo 0,40 %, roca 0,10 % (trazas)
-- {THING:ItemRegolithMagnesite}: suelo 0,40 %, roca 0,10 % (trazas)
+- {THING:ItemRegolithGreigite}: suelo 0,40 %, roca 0,10 % (trazas)
 - {THING:ItemRegolithKieserite}: suelo 0,40 %, roca 0,10 % (trazas)
+- {THING:ItemRegolithMagnesite}: suelo 0,40 %, roca 0,10 % (trazas)
+- {THING:ItemRegolithMarcasite}: suelo 0,40 %, roca 0,10 % (trazas)
+- {THING:ItemRegolithSerpentine}: suelo 0,40 %, roca 0,10 % (trazas)
 - mineral de níquel: suelo 0,24 %, roca 0,15 %
 - {THING:ItemRegolithApatite}: suelo 0,30 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithFluorite}: suelo 0,15 %, roca 0,20 %
-- {THING:ItemRegolithVanadiferousMagnetite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithChalcopyrite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
+- {THING:ItemRegolithVanadiferousMagnetite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithBornite}: suelo 0,10 %, roca menos del 0,1 % (trazas)
 - mineral de cobre: suelo menos del 0,1 %
 - {THING:ItemRegolithLautarite}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
-- {THING:ItemRegolithSphalerite}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithMalachite}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
+- {THING:ItemRegolithSphalerite}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithSpodumene}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithSodiumBromide}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithLithiumCarbonate}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
@@ -2322,18 +2322,19 @@ Componentes principales: roca silicatada (suelo 77 %, roca 69 %); óxido de hi
 - {THING:ItemRegolithAnorthite}: suelo 8,0 %, roca 14 %
 - {THING:ItemRegolithIlmenite}: suelo 3,0 %, roca 5,0 %
 - {THING:ItemRegolithAlbite}: suelo 2,0 %, roca 0,50 %
-- {THING:ItemRegolithOlivine}: suelo 2,0 %, roca 0,50 %
 - {THING:ItemRegolithAugite}: suelo 2,0 %, roca 0,50 %
+- {THING:ItemRegolithOlivine}: suelo 2,0 %, roca 0,50 %
 - {THING:ItemRegolithOrthopyroxene}: suelo 2,0 %, roca 0,50 %
 - {THING:ItemRegolithTroilite}: suelo 1,0 %, roca 1,0 %
+- metal de hierro y níquel, como {THING:ItemDirtyOre} (sepárelo en la centrifugadora): suelo 0,50 %, roca 0,12 %
 - {THING:ItemRegolithPyrrhotite}: suelo 0,50 %, roca 0,12 % (trazas)
 - {THING:ItemRegolithVanadiferousMagnetite}: suelo 0,30 %, roca menos del 0,1 % (trazas)
 - mineral de níquel: suelo 0,18 %, roca 0,12 %
 - {THING:ItemRegolithApatite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithFluorite}: suelo menos del 0,1 %, roca 0,15 %
 - {THING:ItemRegolithPentlandite}: suelo 0,10 %, roca menos del 0,1 % (trazas)
-- {THING:ItemRegolithChalcopyrite}: suelo menos del 0,1 %, roca menos del 0,1 %
 - {THING:ItemRegolithBornite}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
+- {THING:ItemRegolithChalcopyrite}: suelo menos del 0,1 %, roca menos del 0,1 %
 - mineral de cobre: roca menos del 0,1 %
 - {THING:ItemRegolithSpodumene}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
 
@@ -2367,17 +2368,17 @@ Componentes principales: roca silicatada (suelo 72 %, roca 77 %); óxido de hi
 - {THING:ItemRegolithCalciumSulphide}: suelo 2,0 %, roca 0,50 %
 - {THING:ItemRegolithNiningerite}: suelo 2,0 %, roca 0,50 %
 - {THING:ItemRegolithOlivine}: suelo 2,0 %, roca 0,50 %
-- {THING:ItemRegolithAugite}: suelo 1,0 %, roca 0,25 %
 - carbón (carbono): suelo 1,0 %, roca 0,25 %
+- {THING:ItemRegolithAugite}: suelo 1,0 %, roca 0,25 %
 - mineral de cobre: suelo 0,45 %, roca 0,60 %
 - {THING:ItemRegolithPyrrhotite}: suelo 0,50 %, roca 0,12 % (trazas)
 - mineral de níquel: suelo 0,24 %, roca 0,30 %
 - {THING:ItemRegolithFluorite}: suelo 0,12 %, roca 0,30 %
 - {THING:ItemRegolithBornite}: suelo 0,30 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithPentlandite}: suelo 0,30 %, roca menos del 0,1 % (trazas)
-- {THING:ItemRegolithSphalerite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
-- {THING:ItemRegolithChalcopyrite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithApatite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
+- {THING:ItemRegolithChalcopyrite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
+- {THING:ItemRegolithSphalerite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
 - mineral de plata: suelo menos del 0,1 %, roca menos del 0,1 %
 - mineral de oro: suelo menos del 0,1 %, roca menos del 0,1 %
 - {THING:ItemRegolithSpodumene}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
@@ -2420,8 +2421,8 @@ Componentes principales: roca silicatada (suelo 10 %, roca 6,0 %); hielo de ag
 - {THING:ItemRegolithAmmoniumSulphate}: suelo 4,0 %, roca 4,0 %
 - {THING:ItemRegolithMethaneClathrate}: suelo 2,2 %, roca 4,4 %
 - {THING:ItemRegolithClay}: suelo 3,0 %, roca 2,0 %
-- {THING:ItemRegolithNiter}: suelo 3,0 %, roca 1,0 %
 - {THING:ItemRegolithAmmoniumChloride}: suelo 2,0 %, roca 2,0 %
+- {THING:ItemRegolithNiter}: suelo 3,0 %, roca 1,0 %
 - {THING:ItemRegolithAmmoniaHydrate}: roca 3,0 %
 - {THING:ItemRegolithHalite}: suelo 0,50 %, roca 0,50 %
 - {THING:ItemRegolithPyrrhotite}: suelo 0,30 %, roca menos del 0,1 % (trazas)
@@ -2441,16 +2442,16 @@ Componentes principales: roca silicatada (suelo 47 %, roca 47 %); óxido de hi
 - {THING:ItemRegolithDolomite}: roca 2,0 %
 - {THING:ItemRegolithMagnetite}: roca 1,0 %
 - {THING:ItemRegolithSiderite}: suelo 0,80 %, roca 0,20 %
-- {THING:ItemRegolithPyrrhotite}: suelo 0,40 %, roca 0,10 %
 - {THING:ItemRegolithMarcasite}: suelo 0,40 %, roca 0,10 % (trazas)
+- {THING:ItemRegolithPyrrhotite}: suelo 0,40 %, roca 0,10 %
 - {THING:ItemRegolithSylvite}: suelo 0,40 %, roca 0,10 % (trazas)
 - {THING:ItemRegolithBorax}: suelo 0,30 %, roca menos del 0,1 % (trazas)
-- {THING:ItemRegolithVanadiferousMagnetite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithMalachite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithSpodumene}: suelo 0,20 %, roca menos del 0,1 % (trazas)
+- {THING:ItemRegolithVanadiferousMagnetite}: suelo 0,20 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithLautarite}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
-- {THING:ItemRegolithSphalerite}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
 - {THING:ItemRegolithLithiumCarbonate}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
+- {THING:ItemRegolithSphalerite}: suelo menos del 0,1 %, roca menos del 0,1 % (trazas)
 			</Text>
 		</StationpediaPage>
 		<StationpediaPage>
@@ -2521,7 +2522,7 @@ Son tres hidratos del sulfato de calcio. El calor quita agua; el agua en un Tanq
 - El cloruro de calcio (anhidro) funciona como acelerador de fraguado en el hormigón.
 
 {HEADER:La Planta de prefabricados}
-Coloque un molde en la tolva de la {THING:StructureRegolithPrecastPlant} para elegir el producto (losa, losa con ventana, rampa, bloque, varios tamaños de bloque). Cada uno puede colarse con un aglomerante distinto. Para un bloque:
+Coloque un molde en la tolva de la {THING:StructureRegolithPrecastPlant} para elegir el producto (losa, losa con ventana, rampa o bloque; todos los tamaños de cimiento se construyen con el mismo kit de bloque). Cada uno puede colarse con un aglomerante distinto. Para un bloque:
 - Portland: cemento Portland, grava, arena y agua, con un poco de cloruro de calcio anhidro como acelerador.
 - Cal y puzolana: cal viva, puzolana, grava, arena y agua.
 - Geopolímero: arcilla calcinada, silicato de sodio, hidróxido de sodio, grava y arena, con un poco de agua, curado en caliente.
@@ -2568,7 +2569,7 @@ Vidrio sodocálcico: arena, ceniza de sosa y caliza fundidas por encima de 1.573
 {HEADER:Cloro y sodio}
 - Electrólisis de halita en el {THING:StructureRegolithElectrolyser}, por encima de 873 K: sodio y cloro gaseoso (la celda Downs).
 - El proceso Deacon en un convertidor catalítico: 4 HCl + O2 da 2 Cl2 + 2 H2O, 620 a 760 K, sobre cobre (el catalizador real).
-- Sodio + vapor en un horno da sosa cáustica (hidróxido de sodio) e hidrógeno.
+- Sodio + vapor en un horno a 400-453 K da sosa cáustica (hidróxido de sodio) e hidrógeno.
 
 {HEADER:Sosa cáustica y productos del cloro}
 En el Absorbedor de gas:
@@ -2577,7 +2578,7 @@ En el Absorbedor de gas:
 - Cloro + solución de hidróxido de sodio + agua en un {THING:StructureRegolithGasAbsorber} a 343 a 353 K da deprisa soluciones de clorato y de cloruro de sodio (3 Cl2 + 6 NaOH da NaClO3 + 5 NaCl + 3 H2O). Desprende mucho calor. El cristalizador seca la solución de clorato a {THING:ItemRegolithSodiumChlorate}.
 - La solución de clorato de sodio en la entrada de agua del Electrolyzer del juego da solución de perclorato de sodio e hidrógeno (NaClO3 + H2O da NaClO4 + H2); el hidrógeno sale por la salida de gas y la solución por la salida de líquido de la máquina si la tiene, y si no vuelve al tubo de entrada. El cristalizador la seca a {THING:ItemRegolithSodiumPerchlorate}, que un horno por encima de 763 K descompone en oxígeno y sal (NaClO4 da NaCl + 2 O2).
 - La solución de sulfato de sodio en la entrada del Electrolyzer del juego, con una tubería en la segunda entrada de la máquina, se separa en ácido sulfúrico y sosa cáustica: Na2SO4 + 3 H2O da H2SO4 + 2 NaOH + H2 + 1/2 O2. El ácido vuelve a la primera tubería de entrada con el agua que suelta la solución, la solución de hidróxido de sodio va a la segunda tubería de entrada, y el hidrógeno y el oxígeno salen juntos por la salida de gas. Necesita unos 493 kJ por mol de sulfato de sodio (el calor de neutralización al revés, más separar un mol de agua); una celda real necesita unos 1.325 kJ, el resto perdido en tensión y calor, y da ácido del 20 al 29 % y sosa del 15 al 30 %, donde aquí sale ácido puro. Los electrodos recubiertos y la membrana de intercambio iónico no se modelan. Sin tubería en la segunda entrada la máquina hace lo que hacía antes.
-- Hidróxido de litio: un {THING:StructureRegolithPrecipitationTank} entre 268 y 283 K da solución de hidróxido de litio y {THING:ItemRegolithGlaubersSalt} a partir de sulfato de litio, sosa en solución y agua; un {THING:StructureRegolithLeachTank} hace la solución con cal apagada, carbonato de litio y mucha agua. El cristalizador da {THING:ItemRegolithLithiumHydroxideMonohydrate}, un horno lo seca a {THING:ItemRegolithLithiumHydroxide}, que capta dióxido de carbono en un {THING:StructureRegolithGasAbsorber}. La solución de aluminato de sodio a 328-348 K en el tanque da la mitad de su aluminio como hidróxido húmedo; el resto se recircula.
+- Hidróxido de litio: un {THING:StructureRegolithPrecipitationTank} entre 268 y 283 K da solución de hidróxido de litio y {THING:ItemRegolithGlaubersSalt} a partir de sulfato de litio, sosa en solución y agua (el tanque solo tiene calefactor y no puede enfriar: el licor debe llegar frío o el tanque debe estar en un lugar frío); un {THING:StructureRegolithLeachTank} hace la solución con cal apagada, carbonato de litio y mucha agua. El cristalizador da {THING:ItemRegolithLithiumHydroxideMonohydrate}, un horno lo seca a {THING:ItemRegolithLithiumHydroxide}, que capta dióxido de carbono en un {THING:StructureRegolithGasAbsorber}. La solución de aluminato de sodio a 328-348 K en el tanque da la mitad de su aluminio como hidróxido húmedo; el resto se recircula.
 - {THING:StructureRegolithCo2Rack}: un marco de pared pasivo. Usa {THING:ItemRegolithLithiumHydroxide} o {THING:ItemRegolithSodiumPeroxide} sobre él (hasta 10, un solo tipo a la vez); retira el dióxido de carbono del aire que lo rodea, dentro o fuera. El hidróxido de litio (2 LiOH + CO2 da Li2CO3 + H2O) desprende vapor y calor y devuelve {THING:ItemRegolithLithiumCarbonate}; el peróxido de sodio (2 Na2O2 + 2 CO2 da 2 Na2CO3 + O2) desprende oxígeno y calor y devuelve {THING:ItemRegolithSodiumCarbonate}.
 - {THING:StructureRegolithOxygenCandle}: un quemador reutilizable de velas de oxígeno, sin energía ni datos. Usa sobre él hasta 10 de {THING:ItemRegolithSodiumChlorate} y 1 lingote de hierro y pulsa el encendedor. Una vez encendido arde solo y no se puede detener: 2 NaClO3 da 2 NaCl + 3 O2, y el hierro (3 Fe + 2 O2 da Fe3O4) arde como combustible; una carga llena dura unos 5 minutos, da oxígeno y unos 1,1 MJ de calor, y su llama enciende el aire inflamable. Deja {THING:ItemRegolithHalite} y {THING:ItemRegolithMagnetite}.
 - La lejía en un {THING:StructureRegolithGasAbsorber} con mena de cobalto en el depósito da oxígeno, solución de cloruro de sodio y agua (2 NaOCl da 2 NaCl + O2), de 273 a 373 K; una mena dura 400 moles de lejía.
@@ -2590,7 +2591,7 @@ En el Absorbedor de gas:
 
 {HEADER:Ceniza de sosa}
 Dos rutas reales, ambas disponibles:
-- Leblanc: el sulfato de sodio (del Hargreaves) se reduce con carbono en un horno por encima de 1.273 K hasta sulfuro de sodio; con cal viva y dióxido de carbono por encima de 1.223 K se convierte en ceniza negra. Lixivie la ceniza negra en un Tanque de lixiviación: sale solución de sosa y queda sulfuro de calcio. El sulfuro de calcio da sulfuro de hidrógeno con HCl y alimenta el proceso Claus.
+- Leblanc: el sulfato de sodio (del Hargreaves) se reduce con carbono en un horno por encima de 1.273 K hasta sulfuro de sodio; con cal viva y dióxido de carbono a 1.223-1.273 K se convierte en ceniza negra. Lixivie la ceniza negra en un Tanque de lixiviación: sale solución de sosa y queda sulfuro de calcio. El sulfuro de calcio da sulfuro de hidrógeno con HCl y alimenta el proceso Claus.
 - Solvay: salmuera de cloruro de sodio + amoníaco + dióxido de carbono en el Absorbedor de gas da bicarbonato de sodio húmedo y solución de cloruro de amonio. Lávelo con agua en un filtro de banda (en frío basta; cerca de una décima parte se disuelve y se pierde) y seque la torta; si se seca sin lavar queda crudo y hay que mojarlo en un tanque de lixiviación y lavarlo. Calcine el bicarbonato por encima de 450 K para obtener ceniza de sosa. El amoníaco se recupera del cloruro de amonio con cal viva (420 a 600 K).
 La ceniza de sosa y la sosa monohidratada se disuelven con agua en un Tanque de lixiviación y vuelven a dar solución de sosa.
 La ceniza de sosa es el fundente del vidrio y la base del silicato de sodio (ceniza de sosa + arena por encima de 1.273 K), el vidrio soluble usado en el hormigón geopolimérico.
@@ -2664,7 +2665,7 @@ Arena con carbono en un horno por encima de 1.973 K da lingotes de silicio y mon
 {HEADER:Aluminio}
 El aluminio se obtiene de la alúmina, y la alúmina tiene varias rutas, cada una desde una roca distinta:
 - Arcilla: hornee por encima de 873 K hasta arcilla calcinada, y luego lixíviela en un {THING:StructureRegolithLeachTank} con ácido clorhídrico (que da salmuera de cloruro de aluminio) o con ácido sulfúrico (sulfato de aluminio). Recupere la sal en el Cristalizador y luego tuéstela: el cloruro de aluminio por encima de 1.173 K da alúmina y cloruro de hidrógeno; el sulfato de aluminio por encima de 1.100 K da alúmina, dióxido de azufre y vapor.
-- Anortita: lixíviela con ácido clorhídrico para obtener salmueras de cloruro de aluminio y de cloruro de calcio; o sinterícela con cal viva a 1.573 K hasta sínter de aluminato y lixivie este con solución de carbonato de sodio. En un tanque de precipitación mantenido por debajo de 360 K, con agua y con dióxido de carbono en la entrada de gas, ese licor precipita entonces hidróxido de aluminio húmedo. Lávelo en un filtro de banda con agua a 343 K o más, séquelo y calcínelo por encima de 573 K hasta alúmina.
+- Anortita: lixíviela con ácido clorhídrico para obtener salmueras de cloruro de aluminio y de cloruro de calcio; o sinterícela con cal viva a 1.573-1.673 K hasta sínter de aluminato y lixivie este con solución de carbonato de sodio. En un tanque de precipitación mantenido por debajo de 360 K, con agua y con dióxido de carbono en la entrada de gas, ese licor precipita entonces hidróxido de aluminio húmedo. Lávelo en un filtro de banda con agua a 343 K o más, séquelo y calcínelo por encima de 573 K hasta alúmina.
 - Alunita: tuéstela por encima de 1.100 K hasta alunita tostada y luego lixíviela con agua: alúmina más solución de sulfato de potasio.
 - Albita y ortoclasa: digiéralas en caliente con ácido sulfúrico para obtener sulfato de aluminio; queda sílice.
 Luego el {THING:StructureRegolithElectrolyser}: alúmina y carbono con un poco de criolita como fundente dan aluminio y dióxido de carbono por encima de 1.200 K (Hall-Héroult). Coloque antes una barra colectora; se desgasta mientras la celda funciona. Sin criolita la celda funciona al 40 % de velocidad. La criolita se obtiene en un horno a 573-1.000 K a partir de alúmina, halita y fluoruro de hidrógeno (que sale de la fluorita y el ácido sulfúrico).
@@ -2677,7 +2678,7 @@ Luego el {THING:StructureRegolithElectrolyser}: alúmina y carbono con un poco d
 
 {HEADER:Titanio}
 - La ilmenita da rutilo y hierro esponja, ya sea fundida con carbono a 1.273 K o reducida con hidrógeno a 1.073-1.473 K.
-- Clorador: rutilo, carbono y cloro gaseoso, por encima de 1.100 K, dan vapor de tetracloruro de titanio y monóxido de carbono. Enfríe la corriente por debajo de 409 K en una Cámara de condensación para obtener el líquido.
+- Clorador: rutilo, carbono y cloro gaseoso, de 1.100 a 1.323 K y a 400 kPa como máximo, dan vapor de tetracloruro de titanio y monóxido de carbono. Enfríe la corriente por debajo de 409 K en una Cámara de condensación para obtener el líquido.
 - Retorta Kroll: el tetracloruro se reduce con lingotes de magnesio bajo argón o helio: esponja de titanio y cloruro de magnesio. El cloruro de magnesio vuelve al Electrolizador, de modo que el magnesio se recicla. El argón sale de la unidad de Captura de gases traza; el helio de un comerciante sirve igual. La esponja solo sale tras un horneado al vacío de 20 segundos (por debajo de 2 kPa) y se funde en lingotes de titanio (dos por cada unidad de esponja).
 - Los lingotes de titanio van en el revestimiento: Convertidor catalítico de alta presión.
 
@@ -2691,7 +2692,7 @@ Luego el {THING:StructureRegolithElectrolyser}: alúmina y carbono con un poco d
 - Tostado con sosa, en un horno a 1.073 K o más con oxígeno: V2O3 + Na2CO3 + O2 dan 2 NaVO3 + CO2, y la magnetita se vuelve óxido de hierro pardo rojizo. El tostado real usa más sosa, convierte solo 65 a 85 % del vanadio y va seguido de una depuración de cromo, sílice y alúmina; nada de eso se modela.
 - Lixivie el tostado con agua en un tanque de lixiviación: solución de metavanadato de sodio, y el óxido de hierro queda como mineral de hierro.
 - Precipitación: la solución de metavanadato de sodio con solución de sulfato de amonio da metavanadato de amonio en un tanque de precipitación (288 a 308 K); lávelo en un filtro de banda.
-- Calcine el metavanadato de amonio en un horno a 723 K o más: pentóxido de vanadio, amoníaco (para reciclar) y vapor.
+- Calcine el metavanadato de amonio en un horno a 723-900 K: pentóxido de vanadio, amoníaco (para reciclar) y vapor.
 - El catalizador: pentóxido de vanadio cocido con arena (673 K) al 7 % sobre sílice. Es el lecho catalítico de la Planta de ácido (proceso de contacto) y de la reacción del óxido nítrico con amoníaco. El catalizador real lleva también un promotor de sulfato de potasio o cesio, que no se modela.
 - El pentóxido de vanadio, el metavanadato de amonio y el polvo del catalizador son tóxicos al respirarlos.
 			</Text>

@@ -9,7 +9,7 @@ Unter der Oberflächenschicht besteht der Boden aus {THING:ItemRegolithStone}, u
 - Erde: Siebe Erdkanister und Schmutzkanister in einem {THING:StructureRegolithTrommel}. Er macht Sand, Schotter, die eigenen Minerale der Erde und Abgänge.
 - Abgänge: Kippe sie auf eine {THING:StructureRegolithSpoilTip}, die einen Haufen echten Geländes aufbaut.
 - Eisenerz und Ilmenit verstecken sich in Abgängen, Sand und Schotter: Ein {THING:StructureRegolithMagneticSeparator} zieht sie heraus.
-- Eis und gediegener Schwefel in Gestein und Boden sammeln sich beim Brechen und Sieben: 50 mol ergeben ein Eisstück.
+- Eis in Gestein und Boden sammelt sich beim Brechen und Sieben: 50 mol ergeben ein Eisstück. Gediegener Schwefel im Gestein kommt aus dem {THING:StructureRegolithRockCrusher} als {THING:ItemRegolithNativeSulphur}.
 - Gediegener Schwefel wächst auf Mars, Venus und Vulkan auch als Adern im Boden, gelbe Kristalle im Gestein; baue sie ab wie Eisadern. Auf Venus und Vulkan beginnt ein abgebauter Haufen sofort zu schmelzen: ab in einen Beutel.
 
 Was jede Welt enthält und wie viel, steht auf der Seite {LINK:RegolithMineralsPage;Minerale nach Welt}. Die eigene Seite jedes Minerals sagt, wo es vorkommt.
@@ -41,4 +41,4 @@ Was jede Welt enthält und wie viel, steht auf der Seite {LINK:RegolithMineralsP
 Jedes Gerät mit Rohren oder einer inneren Atmosphäre, aus dem Spiel oder von Regolith, kann das Verhältnis oder die Mol eines beliebigen Gases oder einer Flüssigkeit melden, Vanilla oder aus einer Mod, mit einem Slot-Lesebefehl: ls r0 d0 HASH("regolith:ammonia") 101. Jede Gas- und Flüssigkeitsseite zeigt ihren Hash. Die vollständige Liste der Codes und warum der Hash zuerst kommt stehen auf {LINK:RegolithLogicPage;der Logik-Seite}.
 
 {HEADER:Die Rezepte lesen}
-Eine Temperatur, die bei einem Brennofenrezept angegeben ist, ist die niedrigste, bei der es läuft; manche Reaktionen werden durch ihr eigenes Produktgas gebremst, sodass eine heißere Kammer oder ein niedrigerer Druck dieses Gases sie schneller macht. Mengen sind auf diesen Seiten nicht aufgeführt: Die Tooltips der Maschinen und die Rezeptdaten enthalten die genauen Mengen. Die Zusammensetzungen des Bodens sind erste Entwürfe und können sich ändern.
+Ist bei einem Brennofenrezept nur eine Temperatur angegeben, ist es die niedrigste, bei der es läuft; ist ein Bereich angegeben, stoppt das Rezept außerhalb des Bereichs. Manche Reaktionen werden durch ihr eigenes Produktgas gebremst, sodass eine heißere Kammer oder ein niedrigerer Druck dieses Gases sie schneller macht. Mengen sind auf diesen Seiten nicht aufgeführt: Die Tooltips der Maschinen und die Rezeptdaten enthalten die genauen Mengen. Die Zusammensetzungen des Bodens sind erste Entwürfe und können sich ändern.

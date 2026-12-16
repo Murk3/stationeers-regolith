@@ -68,7 +68,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 148,
+      "traderBuyPricePer100Moles": 176,
       "traderSellPricePer100Moles": null
     }
   },
@@ -141,7 +141,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 106,
+      "traderBuyPricePer100Moles": 97,
       "traderSellPricePer100Moles": null
     }
   },
@@ -360,7 +360,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 109,
+      "traderBuyPricePer100Moles": 111,
       "traderSellPricePer100Moles": null
     }
   },
@@ -433,7 +433,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 428,
+      "traderBuyPricePer100Moles": 639,
       "traderSellPricePer100Moles": null
     }
   },
@@ -506,7 +506,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 354,
+      "traderBuyPricePer100Moles": 247,
       "traderSellPricePer100Moles": null
     }
   },
@@ -726,7 +726,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 180,
+      "traderBuyPricePer100Moles": 247,
       "traderSellPricePer100Moles": null
     }
   },
@@ -945,7 +945,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 537,
+      "traderBuyPricePer100Moles": 577,
       "traderSellPricePer100Moles": null
     }
   },
@@ -1018,7 +1018,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 585,
+      "traderBuyPricePer100Moles": 622,
       "traderSellPricePer100Moles": null
     }
   },
@@ -1091,7 +1091,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 234,
+      "traderBuyPricePer100Moles": 282,
       "traderSellPricePer100Moles": null
     }
   },
@@ -1164,7 +1164,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 802,
+      "traderBuyPricePer100Moles": 951,
       "traderSellPricePer100Moles": null
     }
   },
@@ -1237,7 +1237,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 838,
+      "traderBuyPricePer100Moles": 1008,
       "traderSellPricePer100Moles": null
     }
   },
@@ -1383,7 +1383,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 19,
+      "traderBuyPricePer100Moles": 23,
       "traderSellPricePer100Moles": null
     }
   },
@@ -1602,8 +1602,8 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 20,
-      "traderSellPricePer100Moles": 25.0
+      "traderBuyPricePer100Moles": 251,
+      "traderSellPricePer100Moles": 314.0
     }
   },
   {
@@ -1821,7 +1821,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 466,
+      "traderBuyPricePer100Moles": 274,
       "traderSellPricePer100Moles": null
     }
   },
@@ -1894,7 +1894,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 1663,
+      "traderBuyPricePer100Moles": 1973,
       "traderSellPricePer100Moles": null
     }
   },
@@ -2040,7 +2040,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 180,
+      "traderBuyPricePer100Moles": 184,
       "traderSellPricePer100Moles": null
     }
   },
@@ -2113,7 +2113,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 219,
+      "traderBuyPricePer100Moles": 230,
       "traderSellPricePer100Moles": null
     }
   },
@@ -2700,7 +2700,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 194,
+      "traderBuyPricePer100Moles": 210,
       "traderSellPricePer100Moles": null
     }
   },
@@ -2773,7 +2773,7 @@
       "terrainOreDensity": 0
     },
     "trading": {
-      "traderBuyPricePer100Moles": 31945,
+      "traderBuyPricePer100Moles": 32697,
       "traderSellPricePer100Moles": null
     }
   },

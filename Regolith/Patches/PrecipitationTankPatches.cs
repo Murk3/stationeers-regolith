@@ -101,7 +101,7 @@ namespace Murk.Regolith.Patches
         public static float SetKelvin(EvaporationChamber m)
         {
             float set = (float)m.OutputSetting;
-            return set >= 273f ? Mathf.Min(set, TankTuning.MaxSetKelvin) : DefaultSetKelvin;
+            return set >= TankTuning.MinSetKelvin ? Mathf.Min(set, TankTuning.MaxSetKelvin) : DefaultSetKelvin;
         }
 
         /// <summary>Liquids the recipes take in, and liquids and gases they give out.</summary>
@@ -134,12 +134,7 @@ namespace Murk.Regolith.Patches
         }
 
         /// <summary>Main thread: the atmosphere of the pipe network on one of the model's added liquid ports, or null (no such port, no pipe, no network).</summary>
-        private static Atmosphere PortNetwork(Thing t, string colliderName)
-        {
-            var grid = t as SmallGrid;
-            var port = grid?.OpenEnds?.FirstOrDefault(c => c != null && c.Collider != null && c.Collider.name == colliderName);
-            return port?.GetPipe()?.PipeNetwork?.Atmosphere;
-        }
+        private static Atmosphere PortNetwork(Thing t, string colliderName) => PortPipes.Network(t, colliderName);
 
         // ---- the solids: out of the chute, as the Crystalliser does ----
 
@@ -169,7 +164,7 @@ namespace Murk.Regolith.Patches
                     foreach (var p in state.Pending.ToList())
                     {
                         float v = p.Value;
-                        if (empty && v >= 0.5f && v < 1f) { state.Pending[p.Key] = v = 1f; }   // once the liquor is used up, half an item or more is rounded up
+                        if (empty && v >= 0.999f && v < 1f) state.Pending[p.Key] = v = 1f;   // a part item waits for the next batch: rounding it up would make matter out of nothing
                         if (!FullStacks.Waits(machine, p.Key, v) && v >= 1f && v > items) { items = v; item = p.Key; }
                     }
                 }
@@ -227,7 +222,7 @@ namespace Murk.Regolith.Patches
         /// the game's pipe uses 0.1 and its tank 0.5; the heater and vessel are partly inside the machine, so this is lower than both but not zero. Estimated, not confirmed.</summary>
         public static float HeatExchangeFactor = 0.02f;
         public static float MaxSetKelvin = 373f;         // the wheel's top: the liquor is at atmospheric pressure, so no hotter than boiling
-        public static float MinSetKelvin = 293f;         // the wheel's bottom
+        public static float MinSetKelvin = 268f;         // the wheel's bottom
         public static float MaxVentKPa = 1500f;          // reactions that give off gas pause while the vent pipe is above this
     }
 

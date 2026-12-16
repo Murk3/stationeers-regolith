@@ -247,7 +247,7 @@
 		<RecordThing>
 			<Key>StructureRegolithAirSeparator</Key>
 			<Value>Capteur de gaz traces</Value>
-			<Description>Aspire l'air devant lui (extérieur, ou celui d'une pièce) par une large bouche d'admission et le fait passer dans les filtres à gaz qui y sont placés : ce que les filtres retiennent sort par le port filtré, tout le reste par le port de rejet, qu'il faut relier par tuyau quelque part pour l'évacuer. À l'extérieur, il travaille avec les gaz traces du monde (Mars a de l'argon ; la plupart des mondes en ont peu), donc il demande beaucoup d'air et beaucoup d'énergie. L'argon est nécessaire à la Cornue Kroll (qui accepte aussi l'hélium) et aux réacteurs électriques ; imprimez des filtres à argon sur un GasCore Filter Bender.</Description>
+			<Description>Aspire l'air devant lui (extérieur, ou celui d'une pièce) par une large bouche d'admission et le fait passer dans les filtres à gaz qui y sont placés : ce que les filtres retiennent sort par le port filtré, tout le reste par le port de rejet, qu'il faut relier par tuyau quelque part pour l'évacuer. À l'extérieur, il travaille avec les gaz traces du monde (Mars a de l'argon ; la plupart des mondes en ont peu), donc il demande beaucoup d'air et beaucoup d'énergie. L'argon sert à la Cornue Kroll (qui accepte aussi l'hélium) ; imprimez des filtres à argon sur un GasCore Filter Bender.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithBusBar</Key>
@@ -332,7 +332,7 @@
 		<RecordThing>
 			<Key>StructureRegolithElectricKiln</Key>
 			<Value>Four électrique</Value>
-			<Description>Un four chauffé à l'électricité au lieu de brûler du combustible. Maintient une température réglée, a ses propres pompes à gaz, et peut réduire des minerais alimenté en hydrogène ou en monoxyde de carbone. Nécessite un câble 100 kW. Le chauffage ne fonctionne que s’il y a quelque chose dans la chambre : amenez-y du gaz, ou donnez-lui de la glace, qui y fond. ALIMENTATION : pointe à 20 kW pendant le chauffage (il ne consomme cela que sous sa température réglée, donc maintenir la chaleur coûte moins). Un câble normal supporte 5 kW, donc utilisez un câble 100 kW ou mieux ; sur une alimentation faible la machine reste hors tension et le signale. Allume aussi la thermite (minerai de fer et lingots d'aluminium) au-dessus de 1 270 K, et exécute l'étape de Claus thermique et les réductions du dioxyde de soufre sans catalyseur (hydrogène ou méthane, à 1 000 K et plus) comme voie précoce : elles ne convertissent qu'environ 65 % du dioxyde de soufre, là où le lit d'un Convertisseur catalytique va plus loin.</Description>
+			<Description>Un four chauffé à l'électricité au lieu de brûler du combustible. Maintient une température réglée, a ses propres pompes à gaz, et peut réduire des minerais alimenté en hydrogène ou en monoxyde de carbone. Nécessite un câble 100 kW. Le chauffage ne fonctionne que s’il y a quelque chose dans la chambre : amenez-y du gaz, ou donnez-lui de la glace, qui y fond. ALIMENTATION : pointe à 20 kW pendant le chauffage (il ne consomme cela que sous sa température réglée, donc maintenir la chaleur coûte moins). Un câble normal supporte 5 kW, donc utilisez un câble 100 kW ou mieux ; sur une alimentation faible la machine reste hors tension et le signale. Allume aussi la thermite (minerai de fer et lingots d'aluminium) au-dessus de 1 270 K, et exécute l'étape de Claus thermique et les réductions du dioxyde de soufre sans catalyseur (avec l'hydrogène dès 1 000 K, avec le méthane dès 1 100 K) comme voie précoce : elles ne convertissent qu'environ 65 % du dioxyde de soufre, là où le lit d'un Convertisseur catalytique va plus loin.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithElectricKiln</Key>
@@ -397,7 +397,7 @@
 		<RecordThing>
 			<Key>ItemRegolithSodium</Key>
 			<Value>Sodium</Value>
-			<Description>Métal mou et argenté obtenu par électrolyse d'halite fondue dans un Électrolyseur à sels fondus, avec du chlorure de calcium pour faciliter la fusion (la cellule de Downs). Il réagit violemment avec l'eau : chauffez-le à la vapeur dans un four pour obtenir de l'hydroxyde de sodium et de l'hydrogène. Laissé là où il y a de l'eau liquide, il devient une solution d'hydroxyde de sodium et de l'hydrogène, avec une chaleur et une étincelle qui enflamment l'hydrogène s'il y a de l'oxygène.</Description>
+			<Description>Métal mou et argenté obtenu par électrolyse d'halite fondue dans un Électrolyseur à sels fondus, avec du chlorure de calcium pour faciliter la fusion (la cellule de Downs). Il réagit violemment avec l'eau : chauffez-le à la vapeur dans un four, de 400 à 453 K, pour obtenir de l'hydroxyde de sodium et de l'hydrogène. Laissé là où il y a de l'eau liquide, il devient une solution d'hydroxyde de sodium et de l'hydrogène, avec une chaleur et une étincelle qui enflamment l'hydrogène s'il y a de l'oxygène.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithSodiumHydroxide</Key>
@@ -482,7 +482,7 @@
 		<RecordThing>
 			<Key>ItemRegolithSodiumNitrate</Key>
 			<Value>Nitrate de sodium</Value>
-			<Description>Sel blanc obtenu en faisant bouillir la solution de nitrate de sodium, faite en mélangeant de l'acide nitrique avec de la soude caustique, du carbonate ou du bicarbonate de sodium. Une cuve de lixiviation le redissout. En réalité un engrais azoté et un oxydant puissant ; sa décomposition à la chaleur n'est pas modélisée.</Description>
+			<Description>Sel blanc obtenu en faisant bouillir la solution de nitrate de sodium, faite en mélangeant de l'acide nitrique avec de la soude caustique, du carbonate ou du bicarbonate de sodium. Une cuve de lixiviation le redissout. En réalité un engrais azoté et un oxydant puissant. Dans un four, dès 873 K, il se décompose en nitrite de sodium et en oxygène.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithMonosodiumPhosphate</Key>
@@ -1252,7 +1252,7 @@
 		<RecordThing>
 			<Key>ItemRegolithAluminateSinter</Key>
 			<Value>Aluminate fritté</Value>
-			<Description>Morceaux frittés gris-brun d'aluminate de calcium et de silicate de calcium, obtenus en cuisant de l'anorthite avec de la chaux vive dans un four à 1 570 K ou plus. Lixiviez-le avec une solution de carbonate de sodium dans une Cuve de lixiviation pour obtenir une liqueur d'aluminate de sodium.</Description>
+			<Description>Morceaux frittés gris-brun d'aluminate de calcium et de silicate de calcium, obtenus en cuisant de l'anorthite avec de la chaux vive dans un four de 1 573 à 1 673 K. Lixiviez-le avec une solution de carbonate de sodium dans une Cuve de lixiviation pour obtenir une liqueur d'aluminate de sodium.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithAluminiumHydroxide</Key>
@@ -1287,7 +1287,7 @@
 		<RecordThing>
 			<Key>StructureRegolithRockCrusher</Key>
 			<Value>Concasseur de roche</Value>
-			<Description>Concasse la Pierre en gravier, en sable et un peu de résidus. Alimentez-le en Pierre sur une gaine ; les autres objets passent tout droit. Le clinker n’est moulu que si le concasseur contient du gypse ou de l’anhydrite (1 pour 19 de clinker) ; sans cela il passe tel quel.</Description>
+			<Description>Concasse la Pierre en gravier, en sable et un peu de résidus. Alimentez-le sur une gaine. Il moud aussi le sable en pouzzolane, le minerai de silicium en sable et le clinker en ciment. Le gypse ou l’anhydrite introduit est gardé comme ajout pour le ciment (1 pour 19 de clinker) ; sans cela le clinker passe tel quel, sans être moulu.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithRockCrusher</Key>
@@ -1307,7 +1307,7 @@
 		<RecordThing>
 			<Key>StructureRegolithBasicKiln</Key>
 			<Value>Four de base</Value>
-			<Description>Un four à cuve chauffé au charbon pour le traitement thermique à l'état solide, comme la calcination du calcaire. Pas de raccordement électrique : sa chaleur vient du carbone qu'il brûle. Alimenté en sulfure d'hydrogène et en oxygène, il brûle aussi le dioxyde de soufre et exécute l'étape de Claus thermique, et avec de l'hydrogène ou du méthane il réduit le dioxyde de soufre en vapeur de soufre (environ 65 % de conversion), donc le soufre est possible avant un convertisseur.</Description>
+			<Description>Un four à cuve chauffé au charbon pour le traitement thermique à l'état solide, comme la calcination du calcaire. Pas de raccordement électrique : sa chaleur vient du carbone qu'il brûle. Alimenté en sulfure d'hydrogène et en oxygène, il brûle aussi le sulfure d'hydrogène en dioxyde de soufre et exécute l'étape de Claus thermique, et avec de l'hydrogène ou du méthane il réduit le dioxyde de soufre en vapeur de soufre (environ 65 % de conversion), donc le soufre est possible avant un convertisseur.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithBasicKiln</Key>
@@ -1317,7 +1317,7 @@
 		<RecordThing>
 			<Key>StructureRegolithSpoilTip</Key>
 			<Value>Terril</Value>
-			<Description>Décharge les résidus d'une gaine et bâtit avec eux un tas de terrain réel, un voxel par objet. Quand le tas atteint la sortie, la décharge se déclenche et se verrouille : dégagez le tas, puis déverrouillez-la.</Description>
+			<Description>Décharge les résidus d'une gaine et bâtit avec eux un tas de terrain réel, 100 objets par voxel. Quand le tas atteint la sortie, la décharge se déclenche et se verrouille : dégagez le tas, puis déverrouillez-la.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithSpoilTip</Key>
@@ -1337,7 +1337,7 @@
 		<RecordThing>
 			<Key>StructureRegolithCrystalliser</Key>
 			<Value>Cristalliseur</Value>
-			<Description>Fait bouillir la saumure à sec. L'eau sort en vapeur sur la sortie de gaz et le sel tombe sous forme d'objets sous la machine. L’ébullition s’arrête tant que le tuyau de vapeur dépasse la pression réglée à la molette, et tant que le levier est ouvert. La saumure de carbonate de lithium attend la saumure de soude et celle de sulfate ou de sel venues avec elle, et sort en carbonate humide qui les emporte. ALIMENTATION : 5 kW pendant l'ébullition de la saumure, le maximum d'un câble normal.</Description>
+			<Description>Fait bouillir la saumure à sec. L'eau sort en vapeur sur la sortie de gaz et le sel sort sous forme d'objets par la sortie de gaine sur le côté. L’ébullition s’arrête tant que le tuyau de vapeur dépasse la pression réglée à la molette, et tant que le levier est ouvert. La saumure de carbonate de lithium attend la saumure de soude et celle de sulfate ou de sel venues avec elle, et sort en carbonate humide qui les emporte. ALIMENTATION : 5 kW pendant l'ébullition de la saumure, le maximum d'un câble normal.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithCrystalliser</Key>
@@ -1347,7 +1347,7 @@
 		<RecordThing>
 			<Key>StructureRegolithPrecipitationTank</Key>
 			<Value>Cuve de précipitation</Value>
-			<Description>Une cuve agitée et chauffée à l'électricité pour faire précipiter un solide hors d'une liqueur. Envoyez la liqueur et le réactif dans les deux entrées de liquide à l'arrière ; le solide sort par la goulotte en bas sur le côté et l'eau mère par la sortie de liquide. Les gaz dégagés sortent par l'évent au sommet. L'évent n'a besoin d'un tuyau que pour une réaction qui dégage du gaz. Une entrée de gaz en bas sur le côté alimente une réaction qui consomme un gaz ; elle aussi n'a besoin d'un tuyau que pour une telle réaction. La molette règle la température maintenue ; le levier vide la cuve. Chaque réaction n’a lieu que dans sa propre plage de température : réglez la molette quelques degrés au-dessus du minimum. PUISSANCE : 5 kW au plus en tout pendant le chauffage et l'agitation (agitation 0,1 kW, le chauffage le reste), le maximum d'un câble normal ; le chauffage donne par watt la même chaleur qu'un réchauffeur de tuyau. Placez-la un cran au-dessus du sol.</Description>
+			<Description>Une cuve agitée et chauffée à l'électricité pour faire précipiter un solide hors d'une liqueur. Envoyez la liqueur et le réactif dans les deux entrées de liquide à l'arrière ; le solide sort par la goulotte en bas sur le côté et l'eau mère par la sortie de liquide. Les gaz dégagés sortent par l'évent au sommet. L'évent n'a besoin d'un tuyau que pour une réaction qui dégage du gaz. Une entrée de gaz en bas sur le côté alimente une réaction qui consomme un gaz ; elle aussi n'a besoin d'un tuyau que pour une telle réaction. La molette règle la température maintenue, de 268 à 373 K ; le levier vide la cuve. Chaque réaction n’a lieu que dans sa propre plage de température : réglez la molette quelques degrés au-dessus du minimum. Elle n'a qu'un chauffage et ne peut pas refroidir : pour une réaction qui la veut froide, la liqueur doit arriver froide ou la cuve doit se trouver dans un endroit froid. PUISSANCE : 5 kW au plus en tout pendant le chauffage et l'agitation (agitation 0,1 kW, le chauffage le reste), le maximum d'un câble normal ; le chauffage donne par watt la même chaleur qu'un réchauffeur de tuyau. Placez-la un cran au-dessus du sol.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithPrecipitationTank</Key>
@@ -1387,7 +1387,7 @@
 		<RecordThing>
 			<Key>StructureRegolithNutrientDoser</Key>
 			<Value>Doseur de nutriments</Value>
-			<Description>Un réservoir d'engrais en dérivation pour une conduite de liquide : sans électricité. Chargez sous le couvercle une pile d'un seul sel : nitre, nitrate de calcium (hydraté ou anhydre), phosphate monoammonique ou diammonique, sulfate de potassium, sylvite, sulfate de magnésium, kiesérite ou épsomite. Il dissout le sel dans l'eau de la conduite, au plus 5 g par seconde, jusqu'à la concentration d'alimentation de ce sel (nitre 0,71, nitrate de calcium 0,575 de sel sec, phosphate monoammonique 0,058, phosphate diammonique 0,066, sulfate de potassium 0,26, sylvite 0,22, sulfate de magnésium 0,12 g par litre). Les bacs de culture absorbent l'engrais avec l'eau qu'ils boivent ; une alimentation complète demande azote, phosphore et potassium, soit du nitre et un phosphate d'ammonium, dans deux doseurs. De même nitrate de calcium, sulfate de potassium ou sylvite, et un phosphate d'ammonium, dans trois. Le plus rare des trois fixe le gain : jusqu'à un quart de croissance en plus et 1,5 récolte supplémentaire. Trop de sel, ou d'autres produits dans l'eau, abîment les plantes, et ce qu'elles n'absorbent pas reste et s'accumule. L'eau dosée n'est pas potable.</Description>
+			<Description>Un réservoir d'engrais en dérivation pour une conduite de liquide : sans électricité. Chargez sous le couvercle une pile d'un seul sel : nitre, nitrate de calcium (hydraté ou anhydre), phosphate monoammonique ou diammonique, sulfate de potassium, sylvite, sulfate de magnésium, kiesérite, épsomite, nitrate d'ammonium ou chlorure d'ammonium. Il dissout le sel dans l'eau de la conduite, au plus 5 g par seconde, jusqu'à la concentration d'alimentation de ce sel (nitre 0,71, nitrate de calcium 0,575 de sel sec, phosphate monoammonique 0,058, phosphate diammonique 0,066, sulfate de potassium 0,26, sylvite 0,22, sulfate de magnésium 0,12, nitrate d'ammonium 0,09, chlorure d'ammonium 0,06 g par litre). Les bacs de culture absorbent l'engrais avec l'eau qu'ils boivent ; une alimentation complète demande azote, phosphore et potassium, soit du nitre et un phosphate d'ammonium, dans deux doseurs. De même nitrate de calcium, sulfate de potassium ou sylvite, et un phosphate d'ammonium, dans trois. Le plus rare des trois fixe le gain : jusqu'à un quart de croissance en plus et 1,5 récolte supplémentaire. Trop de sel, ou d'autres produits dans l'eau, abîment les plantes, et ce qu'elles n'absorbent pas reste et s'accumule. L'eau dosée n'est pas potable.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithNutrientDoser</Key>
@@ -1559,7 +1559,7 @@
 		<RecordThing>
 			<Key>ItemRegolithAmmoniumMetavanadate</Key>
 			<Value>Métavanadate d'ammonium</Value>
-			<Description>NH4VO3, une poudre jaune pâle presque insoluble dans l'eau. Calcinez-le à 723 K ou plus pour obtenir du pentoxyde de vanadium et de l'ammoniac. Toxique, plus que la plupart des sels de vanadium quand on le respire.</Description>
+			<Description>NH4VO3, une poudre jaune pâle presque insoluble dans l'eau. Calcinez-le de 723 à 900 K pour obtenir du pentoxyde de vanadium et de l'ammoniac. Toxique, plus que la plupart des sels de vanadium quand on le respire.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithVanadiumPentoxide</Key>
@@ -1634,7 +1634,7 @@
 		<RecordThing>
 			<Key>StructureRegolithChlorinator</Key>
 			<Value>Chlorateur</Value>
-			<Description>Fabrique du tétrachlorure de titane. Le rutile et le carbone entrent sur la gaine, le chlore sur l'entrée de gaz ; à 1 100 K et plus il dégage de la vapeur de tétrachlorure et du monoxyde de carbone sur la sortie de gaz. Refroidissez ce flux dans une Chambre de condensation sous 409 K pour obtenir du tétrachlorure liquide pour la Cornue Kroll. Ce qui n'a pas réagi sort sur la gaine. Logique : Mode vaut 0 arrêt, 1 repos, 2 chauffe, 3 réaction. TemperatureSetting règle la cible du lit. Lisez Temperature, Pressure et les valeurs du tuyau de sortie pour la vapeur. ALIMENTATION : pointe à 20 kW pendant le chauffage du lit. Un câble normal supporte 5 kW, donc utilisez un câble 100 kW ou mieux. Construit avec des plaques d'acier ; un vrai chlorateur est une enveloppe d'acier garnie de briques.</Description>
+			<Description>Fabrique du tétrachlorure de titane. Le rutile et le carbone entrent sur la gaine, le chlore sur l'entrée de gaz ; de 1 100 à 1 323 K et à 400 kPa au plus il dégage de la vapeur de tétrachlorure et du monoxyde de carbone sur la sortie de gaz. Refroidissez ce flux dans une Chambre de condensation sous 409 K pour obtenir du tétrachlorure liquide pour la Cornue Kroll. Ce qui n'a pas réagi sort sur la gaine. Logique : Mode vaut 0 arrêt, 1 repos, 2 chauffe, 3 réaction. TemperatureSetting règle la cible du lit. Lisez Temperature, Pressure et les valeurs du tuyau de sortie pour la vapeur. ALIMENTATION : pointe à 20 kW pendant le chauffage du lit. Un câble normal supporte 5 kW, donc utilisez un câble 100 kW ou mieux. Construit avec des plaques d'acier ; un vrai chlorateur est une enveloppe d'acier garnie de briques.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithChlorinator</Key>
@@ -1659,7 +1659,7 @@
 		<RecordThing>
 			<Key>StructureRegolithLeadAcidBattery</Key>
 			<Value>Batterie au plomb</Value>
-			<Description>Un banc statique au plomb et à l'acide : peu coûteux à imprimer à partir de plomb et de fer, et plein d'acide il stocke plus qu'une Batterie de station, mais il ne fait rien tant qu'il n'a pas d'acide sulfurique. Amenez l'acide sulfurique par tuyau à son port de liquide et il se remplit tout seul (50 mol font un banc plein) ; en dessous d'un dixième plein il est mort, et sa capacité est proportionnelle à l'acide qu'il contient. Pour en démonter un, tirez son levier de vidange : l'acide est repompé par le même port dans le tuyau. La logistique est plus lourde que celle d'une Batterie de station, mais avec beaucoup d'acide c'est un moyen peu coûteux de produire du stockage en masse.</Description>
+			<Description>Un banc statique au plomb et à l'acide : peu coûteux à imprimer à partir de plomb et de fer, et plein d'acide il stocke plus qu'une Batterie de station, mais il ne fait rien tant qu'il n'a pas d'acide sulfurique. Amenez l'acide sulfurique par tuyau à son port de liquide et, tant qu'il est allumé, il se remplit tout seul (50 mol font un banc plein) ; en dessous d'un dixième plein il est mort, et sa capacité est proportionnelle à l'acide qu'il contient. Pour en démonter un, tirez son levier de vidange : l'acide est repompé par le même port dans le tuyau. La logistique est plus lourde que celle d'une Batterie de station, mais avec beaucoup d'acide c'est un moyen peu coûteux de produire du stockage en masse.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithHighPressureConverter</Key>
@@ -1689,7 +1689,7 @@
 		<RecordThing>
 			<Key>StructureRegolithClausConverter</Key>
 			<Value>Convertisseur catalytique</Value>
-			<Description>Un réacteur catalytique à lit fixe pour les réactions en phase gazeuse qui demandent un catalyseur solide : le gaz chaud passe sur un lit de granulés de catalyseur et réagit. Il n'a pas de chauffage : chauffez d'abord le gaz avec un échangeur de chaleur ou un chauffe tuyau (la plupart de ces réactions dégagent elles-mêmes de la chaleur). Le lit contient UN SEUL type de catalyseur à la fois : mettez-le dans le bac, et pour changer de réaction videz d'abord le lit avec le levier. Le catalyseur s'use lentement au passage du gaz, et quand il n'en reste plus la réaction s'arrête. Alumine : la réaction de Claus (sulfure d'hydrogène et dioxyde de soufre en soufre). Nickel : la réaction de Sabatier (dioxyde de carbone et hydrogène en méthane), et le craquage du méthane en hydrogène et carbone (le lit se cokéfie, donc il s'use plus vite). Cuivre : le dioxyde de soufre réduit par le monoxyde de carbone, et le procédé Deacon (acide chlorhydrique et oxygène en chlore). Minerai de cobalt : le dioxyde de soufre ou la vapeur de soufre réduits par l'hydrogène ou le méthane. Minerai de fer : la conversion du gaz à l'eau (monoxyde de carbone et vapeur en hydrogène). Lingot de fer : la réaction de Boudouard (monoxyde de carbone en carbone et dioxyde de carbone, plus froid et sous pression). Brûler le sulfure d'hydrogène en dioxyde de soufre et l'étape de Claus thermique n'ont pas besoin de catalyseur, et tournent aussi dans un four. Les produits sortent en gaz sur la sortie ; le carbone sort sous forme de Charbon. ALIMENTATION : une petite charge de commande seulement.</Description>
+			<Description>Un réacteur catalytique à lit fixe pour les réactions en phase gazeuse qui demandent un catalyseur solide : le gaz chaud passe sur un lit de granulés de catalyseur et réagit. Il n'a pas de chauffage : chauffez d'abord le gaz avec un échangeur de chaleur ou un chauffe tuyau (la plupart de ces réactions dégagent elles-mêmes de la chaleur). Le lit contient UN SEUL type de catalyseur à la fois : mettez-le dans le bac, et pour changer de réaction videz d'abord le lit avec le levier. Le catalyseur s'use lentement au passage du gaz, et quand il n'en reste plus la réaction s'arrête. Alumine : la réaction de Claus (sulfure d'hydrogène et dioxyde de soufre en soufre). Nickel : la réaction de Sabatier (dioxyde de carbone et hydrogène en méthane), et le craquage du méthane en hydrogène et carbone (le lit se cokéfie, donc il s'use plus vite). Cuivre : le dioxyde de soufre réduit par le monoxyde de carbone, et le procédé Deacon (acide chlorhydrique et oxygène en chlore). Minerai de cobalt : le dioxyde de soufre réduit par l'hydrogène ou le méthane, et la vapeur de soufre avec l'hydrogène en sulfure d'hydrogène. Minerai de fer : la conversion du gaz à l'eau (monoxyde de carbone et vapeur en hydrogène). Lingot de fer : la réaction de Boudouard (monoxyde de carbone en carbone et dioxyde de carbone, plus froid et sous pression). Brûler le sulfure d'hydrogène en dioxyde de soufre et l'étape de Claus thermique n'ont pas besoin de catalyseur, et tournent aussi dans un four. Les produits sortent en gaz sur la sortie ; le carbone sort sous forme de Charbon. ALIMENTATION : une petite charge de commande seulement.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMagneticSeparator</Key>
@@ -2165,8 +2165,8 @@
 		<RecordThing>
 			<Key>ItemRegolithTitaniumGasCanisterSmart</Key>
 			<Value>Bouteille de gaz Nv2 en titane</Value>
-			<Description>La bouteille de gaz est l'unité de livraison de {LINK:GasPage;gaz} de base des {LINK:Stationeers;Stationeers}. Évaluée à une pression standard de 16 000 kPa (160 atmosphères), les bouteilles de gaz vides peuvent être montées sur un {THING:DynamicGasCanisterEmpty} ou un {THING:StructureGasTankStorage} pour être rechargées.
-Faites attention à ne pas pressuriser au-delà de 20 MPa, sinon cela pourrait provoquer une explosion. En titane : tient trois fois la pression de la pièce standard.</Description>
+			<Description>La bouteille de gaz est l'unité de livraison de {LINK:GasPage;gaz} de base des {LINK:Stationeers;Stationeers}. Évaluée à trois fois la pression de la bouteille standard, les bouteilles de gaz vides peuvent être montées sur un {THING:DynamicGasCanisterEmpty} ou un {THING:StructureGasTankStorage} pour être rechargées.
+Faites attention à ne pas pressuriser au-delà de sa limite, sinon cela pourrait provoquer une explosion. En titane : tient trois fois la pression de la pièce standard.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithTitaniumLiquidCanisterSmart</Key>
@@ -2176,8 +2176,8 @@ Faites attention à ne pas pressuriser au-delà de 20 MPa, sinon cela pourrait p
 		<RecordThing>
 			<Key>ItemRegolithTitaniumGasCanisterEmpty</Key>
 			<Value>Bouteille de gaz en titane</Value>
-			<Description>La bouteille de gaz est l'unité de livraison de {LINK:GasPage;gaz} de base des {LINK:Stationeers;Stationeers}. Évaluée à une pression standard de 8 000 kPa (80 atmosphères), les bouteilles de gaz vides peuvent être montées sur un {THING:DynamicGasCanisterEmpty} ou un {THING:StructureGasTankStorage} pour être rechargées.
-Faites attention à ne pas pressuriser au-delà de 10 MPa, sinon cela pourrait provoquer une explosion. En titane : tient trois fois la pression de la pièce standard.</Description>
+			<Description>La bouteille de gaz est l'unité de livraison de {LINK:GasPage;gaz} de base des {LINK:Stationeers;Stationeers}. Évaluée à trois fois la pression de la bouteille standard, les bouteilles de gaz vides peuvent être montées sur un {THING:DynamicGasCanisterEmpty} ou un {THING:StructureGasTankStorage} pour être rechargées.
+Faites attention à ne pas pressuriser au-delà de sa limite, sinon cela pourrait provoquer une explosion. En titane : tient trois fois la pression de la pièce standard.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRegolithTitaniumLiquidCanisterEmpty</Key>
@@ -2187,12 +2187,12 @@ Faites attention à ne pas pressuriser au-delà de 10 MPa, sinon cela pourrait p
 		<RecordThing>
 			<Key>DynamicRegolithTitaniumGasCanisterEmpty</Key>
 			<Value>Réservoir de gaz portable en titane</Value>
-			<Description>Les réservoirs portables de gaz stockent du gaz. Pour en recharger un, fixez-le à un {THING:ItemTankConnector} en utilisant une {THING:ItemWrench}, puis connectez-le à un réseau de tuyaux. Essayez d'éviter de dépasser 10 MPa, sinon... boum. Une fois plein, vous pouvez recharger une {THING:ItemGasCanisterEmpty} en la fixant à la section rayée du réservoir. Vous pouvez également ventiler la vanne à débit variable du réservoir dans une pièce pour créer une atmosphère. En titane : tient trois fois la pression de la pièce standard.</Description>
+			<Description>Les réservoirs portables de gaz stockent du gaz. Pour en recharger un, fixez-le à un {THING:ItemTankConnector} en utilisant une {THING:ItemWrench}, puis connectez-le à un réseau de tuyaux. Essayez d'éviter de dépasser sa limite, trois fois celle d'un réservoir portable standard, sinon... boum. Une fois plein, vous pouvez recharger une {THING:ItemGasCanisterEmpty} en la fixant à la section rayée du réservoir. Vous pouvez également ventiler la vanne à débit variable du réservoir dans une pièce pour créer une atmosphère. En titane : tient trois fois la pression de la pièce standard.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>DynamicRegolithTitaniumGasTankAdvanced</Key>
 			<Value>Réservoir de gaz portable Nv2 en titane</Value>
-			<Description>Les réservoirs de gaz portables Nv2 sont isolés. Pour en remplir un, boulonnez-le à un {THING:ItemTankConnector} à l'aide d'une {THING:ItemWrench}, puis connectez-le à un réseau de canalisations. Essayez d'éviter de le pousser au-dessus de 20 MPa, ou vous aurez des surprises. Une fois qu'il est plein, vous pouvez recharger une {THING:ItemGasCanisterEmpty} en l'attachant à la section rayée du réservoir. Vous pouvez aussi ouvrir/fermer la vanne à débit variable du réservoir dans une pièce et créer une atmosphère. En titane : tient trois fois la pression de la pièce standard.</Description>
+			<Description>Les réservoirs de gaz portables Nv2 sont isolés. Pour en remplir un, boulonnez-le à un {THING:ItemTankConnector} à l'aide d'une {THING:ItemWrench}, puis connectez-le à un réseau de canalisations. Essayez d'éviter de le pousser au-dessus de sa limite, trois fois celle d'un réservoir portable Nv2 standard, ou vous aurez des surprises. Une fois qu'il est plein, vous pouvez recharger une {THING:ItemGasCanisterEmpty} en l'attachant à la section rayée du réservoir. Vous pouvez aussi ouvrir/fermer la vanne à débit variable du réservoir dans une pièce et créer une atmosphère. En titane : tient trois fois la pression de la pièce standard.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>DynamicRegolithTitaniumLiquidCanisterEmpty</Key>
@@ -2234,7 +2234,7 @@ Sous la couche de surface, le sol est de la {THING:ItemRegolithStone}, et la sur
 - Terre : criblez les Bidons de terre et les Réservoirs de terre dans un {THING:StructureRegolithTrommel}. Il produit du sable, du gravier, les minéraux propres à la terre et des résidus.
 - Résidus : déversez-les sur un {THING:StructureRegolithSpoilTip}, qui bâtit un tas de terrain réel.
 - Le minerai de fer et l'ilménite se cachent dans les résidus, le sable et le gravier : un {THING:StructureRegolithMagneticSeparator} les en extrait.
-- La glace et le soufre natif contenus dans la roche et le sol s’additionnent au concassage et au criblage : 50 mol font un morceau de glace.
+- La glace contenue dans la roche et le sol s’additionne au concassage et au criblage : 50 mol font un morceau de glace. Le soufre natif contenu dans la roche sort du {THING:StructureRegolithRockCrusher} sous forme d'objets {THING:ItemRegolithNativeSulphur}.
 - Le soufre natif pousse aussi en veines dans le sol de Mars, de Vénus et de Vulcain, des cristaux jaunes dans la roche ; minez-les comme des veines de glace. Sur Vénus et Vulcain, un tas miné commence à fondre aussitôt : mettez-le dans un sac.
 
 Ce que chaque monde contient, et en quelle quantité, se trouve sur la page {LINK:RegolithMineralsPage;minéraux par monde}. La page propre à chaque minéral indique où il se trouve.
@@ -2266,7 +2266,7 @@ Ce que chaque monde contient, et en quelle quantité, se trouve sur la page {LIN
 Tout appareil muni de tuyaux ou d'une atmosphère interne, du jeu ou de Regolith, peut indiquer le ratio ou les moles de n'importe quel gaz ou liquide, vanilla ou ajouté, avec une seule lecture d'emplacement : ls r0 d0 HASH("regolith:ammonia") 101. Chaque page de gaz et de liquide affiche son hachage. La liste complète des codes, et pourquoi le hachage vient en premier, sont sur {LINK:RegolithLogicPage;la page de logique}.
 
 {HEADER:Lire les recettes}
-Une température donnée pour une recette de four est la plus basse à laquelle elle tournera ; certaines réactions sont freinées par leur propre gaz produit, donc une chambre plus chaude ou une pression plus faible de ce gaz les rend plus rapides. Les quantités ne sont pas indiquées dans ces pages : les info-bulles des machines et les données des recettes donnent les quantités exactes. Les compositions du sol sont des premières ébauches et peuvent changer.
+Quand une seule température est donnée pour une recette de four, c'est la plus basse à laquelle elle tournera ; quand une plage est donnée, la recette s'arrête en dehors de la plage. Certaines réactions sont freinées par leur propre gaz produit, donc une chambre plus chaude ou une pression plus faible de ce gaz les rend plus rapides. Les quantités ne sont pas indiquées dans ces pages : les info-bulles des machines et les données des recettes donnent les quantités exactes. Les compositions du sol sont des premières ébauches et peuvent changer.
 			</Text>
 		</StationpediaPage>
 		<StationpediaPage>
@@ -2286,33 +2286,33 @@ Gros constituants : roche silicatée (sol 55 %, roche 79 %); oxyde de fer (sol
 - {THING:ItemRegolithAugite}: sol 3,0 %, roche 0,75 %
 - {THING:ItemRegolithOlivine}: sol 2,0 %, roche 0,50 %
 - {THING:ItemRegolithOrthopyroxene}: sol 2,0 %, roche 0,50 %
-- {THING:ItemRegolithPyrite}: roche 2,0 %
 - {THING:ItemRegolithHalite}: sol 2,0 %
+- {THING:ItemRegolithPyrite}: roche 2,0 %
 - {THING:ItemRegolithBassanite}: sol 1,5 %, roche 0,38 %
 - {THING:ItemRegolithOrthoclase}: sol 1,2 %, roche 0,30 %
 - {THING:ItemRegolithSiderite}: sol 1,0 %, roche 0,25 %
 - {THING:ItemRegolithAlunite}: sol 0,40 %, roche 0,80 %
 - {THING:ItemRegolithNativeSulphur}: roche 1,0 %
 - {THING:ItemRegolithPerchlorate}: sol 0,80 %
-- {THING:ItemRegolithJarosite}: sol 0,60 %, roche 0,15 % (traces)
 - charbon (carbone): sol 0,60 %, roche 0,15 % (traces)
+- {THING:ItemRegolithJarosite}: sol 0,60 %, roche 0,15 % (traces)
 - {THING:ItemRegolithLimestone}: sol 0,20 %, roche 0,50 %
-- {THING:ItemRegolithGreigite}: sol 0,40 %, roche 0,10 % (traces)
-- {THING:ItemRegolithMarcasite}: sol 0,40 %, roche 0,10 % (traces)
 - {THING:ItemRegolithBorax}: sol 0,40 %, roche 0,10 % (traces)
-- {THING:ItemRegolithSerpentine}: sol 0,40 %, roche 0,10 % (traces)
-- {THING:ItemRegolithMagnesite}: sol 0,40 %, roche 0,10 % (traces)
+- {THING:ItemRegolithGreigite}: sol 0,40 %, roche 0,10 % (traces)
 - {THING:ItemRegolithKieserite}: sol 0,40 %, roche 0,10 % (traces)
+- {THING:ItemRegolithMagnesite}: sol 0,40 %, roche 0,10 % (traces)
+- {THING:ItemRegolithMarcasite}: sol 0,40 %, roche 0,10 % (traces)
+- {THING:ItemRegolithSerpentine}: sol 0,40 %, roche 0,10 % (traces)
 - minerai de nickel: sol 0,24 %, roche 0,15 %
 - {THING:ItemRegolithApatite}: sol 0,30 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithFluorite}: sol 0,15 %, roche 0,20 %
-- {THING:ItemRegolithVanadiferousMagnetite}: sol 0,20 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithChalcopyrite}: sol 0,20 %, roche moins de 0,1 % (traces)
+- {THING:ItemRegolithVanadiferousMagnetite}: sol 0,20 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithBornite}: sol 0,10 %, roche moins de 0,1 % (traces)
 - minerai de cuivre: sol moins de 0,1 %
 - {THING:ItemRegolithLautarite}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
-- {THING:ItemRegolithSphalerite}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithMalachite}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
+- {THING:ItemRegolithSphalerite}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithSpodumene}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithSodiumBromide}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithLithiumCarbonate}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
@@ -2324,18 +2324,19 @@ Gros constituants : roche silicatée (sol 77 %, roche 69 %); oxyde de fer (sol
 - {THING:ItemRegolithAnorthite}: sol 8,0 %, roche 14 %
 - {THING:ItemRegolithIlmenite}: sol 3,0 %, roche 5,0 %
 - {THING:ItemRegolithAlbite}: sol 2,0 %, roche 0,50 %
-- {THING:ItemRegolithOlivine}: sol 2,0 %, roche 0,50 %
 - {THING:ItemRegolithAugite}: sol 2,0 %, roche 0,50 %
+- {THING:ItemRegolithOlivine}: sol 2,0 %, roche 0,50 %
 - {THING:ItemRegolithOrthopyroxene}: sol 2,0 %, roche 0,50 %
 - {THING:ItemRegolithTroilite}: sol 1,0 %, roche 1,0 %
+- métal fer-nickel, sous forme de {THING:ItemDirtyOre} (à séparer dans la centrifugeuse): sol 0,50 %, roche 0,12 %
 - {THING:ItemRegolithPyrrhotite}: sol 0,50 %, roche 0,12 % (traces)
 - {THING:ItemRegolithVanadiferousMagnetite}: sol 0,30 %, roche moins de 0,1 % (traces)
 - minerai de nickel: sol 0,18 %, roche 0,12 %
 - {THING:ItemRegolithApatite}: sol 0,20 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithFluorite}: sol moins de 0,1 %, roche 0,15 %
 - {THING:ItemRegolithPentlandite}: sol 0,10 %, roche moins de 0,1 % (traces)
-- {THING:ItemRegolithChalcopyrite}: sol moins de 0,1 %, roche moins de 0,1 %
 - {THING:ItemRegolithBornite}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
+- {THING:ItemRegolithChalcopyrite}: sol moins de 0,1 %, roche moins de 0,1 %
 - minerai de cuivre: roche moins de 0,1 %
 - {THING:ItemRegolithSpodumene}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
 
@@ -2369,17 +2370,17 @@ Gros constituants : roche silicatée (sol 72 %, roche 77 %); oxyde de fer (sol
 - {THING:ItemRegolithCalciumSulphide}: sol 2,0 %, roche 0,50 %
 - {THING:ItemRegolithNiningerite}: sol 2,0 %, roche 0,50 %
 - {THING:ItemRegolithOlivine}: sol 2,0 %, roche 0,50 %
-- {THING:ItemRegolithAugite}: sol 1,0 %, roche 0,25 %
 - charbon (carbone): sol 1,0 %, roche 0,25 %
+- {THING:ItemRegolithAugite}: sol 1,0 %, roche 0,25 %
 - minerai de cuivre: sol 0,45 %, roche 0,60 %
 - {THING:ItemRegolithPyrrhotite}: sol 0,50 %, roche 0,12 % (traces)
 - minerai de nickel: sol 0,24 %, roche 0,30 %
 - {THING:ItemRegolithFluorite}: sol 0,12 %, roche 0,30 %
 - {THING:ItemRegolithBornite}: sol 0,30 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithPentlandite}: sol 0,30 %, roche moins de 0,1 % (traces)
-- {THING:ItemRegolithSphalerite}: sol 0,20 %, roche moins de 0,1 % (traces)
-- {THING:ItemRegolithChalcopyrite}: sol 0,20 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithApatite}: sol 0,20 %, roche moins de 0,1 % (traces)
+- {THING:ItemRegolithChalcopyrite}: sol 0,20 %, roche moins de 0,1 % (traces)
+- {THING:ItemRegolithSphalerite}: sol 0,20 %, roche moins de 0,1 % (traces)
 - minerai d'argent: sol moins de 0,1 %, roche moins de 0,1 %
 - minerai d'or: sol moins de 0,1 %, roche moins de 0,1 %
 - {THING:ItemRegolithSpodumene}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
@@ -2422,8 +2423,8 @@ Gros constituants : roche silicatée (sol 10 %, roche 6,0 %); glace d'eau (sol
 - {THING:ItemRegolithAmmoniumSulphate}: sol 4,0 %, roche 4,0 %
 - {THING:ItemRegolithMethaneClathrate}: sol 2,2 %, roche 4,4 %
 - {THING:ItemRegolithClay}: sol 3,0 %, roche 2,0 %
-- {THING:ItemRegolithNiter}: sol 3,0 %, roche 1,0 %
 - {THING:ItemRegolithAmmoniumChloride}: sol 2,0 %, roche 2,0 %
+- {THING:ItemRegolithNiter}: sol 3,0 %, roche 1,0 %
 - {THING:ItemRegolithAmmoniaHydrate}: roche 3,0 %
 - {THING:ItemRegolithHalite}: sol 0,50 %, roche 0,50 %
 - {THING:ItemRegolithPyrrhotite}: sol 0,30 %, roche moins de 0,1 % (traces)
@@ -2443,16 +2444,16 @@ Gros constituants : roche silicatée (sol 47 %, roche 47 %); oxyde de fer (sol
 - {THING:ItemRegolithDolomite}: roche 2,0 %
 - {THING:ItemRegolithMagnetite}: roche 1,0 %
 - {THING:ItemRegolithSiderite}: sol 0,80 %, roche 0,20 %
-- {THING:ItemRegolithPyrrhotite}: sol 0,40 %, roche 0,10 %
 - {THING:ItemRegolithMarcasite}: sol 0,40 %, roche 0,10 % (traces)
+- {THING:ItemRegolithPyrrhotite}: sol 0,40 %, roche 0,10 %
 - {THING:ItemRegolithSylvite}: sol 0,40 %, roche 0,10 % (traces)
 - {THING:ItemRegolithBorax}: sol 0,30 %, roche moins de 0,1 % (traces)
-- {THING:ItemRegolithVanadiferousMagnetite}: sol 0,20 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithMalachite}: sol 0,20 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithSpodumene}: sol 0,20 %, roche moins de 0,1 % (traces)
+- {THING:ItemRegolithVanadiferousMagnetite}: sol 0,20 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithLautarite}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
-- {THING:ItemRegolithSphalerite}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
 - {THING:ItemRegolithLithiumCarbonate}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
+- {THING:ItemRegolithSphalerite}: sol moins de 0,1 %, roche moins de 0,1 % (traces)
 			</Text>
 		</StationpediaPage>
 		<StationpediaPage>
@@ -2523,7 +2524,7 @@ Ce sont trois hydrates du sulfate de calcium. La chaleur retire l'eau ; l'eau d
 - Le chlorure de calcium (anhydre) fait office d'accélérateur de prise dans le béton.
 
 {HEADER:L'Usine de préfabrication}
-Placez un moule sur la gaine de l'{THING:StructureRegolithPrecastPlant} pour choisir le produit (dalle, dalle à fenêtre, rampe, bloc, plusieurs tailles de bloc). Chacun peut être coulé avec un liant différent. Pour un bloc :
+Placez un moule sur la gaine de l'{THING:StructureRegolithPrecastPlant} pour choisir le produit (dalle, dalle à fenêtre, rampe ou bloc ; toutes les tailles de fondation se construisent avec le même kit de bloc). Chacun peut être coulé avec un liant différent. Pour un bloc :
 - Portland : ciment Portland, gravier, sable et eau, avec un peu de chlorure de calcium anhydre comme accélérateur.
 - Chaux-pouzzolane : chaux vive, pouzzolane, gravier, sable et eau.
 - Géopolymère : argile calcinée, silicate de sodium, hydroxyde de sodium, gravier et sable, avec un peu d'eau, durci à chaud.
@@ -2570,14 +2571,14 @@ Verre sodocalcique : le sable, la cendre de soude et le calcaire fondus au-dess
 {HEADER:Chlore et sodium}
 - Électrolyse de l'halite dans l'{THING:StructureRegolithElectrolyser}, au-dessus de 873 K : sodium et chlore gazeux (la cellule de Downs).
 - Le procédé Deacon dans un convertisseur catalytique : 4 HCl + O2 donnent 2 Cl2 + 2 H2O, 620 à 760 K, sur du cuivre (le vrai catalyseur).
-- Sodium + vapeur dans un four donne de la soude caustique (hydroxyde de sodium) et de l'hydrogène.
+- Sodium + vapeur dans un four de 400 à 453 K donne de la soude caustique (hydroxyde de sodium) et de l'hydrogène.
 
 {HEADER:Soude caustique et produits du chlore}
 Dans l'Absorbeur de gaz :
 - Chlore + solution d'hydroxyde de sodium donne une solution d'eau de Javel (275 à 310 K).
 - La solution de chlorate de sodium sur l'entrée d'eau de l'Electrolyzer du jeu donne de la solution de perchlorate de sodium et de l'hydrogène (NaClO3 + H2O donne NaClO4 + H2) ; l'hydrogène sort par la sortie de gaz et la solution par la sortie de liquide de la machine si elle en a une, sinon elle retourne dans le tuyau d'entrée. Le cristalliseur la sèche en {THING:ItemRegolithSodiumPerchlorate}, qu'un four au-dessus de 763 K décompose en oxygène et en sel (NaClO4 donne NaCl + 2 O2).
 - La solution de sulfate de sodium sur l'entrée de l'Electrolyzer du jeu, avec un tuyau sur la seconde entrée de la machine, se scinde en acide sulfurique et soude caustique : Na2SO4 + 3 H2O donne H2SO4 + 2 NaOH + H2 + 1/2 O2. L'acide retourne dans le premier tuyau d'entrée avec l'eau que la solution rend, la solution d'hydroxyde de sodium va dans le second tuyau d'entrée, et l'hydrogène et l'oxygène sortent ensemble par la sortie de gaz. Il faut environ 493 kJ par mole de sulfate de sodium (la chaleur de neutralisation à l'envers, plus la scission d'une mole d'eau) ; une cellule réelle en demande environ 1 325, le reste perdu en tension et en chaleur, et donne un acide à 20 à 29 % et une soude à 15 à 30 % là où ceci donne l'acide pur. Les électrodes revêtues et la membrane échangeuse d'ions ne sont pas modélisées. Sans tuyau sur la seconde entrée, la machine fait ce qu'elle faisait avant.
-- Hydroxyde de lithium : une {THING:StructureRegolithPrecipitationTank} entre 268 et 283 K donne une solution d'hydroxyde de lithium et du {THING:ItemRegolithGlaubersSalt} à partir de sulfate de lithium, de soude en solution et d'eau ; une {THING:StructureRegolithLeachTank} fait la solution avec de la chaux éteinte, du carbonate de lithium et beaucoup d'eau. Le cristalliseur donne de l'{THING:ItemRegolithLithiumHydroxideMonohydrate}, qu'un four sèche en {THING:ItemRegolithLithiumHydroxide} ; celui-ci capte le dioxyde de carbone dans un {THING:StructureRegolithGasAbsorber}. La solution d'aluminate de sodium entre 328 et 348 K dans la cuve donne la moitié de son aluminium en hydroxyde humide ; le reste est à recycler.
+- Hydroxyde de lithium : une {THING:StructureRegolithPrecipitationTank} entre 268 et 283 K donne une solution d'hydroxyde de lithium et du {THING:ItemRegolithGlaubersSalt} à partir de sulfate de lithium, de soude en solution et d'eau (la cuve n'a qu'un chauffage et ne peut pas refroidir : la liqueur doit arriver froide ou la cuve doit se trouver dans un endroit froid) ; une {THING:StructureRegolithLeachTank} fait la solution avec de la chaux éteinte, du carbonate de lithium et beaucoup d'eau. Le cristalliseur donne de l'{THING:ItemRegolithLithiumHydroxideMonohydrate}, qu'un four sèche en {THING:ItemRegolithLithiumHydroxide} ; celui-ci capte le dioxyde de carbone dans un {THING:StructureRegolithGasAbsorber}. La solution d'aluminate de sodium entre 328 et 348 K dans la cuve donne la moitié de son aluminium en hydroxyde humide ; le reste est à recycler.
 - {THING:StructureRegolithCo2Rack} : un cadre mural passif. Utilisez de l'{THING:ItemRegolithLithiumHydroxide} ou du {THING:ItemRegolithSodiumPeroxide} dessus (jusqu'à 10, un seul type à la fois) ; il retire le dioxyde de carbone de l'air qui l'entoure, dedans comme dehors. L'hydroxyde de lithium (2 LiOH + CO2 donne Li2CO3 + H2O) dégage vapeur et chaleur et rend du {THING:ItemRegolithLithiumCarbonate} ; le peroxyde de sodium (2 Na2O2 + 2 CO2 donne 2 Na2CO3 + O2) dégage de l'oxygène et de la chaleur et rend du {THING:ItemRegolithSodiumCarbonate}.
 - {THING:StructureRegolithOxygenCandle} : un brûleur réutilisable de chandelles à oxygène, sans courant ni données. Utilisez dessus jusqu'à 10 {THING:ItemRegolithSodiumChlorate} et 1 lingot de fer, puis appuyez sur l'allumeur. Une fois allumé, il brûle seul et ne peut pas être arrêté : 2 NaClO3 donne 2 NaCl + 3 O2, le fer (3 Fe + 2 O2 donne Fe3O4) brûlant comme combustible ; une charge pleine dure environ 5 minutes, dégage de l'oxygène et environ 1,1 MJ de chaleur, et sa flamme enflamme l'air inflammable. Il laisse du {THING:ItemRegolithHalite} et de la {THING:ItemRegolithMagnetite}.
 - L'eau de Javel se décompose à partir de 343 K, où qu'elle soit : 3 NaOCl donne NaClO3 + 2 NaCl, en solutions de chlorate de sodium et de chlorure de sodium. C'est lent : la moitié disparaît en 30 heures environ à 343 K et en 2 heures à 373 K.
@@ -2592,7 +2593,7 @@ Dans l'Absorbeur de gaz :
 
 {HEADER:Cendre de soude}
 Deux vraies voies, toutes deux ici :
-- Leblanc : le sulfate de sodium (venant de Hargreaves) est réduit par le carbone dans un four au-dessus de 1 273 K en sulfure de sodium ; avec de la chaux vive et du dioxyde de carbone au-dessus de 1 223 K il devient de la cendre noire. Lixiviez la cendre noire dans une Cuve de lixiviation : la solution de soude sort, le sulfure de calcium reste. Le sulfure de calcium donne du sulfure d'hydrogène avec le HCl et alimente le procédé de Claus.
+- Leblanc : le sulfate de sodium (venant de Hargreaves) est réduit par le carbone dans un four au-dessus de 1 273 K en sulfure de sodium ; avec de la chaux vive et du dioxyde de carbone de 1 223 à 1 273 K il devient de la cendre noire. Lixiviez la cendre noire dans une Cuve de lixiviation : la solution de soude sort, le sulfure de calcium reste. Le sulfure de calcium donne du sulfure d'hydrogène avec le HCl et alimente le procédé de Claus.
 - Solvay : saumure de chlorure de sodium + ammoniac + dioxyde de carbone dans l'Absorbeur de gaz donne du bicarbonate de sodium humide et une solution de chlorure d'ammonium. Lavez-le à l'eau dans un filtre à bande (à froid suffit ; environ un dixième se dissout et se perd) et séchez le gâteau ; séché sans lavage, il devient brut et doit être remouillé dans une cuve de lixiviation puis lavé. Calcinez le bicarbonate au-dessus de 450 K pour obtenir de la cendre de soude. L'ammoniac est récupéré du chlorure d'ammonium avec de la chaux vive (420 à 600 K).
 La cendre de soude et la soude monohydratée se dissolvent avec de l'eau dans une cuve de lixiviation et redonnent une solution de soude.
 La cendre de soude est le fondant du verre et la base du silicate de sodium (cendre de soude + sable au-dessus de 1 273 K), le verre soluble utilisé dans le béton géopolymère.
@@ -2666,7 +2667,7 @@ Le sable avec du carbone dans un four au-dessus de 1 973 K donne des lingots d
 {HEADER:Aluminium}
 L'aluminium est fait à partir d'alumine, et l'alumine a plusieurs voies, chacune à partir d'une roche différente :
 - Argile : cuisez au-dessus de 873 K en argile calcinée, puis lixiviez-la dans une {THING:StructureRegolithLeachTank} avec de l'acide chlorhydrique (donnant une saumure de chlorure d'aluminium) ou de l'acide sulfurique (sulfate d'aluminium). Récupérez le sel dans le Cristalliseur, puis grillez-le : le chlorure d'aluminium au-dessus de 1 173 K donne de l'alumine et du chlorure d'hydrogène ; le sulfate d'aluminium au-dessus de 1 100 K donne de l'alumine, du dioxyde de soufre et de la vapeur.
-- Anorthite : lixiviez à l'acide chlorhydrique pour obtenir des saumures de chlorure d'aluminium et de chlorure de calcium ; ou frittez-la avec de la chaux vive à 1 573 K en aluminate fritté et lixiviez-le avec une solution de carbonate de sodium. Dans une cuve de précipitation maintenue sous 360 K, avec de l'eau et du dioxyde de carbone à l'entrée de gaz, cette liqueur précipite alors de l'hydroxyde d'aluminium humide. Lavez-le dans un filtre à bande avec de l'eau à 343 K au moins, séchez-le et calcinez-le au-dessus de 573 K en alumine.
+- Anorthite : lixiviez à l'acide chlorhydrique pour obtenir des saumures de chlorure d'aluminium et de chlorure de calcium ; ou frittez-la avec de la chaux vive de 1 573 à 1 673 K en aluminate fritté et lixiviez-le avec une solution de carbonate de sodium. Dans une cuve de précipitation maintenue sous 360 K, avec de l'eau et du dioxyde de carbone à l'entrée de gaz, cette liqueur précipite alors de l'hydroxyde d'aluminium humide. Lavez-le dans un filtre à bande avec de l'eau à 343 K au moins, séchez-le et calcinez-le au-dessus de 573 K en alumine.
 - Alunite : grillez au-dessus de 1 100 K en alunite grillée, puis lixiviez-la à l'eau : alumine plus solution de sulfate de potassium.
 - Albite et orthose : digérez à chaud avec de l'acide sulfurique pour obtenir du sulfate d'aluminium ; il reste de la silice.
 Puis l'{THING:StructureRegolithElectrolyser} : l'alumine et le carbone avec un peu de cryolite comme fondant donnent de l'aluminium et du dioxyde de carbone au-dessus de 1 200 K (Hall-Héroult). Placez d'abord une barre omnibus ; elle s'use pendant que la cellule fonctionne. Sans cryolite la cellule tourne à 40 % de sa vitesse. La cryolite est fabriquée dans un four à 573 à 1 000 K à partir d'alumine, d'halite et de fluorure d'hydrogène (qui vient de la fluorine et de l'acide sulfurique).
@@ -2679,7 +2680,7 @@ Puis l'{THING:StructureRegolithElectrolyser} : l'alumine et le carbone avec un 
 
 {HEADER:Titane}
 - L'ilménite donne du rutile et du fer spongieux, soit fondue avec du carbone à 1 273 K, soit réduite à l'hydrogène à 1 073 à 1 473 K.
-- Chlorateur : le rutile, le carbone et le chlore gazeux, au-dessus de 1 100 K, donnent de la vapeur de tétrachlorure de titane et du monoxyde de carbone. Refroidissez le flux sous 409 K dans une Chambre de condensation pour obtenir le liquide.
+- Chlorateur : le rutile, le carbone et le chlore gazeux, de 1 100 à 1 323 K et à 400 kPa au plus, donnent de la vapeur de tétrachlorure de titane et du monoxyde de carbone. Refroidissez le flux sous 409 K dans une Chambre de condensation pour obtenir le liquide.
 - Cornue Kroll : le tétrachlorure est réduit avec des lingots de magnésium sous argon ou hélium : éponge de titane et chlorure de magnésium. Le chlorure de magnésium retourne à l'Électrolyseur, donc le magnésium est recyclé. L'argon vient du Capteur de gaz traces ; l'hélium d'un marchand convient aussi. L'éponge ne sort qu'après une cuisson sous vide de 20 secondes (sous 2 kPa), et est fondue en lingots de titane (deux par élément d'éponge).
 - Les lingots de titane entrent dans le garnissage : Convertisseur catalytique haute pression.
 
@@ -2693,7 +2694,7 @@ Puis l'{THING:StructureRegolithElectrolyser} : l'alumine et le carbone avec un 
 - Grillage à la soude, dans un four à 1 073 K ou plus avec de l'oxygène : V2O3 + Na2CO3 + O2 donnent 2 NaVO3 + CO2, et la magnétite devient de l'oxyde de fer brun-rouge. Le grillage réel emploie plus de soude, ne convertit que 65 à 85 % du vanadium et est suivi d'une épuration du chrome, de la silice et de l'alumine ; rien de cela n'est modélisé.
 - Lessivez le grillé à l'eau dans une cuve de lixiviation : solution de métavanadate de sodium, l'oxyde de fer reste sous forme de minerai de fer.
 - Précipitation : la solution de métavanadate de sodium avec une solution de sulfate d'ammonium donne du métavanadate d'ammonium dans une cuve de précipitation (288 à 308 K) ; lavez-le dans un filtre à bande.
-- Calcinez le métavanadate d'ammonium dans un four à 723 K ou plus : pentoxyde de vanadium, ammoniac (à recycler) et vapeur.
+- Calcinez le métavanadate d'ammonium dans un four de 723 à 900 K : pentoxyde de vanadium, ammoniac (à recycler) et vapeur.
 - Le catalyseur : pentoxyde de vanadium cuit avec du sable (673 K) à 7 % sur silice. C'est le lit catalytique de l'Usine d'acide (procédé de contact) et de la réaction de l'oxyde nitrique avec l'ammoniac. Le catalyseur réel porte aussi un promoteur de sulfate de potassium ou de césium, qui est omis.
 - Le pentoxyde de vanadium, le métavanadate d'ammonium et la poussière du catalyseur sont toxiques si on les respire.
 			</Text>

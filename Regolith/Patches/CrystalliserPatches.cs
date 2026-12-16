@@ -286,11 +286,11 @@ namespace Murk.Regolith.Patches
                 lock (state)
                 {
                     bool empty = state.Stored.Values.Sum() <= 1e-3f;
-                    // Whole items only, except that once the brine is used up a leftover of half an item or more is rounded up.
+                    // Whole items only. A part item waits for the next batch: rounding it up would make matter out of nothing.
                     foreach (var p in state.Pending.ToList())
                     {
                         float v = p.Value;
-                        if (empty && v >= 0.5f && v < 1f && !Precipitates.TryGetWet(p.Key, out _)) { state.Pending[p.Key] = v = 1f; } // rounding a wet item up would make lithium
+                        if (empty && v >= 0.999f && v < 1f) state.Pending[p.Key] = v = 1f;
                         if (!FullStacks.Waits(machine, p.Key, v) && v >= 1f && v > items) { items = v; salt = p.Key; }
                     }
                 }

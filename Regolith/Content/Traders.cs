@@ -137,6 +137,7 @@ namespace Murk.Regolith.Content
             {
                 var file = JsonConvert.DeserializeObject<File_>(File.ReadAllText(_path));
                 AddWorldStones(file);
+                StoneImportPrice.Clear();
                 var ids = new HashSet<string>(file.All.Select(t => t.Id));
                 TraderData.AllTraderData.RemoveAll(t => t != null && ids.Contains(t.Id)); // game data can load more than once
 
@@ -174,13 +175,17 @@ namespace Murk.Regolith.Content
                             ItemPoolData = new RandomPoolData { Index = wanted[i].BuyPool.HasValue ? OwnBuyPools + wanted[i].BuyPool.Value : BuyPools + i % buyPools },
                         });
                     for (int i = 0; i < forSale.Count; i++)
-                        trader.SellData.Add(new SellData
+                    {
+                        var listing = new SellData
                         {
                             Value = forSale[i].Sell,
                             Stock = new StockData { Min = forSale[i].Min, Max = forSale[i].Max, Bulk = forSale[i].Bulk },
                             SellingItem = new SellItem { PrefabName = forSale[i].Prefab },
                             ItemPoolData = new RandomPoolData { Index = forSale[i].Pool.HasValue ? OwnSellPools + forSale[i].Pool.Value : SellPools + i % sellPools },
-                        });
+                        };
+                        trader.SellData.Add(listing);
+                        StoneImportPrice.Note(listing, forSale[i].Prefab);
+                    }
 
                     trader.Initialize(null);
                     trader.Validate(); // the game has already validated its own traders by now; this is what puts the buying listings into their pools

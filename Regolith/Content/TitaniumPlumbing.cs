@@ -97,7 +97,7 @@ namespace Murk.Regolith.Content
                         var piece = vanilla == null ? null : Structure(sources, vanilla, source, kit, finish, vanillaKit.IndexOf("Utility", StringComparison.Ordinal) >= 0);
                         if (piece != null) { kit.Constructables.Add(piece); Pipes.Add(piece.PrefabHash); made++; } else skipped++;
                     }
-                    Plugin.Log.LogInfo($"[Regolith] {kit.PrefabName}: {kit.Constructables.Count} of the {offered.Count} pieces of {vanillaKit} ({string.Join(", ", offered.Where(o => o != null).Select(o => o.PrefabName))}).");
+                    Plugin.Debug($"{kit.PrefabName}: {kit.Constructables.Count} of the {offered.Count} pieces of {vanillaKit} ({string.Join(", ", offered.Where(o => o != null).Select(o => o.PrefabName))}).");
                 }
 
                 foreach (var name in SmartCanisters)
@@ -186,7 +186,7 @@ namespace Murk.Regolith.Content
             mesh.SetTriangles(vessel.triangles.Select(t => t + offset).ToArray(), kept.Count);
             if (vn == null) mesh.RecalculateNormals();
             mesh.RecalculateBounds(); mesh.RecalculateTangents();
-            Plugin.Log.LogInfo($"[Regolith] {name}: kept {keptTris} of the vanilla body's triangles, {vessel.triangles.Length / 3} in the vessel, {kept.Count} vanilla submeshes.");
+            Plugin.Debug($"{name}: kept {keptTris} of the vanilla body's triangles, {vessel.triangles.Length / 3} in the vessel, {kept.Count} vanilla submeshes.");
             return mesh;
         }
 
@@ -260,7 +260,7 @@ namespace Murk.Regolith.Content
             go.AddComponent<MeshFilter>().sharedMesh = MetalWalls.Load(model, Vector3.zero);
             var r = go.AddComponent<MeshRenderer>();
             if (finish != null) r.sharedMaterial = finish;
-            Plugin.Log.LogInfo($"[Regolith] {t.PrefabName}: titanium bands added to the whole vanilla mesh.");
+            Plugin.Debug($"{t.PrefabName}: titanium bands added to the whole vanilla mesh.");
         }
 
         /// <summary>A canister: the smart ones whole, the portable ones with a vessel. Its own pressure limit is three times the vanilla one.</summary>
@@ -299,7 +299,7 @@ namespace Murk.Regolith.Content
                 {
                     float was = (float)field.GetValue(canister);
                     field.SetValue(canister, was * PressureFactor);
-                    Plugin.Log.LogInfo($"[Regolith] {name}: {was * PressureFactor:0.#} kPa (vanilla {was:0.#}).");
+                    Plugin.Debug($"{name}: {was * PressureFactor:0.#} kPa (vanilla {was:0.#}).");
                 }
                 else Plugin.Log.LogWarning($"[Regolith] {name}: no canister component or limit field ({canister != null}, {field != null}); it keeps the vanilla limit.");
             });

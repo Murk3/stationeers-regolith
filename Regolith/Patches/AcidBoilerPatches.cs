@@ -228,7 +228,7 @@ namespace Murk.Regolith.Patches
             lock (state)
             {
                 state.Pending.TryGetValue(sponge, out var sp); state.Pending.TryGetValue(ingot, out var ig);
-                bool latched; lock (BakeLatched) { BakeLatched.TryGetValue(f.ReferenceId, out latched); if (BakeDone(f.ReferenceId)) latched = true; if (sp < 0.01f && ig < 0.01f) latched = false; BakeLatched[f.ReferenceId] = latched; }
+                bool latched; lock (BakeLatched) { BakeLatched.TryGetValue(f.ReferenceId, out latched); if (state.Baked || BakeDone(f.ReferenceId)) latched = true; if (sp < 0.01f && ig < 0.01f) latched = false; BakeLatched[f.ReferenceId] = latched; state.Baked = latched; }
                 state.MeltWatts = 0f;
                 if (sp >= 0.01f)
                 {

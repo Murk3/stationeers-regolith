@@ -9,7 +9,7 @@ Under the surface layer the ground is {THING:ItemRegolithStone}, and the surface
 - Soil: screen Soil Cans and Dirt Canisters in a {THING:StructureRegolithTrommel}. It makes sand, gravel, the soil's own minerals and tailings.
 - Tailings: dump them on a {THING:StructureRegolithSpoilTip}, which builds a heap of real terrain.
 - Iron ore and ilmenite hide in tailings, sand and gravel: a {THING:StructureRegolithMagneticSeparator} pulls them out.
-- Ice and native sulphur held in rock and soil add up as you crush and screen: 50 mol makes one ice item.
+- Ice held in rock and soil adds up as you crush and screen: 50 mol makes one ice item. Native sulphur held in rock comes out of the {THING:StructureRegolithRockCrusher} as {THING:ItemRegolithNativeSulphur} items.
 - Native sulphur also grows as veins in the ground on Mars, Venus and Vulcan, yellow crystals in rock; mine them like ice veins. On Venus and Vulcan a mined pile starts melting at once: get it into a pack.
 
 What each world holds, and how much, is on the {LINK:RegolithMineralsPage;minerals by world} page. Each mineral's own page says where it is found.
@@ -41,4 +41,4 @@ What each world holds, and how much, is on the {LINK:RegolithMineralsPage;minera
 Any device with pipes or an internal atmosphere, the game's own or Regolith's, can report the ratio or the moles of any gas or liquid, vanilla or modded, with one slot read: ls r0 d0 HASH("regolith:ammonia") 101. Every gas and liquid page shows its hash. The full list of codes, and why the hash comes first, are on {LINK:RegolithLogicPage;the logic page}.
 
 {HEADER:Reading the recipes}
-A temperature given for a kiln recipe is the lowest it will run at; some reactions are held back by their own product gas, so a hotter chamber or a lower pressure of that gas makes them faster. Quantities are not listed in these pages: the machines' tooltips and the recipe data have the exact amounts. The ground compositions are first drafts and may change.
+Where one temperature is given for a kiln recipe, it is the lowest it will run at; where a range is given, the recipe stops outside the range. Some reactions are held back by their own product gas, so a hotter chamber or a lower pressure of that gas makes them faster. Quantities are not listed in these pages: the machines' tooltips and the recipe data have the exact amounts. The ground compositions are first drafts and may change.

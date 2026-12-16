@@ -96,12 +96,7 @@ namespace Murk.Regolith.Patches
             if (Murk.Regolith.Multiplayer.IsClient || !Assets.Scripts.GameManager.RunSimulation) return;
             if (_st == null) _st = GetComponent<Structure>();
             if (_st == null || _st.ReferenceId == 0L || _st.IsBroken || !_st.IsStructureCompleted) return;
-            if (_born < 0f)
-            {
-                _born = Time.time;
-                bool back = CladdingBackingPatch.HasBacking(_st, _st.ThingTransformPosition, _st.ThingTransform.forward, out _);
-                Plugin.Log.LogInfo($"[Regolith] Cladding seen: {_st.PrefabName} {_st.ReferenceId} at {_st.ThingTransformPosition:0.00}, facing {_st.ThingTransform.forward:0.00}, backing {(back ? "found" : "NOT found")}.");
-            }
+            if (_born < 0f) _born = Time.time;
             if (Time.time - _born < 20f) return;
             try
             {

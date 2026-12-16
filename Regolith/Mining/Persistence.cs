@@ -145,7 +145,8 @@ namespace Murk.Regolith.Mining
             catch (Exception e) { Plugin.Log.LogError($"[Regolith] Could not read {System.IO.Path.GetFileName(path)}: " + e.Message); return null; }
         }
 
-        public static void Read(string savePath)
+        /// <summary>Drops everything recorded about the machines and stacks of the world that was loaded.</summary>
+        public static void Forget()
         {
             Mining.CanisterContents.Restore(null); // a save without a sidecar starts with nothing recorded
             Murk.Regolith.Patches.RockCrusher.Restore(null);
@@ -173,6 +174,11 @@ namespace Murk.Regolith.Mining
             Mining.StackRegions.Restore(null);
             Murk.Regolith.Patches.Co2Racks.Restore(null);
             Murk.Regolith.Patches.OxygenCandles.Restore(null);
+        }
+
+        public static void Read(string savePath)
+        {
+            Forget(); // a save without a sidecar starts with nothing recorded
             Murk.Regolith.Patches.SolutionHeat.OldSave = true; // until its sidecar says otherwise; this runs before the world loads
             Murk.Regolith.Patches.SolutionHeat.Converted = Murk.Regolith.Patches.SolutionHeat.LeftAlone = 0;
             Murk.Regolith.Patches.PrecipitationTankOldStagePatch.OldSave = true;   // the same: until its sidecar says otherwise
@@ -262,6 +268,13 @@ namespace Murk.Regolith.Mining
     internal static class LoadGamePatch
     {
         private static void Prefix(string path) => Sidecar.Read(path);
+    }
+
+    // Leaving a world sets the game's reference ids back to 1: what is kept by id here would otherwise attach itself to the next world's machines.
+    [HarmonyPatch(typeof(Referencable), nameof(Referencable.ClearReferences))]
+    internal static class LeaveWorldPatch
+    {
+        private static void Postfix() => Sidecar.Forget();
     }
 
     // SaveHelper.Save is private and async; a prefix runs while the game tick is paused for saving.

@@ -34,10 +34,28 @@ namespace Murk.Regolith.Patches
         public const float ClinkerPerGypsum = 19f;
         public const float GypsumCap = 60f;
         public static float Gypsum(Thing t) => For(t)[Outputs.Length];
+        /// <summary>How much of the additive was fed as anhydrite, so that emptying hands back what went in.</summary>
+        public static int AnhydriteSlot => Outputs.Length + 2;
+
+        /// <summary>Sends one stack of the whole additive items held; false when there are none.</summary>
+        public static bool DrainAdditive(Thing machine, System.Func<Thing, DynamicThing, float, int> send)
+        {
+            var t = For(machine);
+            float anhydrite = Mathf.Min(t[AnhydriteSlot], t[Outputs.Length]), gypsum = t[Outputs.Length] - anhydrite;
+            bool dry = anhydrite + 1e-3f >= 1f;
+            float have = dry ? anhydrite : gypsum;
+            if (have + 1e-3f < 1f) return false;
+            var prefab = Prefab.Find<DynamicThing>(Animator.StringToHash(dry ? ContentRegistry.AnhydriteName : ContentRegistry.GypsumName));
+            if (prefab == null) return false;
+            int sent = send(machine, prefab, Mathf.Floor(have + 1e-3f));
+            t[Outputs.Length] = Mathf.Max(0f, t[Outputs.Length] - sent);
+            if (dry) t[AnhydriteSlot] = Mathf.Max(0f, t[AnhydriteSlot] - sent);
+            return true;
+        }
 
         public static float[] For(Thing t)
         {
-            if (!Totals.TryGetValue(t.ReferenceId, out var a)) Totals[t.ReferenceId] = a = new float[Outputs.Length + 2]; // the slot after the outputs is the gypsum credit, the last the sulphur recovered from kits (moles); neither is an output item
+            if (!Totals.TryGetValue(t.ReferenceId, out var a)) Totals[t.ReferenceId] = a = new float[Outputs.Length + 3]; // the slot after the outputs is the gypsum credit, the last the sulphur recovered from kits (moles); neither is an output item
             return a;
         }
 
@@ -55,7 +73,8 @@ namespace Murk.Regolith.Patches
             foreach (var kv in saved)
                 if (kv.Value != null && kv.Value.Length > 0)
                 {
-                    var padded = new float[Outputs.Length + 2]; // older saves had fewer slots
+                    var padded = new float[Outputs.Length + 3]; // older saves had fewer slots
+                    const int BeforeSpodumene = 66;             // the outputs before spodumene was added; saves of then have no anhydrite slot
                     const int BeforeSphalerite = 65;            // the outputs before sphalerite was added
                     const int BeforeVanadium = 64;              // the outputs before vanadiferous magnetite was added
                     const int BeforeEuropaSalts = 61;           // the outputs before sodium sulphate, Glauber's salt and bischofite were added
@@ -67,7 +86,8 @@ namespace Murk.Regolith.Patches
                     const int BeforeCompounds = 24;             // the outputs before the compound minerals were added; the gypsum credit and the sulphur slot sat right after them
                     const int BeforeAlunite = 22;               // the outputs before alunite and coal were added; the gypsum credit and the sulphur slot sat right after them
                     const int BeforeFluorite = 21;              // the outputs before fluorite was added; the gypsum credit sat right after them
-                    if (kv.Value.Length == BeforeSphalerite + 2) { System.Array.Copy(kv.Value, padded, BeforeSphalerite); padded[Outputs.Length] = kv.Value[BeforeSphalerite]; padded[Outputs.Length + 1] = kv.Value[BeforeSphalerite + 1]; }
+                    if (kv.Value.Length == BeforeSpodumene + 2) { System.Array.Copy(kv.Value, padded, BeforeSpodumene); padded[Outputs.Length] = kv.Value[BeforeSpodumene]; padded[Outputs.Length + 1] = kv.Value[BeforeSpodumene + 1]; }
+                    else if (kv.Value.Length == BeforeSphalerite + 2) { System.Array.Copy(kv.Value, padded, BeforeSphalerite); padded[Outputs.Length] = kv.Value[BeforeSphalerite]; padded[Outputs.Length + 1] = kv.Value[BeforeSphalerite + 1]; }
                     else if (kv.Value.Length == BeforeVanadium + 2) { System.Array.Copy(kv.Value, padded, BeforeVanadium); padded[Outputs.Length] = kv.Value[BeforeVanadium]; padded[Outputs.Length + 1] = kv.Value[BeforeVanadium + 1]; }
                     else if (kv.Value.Length == BeforeEuropaSalts + 2) { System.Array.Copy(kv.Value, padded, BeforeEuropaSalts); padded[Outputs.Length] = kv.Value[BeforeEuropaSalts]; padded[Outputs.Length + 1] = kv.Value[BeforeEuropaSalts + 1]; }
                     else if (kv.Value.Length == BeforeDirtyOre + 2) { System.Array.Copy(kv.Value, padded, BeforeDirtyOre); padded[Outputs.Length] = kv.Value[BeforeDirtyOre]; padded[Outputs.Length + 1] = kv.Value[BeforeDirtyOre + 1]; }
@@ -150,7 +170,7 @@ namespace Murk.Regolith.Patches
             ContentRegistry.PortlandCementName, ContentRegistry.ClayName,
             ContentRegistry.AnorthiteName, ContentRegistry.IlmeniteName, "ItemCopperOre", "ItemLeadOre", "ItemNickelOre", "ItemSilverOre", "ItemGoldOre", "ItemCobaltOre", ContentRegistry.FluoriteName,
             ContentRegistry.AluniteName, "ItemCoalOre",
-            ContentRegistry.ChalcopyriteName, ContentRegistry.BorniteName, ContentRegistry.MalachiteName, ContentRegistry.GalenaName, ContentRegistry.PentlanditeName, ContentRegistry.NiterName, ContentRegistry.AmmoniumSulphateName, ContentRegistry.AmmoniumChlorideName, ContentRegistry.ApatiteName, ContentRegistry.KieseriteName, ContentRegistry.JarositeName, ContentRegistry.MagnetiteName, ContentRegistry.OlivineName, ContentRegistry.AugiteName, ContentRegistry.LithiumCarbonateName, ContentRegistry.OrthopyroxeneName, ContentRegistry.SerpentineName, ContentRegistry.MagnesiteName, ContentRegistry.DolomiteName, ContentRegistry.SylviteName, ContentRegistry.LautariteName, ContentRegistry.SodiumBromideName, ContentRegistry.PyrrhotiteName, ContentRegistry.GreigiteName, ContentRegistry.MarcasiteName, ContentRegistry.SideriteName, ContentRegistry.AlbiteName, ContentRegistry.OrthoclaseName, ContentRegistry.BoraxName, ContentRegistry.NiningeriteName, ContentRegistry.BassaniteName, ContentRegistry.CalciumSulphideName, ContentRegistry.NativeSulphurName, ContentRegistry.MethaneClathrateName, ContentRegistry.AmmoniaHydrateName, "ItemSiliconOre", Mining.Minerals.DirtyOre, ContentRegistry.SodiumSulphateName, ContentRegistry.GlaubersSaltName, ContentRegistry.BischofiteName, ContentRegistry.VanadiferousMagnetiteName, ContentRegistry.SphaleriteName,
+            ContentRegistry.ChalcopyriteName, ContentRegistry.BorniteName, ContentRegistry.MalachiteName, ContentRegistry.GalenaName, ContentRegistry.PentlanditeName, ContentRegistry.NiterName, ContentRegistry.AmmoniumSulphateName, ContentRegistry.AmmoniumChlorideName, ContentRegistry.ApatiteName, ContentRegistry.KieseriteName, ContentRegistry.JarositeName, ContentRegistry.MagnetiteName, ContentRegistry.OlivineName, ContentRegistry.AugiteName, ContentRegistry.LithiumCarbonateName, ContentRegistry.OrthopyroxeneName, ContentRegistry.SerpentineName, ContentRegistry.MagnesiteName, ContentRegistry.DolomiteName, ContentRegistry.SylviteName, ContentRegistry.LautariteName, ContentRegistry.SodiumBromideName, ContentRegistry.PyrrhotiteName, ContentRegistry.GreigiteName, ContentRegistry.MarcasiteName, ContentRegistry.SideriteName, ContentRegistry.AlbiteName, ContentRegistry.OrthoclaseName, ContentRegistry.BoraxName, ContentRegistry.NiningeriteName, ContentRegistry.BassaniteName, ContentRegistry.CalciumSulphideName, ContentRegistry.NativeSulphurName, ContentRegistry.MethaneClathrateName, ContentRegistry.AmmoniaHydrateName, "ItemSiliconOre", Mining.Minerals.DirtyOre, ContentRegistry.SodiumSulphateName, ContentRegistry.GlaubersSaltName, ContentRegistry.BischofiteName, ContentRegistry.VanadiferousMagnetiteName, ContentRegistry.SphaleriteName, ContentRegistry.SpodumeneName,
         };
     }
 
@@ -253,6 +273,7 @@ namespace Murk.Regolith.Patches
                 int qty = (int)gypsum.Quantity;
                 int take = Mathf.Min(qty, Mathf.FloorToInt(RockCrusher.GypsumCap - RockCrusher.Gypsum(__instance)));
                 RockCrusher.For(__instance)[RockCrusher.Outputs.Length] += take;
+                if (occupant.PrefabHash == Animator.StringToHash(ContentRegistry.AnhydriteName)) RockCrusher.For(__instance)[RockCrusher.AnhydriteSlot] += take;
                 Plugin.Debug($"Crusher {__instance.ReferenceId}: took {take} of {qty} gypsum as cement additive, now {RockCrusher.Gypsum(__instance):0.##}.");
                 if (take >= qty)
                 {
@@ -278,6 +299,7 @@ namespace Murk.Regolith.Patches
                 float needed = 1f / RockCrusher.ClinkerPerGypsum; // per item ground
                 if (t[RockCrusher.Outputs.Length] + 1e-4f >= needed)
                 {
+                    t[RockCrusher.AnhydriteSlot] -= needed * Mathf.Clamp01(t[RockCrusher.AnhydriteSlot] / t[RockCrusher.Outputs.Length]); // both kinds are used in proportion
                     t[RockCrusher.Outputs.Length] -= needed;
                     t[System.Array.IndexOf(RockCrusher.Outputs, ContentRegistry.PortlandCementName)] += 1f + needed;
                     Plugin.Debug($"Crusher {__instance.ReferenceId}: ground 1 clinker with {needed:0.###} gypsum to cement ({clinker.Quantity} left in the stack).");
@@ -321,9 +343,13 @@ namespace Murk.Regolith.Patches
         private static bool Prefix(Recycler __instance)
         {
             if (!RockCrusher.Is(__instance)) return true;
-            if (!GameManager.RunSimulation || !__instance.OnOff || !__instance.Powered) return false;
+            if (!GameManager.RunSimulation || !FullStacks.MayPutOut(__instance, __instance.OnOff, __instance.Powered)) return false;
 
-            if (__instance.IsNextExportReady) EmitOne(__instance);
+            if (__instance.IsNextExportReady)
+            {
+                EmitOne(__instance);
+                if (!__instance.OnOff && __instance.ExportSlot != null && __instance.ExportSlot.Occupant == null) FullStacks.Finished(__instance);
+            }
             if (__instance.CanBeginExport) OnServer.Interact(__instance.InteractExport, 1);
             return false;
         }

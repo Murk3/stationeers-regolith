@@ -685,7 +685,7 @@ namespace Murk.Regolith.Content
                         try
                         {
                             int removed = ore.Interactables == null ? 0 : ore.Interactables.RemoveAll(i => i != null && (i.Action == InteractableType.Button1 || i.Action == InteractableType.Button2));
-                            Plugin.Log.LogInfo($"[Regolith] {p.Name}: {removed} split button(s) removed from the R menu (vanilla ingots cannot be split).");
+                            Plugin.Debug($"{p.Name}: {removed} split button(s) removed from the R menu (vanilla ingots cannot be split).");
                         }
                         catch (System.Exception e) { Plugin.Log.LogWarning($"[Regolith] {p.Name}: split buttons not removed: {e.Message}"); }
                     }
@@ -2004,7 +2004,7 @@ namespace Murk.Regolith.Content
                     else if (value is System.Collections.IEnumerable list && !(value is string))
                         foreach (var item in list) if (item is Structure s) names.Add($"{f.Name}[]={s.PrefabName}");
                 }
-                Plugin.Log.LogInfo($"[Regolith] Placeholder kit {kit.PrefabName} (copy of {from}, {kit.GetType().Name}) builds: {(names.Count > 0 ? string.Join(", ", names) : "unknown")}.");
+                Plugin.Debug($"Placeholder kit {kit.PrefabName} (copy of {from}, {kit.GetType().Name}) builds: {(names.Count > 0 ? string.Join(", ", names) : "unknown")}.");
             }
             catch (Exception e)
             {

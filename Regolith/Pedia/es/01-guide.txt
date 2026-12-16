@@ -9,7 +9,7 @@ Bajo la capa superficial el terreno es {THING:ItemRegolithStone}, y la superfici
 - Suelo: cribe Latas de tierra y Recipientes de residuos en un {THING:StructureRegolithTrommel}. Produce arena, grava, los minerales propios del suelo y estériles.
 - Estériles: viértalos en una {THING:StructureRegolithSpoilTip}, que levanta un montón de terreno real.
 - El mineral de hierro y la ilmenita se esconden en los estériles, la arena y la grava: un {THING:StructureRegolithMagneticSeparator} los extrae.
-- El hielo y el azufre nativo de la roca y el suelo se acumulan al triturar y cribar: 50 mol forman un trozo de hielo.
+- El hielo de la roca y el suelo se acumula al triturar y cribar: 50 mol forman un trozo de hielo. El azufre nativo de la roca sale de la {THING:StructureRegolithRockCrusher} como objetos de {THING:ItemRegolithNativeSulphur}.
 - El azufre nativo también crece como vetas en el terreno de Marte, Venus y Vulcano, cristales amarillos en la roca; mínelas como las vetas de hielo. En Venus y Vulcano un montón extraído empieza a fundirse al instante: guárdelo en una mochila.
 
 Lo que contiene cada mundo, y en qué cantidad, está en la página de {LINK:RegolithMineralsPage;minerales por mundo}. La página de cada mineral indica dónde se encuentra.
@@ -41,4 +41,4 @@ Lo que contiene cada mundo, y en qué cantidad, está en la página de {LINK:Reg
 Cualquier dispositivo con tuberías o una atmósfera interna, del juego o de Regolith, puede informar de la proporción o los moles de cualquier gas o líquido, vanilla o de un mod, con una sola lectura de ranura: ls r0 d0 HASH("regolith:ammonia") 101. Cada página de gas y de líquido muestra su hash. La lista completa de códigos, y por qué el hash va primero, están en {LINK:RegolithLogicPage;la página de lógica}.
 
 {HEADER:Cómo leer las recetas}
-La temperatura indicada para una receta de horno es la más baja a la que funcionará; algunas reacciones son frenadas por su propio gas producto, así que una cámara más caliente o una presión menor de ese gas las hace más rápidas. En estas páginas no se indican las cantidades: las descripciones emergentes de las máquinas y los datos de las recetas tienen las cantidades exactas. Las composiciones del terreno son primeros borradores y pueden cambiar.
+Cuando se indica una sola temperatura para una receta de horno, es la más baja a la que funcionará; cuando se indica un intervalo, la receta se detiene fuera de él. Algunas reacciones son frenadas por su propio gas producto, así que una cámara más caliente o una presión menor de ese gas las hace más rápidas. En estas páginas no se indican las cantidades: las descripciones emergentes de las máquinas y los datos de las recetas tienen las cantidades exactas. Las composiciones del terreno son primeros borradores y pueden cambiar.

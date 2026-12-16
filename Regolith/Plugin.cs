@@ -7,7 +7,7 @@ using Murk.Regolith.Profiles;
 
 namespace Murk.Regolith
 {
-    [BepInPlugin(Guid, "Regolith", "0.1.32")]
+    [BepInPlugin(Guid, "Regolith", "0.1.33")]
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "com.murk.regolith";
@@ -97,29 +97,44 @@ namespace Murk.Regolith
         private bool _markerBroken;
 #endif
 
+        // Everything of ours that runs each frame. Each has its own handler, so one that throws does not stop the others.
+        private static readonly (string Name, Action Do)[] Ticks =
+        {
+            ("Precipitation Tank", Murk.Regolith.Patches.PrecipitationTank.Tick),
+            ("Crystalliser", Murk.Regolith.Patches.Crystalliser.Tick),
+            ("Leach Tank", Murk.Regolith.Patches.LeachTank.Tick),
+            ("Belt Filter", Murk.Regolith.Patches.BeltFilter.Tick),
+            ("Paddle Dryer", Murk.Regolith.Patches.PaddleDryer.Tick),
+            ("Nutrient Doser", Murk.Regolith.Patches.NutrientDoser.Tick),
+            ("melting salts", () => { foreach (var salt in Murk.Regolith.Patches.SaltMelt.All) salt.Tick(); }),
+            ("molten salt breakdown", Murk.Regolith.Patches.MoltenBreakdown.Tick),
+            ("sodium and water", Murk.Regolith.Patches.SodiumWater.Tick),
+            ("item heat", Murk.Regolith.Patches.ItemHeat.Tick),
+            ("pipe scale", Murk.Regolith.Patches.PipeScale.Tick),
+            ("Precast Plant", Murk.Regolith.Patches.PrecastPlant.Tick),
+            ("Gas Absorber", Murk.Regolith.Patches.GasAbsorber.Tick),
+            ("Membrane Cell", Murk.Regolith.Patches.MembraneCell.Tick),
+            ("emptying levers", Murk.Regolith.Patches.RegolithPurge.Tick),
+            ("light metal rescale", Murk.Regolith.Patches.LightMetalRescale.Tick),
+            ("machine outputs", Murk.Regolith.Patches.RegolithExport.Tick),
+            ("settling", Murk.Regolith.Mining.Settling.Tick),
+        };
+        private static readonly System.Collections.Generic.HashSet<string> Failed = new System.Collections.Generic.HashSet<string>();
+
+        private static void Run(string name, Action tick)
+        {
+            try { tick(); }
+            catch (Exception e)
+            {
+                // once per name: a fault that repeats every frame would otherwise fill the log
+                if (Failed.Add(name)) Log.LogError($"[Regolith] Update of {name} failed (logged once): {e}");
+            }
+        }
+
         private void Update()
         {
             if (_duplicate) return;
-            try { Murk.Regolith.Patches.PrecipitationTank.Tick(); Murk.Regolith.Patches.Crystalliser.Tick();
-            Murk.Regolith.Patches.LeachTank.Tick();
-            Murk.Regolith.Patches.BeltFilter.Tick();
-            Murk.Regolith.Patches.PaddleDryer.Tick();
-            Murk.Regolith.Patches.NutrientDoser.Tick();
-            foreach (var salt in Murk.Regolith.Patches.SaltMelt.All) salt.Tick();
-            Murk.Regolith.Patches.MoltenBreakdown.Tick();
-            Murk.Regolith.Patches.SodiumWater.Tick();
-            Murk.Regolith.Patches.ItemHeat.Tick();
-            Murk.Regolith.Patches.PipeScale.Tick();
-            Murk.Regolith.Patches.PrecastPlant.Tick();
-            Murk.Regolith.Patches.GasAbsorber.Tick();
-            Murk.Regolith.Patches.MembraneCell.Tick();
-            Murk.Regolith.Patches.RegolithPurge.Tick();
-            Murk.Regolith.Patches.LightMetalRescale.Tick(); }
-            catch (System.Exception e) { Debug("Crystalliser drop failed: " + e.Message); }
-            try { Murk.Regolith.Patches.RegolithExport.Tick(); }
-            catch (System.Exception e) { Debug("Export ports failed: " + e.Message); }
-            try { Murk.Regolith.Mining.Settling.Tick(); }
-            catch (System.Exception e) { Debug("Settling failed: " + e.Message); }
+            foreach (var tick in Ticks) Run(tick.Name, tick.Do);
 
 #if REGOLITH_DEV
             if (_markerBroken || !Settings.VerboseMachineLogging.Value) return;

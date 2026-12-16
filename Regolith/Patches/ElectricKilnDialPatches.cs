@@ -34,7 +34,8 @@ namespace Murk.Regolith.Patches
         public static float Target(Thing kiln)
         {
             var s = Kiln.For(kiln);
-            return s.TargetKelvin > 0f ? s.TargetKelvin : KilnTuning.ElectricTargetKelvin;
+            if (s.TargetKelvin > 0f) return s.TargetKelvin;
+            return kiln is Assets.Scripts.Objects.Pipes.FurnaceBase furnace ? KilnTuning.DefaultTarget(Kiln.Group(furnace)) : KilnTuning.ElectricTargetKelvin;
         }
 
         /// <summary>Adds the knob (a child carrying &lt;knobObj&gt;.obj, modelled round its own origin) and the two click zones to the prefab.

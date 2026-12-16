@@ -14,7 +14,7 @@
         },
         {
           "gas": "stationeers:ozone",
-          "moles": 4,
+          "moles": 2,
           "role": "Oxidizer"
         }
       ],
@@ -30,7 +30,7 @@
           "kind": "Product"
         }
       ],
-      "energyJPerReactionMole": 2307840,
+      "energyJPerReactionMole": 2022500,
       "thermalEfficiency": 1,
       "constraints": {
         "minimumTemperatureK": null,
@@ -51,7 +51,7 @@
         },
         {
           "gas": "stationeers:liquid_ozone",
-          "moles": 4,
+          "moles": 2,
           "role": "Oxidizer"
         }
       ],
@@ -67,7 +67,7 @@
           "kind": "Product"
         }
       ],
-      "energyJPerReactionMole": 2307840,
+      "energyJPerReactionMole": 2022500,
       "thermalEfficiency": 1,
       "constraints": {
         "minimumTemperatureK": null,
@@ -88,7 +88,7 @@
         },
         {
           "gas": "stationeers:ozone",
-          "moles": 4,
+          "moles": 2,
           "role": "Oxidizer"
         }
       ],
@@ -104,7 +104,7 @@
           "kind": "Product"
         }
       ],
-      "energyJPerReactionMole": 2307840,
+      "energyJPerReactionMole": 2022500,
       "thermalEfficiency": 1,
       "constraints": {
         "minimumTemperatureK": null,
@@ -125,7 +125,7 @@
         },
         {
           "gas": "stationeers:liquid_ozone",
-          "moles": 4,
+          "moles": 2,
           "role": "Oxidizer"
         }
       ],
@@ -141,7 +141,7 @@
           "kind": "Product"
         }
       ],
-      "energyJPerReactionMole": 2307840,
+      "energyJPerReactionMole": 2022500,
       "thermalEfficiency": 1,
       "constraints": {
         "minimumTemperatureK": null,

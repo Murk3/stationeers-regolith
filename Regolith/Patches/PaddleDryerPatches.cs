@@ -114,11 +114,7 @@ namespace Murk.Regolith.Patches
             }
         }
 
-        private static Atmosphere PortNetwork(Thing t, string colliderName)
-        {
-            var port = (t as SmallGrid)?.OpenEnds?.FirstOrDefault(c => c != null && c.Collider != null && c.Collider.name == colliderName);
-            return port?.GetPipe()?.PipeNetwork?.Atmosphere;
-        }
+        private static Atmosphere PortNetwork(Thing t, string colliderName) => PortPipes.Network(t, colliderName);
 
         /// <summary>What drying one of this item takes and gives: moles of water, and the item and count that come out. False for anything that does not dry.</summary>
         public static bool TryDrying(int hash, out float waterMol, out int outHash, out float outPerItem)

@@ -55,6 +55,31 @@ namespace Murk.Regolith.Patches
         public static Dictionary<long, State> Snapshot() { lock (States) return new Dictionary<long, State>(States); }
         public static void Restore(Dictionary<long, State> saved) { lock (States) { States.Clear(); if (saved == null) return; foreach (var kv in saved) if (kv.Value != null) States[kv.Key] = kv.Value; } }
 
+        /// <summary>The store becomes loose stacks in the upper half of the silo or hopper, to fall as the game drops what a structure holds.</summary>
+        public static void DropContents(Structure machine)
+        {
+            var s = For(machine);
+            int material, left;
+            lock (s)
+            {
+                material = s.Material; left = Mathf.FloorToInt(s.Items + 1e-3f);
+                if (material == 0 || left < 1) return;
+                s.Items = 0f; s.Material = 0; s.Request = 0f;
+            }
+            var prefab = Prefab.Find<Stackable>(material);
+            var box = machine.Bounds;
+            while (prefab != null && left > 0)
+            {
+                var local = box.center + new Vector3(Random.Range(-0.5f, 0.5f) * box.extents.x, Random.Range(0.1f, 0.8f) * box.extents.y, Random.Range(-0.5f, 0.5f) * box.extents.z);
+                var made = Thing.Create<Stackable>(prefab, machine.ThingTransform.TransformPoint(local), Random.rotation, 0L);
+                if (made == null) break;
+                int n = Mathf.Min(left, made.MaxQuantity);
+                made.SetQuantity(n);
+                left -= n;
+            }
+            if (left > 0) lock (s) { s.Material = material; s.Items = left; } // what could not be made stays counted
+        }
+
         public static string Describe(Thing t)
         {
             var s = For(t);
@@ -70,6 +95,28 @@ namespace Murk.Regolith.Patches
             }
             if (t is Recycler r && !(r.OnOff && r.Powered)) sb.Append(Loc.T("RegolithSiloNoLogicLine", "\nNot powered: logic control off"));
             return sb.ToString();
+        }
+    }
+
+    /// <summary>The tool that takes a Silo or Bulk Hopper apart, or clears its wreck, first tips out what it holds.</summary>
+    [HarmonyPatch(typeof(Structure), nameof(Structure.AttackWith))]
+    internal static class SiloTakeDownPatch
+    {
+        private static void Prefix(Structure __instance, Attack attack, bool doAction)
+        {
+            if (!doAction || !Silo.Is(__instance) || !GameManager.RunSimulation) return;
+            try
+            {
+                if (!(attack.SourceItem is Item item)) return;
+                BuildState stage = null;
+                int i = __instance.CurrentBuildStateIndex;
+                if (__instance.IsBroken && __instance.BrokenBuildStates != null && __instance.BrokenBuildStates.Count > 0)
+                    stage = __instance.BrokenBuildStates[Mathf.Clamp(Mathf.Abs(i) - 1, 0, __instance.BrokenBuildStates.Count - 1)].BuildState;
+                else if (__instance.BuildStates != null && i >= 0 && i < __instance.BuildStates.Count) stage = __instance.BuildStates[i];
+                if (stage?.Tool == null || !stage.Tool.ToolExit || !stage.Tool.IsToolExit(item)) return;
+                Silo.DropContents(__instance);
+            }
+            catch (System.Exception e) { Plugin.Log.LogWarning("[Regolith] Emptying a silo as it was taken down failed: " + e.Message); }
         }
     }
 

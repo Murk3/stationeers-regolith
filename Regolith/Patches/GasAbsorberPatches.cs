@@ -184,11 +184,7 @@ namespace Murk.Regolith.Patches
             }
         }
 
-        private static Atmosphere PortNetwork(Thing t, string colliderName)
-        {
-            var port = (t as SmallGrid)?.OpenEnds?.FirstOrDefault(c => c != null && c.Collider != null && c.Collider.name == colliderName);
-            return port?.GetPipe()?.PipeNetwork?.Atmosphere;
-        }
+        private static Atmosphere PortNetwork(Thing t, string colliderName) => PortPipes.Network(t, colliderName);
 
         public static string Describe(Assets.Scripts.Objects.Thing t)
         {

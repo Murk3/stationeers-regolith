@@ -73,7 +73,6 @@
     "calcineEnthalpyPerMole": 178000,
     "fuelCap": 60,
     "chargeCap": 60,
-    "emitBatch": 10,
     "ratingKPa": 2000,
     "heavyRatingKPa": 60795,
     "electrolyserRatingKPa": 1000,

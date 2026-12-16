@@ -24,7 +24,7 @@ These are three hydrates of calcium sulphate. Heat takes water off; water in a L
 - Calcium chloride (anhydrous) works as a set accelerator in concrete.
 
 {HEADER:The Precast Plant}
-Fit a mould on the {THING:StructureRegolithPrecastPlant} chute to choose the product (slab, window slab, ramp, block, several block sizes). Each can be cast from a different binder. For one block:
+Fit a mould on the {THING:StructureRegolithPrecastPlant} chute to choose the product (slab, window slab, ramp or block; every foundation size is built from the one Block kit). Each can be cast from a different binder. For one block:
 - Portland: Portland cement, gravel, sand and water, with a little anhydrous calcium chloride as accelerator.
 - Lime-pozzolan: quicklime, pozzolan, gravel, sand and water.
 - Geopolymer: calcined clay, sodium silicate, sodium hydroxide, gravel and sand, with a little water, cured hot.

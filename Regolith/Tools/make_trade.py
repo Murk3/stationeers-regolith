@@ -114,7 +114,7 @@ for title, why, rows in G:
             add(trader_of(n), full(k), p, not buy_only(n, k), mn, mx, bulk)
 missing = sorted(set(have) - seen)
 assert not missing, ('items with no price', missing)
-for v, p in [('Iron', 1.25), ('Copper', 1.5), ('Silicon', 1.75), ('Lead', 3), ('Nickel', 4.5), ('Cobalt', 4.5)]:
+for v, p in [('Iron', 1.25), ('Copper', 1.5), ('Silicon', 1.75), ('Lead', 3), ('Nickel', 4.5)]:  # the game has cobalt ore but no cobalt ingot
     add(METALS, 'Item%sIngot' % v, p, True, 50, 50, True)
 # Two more traders, each in one contact slot of its own, carry a selection of the listings above at the same prices and stock:
 # the high-end goods for the Exotics slot, and whatever our machines and tools use up for the Utility slot.

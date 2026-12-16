@@ -31,6 +31,16 @@ namespace Murk.Regolith.Mining
         [JsonProperty("gasOut")] public Dictionary<string, float> GasOut = new Dictionary<string, float>();
         [JsonProperty("solidOut")] public Dictionary<string, float> SolidOut = new Dictionary<string, float>();
         [JsonProperty("equilibrium")] public Equilibrium Eq;
+        /// <summary>While everything this recipe needs is in the charge, no other recipe takes its ingredients (glass: left to themselves the limestone calcines and the soda makes silicate long before the melt is hot enough).</summary>
+        [JsonProperty("first")] public bool First;
+        /// <summary>Gas-only: runs only while there are at least <c>ratio</c> moles of <c>gas</c> to each mole of <c>over</c> (diammonium against monoammonium phosphate).</summary>
+        [JsonProperty("excess")] public ExcessRule Excess;
+        public class ExcessRule
+        {
+            [JsonProperty("gas")] public string Gas;
+            [JsonProperty("over")] public string Over;
+            [JsonProperty("ratio")] public float Ratio = 1f;
+        }
         /// <summary>Which machine family runs it: "kiln" (both kilns, the default), "electrolyser", "kroll" or "acid".</summary>
         [JsonProperty("group")] public string Group = "kiln";
         /// <summary>No solid input: runs on the gases in the chamber alone (the Acid Plant). <c>rate</c> is then moles of reaction per second and gasIn/gasOut (and solidOut, items per mole: carbon from cracking) are per mole of reaction.</summary>

@@ -64,8 +64,7 @@ namespace Murk.Regolith.Patches
             {
                 var machine = kv.Value.Machine;
                 if (machine == null || machine.ThingTransform == null) { lock (Ports) Ports.Remove(kv.Key); continue; }
-                var port = (machine as SmallGrid)?.OpenEnds?.FirstOrDefault(c => c != null && c.Collider != null && c.Collider.name == HydrogenPort);
-                var net = port?.GetPipe()?.PipeNetwork?.Atmosphere;
+                var net = PortPipes.Network(machine, HydrogenPort);
                 lock (Ports) kv.Value.Hydrogen = net;
             }
         }
