@@ -1,0 +1,38 @@
+Key: RegolithSulphurPage
+Title: El azufre y los ácidos
+
+El azufre es el eje del mod. El dióxido de azufre (SO2) da ácido sulfúrico; el ácido sulfúrico da la mayoría de los demás ácidos y muchas sales; y el azufre elemental liga el marscrete. Esta página sigue al azufre desde el terreno hasta los ácidos.
+
+{HEADER:De dónde sale el azufre}
+- Azufre nativo ({THING:ItemRegolithNativeSulphur}): el propio elemento. Directo a una {THING:StructureRegolithPrecastPlant} para obtener marscrete. En un horno se funde y se vaporiza (por encima de 720 K), arde hasta dióxido de azufre con oxígeno (por encima de 520 K), o da sulfuro de hidrógeno con hidrógeno (600 a 850 K).
+- Minerales sulfurados, tostados en un horno con oxígeno por encima de 873 K: la pirita y la marcasita (FeS2) dan mineral de hierro y SO2; la troilita, la pirrotita y la greigita dan mineral de hierro y SO2; la calcopirita, la galena y la pentlandita dan sus minerales metálicos, mineral de hierro y SO2. Sin aire, la pirita por encima de 874 K da troilita y vapor de azufre. La bornita, un sulfuro de cobre más rico, se tuesta como la calcopirita.
+- Anhidrita (CaSO4): por encima de 1.473 K con carbono en un horno (el proceso Müller-Kühne, 2 CaSO4 + C a 2 CaO + 2 SO2 + CO2) da SO2 y cal viva. Así, un mundo con roca sulfatada y sin sulfuros sigue teniendo azufre.
+- La jarosita y la alunita liberan SO2 y vapor al tostarse; el sulfuro de calcio y la niningerita dan sulfuro de hidrógeno al tratarse con gas de ácido clorhídrico (400 a 900 K).
+
+{HEADER:Ácido sulfúrico}
+- Proceso de contacto en la {THING:StructureRegolithAcidPlant}: 2 SO2 + O2 + 2 H2O dan 2 H2SO4 en vapor, 700 a 780 K. En la industria el catalizador es el óxido de vanadio(V); la Planta de ácido tiene un lecho de {THING:ItemRegolithVanadiumCatalyst}, que se carga por su tolva de alimentación, y no funciona sin él. Se desgasta despacio. Condense el vapor en una Cámara de condensación aguas abajo. La reacción desprende más calor que el que aporta el calentador, así que la planta se refrigera con agua y desprende vapor.
+- Proceso de cámaras de plomo, sin vanadio, en el {THING:StructureRegolithGasAbsorber}: SO2 + NO2 + agua líquida da H2SO4 líquido + NO, 313 a 353 K, desprendiendo 174 kJ por mol. El monóxido de nitrógeno vuelve a dióxido de nitrógeno en un segundo absorbedor (NO + O2, la receta de oxidación) y regresa, de modo que los óxidos de nitrógeno solo llevan el oxígeno. Necesita agua líquida porque la reacción ocurre en las gotas. Las cámaras reales daban ácido de solo 62 a 70 % y perdían cerca del 1 % de los óxidos de nitrógeno por pasada; aquí el ácido es puro y el portador nunca se agota, y en la realidad es mucho más lento que el proceso de contacto (unas 1.000 veces el volumen).
+- Vía del peróxido, sin vanadio y sin metal catalizador, en el {THING:StructureRegolithGasAbsorber}: SO2 + H2O2 líquido da H2SO4 líquido, 273 a 353 K, desprendiendo 329 kJ por mol (mucho: la cámara se calienta rápido). La reacción real ocurre en disolución y solo la acelera el ácido, lo que no se modela porque el ácido es el producto. Las plantas reales lo usan para limpiar gases de combustión con 0,1 a 50 % de peróxido y obtienen ácido del 30 al 74 %; aquí el peróxido puro da ácido puro y se omite el calor de dilución. El peróxido de hidrógeno sale del hielo de peróxido de Europa o del peróxido de sodio y ácido (que gasta ácido, así que no puede iniciar la cadena). El hielo real de Mimas solo guarda una traza.
+- El sulfato de amonio por encima de 600 K se divide en amoníaco y vapor de ácido sulfúrico, en un horno.
+- El dióxido de azufre sobrante se puede lavar con cal viva para volver a obtener anhidrita (600 a 1.473 K), o con solución de sosa cáustica en el {THING:StructureRegolithGasAbsorber}.
+
+{HEADER:Lo que produce el ácido sulfúrico}
+- Ácido clorhídrico: proceso Mannheim, silvina más vapor de ácido sulfúrico, 773 a 1.000 K, con sulfato de potasio como subproducto.
+- Ácido nítrico: nitro más vapor de ácido sulfúrico, 480 a 700 K, con sulfato de potasio.
+- Ácido nítrico sin nitro: amoníaco y oxígeno sobre mineral de cobalto en el Convertidor catalítico (1.000 a 1.150 K) dan óxido nítrico, que con oxígeno y agua en el {THING:StructureRegolithGasAbsorber} se convierte en ácido nítrico. La caliza en la tolva del absorbedor lo convierte en disolución de nitrato de calcio, y el Cristalizador en nitrato de calcio. Por encima de 405 K, un horno expulsa el agua del nitrato de calcio y deja nitrato de calcio anhidro; el fundido hace lo mismo en una sala caliente. Tostado desde 775 K, este da cal viva, óxido nítrico y oxígeno, que el absorbedor puede volver a convertir en ácido nítrico. Los dos pasos en horno se detienen si se acumula su propio gas, así que ventile sobre la marcha. Secado: con 200 kPa de vapor se detiene por debajo de 425 K, con 500 kPa por debajo de 455 K. Tostado: con 100 kPa de óxido nítrico se detiene por debajo de 835 K, con 500 kPa por debajo de 910 K.
+- Fluoruro de hidrógeno: fluorita más vapor de ácido sulfúrico, 600 a 1.000 K, con anhidrita. El inicio del suministro de criolita (véase {LINK:RegolithMetalsPage;Metales}).
+- Ácido fosfórico: apatito digerido con ácido sulfúrico y agua en un {THING:StructureRegolithLeachTank}, que da ácido fosfórico acompañado de agua y fluoruro de hidrógeno líquido; queda yeso sobrante. El agua hierve y el ácido queda.
+- El ácido fosfórico caliente se descompone esté donde esté: por encima de 486 K desprende agua y se vuelve ácido pirofosfórico, por encima de 590 K ácido metafosfórico, alrededor del 1 por ciento por segundo. A menor temperatura, el agua líquida los revierte.
+- Sulfato de magnesio: magnesita más vapor de ácido sulfúrico, 400 a 700 K, u olivino y serpentina lixiviados con el ácido en un Tanque de lixiviación. Un Cristalizador reduce la salmuera de sulfato de magnesio a kieserita, el cristal con una molécula de agua; un horno por encima de 600 K la seca.
+- Sulfato de aluminio: albita y ortoclasa digeridas en caliente con el ácido, dejando sílice ({LINK:RegolithMetalsPage;Metales}).
+- Una {THING:StructureRegolithLeadAcidBattery} contiene ácido sulfúrico como fluido de trabajo.
+
+{HEADER:Sulfuro de hidrógeno y el proceso Claus}
+El sulfuro de hidrógeno (H2S) es una fuente de azufre y un peligro. El proceso Claus real lo convierte en azufre en dos etapas:
+- Quemar un tercio: H2S + 1,5 O2 da SO2 + H2O, 1.000 a 1.800 K, sin catalizador.
+- Luego 2 H2S + SO2 da 3 S + 2 H2O: primero la etapa térmica en un horno a 1.100-1.600 K, luego la etapa catalítica sobre alúmina en un {THING:StructureRegolithClausConverter}, 480 a 620 K. La alúmina es el catalizador real y está modelada: un lecho contiene un solo catalizador a la vez y se desgasta lentamente.
+
+{HEADER:Del dióxido de azufre de vuelta al azufre}
+- Con hidrógeno, monóxido de carbono o metano. En un horno, a 1.000 K o más con hidrógeno (1.100 K con metano), sin catalizador, cerca del 65 % de conversión. En un convertidor catalítico la conversión llega más lejos. El catalizador real es cobalto-molibdeno sobre alúmina; el mineral de cobalto lo sustituye con hidrógeno o metano, y el cobre es el catalizador con monóxido de carbono.
+- A sulfuro de hidrógeno con hidrógeno a 523-673 K (lecho de mineral de cobalto).
+- Vapor de azufre más hidrógeno sobre un lecho de mineral de cobalto (500 a 700 K) da sulfuro de hidrógeno.

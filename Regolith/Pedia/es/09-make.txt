@@ -1,0 +1,23 @@
+Key: RegolithMakePage
+Title: ¿Qué quiere fabricar?
+
+Cada página de objeto, gas o líquido termina ahora con hasta tres apartados: Cómo conseguirlo, Qué se puede hacer con ello y, cuando hace falta más de un paso, la Ruta recomendada desde el suelo de este mundo, que empieza por lo que se puede excavar, bombear o extraer. Para saber para qué sirve cada mineral que se excava, vea {LINK:RegolithMineralsPage;minerales por mundo}.
+
+Pulse un nombre de abajo para abrir su página y leer la ruta. Para un gas o un líquido, busque su nombre en la Stationpedia.
+
+{HEADER:Metales}
+{THING:ItemIronIngot}, {THING:ItemCopperIngot}, {THING:ItemNickelIngot}, {THING:ItemLeadIngot}, {THING:ItemSilverIngot}, {THING:ItemGoldIngot}, {THING:ItemSiliconIngot}, {THING:ItemRegolithAluminiumIngot}, {THING:ItemRegolithMagnesiumIngot}, {THING:ItemRegolithTitaniumIngot}
+
+{HEADER:Construcción}
+{THING:ItemKitRegolithConcreteSlab}, {THING:ItemKitRegolithConcreteSlabFastSet}, {THING:ItemKitRegolithMarscreteSlab}, {THING:ItemKitRegolithPlasterCladding}, {THING:ItemRegolithPortlandCement}, {THING:ItemGlassSheets}, {THING:ItemKitRegolithAluminiumHullWall}, {THING:ItemKitRegolithTitaniumHullWall}
+
+{HEADER:Alimentar las plantas}
+El {THING:StructureRegolithNutrientDoser} disuelve una sal en el agua que bebe una planta.
+- Nitrógeno (N): {THING:ItemRegolithCalciumNitrate}, {THING:ItemRegolithAmmoniumNitrate}, {THING:ItemRegolithAmmoniumChloride}, {THING:ItemRegolithNiter}
+- Nitrógeno y fósforo (N y P): {THING:ItemRegolithMonoammoniumPhosphate}, {THING:ItemRegolithDiammoniumPhosphate}
+- Potasio (K): {THING:ItemRegolithPotassiumSulphate}, {THING:ItemRegolithSylvite}, {THING:ItemRegolithNiter}
+- Magnesio: {THING:ItemRegolithMagnesiumSulphate}, {THING:ItemRegolithKieserite}, {THING:ItemRegolithEpsomite}
+
+{HEADER:Productos químicos y combustibles}
+{THING:ItemRegolithSodiumHydroxide}, {THING:ItemRegolithLithiumCarbonate}, {THING:ItemRegolithLithiumHydroxide}
+Gases y líquidos, por búsqueda: ácido sulfúrico, ácido nítrico, amoníaco, hidracina.

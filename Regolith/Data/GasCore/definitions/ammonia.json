@@ -1,0 +1,274 @@
+[
+  {
+    "schemaVersion": 9,
+    "key": "regolith:ammonia",
+    "requires": [],
+    "display": {
+      "name": "Ammonia",
+      "symbol": "NH3",
+      "descriptionKey": "Regolith_Ammonia_Description",
+      "color": "#BFE3F2",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "NH3",
+        "Ammonia"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:ammonia"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 35.1,
+      "molarMassGPerMol": 17.031,
+      "molarVolumeLiquidLPerMol": 0.025,
+      "latentHeatVaporizationJPerMol": 23350,
+      "latentHeatFusionJPerMol": 5660,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0.12,
+      "freezingTemperatureK": 195.4,
+      "minLiquidPressurePa": 6060,
+      "maxLiquidTemperatureK": 405.4,
+      "minimumLiquidPressureAtMaxTemperaturePa": 11300000,
+      "vaporPressureCoefficientA": 4.6e-24,
+      "vaporPressureCoefficientB": 10.65,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_ammonia",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [
+        "Fuel"
+      ],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": [
+        {
+          "id": "regolith:ammonia_oxygen",
+          "ownerGas": "regolith:ammonia",
+          "priority": 1000,
+          "trigger": "AutoIgnitionOrSpark",
+          "inputs": [
+            {
+              "gas": "regolith:ammonia",
+              "moles": 4,
+              "role": "Fuel"
+            },
+            {
+              "gas": "stationeers:oxygen",
+              "moles": 3,
+              "role": "Oxidizer"
+            }
+          ],
+          "outputs": [
+            {
+              "gas": "stationeers:nitrogen",
+              "moles": 2,
+              "kind": "Product"
+            },
+            {
+              "gas": "stationeers:steam",
+              "moles": 6,
+              "kind": "Product"
+            }
+          ],
+          "energyJPerReactionMole": 1267200,
+          "thermalEfficiency": 0.2,
+          "constraints": {
+            "minimumTemperatureK": null,
+            "minimumTotalPressurePa": null,
+            "partialPressures": [
+              {
+                "gas": "regolith:ammonia",
+                "minimumPa": 15200
+              }
+            ]
+          },
+          "autoIgnition": {
+            "temperatureK": 903.15,
+            "minimumTotalPressurePa": null,
+            "partialPressures": []
+          }
+        }
+      ]
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.0304,
+      "plantHarmfulPartialPressureKPa": 0.00011,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 29,
+      "traderSellPricePer100Moles": 35.9
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_ammonia",
+    "requires": [],
+    "display": {
+      "name": "Liquid Ammonia",
+      "symbol": "LNH3",
+      "descriptionKey": "Regolith_LiquidAmmonia_Description",
+      "color": "#BFE3F2",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LNH3",
+        "LiquidAmmonia"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:ammonia"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 35.1,
+      "molarMassGPerMol": 17.031,
+      "molarVolumeLiquidLPerMol": 0.025,
+      "latentHeatVaporizationJPerMol": 23350,
+      "latentHeatFusionJPerMol": 5660,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 195.4,
+      "minLiquidPressurePa": 6060,
+      "maxLiquidTemperatureK": 405.4,
+      "minimumLiquidPressureAtMaxTemperaturePa": 11300000,
+      "vaporPressureCoefficientA": 4.6e-24,
+      "vaporPressureCoefficientB": 10.65,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:ammonia",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.0304,
+      "plantHarmfulPartialPressureKPa": 0.00011,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 12,
+      "traderSellPricePer100Moles": 15.0
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:ammonia_solution",
+    "requires": [],
+    "display": {
+      "name": "Ammonia Solution",
+      "symbol": "NH3aq",
+      "descriptionKey": "Regolith_AmmoniaSolution_Description",
+      "color": "#A9D8E6",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "NH3Solution",
+        "AmmoniaSolution"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:ammonia_solution"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 241.3,
+      "molarMassGPerMol": 56.77,
+      "molarVolumeLiquidLPerMol": 0.0636,
+      "latentHeatVaporizationJPerMol": 23350,
+      "latentHeatFusionJPerMol": 18900,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 189.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1000.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.414e-30,
+      "vaporPressureCoefficientB": 12.338,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 6.4,
+      "traderSellPricePer100Moles": null
+    }
+  }
+]

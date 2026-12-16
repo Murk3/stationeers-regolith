@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Runs the installed GasCore's own registry validator over this mod's GasCore folders, so every rejection shows before the game is started. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Workshop>D:\SteamLibrary\steamapps\workshop\content\544550\3763763583</Workshop>
+    <Managed>D:\SteamLibrary\steamapps\common\Stationeers\rocketstation_Data\Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="GasCore.Registry"><HintPath>$(Workshop)\GasCore.Registry.dll</HintPath></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>$(Managed)\Newtonsoft.Json.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

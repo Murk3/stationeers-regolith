@@ -1,0 +1,37 @@
+Key: RegolithLimePage
+Title: Chaux, gypse, ciment et béton
+
+Les minéraux de calcium font l'essentiel de la construction. Cette page suit le calcaire et le gypse jusqu'à la chaux vive, au plâtre, au ciment, au béton et au verre.
+
+{HEADER:Du calcaire à la chaux vive}
+- Calcination du calcaire : CaCO3 donne CaO + CO2. Le dioxyde de carbone présent dans la chambre s'y oppose, et s'il y en a assez la réaction s'arrête, même si le four brûle encore. Le dioxyde de carbone du charbon compte aussi : ventilez le four pendant qu'il tourne. Chauffer plus fort relève la limite : avec 10 kPa de CO2 elle s'arrête en dessous de 1 030 K, avec 100 kPa en dessous de 1 170 K, avec 500 kPa en dessous de 1 285 K.
+- La chaux vive (CaO) plus l'eau dans une {THING:StructureRegolithLeachTank} donne de la chaux éteinte. La chaux éteinte au-dessus de 723 K redonne de la chaux vive et de la vapeur.
+- La chaux vive retire le dioxyde de soufre d'un flux de gaz et devient de l'anhydrite (600 à 1 473 K).
+- La dolomite, calcinée au-dessus de 970 K, donne de la chaux vive, de la magnésie et du CO2. La magnésite, au-dessus de 770 K, donne de la magnésie et du CO2.
+
+{HEADER:Gypse, plâtre et anhydrite}
+Ce sont trois hydrates du sulfate de calcium. La chaleur retire l'eau ; l'eau dans une Cuve de lixiviation la remet.
+- Gypse (CaSO4.2H2O), au-dessus de 380 K dans un four : plâtre (CaSO4.0.5H2O) et vapeur. La vapeur présente dans la chambre s'y oppose et peut l'arrêter, ventilez donc le four pendant qu'il tourne : avec 100 kPa de vapeur elle s'arrête en dessous de 425 K, avec 500 kPa en dessous de 475 K.
+- Plâtre, au-dessus de 520 K : anhydrite (CaSO4) et vapeur. La vapeur arrête celle-ci aussi : avec 10 kPa en dessous de 525 K, avec 100 kPa en dessous de 625 K, avec 500 kPa en dessous de 720 K.
+- La bassanite est le même composé que le plâtre, trouvé brut sous forme de cristal dur. L'eau dans une Cuve de lixiviation la fait prendre en gypse ; au-dessus de 520 K dans un four elle sèche en anhydrite. La même limite de vapeur que pour le plâtre s'applique.
+- L'anhydrite plus l'eau dans une Cuve de lixiviation donne du gypse. Le plâtre plus l'eau donne aussi du gypse.
+- L'anhydrite au-dessus de 1 473 K avec du carbone est une source de soufre : voir {LINK:RegolithSulphurPage;Le soufre et les acides}.
+
+{HEADER:Ciment}
+- Le clinker est cuit dans un four à 1 723 K : chaux vive plus pouzzolane, ou argile plus chaux vive.
+- Ciment Portland : broyez le clinker avec du gypse dans le {THING:StructureRegolithRockCrusher}. Un gypse entre avec chaque 19 clinker, comme dans le vrai ciment (environ 5 %), et le concasseur garde un peu de gypse en réserve. Le broyage ne perd aucune masse.
+- L'argile calcinée est de l'argile cuite au-dessus de 873 K. C'est la charge pour le béton géopolymère et pour l'alumine ({LINK:RegolithMetalsPage;Métaux}).
+- Le chlorure de calcium (anhydre) fait office d'accélérateur de prise dans le béton.
+
+{HEADER:L'Usine de préfabrication}
+Placez un moule sur la gaine de l'{THING:StructureRegolithPrecastPlant} pour choisir le produit (dalle, dalle à fenêtre, rampe, bloc, plusieurs tailles de bloc). Chacun peut être coulé avec un liant différent. Pour un bloc :
+- Portland : ciment Portland, gravier, sable et eau, avec un peu de chlorure de calcium anhydre comme accélérateur.
+- Chaux-pouzzolane : chaux vive, pouzzolane, gravier, sable et eau.
+- Géopolymère : argile calcinée, silicate de sodium, hydroxyde de sodium, gravier et sable, avec un peu d'eau, durci à chaud.
+- Oxychlorure de magnésium (ciment Sorel) : magnésie, chlorure de magnésium, gravier et sable.
+- Oxysulfate de magnésium : magnésie, sulfate de magnésium, gravier et sable.
+- Marscrete : sable, gravier et soufre (soufre natif ou glace de soufre), sans eau, mélangé à chaud. Le soufre le lie. Le soufre fond à 115 °C, donc le marscrete ramollit à partir d'environ 85 °C et cède au-dessus de 115 °C : tenez-le à l'écart des salles de fours.
+Le durcissement n'est pas propre : le béton dégage un peu de chaleur et de vapeur d'eau, et le marscrete chaud dégage un peu de dioxyde de soufre et de sulfure d'hydrogène, donc ventilez une pièce fermée.
+
+{HEADER:Verre}
+Verre sodocalcique : le sable, la cendre de soude et le calcaire fondus au-dessus de 1 573 K dans un four donnent des plaques de verre (le CO2 et la vapeur s'échappent). Le borax est un fondant facultatif : avec lui la fonte va plus vite. La cendre de soude vient des voies Leblanc ou Solvay dans {LINK:RegolithSaltsPage;Sels}.

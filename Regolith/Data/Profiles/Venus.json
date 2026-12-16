@@ -1,0 +1,76 @@
+{
+  "world": "Venus",
+  "status": "draft",
+  "stoneColor": [
+    0.42,
+    0.38,
+    0.34
+  ],
+  "traceGases": {
+    "noble-gases:argon": 0.0167,
+    "noble-gases:neon": 0.00167,
+    "noble-gases:krypton": 0.000011,
+    "regolith:sulphur_dioxide": 0.0358,
+    "coal-gas:carbon_monoxide": 0.00406,
+    "stationeers:steam": 0.00477,
+    "regolith:hydrogen_sulphide": 0.000716,
+    "halogens:hydrogen_fluoride": 0.0000012,
+    "stationeers:helium": 0.00286
+  },
+  "environment": {
+    "water": "none",
+    "redox": "oxidised",
+    "hydrothermal": "no",
+    "organics": "none",
+    "climate": "hot",
+    "nitrogen": "none",
+    "sulphur": "rich"
+  },
+  "deflections": {
+    "Lead": {
+      "galena": 6
+    },
+    "Silver": {
+      "galena": 6
+    },
+    "Iron": {
+      "magnetite": 6
+    }
+  },
+  "seeds": {
+    "halite": 0.005,
+    "bornite": 0.002,
+    "magnetite": 0.005,
+    "spodumene": 0.0001,
+    "galena": 0.002,
+    "augite": 0.04,
+    "orthopyroxene": 0.015
+  },
+  "default": {
+    "soil": {
+      "silica": 0.02, "silicate": 0.795,
+      "ironOxide": 0.12,
+      "anhydrite": 0.04,
+      "pyrite": 0.02,
+      "calcite": 0.005,
+      "copperOre": 0.0024,
+      "leadOre": 0.0012,
+      "silverOre": 0.00024
+    },
+    "rock": {
+      "fluorite": 0.002,
+      "silica": 0.01, "silicate": 0.825,
+      "ironOxide": 0.12,
+      "anhydrite": 0.02,
+      "pyrite": 0.02,
+      "calcite": 0.005,
+      "copperOre": 0.003,
+      "leadOre": 0.0018,
+      "silverOre": 0.0003
+    }
+  },
+  "nativeSulphurVeins": {
+    "density": 0.05,
+    "regions": []
+  }
+}

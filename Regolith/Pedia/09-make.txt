@@ -1,0 +1,23 @@
+Key: RegolithMakePage
+Title: What do you want to make?
+
+Every item, gas and liquid page now ends with up to three sections: How to get it, What you can do with it, and, where it takes more than one step, the Suggested route from this world's ground, which starts with things you can dig, pump or mine. For what each mineral you dig is good for, see {LINK:RegolithMineralsPage;minerals by world}.
+
+Click a name below to open its page and read the route. For a gas or a liquid, search the Stationpedia for its name.
+
+{HEADER:Metals}
+{THING:ItemIronIngot}, {THING:ItemCopperIngot}, {THING:ItemNickelIngot}, {THING:ItemLeadIngot}, {THING:ItemSilverIngot}, {THING:ItemGoldIngot}, {THING:ItemSiliconIngot}, {THING:ItemRegolithAluminiumIngot}, {THING:ItemRegolithMagnesiumIngot}, {THING:ItemRegolithTitaniumIngot}
+
+{HEADER:Building}
+{THING:ItemKitRegolithConcreteSlab}, {THING:ItemKitRegolithConcreteSlabFastSet}, {THING:ItemKitRegolithMarscreteSlab}, {THING:ItemKitRegolithPlasterCladding}, {THING:ItemRegolithPortlandCement}, {THING:ItemGlassSheets}, {THING:ItemKitRegolithAluminiumHullWall}, {THING:ItemKitRegolithTitaniumHullWall}
+
+{HEADER:Feeding plants}
+The {THING:StructureRegolithNutrientDoser} dissolves a salt into the water a plant drinks.
+- Nitrogen (N): {THING:ItemRegolithCalciumNitrate}, {THING:ItemRegolithAmmoniumNitrate}, {THING:ItemRegolithAmmoniumChloride}, {THING:ItemRegolithNiter}
+- Nitrogen and phosphorus (N and P): {THING:ItemRegolithMonoammoniumPhosphate}, {THING:ItemRegolithDiammoniumPhosphate}
+- Potassium (K): {THING:ItemRegolithPotassiumSulphate}, {THING:ItemRegolithSylvite}, {THING:ItemRegolithNiter}
+- Magnesium: {THING:ItemRegolithMagnesiumSulphate}, {THING:ItemRegolithKieserite}, {THING:ItemRegolithEpsomite}
+
+{HEADER:Chemicals and fuels}
+{THING:ItemRegolithSodiumHydroxide}, {THING:ItemRegolithLithiumCarbonate}, {THING:ItemRegolithLithiumHydroxide}
+Gases and liquids, by search: sulphuric acid, nitric acid, ammonia, hydrazine.

@@ -1,0 +1,37 @@
+Key: RegolithLimePage
+Title: Lime, gypsum, cement and concrete
+
+Calcium minerals are the bulk of building. This page follows limestone and gypsum to quicklime, plaster, cement, concrete and glass.
+
+{HEADER:Limestone to quicklime}
+- Calcining limestone: CaCO3 gives CaO + CO2. Carbon dioxide in the chamber pushes back, and with enough of it the reaction stops, even while the kiln is still burning. The coal's own carbon dioxide counts, so vent the kiln as it runs. Running hotter raises the limit: with 10 kPa of CO2 it stops below 1,030 K, with 100 kPa below 1,170 K, with 500 kPa below 1,285 K.
+- Quicklime (CaO) plus water in a {THING:StructureRegolithLeachTank} makes slaked lime. Slaked lime above 723 K goes back to quicklime and steam.
+- Quicklime takes sulphur dioxide out of a gas stream and becomes anhydrite (600 to 1,473 K).
+- Dolomite, calcined above 970 K, gives quicklime, magnesia and CO2. Magnesite, above 770 K, gives magnesia and CO2.
+
+{HEADER:Gypsum, plaster and anhydrite}
+These are three hydrates of calcium sulphate. Heat takes water off; water in a Leach Tank puts it back.
+- Gypsum (CaSO4.2H2O), above 380 K in a kiln: plaster (CaSO4.0.5H2O) and steam. Steam in the chamber pushes back and can stop it, so vent the kiln as it runs: with 100 kPa of steam it stops below 425 K, with 500 kPa below 475 K.
+- Plaster, above 520 K: anhydrite (CaSO4) and steam. Steam stops this one too: with 10 kPa it stops below 525 K, with 100 kPa below 625 K, with 500 kPa below 720 K.
+- Bassanite is the same compound as plaster, found raw as hard crystal. Water in a Leach Tank sets it to gypsum; above 520 K in a kiln it dries to anhydrite. The same steam limit as plaster applies.
+- Anhydrite plus water in a Leach Tank gives gypsum. Plaster plus water also gives gypsum.
+- Anhydrite above 1,473 K with carbon is a sulphur source: see {LINK:RegolithSulphurPage;Sulphur and the acids}.
+
+{HEADER:Cement}
+- Clinker is fired in a kiln at 1,723 K: quicklime plus pozzolan, or clay plus quicklime.
+- Portland cement: grind clinker with gypsum in the {THING:StructureRegolithRockCrusher}. One gypsum goes in with every 19 clinker, as in real cement (about 5 percent), and the crusher holds some gypsum in reserve. Grinding loses no mass.
+- Calcined clay is clay baked above 873 K. It is the feed for geopolymer concrete and for alumina ({LINK:RegolithMetalsPage;Metals}).
+- Calcium chloride (anhydrous) works as a set accelerator in concrete.
+
+{HEADER:The Precast Plant}
+Fit a mould on the {THING:StructureRegolithPrecastPlant} chute to choose the product (slab, window slab, ramp, block, several block sizes). Each can be cast from a different binder. For one block:
+- Portland: Portland cement, gravel, sand and water, with a little anhydrous calcium chloride as accelerator.
+- Lime-pozzolan: quicklime, pozzolan, gravel, sand and water.
+- Geopolymer: calcined clay, sodium silicate, sodium hydroxide, gravel and sand, with a little water, cured hot.
+- Magnesium oxychloride (Sorel cement): magnesia, magnesium chloride, gravel and sand.
+- Magnesium oxysulphate: magnesia, magnesium sulphate, gravel and sand.
+- Marscrete: sand, gravel and sulphur (native sulphur or sulphur ice), no water, mixed hot. The sulphur binds it. Sulphur melts at 115 C, so marscrete softens from about 85 C and gives way above 115 C: keep it out of furnace rooms.
+Curing is not clean: concrete gives off a little heat and water vapour, and hot marscrete gives off a little sulphur dioxide and hydrogen sulphide, so ventilate a closed room.
+
+{HEADER:Glass}
+Soda-lime glass: sand, soda ash and limestone melted above 1,573 K in a kiln give glass sheets (CO2 and steam leave). Borax is an optional flux: with it the melt runs faster. Soda ash comes from the Leblanc or Solvay routes in {LINK:RegolithSaltsPage;Salts}.

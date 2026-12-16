@@ -1,0 +1,150 @@
+[
+  {
+    "schemaVersion": 9,
+    "key": "regolith:sulphuric_acid",
+    "requires": [],
+    "display": {
+      "name": "Sulphuric Acid Vapour",
+      "symbol": "H2SO4",
+      "descriptionKey": "Regolith_SulphuricAcid_Description",
+      "color": "#E07B00",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "H2SO4",
+        "SulphuricAcidVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:sulphuric_acid"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 83.0,
+      "molarMassGPerMol": 98.08,
+      "molarVolumeLiquidLPerMol": 0.0536,
+      "latentHeatVaporizationJPerMol": 50000,
+      "latentHeatFusionJPerMol": 7400,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0.12,
+      "freezingTemperatureK": 283.5,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 610.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 9.559e-39,
+      "vaporPressureCoefficientB": 14.37,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_sulphuric_acid",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.01,
+      "plantHarmfulPartialPressureKPa": 0.02,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 29,
+      "traderSellPricePer100Moles": 36.5
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sulphuric_acid",
+    "requires": [],
+    "display": {
+      "name": "Sulphuric Acid",
+      "symbol": "LH2SO4",
+      "descriptionKey": "Regolith_LiquidSulphuricAcid_Description",
+      "color": "#E07B00",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LH2SO4",
+        "SulphuricAcid"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:sulphuric_acid"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 83.0,
+      "molarMassGPerMol": 98.08,
+      "molarVolumeLiquidLPerMol": 0.0536,
+      "latentHeatVaporizationJPerMol": 50000,
+      "latentHeatFusionJPerMol": 7400,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 283.5,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 610.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 9.559e-39,
+      "vaporPressureCoefficientB": 14.37,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:sulphuric_acid",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.01,
+      "plantHarmfulPartialPressureKPa": 0.02,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 35,
+      "traderSellPricePer100Moles": 44.3
+    }
+  }
+]

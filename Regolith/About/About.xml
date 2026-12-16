@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Regolith</Name>
+  <Author>Murk</Author>
+  <Version>0.1.32</Version>
+  <Description>[h1]Live off the land with real chemistry[/h1]
+[list]
+[*]Extract regolith, rock and ice from the ground as you dig. 
+[*]Crush the rocks and sift the soil to extract aggregates and minerals. 
+[*]Heat, grind, roast and react those to make useful industrial products using the kiln, leach tank and other industrial chemistry equipment, following real world processes as closely as the game allows (which is usually pretty close). 
+[*]Use the results to make useful compounds such as concrete mixes, from which you can cast building parts at the precast plant. 
+[*]Extract advanced metals like titanium and aluminium and build with them: hull walls, windows and portholes that are much tougher than the game's steel walls and hold more pressure, plus doors and three styles of hatch in both.
+[*]Many other useful compounds exist that serve as useful coolants, sources of ores, provide alternative production paths for existing (vanilla) chemicals etc. 
+[*] Build factories with end to end production chains, importing or mining raw materials and selling the end product for a profit
+[*]Feed your plants with liquid fertiliser you make yourself: the Nutrient Doser dissolves salts into the water line. A full feed of nitrogen, phosphorus and potassium gives up to a quarter faster growth and a bigger harvest, but too much salt or other chemicals in the water will harm your plants (a setting turns the harm off).
+[*] If you have some polluted water and you can figure out how to make bleach ([i]hint: start with halite and water[/i]) then you can literally science the **** out of it :)
+[*] 27 new machines
+[*] 144 new building pieces
+[*] 51 minerals
+[*] 70 compounds/elements (as solids/liquids/gasses)
+[*] 41 other aggregates and mixtures
+[*] 43 solutions / brines
+[*] 420 recipes implemented (so far)
+  [/list]
+  
+
+[h2]Fixes to the base game's chemistry[/h2]
+Regolith also corrects some of the base game's own chemistry. Each fix has its own switch in the mod's config (section "Base game chemistry"), so you can turn any of them back to vanilla. Restart after changing.
+[list]
+[*]Methane, hydrogen and alcohol burn with real equations: methane and oxygen give carbon dioxide and water instead of carbon dioxide and Pollutant, and hydrogen gives water without gaining any. [i]CorrectBurning[/i]
+[*]Hydrazine breaks down into nitrogen and hydrogen instead of Pollutant. [i]CorrectHydrazine[/i]
+[*]New welders and fuel canisters are filled 1 methane to 2 oxygen instead of 2 to 1, traders buy that mix (their nitrous oxide fuel order asks for 1 methane to 4), and the starting fuel tank holds 2,500 mol instead of 1,500. [i]CorrectStartingFuelMix[/i] (only applies while CorrectBurning is on)
+[*]Molten salt boils into Sodium Chloride Vapour instead of Pollutant. [i]SaltBoils[/i]
+[*]Alcohol evaporates into Alcohol Vapour instead of Methane. [i]AlcoholEvaporates[/i]
+[/list]
+Corrected burns give the same heat as the game does. For the real (much hotter) figures turn on [i]RealCombustionHeat[/i], which is off by default. If you also run the Methane Combustion Fix mod, whatever it handles is left to it.
+
+I built this because it was something I wanted to play with and because I wondered if it could be done... It was originally intended to make concrete structures only but then I started wondering what we could do with all these byproducts. So it grew a bit out of control. I'm publishing it here because after playing about 40 hours with it and tweaking a few things I've quite enjoyed some of the engineering challenges it brings and thought others will too.
+
+I've done a machine translation of Stationpedia to a few languages and can add more if needed. There are articles in there which should tell you about the reaction chains and machines.
+
+[h2]New industrial accidents await you![/h2]
+Don't over-pressurise your kiln - it's not a furnace and doesn't have a pressure vessel! Trust me it will go bang.
+
+On the subject of things that go bang you can make ammonium nitrate fertiliser, which is also useful for your landscaping and site clearance needs. Be careful about how you store it. It will offgas when heated. Large stacks may explode. Smaller stacks will just decompose with heat but can be detonated with another explosion.
+
+Acids and bases react, and liquids take up gases. Mix them in a pipe, tank, canister or room and the real chemistry happens: 70 reactions are implemented and most turn out to be exothermic (you have been warned!). As with vanilla phase change, you can do them safely in the right machine... or recklessly in a pipe and hope you don't burst it! Beware of mixes that generate a byproduct with different boiling/freezing points when mixing in pipes.
+
+Solids that form in a pipe or tank will create scale which will reduce the volume (thus increasing pressure) until redissolved with water (acid also attacks base and carbonate scale), the pipe is dismantled or it bursts. If it bursts, some of the salt scale will be expelled into the surrounding environment... possibly at speed.
+
+You can convert O2 to Ozone with UV light. Ozone decomposes at a rate that is based on heat. The reaction is exothermic so tends towards a self accelerating rate, as in real life. Above certain concentrations you should expect it to detonate spontaneously. As in real life, it's also toxic to breathe in, so that's nice too. 
+
+Hypergolic mixes are implemented - ozone also spontaneously ignites on contact with alcohol, hydrazine and ammonia so handle with care. Hydrogen peroxide and hydrazine is also hypergolic.
+
+A wide range of liquids are toxic to plant life and will have various negative effects on your plants including killing them. Keep your hydroponic lines clean.
+
+Untreated concrete walls are not [i]fully[/i] airtight. They will slowly leach gas from the high pressure side to the low pressure side until the differential is equalised, meaning a hab may lose air, or gain external atmosphere with undesirable effects. Plaster the inside to seal them.
+
+Sodium peroxide granules in the air rack, or Sodium Chlorate Candles are great ways to generate oxygen quickly, but beware that both are exothermic reactions and manage cooling accordingly. 
+
+Beware that the concrete structures are great for laying down large flat areas but have lower pressure tolerances than metal walls (and Marscrete softens from about 85C and gives way above about 115C as the sulphur melts - it's not "ideal" for Venus or Vulcan!)
+
+[h2]Work In Progress[/h2]
+[b]Mod is very much work in progress. Use at your own risk, backup your save etc. [/b]
+[list]
+[*]Removing the mod from a save that uses it is not supported; back up first but expect it to brick your save. Basically just don't do that.
+[*]Likely to break horribly in multiplayer - not yet tested. As a minimum every player is going to need to have the mod.
+[*]All vanilla planets plus Titan and Antarctica maps are supported. Instructions for modded worlds to integrate are included in the mod. 
+[*]Mars is most heavily tested in survival right now and probably the most balanced as a result.
+[/list]
+  
+[i]Requires Gascore plus supporting packs (GC is used to support the additional gasses, liquids and ices and also to avoid reimplementing any of the gasses it adds but Regolith turns off GC vein spawning by default since it renders many of the realistic production chains in Regolith pointless)[/i]</Description>
+  <ChangeLog>0.1.32, everything since 0.1.31.
+
+[b]Trading[/b]
+- New Aggregates trader for stone, gravel and sand. It turns up twice as often as an ordinary trader, and the Minerals trader half as often (and no longer deals in stone, gravel or sand).
+- Buy stone from other worlds: Mars, Lunar, Venus, Vulcan, Europa, Mimas, Titan and Antarctic Stone. Each crushes into that world's rock wherever you are, so you can buy in minerals your own world lacks. Traders no longer sell plain Stone, but still buy it.
+- New Exotics trader for the high-end goods: titanium, lithium, vanadium and the big machine kits.
+- New Consumables trader for what your machines and tools use up: fertiliser salts, Air Rack refills, bus bars and so on.
+- The Regolith traders can now also turn up in the small Basic contact slot.
+
+[b]Prices rebalanced for factory play[/b]
+- Everything made is now priced from its recipe. Each processing step adds a margin: about 15% for simple steps (milling, crystallising, printing, casting), 25% for process steps (kiln, leach tank) and 40% for heavy ones (electrolysis, Kroll reactor, acid plant). Longer chains compound, so building a factory and selling the end product is a real way to play.
+- This closes several money loops, and also fixes steps that lost money for no reason. Expect some prices to have changed a lot.
+- Traders no longer sell solutions and brines. They still buy them.
+- A trader already in your contact list may come back with different offers.
+
+[b]Performance[/b]
+- The batch ejection sizes of all our processing machines have been increased for performance. They used to put out lots of small stacks, and every stack on the floor or in a chute is an object the game has to simulate. Expect fewer, bigger stacks:
+  - Rock Crusher, Trommel and Magnetic Separator: a full stack, or what is left once nothing has gone in for 5 seconds.
+  - Kilns and the other furnace-type machines, Crystalliser, Leach Tank, Precipitation Tank, Belt Filter, Paddle Dryer and Precast Plant: a full stack, or whatever is ready 30 seconds after the first item.
+  - Full stacks now also go down chutes (some machines were capped at 10).
+  - If you have automation that waits for output, check its timings.
+- Items that form loose from drying, heat or a freezing melt pile onto one stack.
+- Cut down background work on large bases, including a check that went through every object in the world every two seconds.
+
+[b]Other[/b]
+- Titanium smart canisters have a proper display panel for their fill bars.
+- World modders can add their own world's Stone to the traders with a few lines in their profile. See WORLD-MODDING.txt in the mod folder.
+- Removed developer tools that should not have been in the published mod: debug keys and settings, startup self-checks and an art export tool. If you ever turned on VerboseMachineLogging, you can delete the Art\Dump folder inside the Regolith mod folder.
+</ChangeLog>
+  <WorkshopHandle>3849313987</WorkshopHandle>
+  <IsBetaProgramMod>false</IsBetaProgramMod>
+  <InGameDescription><![CDATA[Build factories in Stationeers! Mining yields Stone and Soil, tagged by world and region. Refine them with realistic chemistry to make concrete, advanced metals, industrial chemicals and much more. Use them to build parts for your base, improve your survival, or sell them for profit!]]></InGameDescription>
+</ModMetadata>

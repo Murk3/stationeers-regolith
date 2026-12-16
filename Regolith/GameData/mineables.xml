@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <!--
+    Native sulphur veins. The game's vein types are a closed list, so this vein borrows the Ice type for its look and its scanner
+    name; what it drops is changed to Native Sulphur in NativeSulphurVeins.cs, and which worlds and regions carry it is set in
+    each world profile ("nativeSulphurVeins": density and optional regions), not here. A vein of 30 nodes gives 2 or 3 items
+    (3.1 mol of sulphur each) per node on standard mining yield (the upper figure is not reached; Creative multiplies by 5).
+  -->
+  <OreVein Id="RegolithNativeSulphur" Type="Ice" Weight="100" MaxSize="30" MaxDepth="12" MinDropQuantity="2" MaxDropQuantity="4" MiningTime="2">
+    <SeekSurface Value="true"/>
+    <Direction X="0" Y="-1" Z="0" Value="0.7"/>
+    <BranchAttempts Value="9"/>
+  </OreVein>
+  <!--
+    Methane clathrate veins (Titan). The same trick: the Ice type for the look (a clathrate vein is drawn as ice and the scanner says Ice;
+    the item that comes out is Methane Clathrate, NativeSulphurVeins.cs), the world and density set by the world profile ("methaneClathrateVeins").
+  -->
+  <OreVein Id="RegolithMethaneClathrate" Type="Ice" Weight="100" MaxSize="30" MaxDepth="12" MinDropQuantity="2" MaxDropQuantity="4" MiningTime="2">
+    <SeekSurface Value="true"/>
+    <Direction X="0" Y="-1" Z="0" Value="0.7"/>
+    <BranchAttempts Value="9"/>
+  </OreVein>
+</GameData>

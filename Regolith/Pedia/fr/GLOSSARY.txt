@@ -1,0 +1,33 @@
+Regolith French glossary (English term = French term). Game words follow the game's own french.xml (vouvoiement: "utilisez", "placez").
+
+GAME VOCABULARY (as in the game's French)
+Ore = Minerai | Ingot = Lingot | Furnace (vanilla) = Fourneau | Kit = Kit (Nom) | Chute = Gaine | Pipe = Tuyau | Liquid pipe = Tuyau de liquide
+Dirt Canister = Réservoir de terre | Gas canister = Bouteille de gaz | Station Battery = Batterie de station | Electronics Printer = Imprimante électronique
+Condensation Chamber = Chambre de condensation | Heavy cable = câble 100 kW (the game's own name) | Sheets = Plaque(s) | Glass sheets = plaques de verre
+Setting (logic) = Setting (logic name kept; "réglage" in game UI) | Mode, Progress, TemperatureSetting, PressureEfficiency... = kept as logic identifiers
+Steam = vapeur | Coal = charbon | Carbon = carbone | Soil = terre | Rock = roche | Stone = Pierre
+
+MACHINES
+Rock Crusher = Concasseur de roche | Trommel = Crible rotatif | Spoil Tip = Terril | Basic Kiln = Four de base | Electric Kiln = Four électrique | kiln = four
+Leach Tank = Cuve de lixiviation | Crystalliser = Cristalliseur | Molten-Salt Electrolyser = Électrolyseur à sels fondus | Electrolyser = Électrolyseur
+Kroll Retort = Cornue Kroll | Chlorinator = Chlorateur | Acid Plant = Usine d'acide | Catalytic Converter = Convertisseur catalytique
+High-Pressure Catalytic Converter = Convertisseur catalytique haute pression (High-Pressure Converter = Convertisseur haute pression)
+Gas Absorber = Absorbeur de gaz | Precast Plant = Usine de préfabrication | Magnetic Separator = Séparateur magnétique
+Bulk Hopper = Trémie de vrac | Silo = Silo | Lead-Acid Battery = Batterie au plomb | Trace Gas Capture = Capteur de gaz traces
+Bus Bar = Barre omnibus | Soil Can = Bidon de terre | Bag of Soil = Sac de terre
+
+BUILDING
+Concrete = béton | Marscrete = marscrete (kept) | Mould = Moule | Slab = Dalle | Window Slab = Dalle à fenêtre | Block = Bloc | Ramp = Rampe | steep = raide | gentle = douce
+Foundation = Fondation | Window Wall = Mur à fenêtre | Plaster Cladding = Revêtement en plâtre | Smooth = lisse | Roughcast = crépi | cast = coulé | precast = préfabriqué
+Gravel = Gravier | Sand = Sable | Tailings = Résidus | Clinker = Clinker | Pozzolan = Pouzzolane | Portland Cement = Ciment Portland | Plaster = Plâtre
+
+CHEMISTRY / MINERALS
+Quicklime = Chaux vive | Slaked Lime = Chaux éteinte | Limestone = Calcaire | Clay = Argile | Calcined Clay = Argile calcinée | Gypsum = Gypse | Anhydrite = Anhydrite
+Epsomite = Épsomite | Kieserite = Kiesérite | Fluorite = Fluorine | Troilite = Troïlite | Niningerite = Niningérite | Orthoclase = Orthose | Niter = Nitre
+Marcasite = Marcassite | Siderite = Sidérite | Galena = Galène | Magnetite = Magnétite | Ilmenite = Ilménite | Sponge Iron = Fer spongieux | Titanium Sponge = Éponge de titane
+Alumina = Alumine | Magnesia = Magnésie | Soda Ash = Cendre de soude | Black Ash = Cendre noire | Caustic soda = soude caustique | Sodium Hydroxide = Hydroxyde de sodium
+Bleaching Powder = Chlorure de chaux | Bleach (solution) = eau de Javel | Sulphur = soufre | Sulphate = sulfate | Sulphide = sulfure | Sulphur dioxide = dioxyde de soufre
+Native Sulphur = Soufre natif | Perchlorate Salt = Sel de perchlorate | Aluminate Sinter = Aluminate fritté | Brine = saumure | Liquor = liqueur
+roast = griller (grillage) | calcine = calciner | leach = lixivier (lixiviation) | sinter = fritter | slake = éteindre | digest = digérer | bed = lit | pellets = granulés | prills = granules
+Hexahydrate = hexahydraté | Monoammonium / Diammonium Phosphate = Phosphate monoammonique / diammonique | Urea = Urée | Bassanite, Bischofite, Halite, Sylvite = unchanged
+Logic label = Logique : | POWER: = ALIMENTATION :

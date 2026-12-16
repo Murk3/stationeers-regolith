@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "gasPatches": [
+    {
+      "id": "regolith:ozone-toxic",
+      "targetGas": "stationeers:ozone",
+      "changes": {
+        "biology": {
+          "humanToxicPartialPressureKPa": 0.000507
+        }
+      }
+    },
+    {
+      "id": "regolith:liquid-ozone-toxic",
+      "targetGas": "stationeers:liquid_ozone",
+      "changes": {
+        "biology": {
+          "humanToxicPartialPressureKPa": 0.000507
+        }
+      }
+    }
+  ],
+  "reactionPatches": []
+}

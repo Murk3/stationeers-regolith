@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "language": "ES",
+  "gases": {
+    "regolith:liquid_sodium_chloride": {"name": "Cloruro de sodio fundido", "description": "Cloruro de sodio fundido, por encima de 801 °C. Hierve a unos 1738 K y da vapor de cloruro de sodio, que vuelve a condensarse en él. Enfriado en una sala o en el suelo, vuelve a ser cristales de cloruro de sodio. No lo dejes congelar en una tubería."},
+    "regolith:liquid_potassium_chloride": {"name": "Cloruro de potasio fundido", "description": "Cloruro de potasio fundido, por encima de 771 °C. Hierve a unos 1710 K y da vapor de cloruro de potasio, que vuelve a condensarse en él. Enfriado en una sala o en el suelo, vuelve a ser cristales de cloruro de potasio. No lo dejes congelar en una tubería."},
+    "regolith:potassium_chloride_vapour": {"name": "Vapor de cloruro de potasio", "description": "En lo que hierve el cloruro de potasio fundido, a muy alta temperatura. Vuelve a condensarse en él."},
+    "regolith:liquid_lithium_chloride": {"name": "Cloruro de litio fundido", "description": "Cloruro de litio fundido, por encima de 610 °C. Hierve a unos 1656 K y da vapor de cloruro de litio, que vuelve a condensarse en él. Enfriado en una sala o en el suelo, vuelve a ser cristales de cloruro de litio. No lo dejes congelar en una tubería."},
+    "regolith:lithium_chloride_vapour": {"name": "Vapor de cloruro de litio", "description": "En lo que hierve el cloruro de litio fundido, a muy alta temperatura. Vuelve a condensarse en él."},
+    "regolith:liquid_sodium_bromide": {"name": "Bromuro de sodio fundido", "description": "Bromuro de sodio fundido, por encima de 747 °C. Hierve a unos 1684 K y da vapor de bromuro de sodio, que vuelve a condensarse en él. Enfriado en una sala o en el suelo, vuelve a ser cristales de bromuro de sodio. No lo dejes congelar en una tubería."},
+    "regolith:sodium_bromide_vapour": {"name": "Vapor de bromuro de sodio", "description": "En lo que hierve el bromuro de sodio fundido, a muy alta temperatura. Vuelve a condensarse en él."},
+    "regolith:liquid_sodium_iodide": {"name": "Yoduro de sodio fundido", "description": "Yoduro de sodio fundido, por encima de 660 °C. Hierve a unos 1576 K y da vapor de yoduro de sodio, que vuelve a condensarse en él. Enfriado en una sala o en el suelo, vuelve a ser cristales de yoduro de sodio. No lo dejes congelar en una tubería."},
+    "regolith:sodium_iodide_vapour": {"name": "Vapor de yoduro de sodio", "description": "En lo que hierve el yoduro de sodio fundido, a muy alta temperatura. Vuelve a condensarse en él."},
+    "regolith:liquid_magnesium_chloride": {"name": "Cloruro de magnesio fundido", "description": "Cloruro de magnesio fundido, por encima de 714 °C. Hierve a unos 1624 K y da vapor de cloruro de magnesio, que vuelve a condensarse en él. Enfriado en una sala o en el suelo, vuelve a ser cristales de cloruro de magnesio. No lo dejes congelar en una tubería."},
+    "regolith:magnesium_chloride_vapour": {"name": "Vapor de cloruro de magnesio", "description": "En lo que hierve el cloruro de magnesio fundido, a muy alta temperatura. Vuelve a condensarse en él."},
+    "regolith:liquid_calcium_chloride": {"name": "Cloruro de calcio fundido", "description": "Cloruro de calcio fundido, por encima de 772 °C. Hierve a unos 2208 K y da vapor de cloruro de calcio, que vuelve a condensarse en él. Enfriado en una sala o en el suelo, vuelve a ser cristales de cloruro de calcio. No lo dejes congelar en una tubería."},
+    "regolith:calcium_chloride_vapour": {"name": "Vapor de cloruro de calcio", "description": "En lo que hierve el cloruro de calcio fundido, a muy alta temperatura. Vuelve a condensarse en él."},
+    "regolith:liquid_calcium_fluoride": {"name": "Fluoruro de calcio fundido", "description": "Fluoruro de calcio fundido, por encima de 1418 °C. Hierve a unos 2806 K y da vapor de fluoruro de calcio, que vuelve a condensarse en él. Enfriado en una sala o en el suelo, vuelve a ser cristales de fluoruro de calcio. No lo dejes congelar en una tubería."},
+    "regolith:calcium_fluoride_vapour": {"name": "Vapor de fluoruro de calcio", "description": "En lo que hierve el fluoruro de calcio fundido, a muy alta temperatura. Vuelve a condensarse en él."},
+    "regolith:liquid_sodium_hydroxide": {"name": "Hidróxido de sodio fundido", "description": "Hidróxido de sodio fundido, por encima de 323 °C. Hierve a unos 1830 K y da vapor de hidróxido de sodio, que vuelve a condensarse en él. Enfriado en una sala o en el suelo, vuelve a ser cristales de hidróxido de sodio. No lo dejes congelar en una tubería."},
+    "regolith:sodium_hydroxide_vapour": {"name": "Vapor de hidróxido de sodio", "description": "En lo que hierve el hidróxido de sodio fundido, a muy alta temperatura. Vuelve a condensarse en él."},
+    "regolith:liquid_lead_sulphide": {"name": "Sulfuro de plomo fundido", "description": "Sulfuro de plomo fundido, por encima de 1113 °C. Hierve a unos 1590 K y da vapor de sulfuro de plomo, que vuelve a condensarse en él. Enfriado en una sala o en el suelo, vuelve a ser cristales de sulfuro de plomo. No lo dejes congelar en una tubería."},
+    "regolith:lead_sulphide_vapour": {"name": "Vapor de sulfuro de plomo", "description": "En lo que hierve el sulfuro de plomo fundido, a muy alta temperatura. Vuelve a condensarse en él."},
+    "regolith:liquid_sodium_sulphate": {"name": "Sulfato de sodio fundido", "description": "Sulfato de sodio fundido, por encima de 884 °C. No hierve: por encima de unos 1473 K se descompone en óxido de sodio, dióxido de azufre y oxígeno. Enfriado en una sala o en el suelo, vuelve a ser cristales de sulfato de sodio."},
+    "regolith:liquid_potassium_sulphate": {"name": "Sulfato de potasio fundido", "description": "Sulfato de potasio fundido, por encima de 1069 °C. No hierve: por encima de unos 1473 K se descompone en óxido de potasio, dióxido de azufre y oxígeno. Enfriado en una sala o en el suelo, vuelve a ser cristales de sulfato de potasio."},
+    "regolith:liquid_lithium_sulphate": {"name": "Sulfato de litio fundido", "description": "Sulfato de litio fundido, por encima de 859 °C. No hierve: por encima de unos 1400 K se descompone en óxido de litio, dióxido de azufre y oxígeno. Enfriado en una sala o en el suelo, vuelve a ser cristales de sulfato de litio."},
+    "regolith:liquid_sodium_carbonate": {"name": "Carbonato de sodio fundido", "description": "Carbonato de sodio fundido, por encima de 850 °C. No hierve: por encima de unos 1573 K se descompone en óxido de sodio y dióxido de carbono. Enfriado en una sala o en el suelo, vuelve a ser cristales de carbonato de sodio."},
+    "regolith:liquid_lithium_carbonate": {"name": "Carbonato de litio fundido", "description": "Carbonato de litio fundido, por encima de 720 °C. No hierve: por encima de unos 1100 K se descompone en óxido de litio y dióxido de carbono. Enfriado en una sala o en el suelo, vuelve a ser cristales de carbonato de litio."},
+    "regolith:liquid_lithium_hydroxide": {"name": "Hidróxido de litio fundido", "description": "Hidróxido de litio fundido, por encima de 471 °C. No hierve: por encima de unos 900 K se descompone en óxido de litio y vapor de agua. Enfriado en una sala o en el suelo, vuelve a ser cristales de hidróxido de litio."},
+    "regolith:liquid_sodium_nitrate": {"name": "Nitrato de sodio fundido", "description": "Nitrato de sodio fundido, por encima de 308 °C. No hierve: por encima de unos 870 K se descompone en nitrito de sodio y oxígeno. Enfriado en una sala o en el suelo, vuelve a ser cristales de nitrato de sodio."},
+    "regolith:liquid_potassium_nitrate": {"name": "Nitrato de potasio fundido", "description": "Nitrato de potasio fundido, por encima de 334 °C. No hierve: por encima de unos 870 K se descompone en nitrito de potasio y oxígeno. Enfriado en una sala o en el suelo, vuelve a ser cristales de nitrato de potasio."},
+    "regolith:liquid_sodium_sulphide": {"name": "Sulfuro de sodio fundido", "description": "Sulfuro de sodio fundido, por encima de 1172 °C. No hierve: por encima de unos 1700 K se descompone en vapor de sodio y vapor de azufre. Enfriado en una sala o en el suelo, vuelve a ser cristales de sulfuro de sodio."},
+    "regolith:liquid_sodium_silicate": {"name": "Silicato de sodio fundido", "description": "Silicato de sodio fundido, por encima de 1089 °C. No hierve: por encima de unos 1673 K se descompone en mineral de silicio, vapor de sodio y oxígeno. Enfriado en una sala o en el suelo, vuelve a ser cristales de silicato de sodio."},
+    "regolith:liquid_cryolite": {"name": "Criolita fundida", "description": "Criolita fundida, por encima de 1012 °C. No hierve: por encima de unos 1350 K se descompone en fluoruro de sodio y vapor de tetrafluoroaluminato de sodio. Enfriada en una sala o en el suelo, vuelve a ser cristales de criolita."},
+    "regolith:liquid_vanadium_pentoxide": {"name": "Pentóxido de vanadio fundido", "description": "Pentóxido de vanadio fundido, por encima de 675 °C. No hierve: por encima de unos 1350 K se descompone en tetróxido de vanadio y oxígeno. Enfriado en una sala o en el suelo, vuelve a ser cristales de pentóxido de vanadio."},
+    "regolith:liquid_iron_sulphide": {"name": "Sulfuro de hierro fundido", "description": "Sulfuro de hierro fundido, por encima de 1190 °C. No hierve: por encima de unos 1650 K se descompone en hierro esponja y vapor de azufre. Enfriado en una sala o en el suelo, vuelve a ser cristales de sulfuro de hierro."},
+    "regolith:sodium_vapour": {"name": "Vapor de sodio", "description": "Sodio desprendido a muy alta temperatura al descomponerse el sulfuro de sodio. Aún no se condensa en el juego."},
+    "regolith:sodium_tetrafluoroaluminate_vapour": {"name": "Vapor de tetrafluoroaluminato de sodio", "description": "Lo que desprende la criolita al descomponerse por encima de unos 1350 K, dejando fluoruro de sodio. No se condensa en el juego."},
+    "regolith:alcohol_vapour": {"name": "Vapor de alcohol", "description": "En esto se evapora el alcohol. Vuelve a condensarse en alcohol líquido y arde como él. El juego base convierte el alcohol que se evapora en metano."},
+    "regolith:sodium_chloride_vapour": {"name": "Vapor de cloruro sódico", "description": "En esto hierve la sal fundida, a temperaturas muy altas. Vuelve a condensarse en sal fundida. El juego base convierte la sal que hierve en contaminante."},
+    "regolith:sodium_chlorate_solution": {"name": "Solución de clorato de sodio", "description": "En esto se convierte la lejía al descomponerse en caliente, junto con sal; también se obtiene en un absorbedor de gas con cloro y sosa caliente. El cristalizador la seca a clorato de sodio. Un Electrolyzer también la hace con salmuera y agua a partir de 40 C. Por debajo de 255 K se congela en hielo."},
+    "regolith:sodium_perchlorate_solution": {"name": "Solución de perclorato de sodio", "description": "En esto se convierte la solución de clorato de sodio en un electrolizador, desprendiendo hidrógeno. El cristalizador la seca a perclorato de sodio. Tóxica para las plantas. Por debajo de 239 K se congela en hielo."},
+    "regolith:lithium_hydroxide_solution": {"name": "Solución de hidróxido de litio", "description": "Solución cáustica de hidróxido de litio. El cristalizador la seca a hidróxido de litio monohidratado. Por debajo de 255 K se congela en hielo."},
+    "regolith:liquid_metaphosphoric_acid": {"name": "Ácido metafosfórico", "description": "Una masa fundida espesa, la forma más deshidratada del ácido fosfórico, que se forma por encima de 590 K. A menor temperatura, el agua líquida la revierte pasando por ácido pirofosfórico. Por debajo de 315,5 K se congela en hielo."},
+    "regolith:liquid_pyrophosphoric_acid": {"name": "Ácido pirofosfórico", "description": "Dos moléculas de ácido fosfórico unidas tras perder un agua, por encima de 486 K. Por encima de 590 K desprende más agua y se convierte en ácido metafosfórico. A menor temperatura, el agua líquida lo devuelve a ácido fosfórico. Por debajo de 344,7 K se congela en hielo."},
+    "regolith:liquid_phosphoric_acid": {"name": "Ácido fosfórico", "description": "Ácido fosfórico puro, obtenido al atacar apatito con ácido sulfúrico en un tanque de lixiviación, del que sale junto con agua. El fósforo de los abonos. No hierve: el agua se evapora y el ácido queda. Por encima de 486 K desprende agua y se convierte en ácido pirofosfórico. Por debajo de 315,5 K se congela en hielo."},
+    "regolith:hydroiodic_acid": {"name": "Vapor de ácido yodhídrico", "description": "Ácido yodhídrico evaporado: yoduro de hidrógeno y agua juntos, en la proporción del ácido al 57 por ciento. Vuelve a condensarse en ácido. Es tóxico al respirarlo y dañino para las plantas. Por debajo de 250 K se congela en hielo."},
+    "regolith:nitric_oxide": {"name": "Óxido nítrico", "description": "Gas tóxico que se obtiene quemando amoníaco sobre mineral de cobalto en un Convertidor catalítico. Con oxígeno y agua en un Absorbedor de gas se convierte en ácido nítrico. Por debajo de 109,5 K se congela en hielo."},
+    "regolith:liquid_nitric_oxide": {"name": "Óxido nítrico líquido", "description": "Óxido nítrico condensado por un frío intenso. Por debajo de 109,5 K se congela en hielo."},
+    "regolith:nitrogen_dioxide": {"name": "Dióxido de nitrógeno", "description": "Gas tóxico pardo rojizo: óxido nítrico que ha tomado oxígeno, o los humos de nitratos calientes y del ácido nítrico. Con óxido nítrico y sosa cáustica o sosa da nitrito de sodio; solo, da nitrito y nitrato. Por debajo de 294 K se condensa. Por debajo de 261,9 K se congela en hielo."},
+    "regolith:liquid_nitrogen_dioxide": {"name": "Dióxido de nitrógeno líquido", "description": "Dióxido de nitrógeno condensado por el frío; en realidad sobre todo tetróxido de dinitrógeno, que un modelo de una sola sustancia no muestra. Por debajo de 261,9 K se congela en hielo."},
+    "regolith:liquid_calcium_chloride_hydrate": {"name": "Cloruro de calcio hexahidratado fundido", "description": "Cloruro de calcio hexahidratado fundido en su propia agua, por encima de 29 °C. Al enfriarse vuelve a cristalizar, con agua se convierte en solución de cloruro de calcio y por encima de 200 °C se seca a cloruro de calcio anhidro."},
+    "regolith:calcium_hypochlorite_solution": {"name": "Disolución de hipoclorito de calcio", "description": "Lejía de calcio: polvo blanqueador disuelto en agua, o cloro en cal apagada y agua. Hace lo que hace la lejía. A partir de 343 K se descompone lentamente en clorato y cloruro de calcio. Daña las plantas. Por debajo de 222 K se congela en hielo."},
+    "regolith:calcium_chlorate_solution": {"name": "Disolución de clorato de calcio", "description": "En esto se descompone la disolución de hipoclorito de calcio caliente. El cristalizador la seca a clorato de calcio. Daña las plantas. Por debajo de 246 K se congela en hielo."},
+    "regolith:sulphurous_acid_solution": {"name": "Ácido sulfuroso", "description": "Dióxido de azufre disuelto en agua en un absorbedor de gases. Por encima de 343 K devuelve el gas. Con oxígeno sobre cobalto se convierte en ácido sulfúrico, y destruye la lejía. Por debajo de 271 K se congela en hielo."},
+    "regolith:liquid_calcium_nitrate": {"name": "Nitrato de calcio tetrahidratado fundido", "description": "Cristales de nitrato de calcio fundidos en su propia agua, por encima de 43 °C. El agua lo convierte al instante en disolución; enfriado en una sala o en el suelo vuelve a ser cristales. Por encima de 405 K, en una sala, en el suelo o en un horno, su agua hierve y deja nitrato de calcio anhidro."},
+    "regolith:liquid_ammonium_nitrate": {"name": "Nitrato de amonio fundido", "description": "ADVERTENCIA: EXPLOSIVO EN CALIENTE. Nitrato de amonio fundido, por encima de 170 °C. Se descompone dondequiera que esté: lentamente desde 480 K en óxido nitroso y vapor, y de golpe desde 570 K en nitrógeno, oxígeno y vapor, lo que revienta tuberías, tanques y bombonas. El agua lo convierte en disolución; enfriado en una sala o en el suelo vuelve a ser cristales."},
+    "regolith:calcium_nitrate_solution": {"name": "Disolución de nitrato de calcio", "description": "Caliza disuelta en ácido nítrico. Hiérvala en un Cristalizador para obtener nitrato de calcio, abono nitrogenado para las plantas. Por debajo de 244 K se congela en hielo."},
+    "regolith:sulphur_dioxide": {
+      "name": "Dióxido de azufre",
+      "description": "Un gas incoloro y asfixiante, procedente de quemar azufre o tostar minerales sulfurados. Se lava en una lechada de cal como yeso. El marscrete mezclado en caliente también desprende un poco mientras fragua. Por debajo de 197,7 K se congela en hielo."
+    },
+    "regolith:liquid_sulphur_dioxide": {
+      "name": "Dióxido de azufre líquido",
+      "description": "La fase condensada y presurizada del dióxido de azufre. Al liberarse, hierve y se convierte en un gas tóxico. Por debajo de 197,7 K se congela en hielo."
+    },
+    "regolith:hydrogen_sulphide": {
+      "name": "Sulfuro de hidrógeno",
+      "description": "Un gas fétido, inflamable y muy tóxico, procedente del encuentro de minerales sulfurados con hidrógeno. Arde y da dióxido de azufre y vapor. El marscrete mezclado en caliente desprende una traza mientras fragua. Por debajo de 187,7 K se congela en hielo."
+    },
+    "regolith:liquid_hydrogen_sulphide": {
+      "name": "Sulfuro de hidrógeno líquido",
+      "description": "La fase líquida criogénica del sulfuro de hidrógeno. Hierve y se convierte en un gas tóxico e inflamable. Por debajo de 187,7 K se congela en hielo."
+    },
+    "regolith:sulphur_vapour": {
+      "name": "Azufre",
+      "description": "Azufre elemental caliente en forma de gas. Se condensa en azufre líquido y se congela en terrones de azufre amarillos, y arde hasta dióxido de azufre."
+    },
+    "regolith:liquid_sulphur": {
+      "name": "Azufre líquido",
+      "description": "Azufre elemental fundido. Se congela en terrones de azufre por debajo de unos 115 °C y es el aglomerante del marscrete."
+    },
+    "regolith:sodium_chloride_solution": {
+      "name": "Solución de cloruro de sodio",
+      "description": "Salmuera saturada. Hiérvala en un Cristalizador para recuperar la sal; el agua normal en el mismo tubo la diluye. Por debajo de 252 K se congela en hielo."
+    },
+    "regolith:magnesium_sulphate_solution": {
+      "name": "Solución de sulfato de magnesio",
+      "description": "Salmuera saturada de sales de Epsom. La sal cristaliza cuando se evapora el agua. Por debajo de 269 K se congela en hielo."
+    },
+    "regolith:perchlorate_solution": {
+      "name": "Solución de perclorato de calcio",
+      "description": "Salmuera saturada de perclorato de calcio. Tóxica si se bebe; las sales cristalizan cuando se evapora el agua. Por debajo de 198 K se congela en hielo."
+    },
+    "regolith:aluminium_chloride_solution": {
+      "name": "Solución de cloruro de aluminio",
+      "description": "Aluminio lixiviado de arcilla calcinada o anortita con ácido clorhídrico. Hiérvala en un Cristalizador para obtener cloruro de aluminio hexahidratado, que se tuesta hasta alúmina. Por debajo de 214 K se congela en hielo."
+    },
+    "regolith:calcium_chloride_solution": {
+      "name": "Solución de cloruro de calcio",
+      "description": "Cloruro de calcio procedente de lixiviar anortita con ácido clorhídrico. Hiérvala en un Cristalizador para obtener cloruro de calcio hexahidratado. Por debajo de 222 K se congela en hielo."
+    },
+    "regolith:sodium_carbonate_solution": {
+      "name": "Solución de carbonato de sodio",
+      "description": "Sosa lixiviada de ceniza negra con agua en un Tanque de lixiviación. Hiérvala en un Cristalizador para obtener carbonato de sodio monohidratado, que un horno seca hasta ceniza de sosa. Por debajo de 271 K se congela en hielo."
+    },
+    "regolith:aluminium_sulphate_solution": {
+      "name": "Solución de sulfato de aluminio",
+      "description": "Aluminio lixiviado de arcilla calcinada con ácido sulfúrico. Hiérvala en un Cristalizador para obtener cristales de sulfato de aluminio, que un horno tuesta hasta alúmina y dióxido de azufre. Por debajo de 257 K se congela en hielo."
+    },
+    "regolith:potassium_sulphate_solution": {
+      "name": "Solución de sulfato de potasio",
+      "description": "La potasa lixiviada de alunita tostada con agua, dejando atrás la alúmina. Hiérvala en un Cristalizador para obtener sulfato de potasio. Por debajo de 271 K se congela en hielo."
+    },
+    "regolith:phosphoric_acid_solution": {
+      "name": "Solución de ácido fosfórico (antigua)",
+      "description": "La solución de ácido fosfórico de versiones anteriores. Se convierte en ácido fosfórico y agua. Por debajo de 188 K se congela en hielo."
+    },
+    "regolith:sodium_sulphate_solution": {
+      "name": "Solución de sulfato de sodio",
+      "description": "La sosa que queda en solución cuando se digiere albita con ácido sulfúrico. Hiérvala en un Cristalizador para obtener sulfato de sodio, el inicio del proceso Leblanc. Por debajo de 272 K se congela en hielo."
+    },
+    "regolith:potassium_nitrate_solution": {
+      "name": "Solución de nitrato de potasio",
+      "description": "Salitre disuelto del Nitro en un Tanque de lixiviación. Hiérvala en un Cristalizador para recuperar la sal. Por debajo de 270 K se congela en hielo."
+    },
+    "regolith:potassium_chloride_solution": {
+      "name": "Solución de cloruro de potasio",
+      "description": "Potasa disuelta de la Silvina en un Tanque de lixiviación. Hiérvala en un Cristalizador para recuperar la sal. Por debajo de 262 K se congela en hielo."
+    },
+    "regolith:monoammonium_phosphate_solution": {
+      "name": "Solución de fosfato monoamónico",
+      "description": "Solución de ácido fosfórico neutralizada con un amoníaco en un Absorbedor de gas. Hiérvala en un Cristalizador para obtener fosfato monoamónico, un fertilizante. Por debajo de 269 K se congela en hielo."
+    },
+    "regolith:diammonium_phosphate_solution": {
+      "name": "Solución de fosfato diamónico",
+      "description": "Solución de ácido fosfórico neutralizada con dos amoníacos en un Absorbedor de gas. Hiérvala en un Cristalizador para obtener fosfato diamónico, el fertilizante común. Por debajo de 267 K se congela en hielo."
+    },
+    "regolith:sodium_hydroxide_solution": {
+      "name": "Solución de hidróxido de sodio",
+      "description": "Sosa cáustica disuelta a partir de Hidróxido de sodio en un Tanque de lixiviación (una solución saturada, cerca de la mitad sosa cáustica). Corrosiva. Hiérvala en un Cristalizador para obtener el sólido, o llévela a un Absorbedor de gas para cloro, dióxido de carbono y dióxido de azufre. Por debajo de 278 K se congela en hielo."
+    },
+    "regolith:bleach_solution": {
+      "name": "Lejía",
+      "description": "Hipoclorito de sodio y sal en agua, obtenidos haciendo pasar cloro por sosa cáustica en un Absorbedor de gas. Corrosiva y desprende cloro con ácido. Hervirla solo expulsa el agua. Un Electrolyzer también la hace con salmuera y agua por debajo de 40 C. Por debajo de 243 K se congela en hielo."
+    },
+    "regolith:sodium_aluminate_solution": {
+      "name": "Solución de aluminato de sodio",
+      "description": "El licor alcalino de lixiviar sínter con solución de sosa en un Tanque de lixiviación. En un tanque de precipitación mantenido por debajo de 360 K, con agua y con dióxido de carbono en la entrada de gas, precipita hidróxido de aluminio húmedo y devuelve la sosa. Por debajo de 258 K se congela en hielo."
+    },
+    "regolith:magnesium_chloride_solution": {
+      "name": "Solución de cloruro de magnesio",
+      "description": "Cloruro de magnesio procedente de lixiviar olivino o serpentina con ácido clorhídrico, o de disolver bischofita. Hiérvala en un Cristalizador para obtener bischofita. Por debajo de 257 K se congela en hielo."
+    },
+    "regolith:ammonium_nitrate_solution": {"name": "Solución de nitrato de amonio", "description": "Nitrato de amonio disuelto en agua, un abono nitrogenado. La mitad de su nitrógeno es amonio, que en cantidad daña las plantas, así que es un pequeño complemento junto a otra sal de nitrógeno. Hiérvala en un cristalizador para obtener nitrato de amonio. Por debajo de 256 K se congela en hielo."},
+    "regolith:sodium_nitrate_solution": {"name": "Solución de nitrato de sodio", "description": "Ácido nítrico neutralizado con sosa. Aporta nitrógeno a las plantas. Evapórala en un cristalizador para obtener nitrato de sodio. Por debajo de 255 K se congela en hielo."},
+    "regolith:monosodium_phosphate_solution": {"name": "Solución de fosfato monosódico", "description": "Ácido fosfórico con una medida de sosa cáustica. Aporta fósforo a las plantas. Más sosa la convierte en fosfato disódico. Por debajo de 263 K se congela en hielo."},
+    "regolith:disodium_phosphate_solution": {"name": "Solución de fosfato disódico", "description": "Ácido fosfórico con dos medidas de sosa cáustica. Aporta fósforo a las plantas. Poca sal para mucha agua. Por debajo de 273 K se congela en hielo."},
+    "regolith:trisodium_phosphate_solution": {"name": "Solución de fosfato trisódico", "description": "Ácido fosfórico con tres medidas de sosa cáustica. Muy alcalina. Un ácido la devuelve a fosfato disódico y monosódico. Por debajo de 272 K se congela en hielo."},
+    "regolith:sodium_iodide_solution": {"name": "Solución de yoduro de sodio", "description": "Ácido yodhídrico neutralizado con sosa. Evapórala en un cristalizador para obtener yoduro de sodio. Por debajo de 260 K se congela en hielo."},
+    "regolith:sodium_sulphite_solution": {"name": "Solución de sulfito de sodio", "description": "Ácido sulfuroso neutralizado con sosa. Cualquier ácido fuerte vuelve a expulsar el dióxido de azufre, que es tóxico. Por debajo de 270 K se congela en hielo."},
+    "regolith:sodium_metavanadate_solution": {"name": "Solución de metavanadato de sodio", "description": "Metavanadato de sodio disuelto en agua, lixiviado del mineral de vanadio tostado. Precipítelo con sulfato de amonio para obtener metavanadato de amonio, o hiérvalo en un Cristalizador para obtener metavanadato de sodio. Los compuestos de vanadio son tóxicos. Por debajo de 270 K se congela en hielo."},
+    "regolith:sodium_nitrite_solution": {"name": "Solución de nitrito de sodio", "description": "Nitrito de sodio disuelto en agua. Con una sal de amonio y un poco de ácido desprende nitrógeno gaseoso. Hiérvalo en un Cristalizador para obtener nitrito de sodio. Los nitritos son tóxicos. Por debajo de 254 K se congela en hielo."},
+    "regolith:lithium_chloride_solution": {"name": "Solución de cloruro de litio", "description": "Ácido clorhídrico neutralizado con hidróxido o carbonato de litio. Con solución de sosa en un tanque de precipitación deposita carbonato de litio. Por debajo de 253 K se congela en hielo."},
+    "regolith:ammonium_sulphate_solution": {"name": "Solución de sulfato de amonio", "description": "Ácido sulfúrico con amoniaco. Aporta nitrógeno, todo como amonio, dañino para las plantas en cantidad. Evapórala en un cristalizador para obtener sulfato de amonio. Por debajo de 254 K se congela en hielo."},
+    "regolith:ammonium_chloride_solution": {
+      "name": "Solución de cloruro de amonio",
+      "description": "Las aguas madres del proceso Solvay, a partir de salmuera, amoníaco y dióxido de carbono en un Absorbedor de gas, o de disolver sal amoníaco. Hiérvala en un Cristalizador para obtener cloruro de amonio, que calentado con cal viva devuelve el amoníaco. Por debajo de 257 K se congela en hielo."
+    },
+    "regolith:sodium_bicarbonate_solution": {
+      "name": "Solución de bicarbonato de sodio",
+      "description": "Bicarbonato de sodio disuelto en agua: unos 9,6 g por 100 g. Es el bicarbonato que arrastra el lavado en frío de un filtro de banda. Por debajo de 271 K se congela en hielo."
+    },
+    "regolith:sulphuric_acid": {
+      "name": "Vapor de ácido sulfúrico",
+      "description": "Ácido sulfúrico en forma de vapor caliente, obtenido en la Planta de ácido. Se condensa en ácido líquido en un tubo más frío o en una Cámara de condensación. Por debajo de 283,5 K se congela en hielo."
+    },
+    "regolith:liquid_sulphuric_acid": {
+      "name": "Ácido sulfúrico",
+      "description": "Ácido sulfúrico concentrado. Corrosivo y tóxico si hierve. Se usa para obtener ácido clorhídrico y fluorhídrico. Por debajo de 283,5 K se congela en hielo. Un Electrolyzer lo hace con dióxido de azufre y agua."
+    },
+    "regolith:titanium_tetrachloride": {
+      "name": "Vapor de tetracloruro de titanio",
+      "description": "Un vapor pesado y humeante procedente de clorar rutilo. Se condensa por debajo de unos 409 K. Condénselo en una Cámara de condensación y luego haga reaccionar el líquido con magnesio en una Retorta Kroll para obtener titanio. Por debajo de 249 K se congela en hielo."
+    },
+    "regolith:liquid_titanium_tetrachloride": {
+      "name": "Tetracloruro de titanio",
+      "description": "Líquido incoloro y humeante que reacciona con el agua para dar ácido clorhídrico. El intermedio del titanio metálico. Por debajo de 249 K se congela en hielo."
+    },
+    "regolith:ammonia": {
+      "name": "Amoníaco",
+      "description": "Un gas acre, incoloro y tóxico, obtenido a partir de nitrógeno e hidrógeno sobre un catalizador de hierro a alta presión, o calentando sales de amonio. Se disuelve en agua, se condensa a presión moderada y arde en oxígeno. Es el inicio de la cadena de fertilizantes y de ácido nítrico. Por debajo de 195,4 K se congela en hielo."
+    },
+    "regolith:liquid_ammonia": {
+      "name": "Amoníaco líquido",
+      "description": "La fase condensada del amoníaco. Al liberarse, hierve y se convierte en un gas tóxico. Por debajo de 195,4 K se congela en hielo."
+    },
+    "regolith:ammonia_solution": {"name": "Solución de amoníaco", "description": "Amoníaco disuelto en agua, al 30 % en peso tal como se produce; el agua de la misma tubería la diluye (20 % es una solución más débil). No hierve. Al calentarla devuelve gas amoníaco y se debilita; donde el gas amoníaco la encuentra fría, se disuelve de nuevo y desprende unos 32 kJ por mol. Se congela como hielo por debajo de unos 189 K (interpolado, no medido)."},
+    "regolith:nitric_acid": {
+      "name": "Vapor de ácido nítrico",
+      "description": "Vapor corrosivo y tóxico procedente de calentar nitro con ácido sulfúrico. Se condensa en ácido nítrico, un oxidante y la base de los explosivos y los fertilizantes. Por debajo de 231,6 K se congela en hielo."
+    },
+    "regolith:liquid_nitric_acid": {
+      "name": "Ácido nítrico",
+      "description": "La fase condensada del ácido nítrico: un oxidante fuerte y corrosivo. Por debajo de 231,6 K se congela en hielo."
+    },
+    "regolith:sodium_bromide_solution": {
+      "name": "Solución de bromuro de sodio",
+      "description": "Bromuro de sodio disuelto del Bromuro de sodio en un Tanque de lixiviación. El cloro gaseoso en un Absorbedor de gas lo convierte en bromo y solución de cloruro de sodio. Por debajo de 245 K se congela en hielo."
+    },
+    "regolith:hydroiodic_acid_solution": {
+      "name": "Ácido yodhídrico",
+      "description": "El ácido concentrado, 57 por ciento de yoduro de hidrógeno en agua, que hierve sin cambiar a unos 400 K a 101 kPa. Se forma cuando una cantidad medida de dióxido de azufre reduce lautarita en un absorbedor de gas, y es el yoduro que después convierte lautarita fresca en yodo. De una mezcla más débil hierve primero el agua. Por debajo de 250 K se congela en hielo."
+    },
+    "regolith:calcium_iodate_solution": {
+      "name": "Solución de yodato de calcio",
+      "description": "Lautarita disuelta en un Tanque de lixiviación. El yodato de calcio se disuelve muy poco, así que esta solución es diluida: unos 42 litros de agua por cada objeto de 100 g. Un Absorbedor de gas la convierte en ácido yodhídrico y luego en yodo, y devuelve el agua. Por debajo de 273 K se congela en hielo."
+    },
+    "regolith:lithium_sulphate_solution": {
+      "name": "Solución de sulfato de litio",
+      "description": "Sulfato de litio disuelto en agua, unos 35 g por 100 g de agua. Añade solución de carbonato de sodio, en caliente, en un tanque de precipitación para precipitar carbonato de litio. Por debajo de 250 K se congela en hielo."
+    },
+    "regolith:lithium_carbonate_solution": {
+      "name": "Solución de carbonato de litio",
+      "description": "Carbonato de litio disuelto en agua: muy diluido, unos 1,3 g por 100 g. Es el litio que queda disuelto en el licor madre de un tanque de precipitación y que arrastra el lavado en caliente de un filtro de banda. Por debajo de 272 K se congela en hielo."
+    },
+    "regolith:hydrogen_peroxide": {
+      "name": "Peróxido de hidrógeno",
+      "description": "El vapor del peróxido de hidrógeno, desprendido del líquido. Se vuelve a condensar al enfriarlo o comprimirlo. Es tóxico al respirarlo y dañino para las plantas. Por debajo de 272,7 K se congela en hielo. ADVERTENCIA: se inflama al instante al tocar la hidracina."
+    },
+    "regolith:liquid_hydrogen_peroxide": {
+      "name": "Peróxido de hidrógeno líquido",
+      "description": "Peróxido de hidrógeno puro. Un absorbedor de gas lo produce a partir de peróxido de sodio y ácido sulfúrico frío, mezclado con agua a alrededor del 30 por ciento. El agua se evapora primero y queda el peróxido. Con mena de plata en el depósito del absorbedor se descompone en agua y oxígeno. En el agua daña las plantas. Por debajo de 272,7 K se congela en hielo. ADVERTENCIA: se inflama al instante al tocar la hidracina."
+    }
+  }
+}

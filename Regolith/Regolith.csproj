@@ -1,0 +1,70 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Murk.Regolith</AssemblyName>
+    <RootNamespace>Murk.Regolith</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DebugType>none</DebugType>
+    <!-- Test aids (self-checks, the art exporter, debug keys) are compiled in only with -p:RegolithDev=true. A normal build is what gets published. -->
+    <DefineConstants Condition="'$(RegolithDev)' == 'true'">$(DefineConstants);REGOLITH_DEV</DefineConstants>
+    <StationeersDir Condition="'$(StationeersDir)' == ''">D:\SteamLibrary\steamapps\common\Stationeers</StationeersDir>
+    <Managed>$(StationeersDir)\rocketstation_Data\Managed</Managed>
+    <BepCore>$(StationeersDir)\BepInEx\core</BepCore>
+    <GasCoreDir Condition="'$(GasCoreDir)' == ''">D:\SteamLibrary\steamapps\workshop\content\544550\3763763583</GasCoreDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="Assembly-CSharp"><HintPath>$(Managed)\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(Managed)\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(Managed)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ImageConversionModule"><HintPath>$(Managed)\UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(Managed)\UnityEngine.PhysicsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(Managed)\UnityEngine.InputLegacyModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AudioModule"><HintPath>$(Managed)\UnityEngine.AudioModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AnimationModule"><HintPath>$(Managed)\UnityEngine.AnimationModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UniTask"><HintPath>$(Managed)\UniTask.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>$(Managed)\Newtonsoft.Json.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BepInEx"><HintPath>$(BepCore)\BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="GasCore.Runtime"><HintPath>$(GasCoreDir)\GasCore.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="GasCore.Registry"><HintPath>$(GasCoreDir)\GasCore.Registry.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="LaunchPadBooster"><HintPath>$(BepCore)\..\plugins\StationeersLaunchPad\LaunchPadBooster.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BepCore)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <!-- dist/Regolith: DLL, About, GameData (recipes, language) and Regolith/Profiles (world profiles) -->
+  <Target Name="Dist" AfterTargets="Build">
+    <ItemGroup>
+      <AboutFiles Include="$(MSBuildProjectDirectory)\About\**\*" />
+      <GameDataFiles Include="$(MSBuildProjectDirectory)\GameData\**\*" />
+      <ProfileFiles Include="$(MSBuildProjectDirectory)\Data\Profiles\*.json" />
+      <ChemistryFiles Include="$(MSBuildProjectDirectory)\Data\Chemistry\*.json" />
+      <YieldFiles Include="$(MSBuildProjectDirectory)\Data\yields.json" />
+      <RecipeFiles Include="$(MSBuildProjectDirectory)\Data\Recipes\*.json" />
+      <AudioFiles Include="$(MSBuildProjectDirectory)\Data\Audio\*.wav" />
+      <GasCoreFiles Include="$(MSBuildProjectDirectory)\Data\GasCore\**\*.json" />
+      <StructureArtFiles Include="$(MSBuildProjectDirectory)\Art\out\Structures\*.obj;$(MSBuildProjectDirectory)\Art\out\Structures\tex_*.png;$(MSBuildProjectDirectory)\Art\out\Structures\StructureRegolith*.png;$(MSBuildProjectDirectory)\Art\out\Structures\DynamicRegolith*.png;$(MSBuildProjectDirectory)\Art\out\Structures\ItemRegolith*.png" />
+      <MachineArtFiles Include="$(MSBuildProjectDirectory)\Art\out\Machines\*.obj;$(MSBuildProjectDirectory)\Art\out\Machines\tex_*.png;$(MSBuildProjectDirectory)\Art\out\Machines\wrecks.json;$(MSBuildProjectDirectory)\Art\out\Machines\StructureRegolith*.png" />
+      <ArtFiles Include="$(MSBuildProjectDirectory)\Art\out\Items\*.obj;$(MSBuildProjectDirectory)\Art\out\Items\*.png" />
+    </ItemGroup>
+    <!-- Start from an empty folder: a file deleted from the source must not stay in what is deployed and published (an old argon.json did, up to 0.1.10). -->
+    <RemoveDir Directories="$(MSBuildProjectDirectory)\dist\Regolith" />
+    <Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith" />
+    <Copy SourceFiles="@(AboutFiles)" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith\About" />
+    <Copy SourceFiles="@(GameDataFiles)" DestinationFiles="@(GameDataFiles->'$(MSBuildProjectDirectory)\dist\Regolith\GameData\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="@(ProfileFiles)" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith\Regolith\Profiles" />
+    <Copy SourceFiles="@(ChemistryFiles)" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith\Regolith\Chemistry" />
+    <Copy SourceFiles="@(YieldFiles)" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith\Regolith" />
+    <Copy SourceFiles="@(RecipeFiles)" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith\Regolith\Recipes" />
+    <Copy SourceFiles="@(StructureArtFiles)" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith\Art\Structures" />
+    <Copy SourceFiles="@(MachineArtFiles)" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith\Art\Machines" />
+    <Copy SourceFiles="@(ArtFiles)" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith\Art\Items" />
+    <Copy SourceFiles="@(AudioFiles)" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith\Audio" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\WORLD-MODDING.txt" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\WORLD-MODDING-QUICKSTART.txt" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith" />
+    <Copy SourceFiles="@(GasCoreFiles)" DestinationFiles="@(GasCoreFiles->'$(MSBuildProjectDirectory)\dist\Regolith\GasCore\%(RecursiveDir)%(Filename)%(Extension)')" />
+  </Target>
+
+</Project>

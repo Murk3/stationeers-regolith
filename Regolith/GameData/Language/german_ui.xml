@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Name>German</Name>
+	<Code>DE</Code>
+	<Font>font_extended</Font>
+	<Interface>
+		<!-- Source: Mining/StackRegions.cs -->
+		<Record><Key>RegolithStackRegionOrdinary</Key><Value>gewöhnliches Gestein dieser Welt</Value></Record>
+		<Record><Key>RegolithStackRegionBought</Key><Value>gewöhnliches Gestein seiner Heimatwelt</Value></Record>
+		<Record><Key>RegolithStackRegionName</Key><Value>Region {0}</Value></Record>
+		<Record><Key>RegolithStackRegionFrom</Key><Value>Aus: {0}</Value></Record>
+		<Record><Key>RegolithStackRegionShare</Key><Value>{0} {1:0} %</Value></Record>
+		<Record><Key>RegolithStackRegionNativeSulphur</Key><Value>
+Gediegener Schwefel: {0:0} % der Minerale, etwa {1:0.##} mol je gebrochenem Stein</Value></Record>
+		<!-- Source: Multiplayer.cs -->
+		<Record><Key>RegolithStackIceStone</Key><Value>
+Eis je gebrochenem Stein: {0}</Value></Record>
+		<Record><Key>RegolithStackIceSoil</Key><Value>
+Eis je gesiebtem Sack: {0}</Value></Record>
+		<!-- Source: StackRegions.cs -->
+		<Record><Key>RegolithMultiplayerClientNote</Key><Value>Der Zustand der Regolith-Maschinen wird Clients noch nicht angezeigt (Multiplayer wird nicht unterstützt).</Value></Record>
+		<Record><Key>RegolithMultiplayerNoticeClient</Key><Value>Regolith: Multiplayer wird noch nicht unterstützt. Als Client siehst du den Zustand der Regolith-Maschinen nicht (Tooltips, Lampen, Hebel, Anzeigen); die Maschinen des Hosts funktionieren weiterhin.</Value></Record>
+		<Record><Key>RegolithMultiplayerNoticeHost</Key><Value>Regolith: Multiplayer wird noch nicht unterstützt. Regolith-Maschinen laufen auf dem Host, aber Clients können ihren Zustand nicht sehen (Tooltips, Lampen, Hebel, Anzeigen).</Value></Record>
+		<!-- Source: Patches/AcidBoilerPatches.cs -->
+		<Record><Key>RegolithAcidCoolBoiling</Key><Value>Kühlung: kocht {0:0.#} g/s Wasser und führt {1:0.#} kW vom Bett ab.</Value></Record>
+		<Record><Key>RegolithAcidCoolNoWater</Key><Value>Keine Kühlung: kein Wasser am Flüssigkeitseinlass</Value></Record>
+		<Record><Key>RegolithAcidCoolSteamBlocked</Key><Value>Keine Kühlung: Dampfleitung voll</Value></Record>
+		<Record><Key>RegolithAcidCoolNoLines</Key><Value>Keine Kühlung: Wasser- oder Dampfrohr fehlt</Value></Record>
+		<Record><Key>RegolithAcidCoolIdle</Key><Value>Kühlung ruht: arbeitet über {0:0} K, wenn eingeschaltet</Value></Record>
+		<Record><Key>RegolithKrollFeed</Key><Value>Zufuhr: {0:0.#} g/s flüssiges Tetrachlorid.</Value></Record>
+		<Record><Key>RegolithKrollNoFeed</Key><Value>Zufuhr: kein flüssiges Tetrachlorid am Flüssigkeitseinlass.</Value></Record>
+		<Record><Key>RegolithKrollNoJacketLines</Key><Value>
+Keine Kühlung: Gaseinlass oder Heißgasanschluss ohne Rohr</Value></Record>
+		<Record><Key>RegolithKrollJacket</Key><Value>
+Kühlmantel: {2} {0:0.#} mol/s führt {1:0.#} kW vom Bett ab.</Value></Record>
+		<Record><Key>RegolithKrollJacketIdle</Key><Value>
+Mantel ruht: arbeitet über {0:0} K bei Argon- oder Heliumfluss</Value></Record>
+		<Record><Key>RegolithKrollStageBaking</Key><Value>
+Stufe: Vakuumausheizen {0:0} / {1:0} s (über {2:0} K, unter {3:0.#} kPa)</Value></Record>
+		<Record><Key>RegolithKrollStageMelting</Key><Value>
+Stufe: Schmelzen ({0:0} kW, {1:0} g/s)</Value></Record>
+		<Record><Key>RegolithKrollStageVacuumLost</Key><Value>
+Stufe: Schmelze pausiert, über {0:0.#} kPa</Value></Record>
+		<Record><Key>RegolithKrollStageCasting</Key><Value>
+Stufe: Gießen eines Barrens.</Value></Record>
+		<Record><Key>RegolithKrollStageReducing</Key><Value>
+Stufe: Reduzieren (kein Schwamm wartet).</Value></Record>
+		<Record><Key>RegolithKrollStageIdle</Key><Value>
+Stufe: Leerlauf.</Value></Record>
+		<!-- Source: Patches/AirSeparatorPatches.cs -->
+		<Record><Key>RegolithAirSepWasteFull</Key><Value>Abfallleitung voll</Value></Record>
+		<Record><Key>RegolithAirSepFilteredFull</Key><Value>Filterleitung voll</Value></Record>
+		<Record><Key>RegolithAirSepNoFilter</Key><Value>Kein Gasfilter eingesetzt.</Value></Record>
+		<Record><Key>RegolithAirSepNoAir</Key><Value>Keine Luft zum Ansaugen.</Value></Record>
+		<Record><Key>RegolithAirSepDrawingOutside</Key><Value>Außenluft: saugt {0:0.###} mol pro Tick an, die Filter haben {1:0.#####} mol aufgefangen.</Value></Record>
+		<Record><Key>RegolithAirSepDrawingRoom</Key><Value>Raumluft: saugt {0:0.###} mol pro Tick an, die Filter haben {1:0.#####} mol aufgefangen.</Value></Record>
+		<Record><Key>RegolithCommonSwitchedOff</Key><Value>Ausgeschaltet.</Value></Record>
+		<Record><Key>RegolithAirSepConnectOutlets</Key><Value>Filter- oder Abfallauslass ohne Rohr</Value></Record>
+		<Record><Key>RegolithCommonNoPower</Key><Value>Kein Strom.</Value></Record>
+		<!-- Source: Patches/AutolatheExtras.cs -->
+		<Record><Key>RegolithAutolatheNeed</Key><Value>&lt;color={0}&gt;{1:0.#} g&lt;/color&gt;/&lt;color=yellow&gt;{2:0.#} g&lt;/color&gt; &lt;color=#B566FF&gt;{3}&lt;/color&gt;
+</Value></Record>
+		<Record><Key>RegolithAutolatheStored</Key><Value>&lt;color=#B566FF&gt;{0}&lt;/color&gt; &lt;color=yellow&gt;{1:0.#} g&lt;/color&gt;
+</Value></Record>
+		<!-- Source: Patches/BusBarPatches.cs -->
+		<Record><Key>RegolithBusBarMissing</Key><Value>Stromschiene erforderlich</Value></Record>
+		<Record><Key>RegolithBusBarWornOut</Key><Value>Stromschiene verschlissen</Value></Record>
+		<Record><Key>RegolithBusBarConditionExtra</Key><Value>Stromschiene {0:0} % (+{1:0} % Energie)</Value></Record>
+		<Record><Key>RegolithBusBarCondition</Key><Value>Stromschiene {0:0} %.</Value></Record>
+		<!-- Source: Patches/CastSeepage.cs -->
+		<Record><Key>RegolithSeepageSealed</Key><Value>Durch Putzverkleidung abgedichtet</Value></Record>
+		<Record><Key>RegolithSeepageLeaks</Key><Value>Nicht luftdicht: {0:0.##} mol pro Minute sickern durch ({1:0} kPa Differenz)</Value></Record>
+		<!-- Source: Patches/CladdingBackingPatch.cs -->
+		<Record><Key>RegolithCladdingDoubled</Key><Value>Diese Seite hat bereits eine Putzverkleidung</Value></Record>
+		<Record><Key>RegolithCladdingNeedsBacking</Key><Value>Eine Putzverkleidung braucht dahinter eine Beton- oder Marscrete-Fläche</Value></Record>
+		<!-- Source: Patches/CrusherPatches.cs -->
+		<Record><Key>RegolithCrusherAdditive</Key><Value>Zementzusatz (Gips oder Anhydrit) {0:0.#} / {1:0}   Wartet auf Abgabe {2:0.#}</Value></Record>
+		<Record><Key>RegolithCrusherClinkerUnground</Key><Value>
+Klinker läuft ungemahlen durch: kein Gips oder Anhydrit</Value></Record>
+		<Record><Key>RegolithCrusherWaitingToLeave</Key><Value>
+Wartet auf Abgabe: {0}</Value></Record>
+		<Record><Key>RegolithCrusherWorkingOn</Key><Value>Bearbeitet {0}
+</Value></Record>
+		<!-- Source: Patches/CrystalliserPatches.cs -->
+		<Record><Key>RegolithCrystalliserBrineOf</Key><Value>{0}-Sole {1:0.#} L</Value></Record>
+		<Record><Key>RegolithCrystalliserBrineStoredWith</Key><Value>Sole gespeichert {0:0.#} / {1:0} L ({2})</Value></Record>
+		<Record><Key>RegolithCrystalliserBrineStored</Key><Value>Sole gespeichert {0:0.#} / {1:0} L</Value></Record>
+		<Record><Key>RegolithCrystalliserSaltForming</Key><Value>
+Salz bildet sich: {0}</Value></Record>
+		<Record><Key>RegolithCrystalliserSteamLimit</Key><Value>
+Dampfgrenze {0:0} kPa (Rad)</Value></Record>
+		<Record><Key>RegolithCrystalliserMixWaits</Key><Value>
+Lithiumcarbonatsole wartet auf Soda- und Natriumsulfat- oder Salzsole</Value></Record>
+		<Record><Key>RegolithCrystalliserLeverOpenLong</Key><Value>
+Hebel offen: Sieden pausiert</Value></Record>
+		<Record><Key>RegolithCrystalliserNoneYet</Key><Value>noch keines</Value></Record>
+		<Record><Key>RegolithCrystalliserGaugeTitle</Key><Value>Solestand</Value></Record>
+		<Record><Key>RegolithCrystalliserGaugeText</Key><Value>Sole in der Kammer &lt;color=yellow&gt;{0:0.#} L&lt;/color&gt; von {1:0} L ({2:0} %)
+Salz bildet sich: &lt;color=yellow&gt;{3}&lt;/color&gt;
+{4}</Value></Record>
+		<Record><Key>RegolithCrystalliserLeverOpen</Key><Value>Hebel offen: Kochen pausiert</Value></Record>
+		<Record><Key>RegolithCrystalliserBoiling</Key><Value>Kocht</Value></Record>
+		<Record><Key>RegolithCrystalliserOff</Key><Value>Aus</Value></Record>
+		<Record><Key>RegolithCrystalliserLimitDefault</Key><Value>Dampfdruckgrenze &lt;color=yellow&gt;{0:0} kPa&lt;/color&gt; (Standard)</Value></Record>
+		<Record><Key>RegolithCrystalliserLimit</Key><Value>Dampfdruckgrenze &lt;color=yellow&gt;{0:0} kPa&lt;/color&gt;</Value></Record>
+		<Record><Key>RegolithCrystalliserNoBrinePipe</Key><Value>
+Kein Rohr am Flüssigkeitseingang</Value></Record>
+		<Record><Key>RegolithCrystalliserNoSteamOut</Key><Value>
+Kein Rohr am Gasausgang</Value></Record>
+		<Record><Key>RegolithCrystalliserNoSteamPipe</Key><Value>Kein Dampfrohr</Value></Record>
+		<Record><Key>RegolithCrystalliserPipeNowOver</Key><Value>Dampfrohr jetzt &lt;color=yellow&gt;{0:0} kPa&lt;/color&gt;: über der Grenze, Kochen pausiert</Value></Record>
+		<Record><Key>RegolithCrystalliserPipeNow</Key><Value>Dampfrohr jetzt &lt;color=yellow&gt;{0:0} kPa&lt;/color&gt;</Value></Record>
+		<!-- Source: Patches/ElectricKilnDialPatches.cs -->
+		<Record><Key>RegolithKilnDialTarget</Key><Value>Zieltemperatur {0:0} K ({1:0} °C)</Value></Record>
+		<Record><Key>RegolithKilnDialName</Key><Value>Temperatur</Value></Record>
+		<!-- Source: Patches/EmptyLeverPatches.cs -->
+		<Record><Key>RegolithLeverStopEmptying</Key><Value>Entleeren beenden</Value></Record>
+		<Record><Key>RegolithLeverEmpty</Key><Value>Leeren</Value></Record>
+		<Record><Key>RegolithLeverEmptying</Key><Value>Entleert</Value></Record>
+		<Record><Key>RegolithLeverSendsAll</Key><Value>Entleert durch den Auslass</Value></Record>
+		<Record><Key>RegolithLeverName</Key><Value>Entleerungshebel</Value></Record>
+		<!-- Source: Patches/FeedBinHold.cs -->
+		<Record><Key>RegolithFeedBinHeld</Key><Value>Im Einfülltrichter: {0}, nicht angenommen ({1})</Value></Record>
+		<!-- Source: Patches/GasAbsorberPatches.cs -->
+		<Record><Key>RegolithAbsorberLiquid</Key><Value>Flüssigkeit in der Kolonne {0:0} % (Glas voll bei {1:0} %)</Value></Record>
+		<!-- Source: Patches/KilnPatches.cs -->
+		<Record><Key>RegolithKilnAnotherCatalyst</Key><Value>ein anderer Katalysator</Value></Record>
+		<Record><Key>RegolithKilnRefuseFuelFull</Key><Value>der Brennstoffvorrat ist voll</Value></Record>
+		<Record><Key>RegolithKilnRefuseChamberFull</Key><Value>die Kammer ist voll</Value></Record>
+		<Record><Key>RegolithKilnRefuseSpongeEnough</Key><Value>die Retorte fasst genug Schwamm</Value></Record>
+		<Record><Key>RegolithKilnRefuseOnlyCatalyst</Key><Value>in das Bett dieses Reaktors kommt nur ein Katalysator</Value></Record>
+		<Record><Key>RegolithKilnRefuseBedHolds</Key><Value>das Bett enthält {0}</Value></Record>
+		<Record><Key>RegolithKilnRefuseHoldsEnough</Key><Value>der Brennofen fasst genug davon</Value></Record>
+		<Record><Key>RegolithKilnRefuseNearPressureLimit</Key><Value>die Kammer liegt nahe an ihrer Druckgrenze</Value></Record>
+		<Record><Key>RegolithKilnIdleKelvinOutside</Key><Value>{0:0} K liegt außerhalb von {1:0} bis {2:0} K</Value></Record>
+		<Record><Key>RegolithKilnIdleKPaOutside</Key><Value>{0:0} kPa liegt außerhalb von {1:0} bis {2:0} kPa</Value></Record>
+		<Record><Key>RegolithKilnIdleVesselRating</Key><Value>das Gefäß ist für {0:0} kPa ausgelegt, es braucht {1:0}</Value></Record>
+		<Record><Key>RegolithKilnIdleGasHeld</Key><Value>{0} ({1:0.###} mol)</Value></Record>
+		<Record><Key>RegolithKilnIdleNoGas</Key><Value>kein {0} in der Kammer</Value></Record>
+		<Record><Key>RegolithKilnIdleOr</Key><Value> oder </Value></Record>
+		<Record><Key>RegolithKilnIdleRecipeLine</Key><Value>  {0}: {1}</Value></Record>
+		<Record><Key>RegolithKilnIdleShouldRun</Key><Value>Zufuhr zu dünn oder zu langsam</Value></Record>
+		<Record><Key>RegolithKilnIdleHeader</Key><Value>
+Leerlauf: Nichts, was sein Katalysatorbett ausführt, kann ablaufen:
+{0}</Value></Record>
+		<Record><Key>RegolithKilnWarnOverpressure</Key><Value>  ÜBERDRUCK</Value></Record>
+		<Record><Key>RegolithKilnWarnOverWorking</Key><Value>  ÜBER DEM BETRIEBSDRUCK: Reaktion gestoppt</Value></Record>
+		<Record><Key>RegolithKilnWarnStressed</Key><Value>  belastet</Value></Record>
+		<Record><Key>RegolithKilnPressureBurst</Key><Value>
+Druck {0:0} kPa: arbeitet bis {1:0}, versagt bei {2:0}{3}</Value></Record>
+		<Record><Key>RegolithKilnPressureRated</Key><Value>
+Druck {0:0} / {1:0} kPa ausgelegt{2}</Value></Record>
+		<Record><Key>RegolithKilnErrorNoInlet</Key><Value>
+FEHLER: kein Rohr am Gaseinlass</Value></Record>
+		<Record><Key>RegolithKilnErrorInletNotReady</Key><Value>
+FEHLER: Gaseinlassnetz wird noch aktualisiert</Value></Record>
+		<Record><Key>RegolithKilnNotPowered</Key><Value>
+OHNE STROM: braucht {0:0.#} kW</Value></Record>
+		<Record><Key>RegolithKilnElectricHeating</Key><Value>
+Elektroheizung: Ziel {0:0} K, heizt   Reduktionskohlenstoff {1:0.#} / {2:0}   Charge {3:0.#} / {4:0}   Wartende Produkte {5:0.#}</Value></Record>
+		<Record><Key>RegolithKilnElectric</Key><Value>
+Elektroheizung: Ziel {0:0} K   Reduktionskohlenstoff {1:0.#} / {2:0}   Charge {3:0.#} / {4:0}   Wartende Produkte {5:0.#}</Value></Record>
+		<Record><Key>RegolithKilnChamberEmpty</Key><Value>
+Heizung ruht: Kammer leer</Value></Record>
+		<Record><Key>RegolithKilnFuelBurning</Key><Value>
+Brennstoff {0:0.#} / {1:0} (brennt)   Charge {2:0.#} / {3:0}   Wartende Produkte {4:0.#}</Value></Record>
+		<Record><Key>RegolithKilnFuel</Key><Value>
+Brennstoff {0:0.#} / {1:0}   Charge {2:0.#} / {3:0}   Wartende Produkte {4:0.#}</Value></Record>
+		<Record><Key>RegolithKilnAcidMaking</Key><Value>
+Erzeugt Schwefelsäure mit {0:0.##} mol/s (Umsatz {1:0} %)</Value></Record>
+		<Record><Key>RegolithKilnAcidWarming</Key><Value>
+Katalysatorbett wärmt sich auf: {0:0} / 700 K.</Value></Record>
+		<Record><Key>RegolithKilnAcidTooHot</Key><Value>
+Bett zu heiß: {0:0} K (arbeitet bei 700 bis 780 K)</Value></Record>
+		<Record><Key>RegolithKilnAcidWaiting</Key><Value>
+Wartet auf Schwefeldioxid, Sauerstoff und Dampf in der Kammer.</Value></Record>
+		<Record><Key>RegolithKilnCatalystFallback</Key><Value>Katalysator</Value></Record>
+		<Record><Key>RegolithKilnCatalystEmpty</Key><Value>
+Katalysatorbett leer</Value></Record>
+		<Record><Key>RegolithKilnCatalystBed</Key><Value>
+Katalysatorbett: {0:0.##} {1}. Läuft: {2}</Value></Record>
+		<Record><Key>RegolithKilnAcidBed</Key><Value>
+Katalysatorbett: {0:0.##} {1}</Value></Record>
+		<Record><Key>RegolithKilnCatReacting</Key><Value>
+Reagiert mit {0:0.##} mol/s</Value></Record>
+		<Record><Key>RegolithKilnCatNothing</Key><Value>
+Nichts hier verwendet diesen Katalysator.</Value></Record>
+		<Record><Key>RegolithKilnCatTooCold</Key><Value>
+Bett zu kalt: {0:0} K</Value></Record>
+		<Record><Key>RegolithKilnCatTooHot</Key><Value>
+Bett zu heiß: {0:0} K</Value></Record>
+		<Record><Key>RegolithKilnCatOverPressure</Key><Value>
+Überdruck im Bett: {0:0} kPa (max. {1:0}, versagt bei {2:0})</Value></Record>
+		<Record><Key>RegolithKilnCatUnderPressure</Key><Value>
+Druck im Bett zu niedrig: {0:0} kPa (min. {1:0})</Value></Record>
+		<Record><Key>RegolithKilnReducingSO2</Key><Value>
+Reduziert Schwefeldioxid zu Schwefeldampf mit {0:0.##} mol/s</Value></Record>
+		<Record><Key>RegolithKilnInTheKiln</Key><Value>
+Im Brennofen: {0}</Value></Record>
+		<Record><Key>RegolithKilnWaitingToLeave</Key><Value>
+Wartet auf Abgabe: {0}</Value></Record>
+		<Record><Key>RegolithItemFallback</Key><Value>Gegenstand</Value></Record>
+		<Record><Key>RegolithKilnNeedCooler</Key><Value>{0:0} K oder kühler für {1}</Value></Record>
+		<Record><Key>RegolithKilnNeedWarmer</Key><Value>{0:0} K für {1}</Value></Record>
+		<Record><Key>RegolithKilnNeedLessKPa</Key><Value>{0:0} kPa oder weniger für {1}</Value></Record>
+		<Record><Key>RegolithKilnNeedMoreKPa</Key><Value>{0:0} kPa oder mehr für {1}</Value></Record>
+		<Record><Key>RegolithKilnNeedReagent</Key><Value>{0} für {1}</Value></Record>
+		<Record><Key>RegolithKilnReagentFallback</Key><Value>ein Reagenz</Value></Record>
+		<Record><Key>RegolithKilnNoFluxBath</Key><Value>
+Kein {0} im Bad: läuft mit {1:0} % Geschwindigkeit.</Value></Record>
+		<Record><Key>RegolithKilnFluxFallback</Key><Value>Flussmittel</Value></Record>
+		<Record><Key>RegolithKilnNoFluxChamber</Key><Value>
+Kein {0} in der Kammer: läuft mit {1:0} % Geschwindigkeit.</Value></Record>
+		<Record><Key>RegolithKilnNeedGas</Key><Value>{0}-Gas für {1}</Value></Record>
+		<Record><Key>RegolithKilnNeedAtmosphere</Key><Value>mindestens {1:0.#}-mal so viel {0} wie {2} (und {3:0.#} mol) für {4}</Value></Record>
+		<Record><Key>RegolithKilnNeedFuel</Key><Value>Kohlenstoff-Brennstoff für {0}</Value></Record>
+		<Record><Key>RegolithKilnWaitingFor</Key><Value>
+{0} wartet auf: {1}</Value></Record>
+		<!-- Source: Patches/LeachTankPatches.cs -->
+		<Record><Key>RegolithLeachRefuseTankFull</Key><Value>der Behälter ist voll</Value></Record>
+		<Record><Key>RegolithLeachRefuseNoReaction</Key><Value>es löst sich nicht und bindet nicht ab</Value></Record>
+		<Record><Key>RegolithLeachCharge</Key><Value>Charge {0:0.#} / {1:0} Gegenstände</Value></Record>
+		<Record><Key>RegolithLeachDissolving</Key><Value>
+Löst sich zu Sole: {0}</Value></Record>
+		<Record><Key>RegolithLeachSettingGypsum</Key><Value>
+Bindet zu Gips ab: {0}</Value></Record>
+		<Record><Key>RegolithLeachRewetting</Key><Value>
+Wird befeuchtet: {0}</Value></Record>
+		<Record><Key>RegolithLeachLeaching</Key><Value>
+Laugt: {0}</Value></Record>
+		<Record><Key>RegolithLeachEmpty</Key><Value>
+Leer</Value></Record>
+		<Record><Key>RegolithLeachWaitingToLeave</Key><Value>
+Wartet auf Abgabe: {0}</Value></Record>
+		<Record><Key>RegolithLeachNoWaterPipe</Key><Value>Kein Wasserrohr am Einlass.</Value></Record>
+		<Record><Key>RegolithLeachNoBrinePipe</Key><Value>Kein Solerohr am Auslass.</Value></Record>
+		<Record><Key>RegolithLeachWaitingForWater</Key><Value>Wartet auf Wasser am Einlass.</Value></Record>
+		<Record><Key>RegolithLeachBrinePipeFull</Key><Value>Solerohr voll</Value></Record>
+		<!-- Source: Patches/BeltFilterPatches.cs -->
+		<Record><Key>RegolithBeltRefuseFull</Key><Value>der Filter ist voll</Value></Record>
+		<Record><Key>RegolithBeltRefuseNotWet</Key><Value>es ist kein feuchter Niederschlag</Value></Record>
+		<Record><Key>RegolithDryerRefuseNotWet</Key><Value>es ist weder ein feuchter Niederschlag noch ein Filterkuchen</Value></Record>
+		<Record><Key>RegolithDryerRefuseFull</Key><Value>der Trockner ist voll</Value></Record>
+		<Record><Key>RegolithDryerStore</Key><Value>Vorrat {0:0.#} / {1:0} Objekte</Value></Record>
+		<Record><Key>RegolithDryerDrying</Key><Value>
+Zu trocknen: {0}</Value></Record>
+		<Record><Key>RegolithDryerEmpty</Key><Value>
+Leer</Value></Record>
+		<Record><Key>RegolithDryerWaitingToLeave</Key><Value>
+Wartet auf den Auswurf: {0}</Value></Record>
+		<Record><Key>RegolithDryerElementOn</Key><Value>
+Heizstab an (höchstens {0:0.#} kW)</Value></Record>
+		<Record><Key>RegolithDryerElementOff</Key><Value>
+Heizstab aus</Value></Record>
+		<Record><Key>RegolithDryerHeat</Key><Value>
+Wärme: Gasleitung {0:0.#} kW, Flüssigkeitsleitung {1:0.#} kW, Heizstab {2:0.#} kW</Value></Record>
+		<Record><Key>RegolithDryerVented</Key><Value>
+Kein Dampfrohr: Dampf entweicht</Value></Record>
+		<Record><Key>RegolithDryerVapourFull</Key><Value>
+Dampfrohr über {0:0} kPa: Trocknen pausiert</Value></Record>
+		<Record><Key>RegolithDryerNoHeat</Key><Value>
+Keine Wärme: braucht über {0:0} K oder den Heizstab</Value></Record>
+		<Record><Key>RegolithDryerElementSwitchOff</Key><Value>Heizstab ausschalten</Value></Record>
+		<Record><Key>RegolithDryerElementSwitchOn</Key><Value>Heizstab einschalten</Value></Record>
+		<Record><Key>RegolithDryerElementIsOn</Key><Value>Heizstab an (höchstens {0:0.#} kW)</Value></Record>
+		<Record><Key>RegolithDryerElementIsOff</Key><Value>Heizstab aus</Value></Record>
+		<Record><Key>RegolithDryerElementName</Key><Value>Heizstabknopf</Value></Record>
+		<Record><Key>RegolithBeltStore</Key><Value>Vorrat {0:0.#} / {1:0} Stück</Value></Record>
+		<Record><Key>RegolithBeltWashing</Key><Value>
+Wäscht: {0}</Value></Record>
+		<Record><Key>RegolithBeltEmpty</Key><Value>
+Leer</Value></Record>
+		<Record><Key>RegolithBeltWaitingToLeave</Key><Value>
+Wartet auf Abgabe: {0}</Value></Record>
+		<Record><Key>RegolithBeltNoWashPipe</Key><Value>Kein Waschwasserrohr am Einlass.</Value></Record>
+		<Record><Key>RegolithBeltNoLiquorPipe</Key><Value>Kein Laugenrohr am Auslass.</Value></Record>
+		<Record><Key>RegolithBeltWaitingForWater</Key><Value>Wartet auf Waschwasser am Einlass.</Value></Record>
+		<Record><Key>RegolithBeltRefuseDryOnly</Key><Value>Waschen unnötig</Value></Record>
+		<Record><Key>RegolithBeltWaterTooHot</Key><Value>Waschwasser zu heiß: {1:0} K (max. {0:0})</Value></Record>
+		<Record><Key>RegolithBeltNeedsHotWater</Key><Value>Waschwasser zu kalt: {1:0} K (min. {0:0})</Value></Record>
+		<Record><Key>RegolithBeltLiquorPipeFull</Key><Value>Laugenrohr voll</Value></Record>
+		<!-- Source: Patches/LeadAcidBattery.cs -->
+		<Record><Key>RegolithLeadAcidBank</Key><Value>Blei-Säure-Bank: {0:0.#} / {1:0.#} mol Schwefelsäure ({2:0} %).</Value></Record>
+		<Record><Key>RegolithLeadAcidEmptying</Key><Value>
+Entleert</Value></Record>
+		<Record><Key>RegolithLeadAcidNoAcid</Key><Value>
+Schwefelsäure erforderlich: mindestens {0:0} % voll</Value></Record>
+		<Record><Key>RegolithLeadAcidCapacity</Key><Value>
+Kapazität: {0:0} % einer Station Batterie</Value></Record>
+		<!-- Source: Patches/MagneticSeparatorPatches.cs -->
+		<Record><Key>RegolithMagSepIronOnly</Key><Value>zieht nur Eisenerz</Value></Record>
+		<Record><Key>RegolithMagSepIlmeniteIron</Key><Value>zieht Ilmenit und Eisenerz</Value></Record>
+		<Record><Key>RegolithMagSepSilicates</Key><Value>zieht Ilmenit und Eisenerz, wobei Silikatkörner mitgerissen werden</Value></Record>
+		<Record><Key>RegolithMagSepField</Key><Value>Feld {0:0} %: {1}.</Value></Record>
+		<Record><Key>RegolithMagSepWaitingToLeave</Key><Value>
+Wartet auf Abgabe: {0}</Value></Record>
+		<Record><Key>RegolithMagSepEmpty</Key><Value>
+Leer</Value></Record>
+		<Record><Key>RegolithMagSepBackedUp</Key><Value>
+Ausgänge verstopft</Value></Record>
+		<Record><Key>RegolithCommonNoPowerLine</Key><Value>
+Kein Strom.</Value></Record>
+		<!-- Source: Patches/MarscreteHeat.cs -->
+		<Record><Key>RegolithMarscreteMelted</Key><Value>Zu heiß ({0:0} C): Schwefelbinder geschmolzen, Bauteil gibt nach</Value></Record>
+		<Record><Key>RegolithMarscreteSoftening</Key><Value>Heiß ({0:0} C): Schwefelbinder erweicht, Druckfestigkeit sinkt</Value></Record>
+		<!-- Source: Patches/MiningPatches.cs -->
+		<Record><Key>RegolithMiningBlockedTitle</Key><Value>Bergbau blockiert</Value></Record>
+		<Record><Key>RegolithMiningBlockedText</Key><Value>Schmutzkanister oder Erdkanister mit Platz erforderlich (strenger Bergbau)</Value></Record>
+		<!-- Source: Content/Traders.cs -->
+		<Record><Key>RegolithTraderMinerals1</Key><Value>Steinbillige Preise</Value></Record>
+		<Record><Key>RegolithTraderMinerals2</Key><Value>Regolith-Rover</Value></Record>
+		<Record><Key>RegolithTraderMinerals3</Key><Value>Alles Gneis</Value></Record>
+		<Record><Key>RegolithTraderMinerals4</Key><Value>Schiefer geht's nicht</Value></Record>
+		<Record><Key>RegolithTraderChemicals1</Key><Value>Orbitale Oxide</Value></Record>
+		<Record><Key>RegolithTraderChemicals2</Key><Value>Kosmische Katalysatoren</Value></Record>
+		<Record><Key>RegolithTraderChemicals3</Key><Value>Präzipitat-Partner</Value></Record>
+		<Record><Key>RegolithTraderChemicals4</Key><Value>Na Na Na Bedarf</Value></Record>
+		<Record><Key>RegolithTraderMetals1</Key><Value>Titan-Händler</Value></Record>
+		<Record><Key>RegolithTraderMetals2</Key><Value>Leichtmetall-Logistik</Value></Record>
+		<Record><Key>RegolithTraderMetals3</Key><Value>Alles im Kroll</Value></Record>
+		<Record><Key>RegolithTraderMetals4</Key><Value>Alumi-Nation</Value></Record>
+		<Record><Key>RegolithTraderAggregates1</Key><Value>Steinreich</Value></Record>
+		<Record><Key>RegolithTraderAggregates2</Key><Value>Auf Sand gebaut</Value></Record>
+		<Record><Key>RegolithTraderAggregates3</Key><Value>Schotterpiste</Value></Record>
+		<Record><Key>RegolithTraderAggregates4</Key><Value>Kies und Kegel</Value></Record>
+		<Record><Key>RegolithTraderExotics1</Key><Value>Periodisch Nobel</Value></Record>
+		<Record><Key>RegolithTraderExotics2</Key><Value>Leben und Titan lassen</Value></Record>
+		<Record><Key>RegolithTraderExotics3</Key><Value>Vanadium &amp; Wein</Value></Record>
+		<Record><Key>RegolithTraderExotics4</Key><Value>Seltene Erna</Value></Record>
+		<Record><Key>RegolithTraderConsumables1</Key><Value>Salz der Erde</Value></Record>
+		<Record><Key>RegolithTraderConsumables2</Key><Value>NPK-Express</Value></Record>
+		<Record><Key>RegolithTraderConsumables3</Key><Value>Tief Durchatmen</Value></Record>
+		<Record><Key>RegolithTraderConsumables4</Key><Value>Die Nachfüllerei</Value></Record>
+		<!-- Source: Patches/PrecastPatches.cs -->
+		<Record><Key>RegolithPrecastRefuseMouldFitted</Key><Value>diese Gussform ist bereits eingesetzt</Value></Record>
+		<Record><Key>RegolithPrecastRefuseStoreFull</Key><Value>sein Vorrat ist voll</Value></Record>
+		<Record><Key>RegolithPrecastRefuseNoRecipe</Key><Value>kein Rezept verwendet es</Value></Record>
+		<Record><Key>RegolithPrecastNoMould</Key><Value>Keine Form eingesetzt</Value></Record>
+		<Record><Key>RegolithPrecastProductByLogic</Key><Value>Produkt per Logik gewählt (Setting {0})</Value></Record>
+		<Record><Key>RegolithPrecastMould</Key><Value>Gussform: {0}</Value></Record>
+		<Record><Key>RegolithPrecastMaking</Key><Value>Herstellung: {0}   ({1})</Value></Record>
+		<Record><Key>RegolithPrecastCuringHeatedAccelerated</Key><Value>
+Aushärten {0:0} s (beheizt) (beschleunigt)</Value></Record>
+		<Record><Key>RegolithPrecastCuringHeated</Key><Value>
+Aushärten {0:0} s (beheizt)</Value></Record>
+		<Record><Key>RegolithPrecastCuringAccelerated</Key><Value>
+Aushärten {0:0} s (beschleunigt)</Value></Record>
+		<Record><Key>RegolithPrecastCuring</Key><Value>
+Aushärten {0:0} s</Value></Record>
+		<Record><Key>RegolithPrecastGivingOff</Key><Value>
+Abgabe in den Raum: {0}</Value></Record>
+		<Record><Key>RegolithPrecastGasSulphurDioxide</Key><Value>Schwefeldioxid</Value></Record>
+		<Record><Key>RegolithPrecastGasHydrogenSulphide</Key><Value>Schwefelwasserstoff</Value></Record>
+		<Record><Key>RegolithPrecastGasWaterVapour</Key><Value>Wasserdampf</Value></Record>
+		<Record><Key>RegolithPrecastGasHeat</Key><Value>Wärme</Value></Record>
+		<Record><Key>RegolithPrecastIngredientsHeader</Key><Value>
+Zutaten (vorhanden / benötigt):</Value></Record>
+		<Record><Key>RegolithPrecastIngredientLine</Key><Value>{0} {1:0.#}/{2:0.#}</Value></Record>
+		<Record><Key>RegolithPrecastWaterLine</Key><Value>Wasser {0:0.#}/{1:0} mol</Value></Record>
+		<Record><Key>RegolithPrecastOptional</Key><Value>optional {0}</Value></Record>
+		<Record><Key>RegolithAirRackLoad</Key><Value>{0} laden</Value></Record>
+		<Record><Key>RegolithAirRackOther</Key><Value>Enthält {0}</Value></Record>
+		<Record><Key>RegolithAirRackCharge</Key><Value>{2}: {0:0.#} von {1:0}</Value></Record>
+		<Record><Key>RegolithAirRackOxygen</Key><Value>
+Gibt {0:0.#} mol Sauerstoff pro Stunde ab.</Value></Record>
+		<Record><Key>RegolithAirRackEmpty</Key><Value>
+Lithiumhydroxid oder Natriumperoxid erforderlich</Value></Record>
+		<Record><Key>RegolithCandleLit</Key><Value>Er brennt</Value></Record>
+		<Record><Key>RegolithCandleNothing</Key><Value>Nichts zu verbrennen</Value></Record>
+		<Record><Key>RegolithCandleNoIron</Key><Value>Eisenbarren erforderlich (1 je 10 Chlorat)</Value></Record>
+		<Record><Key>RegolithCandleLight</Key><Value>Kerze zünden</Value></Record>
+		<Record><Key>RegolithCandleFull</Key><Value>Er ist voll mit {0}</Value></Record>
+		<Record><Key>RegolithCandleContents</Key><Value>Natriumchlorat {0:0.#} von {1:0}, Eisen {2:0.#} von {3:0}</Value></Record>
+		<Record><Key>RegolithCandleBurningOutside</Key><Value>
+Brennt im Freien: Sauerstoff und Wärme gehen verloren</Value></Record>
+		<Record><Key>RegolithCandleBurning</Key><Value>
+Er brennt: gibt {0:0.#} mol Sauerstoff pro Stunde ab.</Value></Record>
+		<Record><Key>RegolithCandleLoadHint</Key><Value>
+Natriumchlorat und Eisenbarren erforderlich</Value></Record>
+		<Record><Key>RegolithCo2RackFull</Key><Value>Das Gestell ist voll</Value></Record>
+		<Record><Key>RegolithCo2RackRate</Key><Value>
+CO2 hier: {0:0.##} kPa. Nimmt {1:0.#} mol pro Stunde auf.</Value></Record>
+		<Record><Key>RegolithPrecastAlternative</Key><Value>oder sonst {0}</Value></Record>
+		<Record><Key>RegolithPrecastFastSetWeaker</Key><Value> (Schnellbeton: hält weniger Druck aus)</Value></Record>
+		<Record><Key>RegolithPrecastAcceleratorLine</Key><Value>{0} {1:0.##}/{2:0.##} (Aushärtung {3} % so lang)</Value></Record>
+		<Record><Key>RegolithPrecastVariantLine</Key><Value>
+  {0}{1}: {2}{3}</Value></Record>
+		<Record><Key>RegolithPrecastReadyTag</Key><Value>[bereit] </Value></Record>
+		<Record><Key>RegolithPrecastHeatedCureTag</Key><Value> (beheizte Aushärtung)</Value></Record>
+		<Record><Key>RegolithPrecastStored</Key><Value>
+Gespeichert: {0}</Value></Record>
+		<Record><Key>RegolithPrecastIngredientStored</Key><Value>{0} {1:0.#}</Value></Record>
+		<Record><Key>RegolithPrecastWaitingToLeave</Key><Value>
+Wartet auf Abgabe: {0}</Value></Record>
+		<Record><Key>RegolithPrecastAirWaitsHot</Key><Value>
+Wartet: Luft mit {0:0.##} kPa zu dünn für flüssigen Schwefel (min. {1:0.##})</Value></Record>
+		<Record><Key>RegolithPrecastAirWaitsWet</Key><Value>
+Wartet: Luft mit {0:0.##} kPa, das Wasser würde sieden (min. {1:0.##})</Value></Record>
+		<Record><Key>RegolithPrecastFeedBinRefused</Key><Value>
+Im Einfülltrichter: {0}, nicht angenommen ({1})</Value></Record>
+		<Record><Key>RegolithPrecastRefuseCannotUse</Key><Value>es lässt sich nicht verwenden</Value></Record>
+		<Record><Key>RegolithPrecastProductSlab</Key><Value>Platte (Wandpaneel)</Value></Record>
+		<Record><Key>RegolithPrecastProductRamp</Key><Value>Rampe</Value></Record>
+		<Record><Key>RegolithPrecastProductBlock</Key><Value>Block (Fundament 1x1)</Value></Record>
+		<Record><Key>RegolithPrecastProductFoundation</Key><Value>Fundament {0}</Value></Record>
+		<Record><Key>RegolithPrecastSulphurMol</Key><Value>Schwefel (mol)</Value></Record>
+		<Record><Key>RegolithPrecastWaterMol</Key><Value>Wasser (mol)</Value></Record>
+		<!-- Source: Patches/RegolithText.cs -->
+		<Record><Key>RegolithTrommelWaitingToLeave</Key><Value>Wartet auf Abgabe: {0}</Value></Record>
+		<Record><Key>RegolithTrommelEmpty</Key><Value>Leer</Value></Record>
+		<Record><Key>RegolithTrommelBackedUp</Key><Value>
+Ausgänge verstopft</Value></Record>
+		<!-- Source: Patches/SeparatorDialPatches.cs -->
+		<Record><Key>RegolithSepDialField</Key><Value>Feld {0:0} %: {1}</Value></Record>
+		<Record><Key>RegolithSepDialName</Key><Value>Feldstärke</Value></Record>
+		<!-- Source: Patches/SiloControls.cs -->
+		<Record><Key>RegolithSiloDischarge</Key><Value>Ausgeben</Value></Record>
+		<Record><Key>RegolithSiloNothingToDischarge</Key><Value>Leer: Es gibt nichts auszugeben</Value></Record>
+		<Record><Key>RegolithSiloSendsStack</Key><Value>Gibt einen Stapel ({0}) durch den Auslass aus</Value></Record>
+		<Record><Key>RegolithSiloButtonName</Key><Value>Ausgabetaste</Value></Record>
+		<!-- Source: Patches/SiloPatches.cs -->
+		<Record><Key>RegolithSiloName</Key><Value>Silo</Value></Record>
+		<Record><Key>RegolithHopperName</Key><Value>Schüttgut-Trichter</Value></Record>
+		<Record><Key>RegolithSiloEmpty</Key><Value>{0}: leer (Fassung {1:0} Stück)</Value></Record>
+		<Record><Key>RegolithSiloHolds</Key><Value>{0}: {1}, {2:0.#} / {3:0} Stück ({4:0} % voll, etwa {5:0.#} kg)</Value></Record>
+		<Record><Key>RegolithSiloDischarging</Key><Value>
+Gibt aus: noch {0:0.#} Gegenstände zu senden.</Value></Record>
+		<Record><Key>RegolithCommonSwitchedOffLine</Key><Value>
+Ausgeschaltet.</Value></Record>
+		<Record><Key>RegolithSiloRefuseNotAccepted</Key><Value>er lagert nur Sackmaterial, Branntkalk und Klinker</Value></Record>
+		<Record><Key>RegolithSiloRefusedHolds</Key><Value>{0} (es enthält {1})</Value></Record>
+		<Record><Key>RegolithSiloRefuseHoldsOther</Key><Value>es enthält {0}</Value></Record>
+		<Record><Key>RegolithSiloRefuseFull</Key><Value>es ist voll</Value></Record>
+		<Record><Key>RegolithSiloPassedOn</Key><Value>
+Zuletzt durchgereicht: {0}.</Value></Record>
+		<Record><Key>RegolithSiloNoLogicLine</Key><Value>
+Ohne Strom: Logiksteuerung aus</Value></Record>
+		<!-- Source: Patches/SpoilTipPatches.cs -->
+		<Record><Key>RegolithSpoilTipTripped</Key><Value>AUSGELÖST: Halde am Auslass</Value></Record>
+		<Record><Key>RegolithSpoilTipItemsPerVoxel</Key><Value>{0:0} Gegenstände füllen ein Voxel</Value></Record>
+		<!-- Source: Patches/VeinRenderPatches.cs -->
+		<Record><Key>RegolithNativeSulphurVein</Key><Value>Gediegener Schwefel</Value></Record>
+		<!-- Source: Mining/KilnRecipes.cs (recipe names) -->
+		<Record><Key>RegolithRecipe_calcine-limestone</Key><Value>Kalkstein kalzinieren</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-gypsum-to-plaster</Key><Value>Gips zu Stuckgips entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-plaster-to-anhydrite</Key><Value>Stuckgips zu Anhydrit entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-epsomite</Key><Value>Epsomit entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_roast-pyrite</Key><Value>Pyrit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-troilite</Key><Value>Troilit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_fire-clinker</Key><Value>Klinker brennen</Value></Record>
+		<Record><Key>RegolithRecipe_calcine-clay</Key><Value>Ton kalzinieren</Value></Record>
+		<Record><Key>RegolithRecipe_fire-clinker-with-clay</Key><Value>Klinker mit Ton brennen</Value></Record>
+		<Record><Key>RegolithRecipe_scrub-so2-with-lime</Key><Value>Schwefeldioxid mit Kalk auswaschen</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-perchlorate</Key><Value>Perchlorat zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-sodium-chlorate</Key><Value>Natriumchlorat zersetzen (Sauerstoffkerze)</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-sodium-perchlorate</Key><Value>Natriumperchlorat zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_pyrolyse-pyrite</Key><Value>Pyrit pyrolysieren</Value></Record>
+		<Record><Key>RegolithRecipe_reduce-iron-with-hydrogen</Key><Value>Eisen mit Wasserstoff reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_reduce-iron-with-carbon-monoxide</Key><Value>Eisen mit Kohlenmonoxid reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_smelt-silicon</Key><Value>Silizium erschmelzen</Value></Record>
+		<Record><Key>RegolithRecipe_calcine-magnesium-sulphate</Key><Value>Magnesiumsulfat kalzinieren</Value></Record>
+		<Record><Key>RegolithRecipe_hargreaves-hydrochloric-acid</Key><Value>Salzsäure nach Hargreaves</Value></Record>
+		<Record><Key>RegolithRecipe_roast-aluminium-chloride</Key><Value>Aluminiumchlorid rösten</Value></Record>
+		<Record><Key>RegolithRecipe_chlorinate-magnesia</Key><Value>Magnesia chlorieren</Value></Record>
+		<Record><Key>RegolithRecipe_smelt-ilmenite-to-rutile</Key><Value>Ilmenit zu Rutil schmelzen</Value></Record>
+		<Record><Key>RegolithRecipe_fluorite-to-hydrogen-fluoride</Key><Value>Fluorit zu Fluorwasserstoff umsetzen</Value></Record>
+		<Record><Key>RegolithRecipe_synthesise-cryolite</Key><Value>Kryolith synthetisieren</Value></Record>
+		<Record><Key>RegolithRecipe_cryolite-from-sodium-aluminate</Key><Value>Kryolith aus Natriumaluminat</Value></Record>
+		<Record><Key>RegolithRecipe_hydrolyse-sodium-aluminate</Key><Value>Natriumaluminat hydrolysieren</Value></Record>
+		<Record><Key>RegolithRecipe_lithium-hydroxide-from-lithium-sulphate</Key><Value>Lithiumhydroxid aus Lithiumsulfat</Value></Record>
+		<Record><Key>RegolithRecipe_dry-glaubers-salt</Key><Value>Glaubersalz trocknen</Value></Record>
+		<Record><Key>RegolithRecipe_dry-lithium-hydroxide</Key><Value>Lithiumhydroxid-Monohydrat trocknen</Value></Record>
+		<Record><Key>RegolithRecipe_scrub-carbon-dioxide-with-lithium-hydroxide</Key><Value>Kohlendioxid mit Lithiumhydroxid binden</Value></Record>
+		<Record><Key>RegolithRecipe_hall-heroult-aluminium</Key><Value>Aluminium nach Hall-Héroult</Value></Record>
+		<Record><Key>RegolithRecipe_electrolyse-magnesium-chloride</Key><Value>Magnesiumchlorid elektrolysieren</Value></Record>
+		<Record><Key>RegolithRecipe_chlorinate-rutile</Key><Value>Rutil chlorieren</Value></Record>
+		<Record><Key>RegolithRecipe_kroll-reduce-titanium-tetrachloride</Key><Value>Titantetrachlorid nach Kroll reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_contact-process-sulphuric-acid</Key><Value>Schwefelsäure im Kontaktverfahren</Value></Record>
+		<Record><Key>RegolithRecipe_reduce-so2-with-hydrogen</Key><Value>Schwefeldioxid mit Wasserstoff reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_reduce-so2-to-h2s-with-hydrogen</Key><Value>Schwefeldioxid mit Wasserstoff zu Schwefelwasserstoff reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_reduce-so2-with-carbon-monoxide</Key><Value>Schwefeldioxid mit Kohlenmonoxid reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_reduce-so2-with-methane</Key><Value>Schwefeldioxid mit Methan reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_claus-catalytic-stage</Key><Value>Claus-Katalysestufe</Value></Record>
+		<Record><Key>RegolithRecipe_leblanc-reduce-sodium-sulphate</Key><Value>Natriumsulfat nach Leblanc reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_leblanc-black-ash</Key><Value>Rohsoda nach Leblanc</Value></Record>
+		<Record><Key>RegolithRecipe_dry-soda-monohydrate</Key><Value>Sodamonohydrat trocknen</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-calcium-chloride</Key><Value>Calciumchlorid entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_calcium-sulphide-with-hydrochloric-acid</Key><Value>Calciumsulfid mit Salzsäure umsetzen</Value></Record>
+		<Record><Key>RegolithRecipe_roast-aluminium-sulphate</Key><Value>Aluminiumsulfat rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-alunite</Key><Value>Alunit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_electrolyse-sodium-chloride</Key><Value>Natriumchlorid elektrolysieren</Value></Record>
+		<Record><Key>RegolithRecipe_sodium-hydroxide-from-sodium</Key><Value>Ätznatron aus Natrium</Value></Record>
+		<Record><Key>RegolithRecipe_hydrogen-chloride-synthesis</Key><Value>Chlorwasserstoffsynthese</Value></Record>
+		<Record><Key>RegolithRecipe_sodium-silicate-from-soda-ash</Key><Value>Natriumsilikat aus Soda</Value></Record>
+		<Record><Key>RegolithRecipe_reduce-ilmenite-with-hydrogen</Key><Value>Ilmenit mit Wasserstoff reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_sabatier-methanation</Key><Value>Sabatier-Methanisierung</Value></Record>
+		<Record><Key>RegolithRecipe_electrolyse-carbon-dioxide</Key><Value>Kohlendioxid elektrolysieren</Value></Record>
+		<Record><Key>RegolithRecipe_water-gas-shift</Key><Value>Wassergas-Shift</Value></Record>
+		<Record><Key>RegolithRecipe_deacon-chlorine</Key><Value>Chlor nach Deacon</Value></Record>
+		<Record><Key>RegolithRecipe_hydrogenate-sulphur-vapour</Key><Value>Schwefeldampf hydrieren</Value></Record>
+		<Record><Key>RegolithRecipe_claus-burn-hydrogen-sulphide</Key><Value>Schwefelwasserstoff verbrennen (Claus)</Value></Record>
+		<Record><Key>RegolithRecipe_claus-thermal-reaction</Key><Value>Claus-Thermalstufe</Value></Record>
+		<Record><Key>RegolithRecipe_thermite-iron-ore</Key><Value>Eisenerz-Thermitreaktion</Value></Record>
+		<Record><Key>RegolithRecipe_crack-methane</Key><Value>Methan cracken</Value></Record>
+		<Record><Key>RegolithRecipe_boudouard-carbon</Key><Value>Kohlenstoff nach Boudouard</Value></Record>
+		<Record><Key>RegolithRecipe_thermal-reduce-so2-with-hydrogen</Key><Value>Schwefeldioxid thermisch mit Wasserstoff reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_thermal-reduce-so2-with-methane</Key><Value>Schwefeldioxid thermisch mit Methan reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_muller-kuhne-anhydrite</Key><Value>Anhydrit nach Müller-Kühne</Value></Record>
+		<Record><Key>RegolithRecipe_roast-chalcopyrite</Key><Value>Chalkopyrit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-bornite</Key><Value>Bornit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-malachite</Key><Value>Malachit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-galena</Key><Value>Galenit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-pentlandite</Key><Value>Pentlandit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-jarosite</Key><Value>Jarosit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_reduce-magnetite-with-hydrogen</Key><Value>Magnetit mit Wasserstoff reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_oxidise-magnetite</Key><Value>Magnetit oxidieren</Value></Record>
+		<Record><Key>RegolithRecipe_calcine-magnesite</Key><Value>Magnesit kalzinieren</Value></Record>
+		<Record><Key>RegolithRecipe_calcine-dolomite</Key><Value>Dolomit kalzinieren</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-serpentine</Key><Value>Serpentin entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-kieserite</Key><Value>Kieserit entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_release-methane-from-clathrate</Key><Value>Methan aus Clathrat freisetzen</Value></Record>
+		<Record><Key>RegolithRecipe_release-ammonia-from-hydrate</Key><Value>Ammoniak aus Ammoniakhydrat freisetzen</Value></Record>
+		<Record><Key>RegolithIce_waterIce</Key><Value>Wassereis</Value></Record>
+		<Record><Key>RegolithIce_carbonDioxideIce</Key><Value>Kohlendioxideis</Value></Record>
+		<Record><Key>RegolithIce_methaneIce</Key><Value>Methaneis</Value></Record>
+		<Record><Key>RegolithIce_sulphurDioxideIce</Key><Value>Schwefeldioxideis</Value></Record>
+		<Record><Key>RegolithIce_nitrogenIce</Key><Value>Stickstoffeis</Value></Record>
+		<Record><Key>RegolithIce_oxygenIce</Key><Value>Sauerstoffeis</Value></Record>
+		<Record><Key>RegolithIce_hydrogenPeroxideIce</Key><Value>Wasserstoffperoxideis</Value></Record>
+		<Record><Key>RegolithIce_sulphuricAcidIce</Key><Value>Schwefelsäureeis</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-ammonium-sulphate</Key><Value>Ammoniumsulfat zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-ammonium-chloride</Key><Value>Ammoniumchlorid zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_magnesite-with-sulphuric-acid-to-kieserite</Key><Value>Magnesit mit Schwefelsäure zu Kieserit</Value></Record>
+		<Record><Key>RegolithRecipe_clean-polluted-water-with-bleach</Key><Value>Schmutzwasser mit Bleichlauge reinigen</Value></Record>
+		<Record><Key>RegolithRecipe_clean-polluted-water-with-calcium-hypochlorite</Key><Value>Schmutzwasser mit Calciumhypochlorit reinigen</Value></Record>
+		<Record><Key>RegolithRecipe_chlorinate-slaked-lime-in-water</Key><Value>Chlor in Löschkalk und Wasser</Value></Record>
+		<Record><Key>RegolithRecipe_oxygen-from-calcium-hypochlorite-over-cobalt</Key><Value>Sauerstoff aus Calciumhypochlorit</Value></Record>
+		<Record><Key>RegolithRecipe_raschig-hydrazine-with-calcium-hypochlorite</Key><Value>Hydrazin aus Ammoniak und Calciumhypochlorit</Value></Record>
+		<Record><Key>RegolithRecipe_dissolve-sulphur-dioxide</Key><Value>Schwefeldioxid lösen</Value></Record>
+		<Record><Key>RegolithRecipe_oxidise-sulphurous-acid-over-cobalt</Key><Value>Schweflige Säure oxidieren</Value></Record>
+		<Record><Key>RegolithRecipe_destroy-bleach-with-sulphurous-acid</Key><Value>Bleichlauge mit schwefliger Säure zerstören</Value></Record>
+		<Record><Key>RegolithRecipe_destroy-calcium-hypochlorite-with-sulphurous-acid</Key><Value>Calciumhypochlorit mit schwefliger Säure zerstören</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-calcium-chlorate</Key><Value>Calciumchlorat zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_niter-with-sulphuric-acid</Key><Value>Kalisalpeter mit Schwefelsäure umsetzen</Value></Record>
+		<Record><Key>RegolithRecipe_mannheim-sylvite</Key><Value>Sylvin nach Mannheim</Value></Record>
+		<Record><Key>RegolithRecipe_haber-ammonia</Key><Value>Ammoniak nach Haber-Bosch</Value></Record>
+		<Record><Key>RegolithRecipe_lime-ammonium-chloride</Key><Value>Ammoniumchlorid mit Kalk umsetzen</Value></Record>
+		<Record><Key>RegolithRecipe_lime-ammonium-sulphate</Key><Value>Ammoniumsulfat mit Kalk umsetzen</Value></Record>
+		<Record><Key>RegolithRecipe_carbonate-olivine</Key><Value>Olivin karbonatisieren</Value></Record>
+		<Record><Key>RegolithRecipe_carbonate-serpentine</Key><Value>Serpentin karbonatisieren</Value></Record>
+		<Record><Key>RegolithRecipe_magnesite-with-sulphuric-acid</Key><Value>Magnesit mit Schwefelsäure umsetzen</Value></Record>
+		<Record><Key>RegolithRecipe_neutralise-ammonia-with-hydrochloric-acid</Key><Value>Ammoniak mit Salzsäure neutralisieren</Value></Record>
+		<Record><Key>RegolithRecipe_neutralise-ammonia-with-sulphuric-acid</Key><Value>Ammoniak mit Schwefelsäure neutralisieren</Value></Record>
+		<Record><Key>RegolithRecipe_roast-pyrrhotite</Key><Value>Pyrrhotin rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-greigite</Key><Value>Greigit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-marcasite</Key><Value>Markasit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_calcine-siderite</Key><Value>Siderit kalzinieren</Value></Record>
+		<Record><Key>RegolithRecipe_niningerite-with-hydrochloric-acid</Key><Value>Niningerit mit Salzsäure umsetzen</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-bassanite</Key><Value>Bassanit entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_neutralise-ammonia-with-nitric-acid</Key><Value>Ammoniak mit Salpetersäure neutralisieren</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-ammonium-nitrate</Key><Value>Ammoniumnitrat zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-ammonium-nitrate-to-nitrous-oxide</Key><Value>Ammoniumnitrat zu Distickstoffmonoxid zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_chlorinate-polluted-water</Key><Value>Verschmutztes Wasser chlorieren</Value></Record>
+		<Record><Key>RegolithRecipe_absorb-ammonia-monoammonium-phosphate</Key><Value>Ammoniak in Monoammoniumphosphat absorbieren</Value></Record>
+		<Record><Key>RegolithRecipe_absorb-ammonia-diammonium-phosphate</Key><Value>Ammoniak in Diammoniumphosphat absorbieren</Value></Record>
+		<Record><Key>RegolithRecipe_absorb-chlorine-bleach</Key><Value>Chlor in Bleichlauge absorbieren</Value></Record>
+		<Record><Key>RegolithRecipe_scrub-carbon-dioxide-with-caustic</Key><Value>Kohlendioxid mit Ätznatron auswaschen</Value></Record>
+		<Record><Key>RegolithRecipe_scrub-sulphur-dioxide-with-caustic</Key><Value>Schwefeldioxid mit Ätznatron auswaschen</Value></Record>
+		<Record><Key>RegolithRecipe_absorb-hydrogen-chloride</Key><Value>Chlorwasserstoff absorbieren</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-slaked-lime</Key><Value>Löschkalk entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_carbonate-calcium-sulphide</Key><Value>Calciumsulfid karbonatisieren</Value></Record>
+		<Record><Key>RegolithRecipe_dry-calcium_carbonate-wet</Key><Value>feuchten Kreideschlamm trocknen</Value></Record>
+		<Record><Key>RegolithRecipe_dry-gypsum-wet</Key><Value>feuchten Gips trocknen</Value></Record>
+		<Record><Key>RegolithRecipe_chlorinate-slaked-lime</Key><Value>Löschkalk chlorieren</Value></Record>
+		<Record><Key>RegolithRecipe_sinter-anorthite-with-lime</Key><Value>Anorthit mit Kalk sintern</Value></Record>
+		<Record><Key>RegolithRecipe_carbonate-sodium-aluminate</Key><Value>Natriumaluminat karbonatisieren</Value></Record>
+		<Record><Key>RegolithRecipe_precipitate-lithium-carbonate</Key><Value>Lithiumcarbonat ausfällen</Value></Record>
+		<Record><Key>RegolithRecipe_precipitate-lithium-carbonate-from-chloride</Key><Value>Lithiumcarbonat aus Chlorid ausfällen</Value></Record>
+		<Record><Key>RegolithRecipe_dry-lithium_carbonate-filter-cake</Key><Value>Lithiumcarbonat-Filterkuchen trocknen</Value></Record>
+		<Record><Key>RegolithRecipe_dry-lithium_carbonate-wet</Key><Value>feuchtes Lithiumcarbonat trocknen</Value></Record>
+		<Record><Key>RegolithRecipe_roast-spodumene-with-sulphuric-acid</Key><Value>Spodumen mit Schwefelsäure rösten</Value></Record>
+		<Record><Key>RegolithRecipe_calcine-spodumene</Key><Value>Spodumen brennen</Value></Record>
+		<Record><Key>RegolithRecipe_calcine-aluminium-hydroxide</Key><Value>Aluminiumhydroxid kalzinieren</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-bischofite</Key><Value>Bischofit entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-epsomite-to-kieserite</Key><Value>Epsomit zu Kieserit entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_hydrolyse-bischofite</Key><Value>Bischofit hydrolysieren</Value></Record>
+		<Record><Key>RegolithRecipe_roast-bischofite</Key><Value>Bischofit zu Magnesia rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-magnesium-hydroxychloride</Key><Value>Magnesiumhydroxychlorid rösten</Value></Record>
+		<Record><Key>RegolithRecipe_chlorinate-magnesium-hydroxychloride</Key><Value>Magnesiumhydroxychlorid in Chlorwasserstoff trocknen</Value></Record>
+		<Record><Key>RegolithRecipe_melt-soda-lime-glass</Key><Value>Kalk-Natron-Glas schmelzen</Value></Record>
+		<Record><Key>RegolithRecipe_raschig-hydrazine</Key><Value>Hydrazin nach Raschig</Value></Record>
+		<Record><Key>RegolithRecipe_burn-sodium-to-peroxide</Key><Value>Natrium zu Natriumperoxid verbrennen</Value></Record>
+		<Record><Key>RegolithRecipe_scrub-carbon-dioxide-with-sodium-peroxide</Key><Value>Kohlendioxid mit Natriumperoxid binden</Value></Record>
+		<Record><Key>RegolithRecipe_hydrogen-peroxide-from-sodium-peroxide</Key><Value>Wasserstoffperoxid aus Natriumperoxid</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-hydrogen-peroxide</Key><Value>Wasserstoffperoxid zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_chlorate-from-chlorine-and-hot-caustic</Key><Value>Chlorat aus Chlor und heißer Natronlauge</Value></Record>
+		<Record><Key>RegolithRecipe_oxygen-from-bleach-over-cobalt</Key><Value>Sauerstoff aus Bleichlauge über Kobalterz</Value></Record>
+		<Record><Key>RegolithRecipe_hydrazine-from-urea</Key><Value>Hydrazin aus Harnstoff</Value></Record>
+		<Record><Key>RegolithRecipe_solvay-sodium-bicarbonate</Key><Value>Natriumhydrogencarbonat nach Solvay</Value></Record>
+		<Record><Key>RegolithRecipe_calcine-sodium-bicarbonate</Key><Value>Natriumhydrogencarbonat kalzinieren</Value></Record>
+		<Record><Key>RegolithRecipe_synthesise-urea</Key><Value>Harnstoff synthetisieren</Value></Record>
+		<Record><Key>RegolithRecipe_carbonate-slaked-lime</Key><Value>Löschkalk karbonatisieren</Value></Record>
+		<Record><Key>RegolithRecipe_dry-gas-with-calcium-chloride</Key><Value>Gas mit Calciumchlorid trocknen</Value></Record>
+		<Record><Key>RegolithRecipe_take-up-water-with-calcium-chloride</Key><Value>Wasser mit Calciumchlorid aufnehmen</Value></Record>
+		<Record><Key>RegolithRecipe_oxidise-ammonia-to-nitric-oxide</Key><Value>Ammoniak zu Stickstoffmonoxid oxidieren</Value></Record>
+		<Record><Key>RegolithRecipe_absorb-nitric-oxide</Key><Value>Stickstoffmonoxid zu Salpetersäure absorbieren</Value></Record>
+		<Record><Key>RegolithRecipe_limestone-with-nitric-acid</Key><Value>Kalkstein in Salpetersäure lösen</Value></Record>
+		<Record><Key>RegolithRecipe_dehydrate-calcium-nitrate</Key><Value>Calciumnitrat entwässern</Value></Record>
+		<Record><Key>RegolithRecipe_boil-molten-calcium-nitrate</Key><Value>geschmolzenes Calciumnitrat eindampfen</Value></Record>
+		<Record><Key>RegolithRecipe_boil-molten-calcium-chloride</Key><Value>geschmolzenes Calciumchlorid eindampfen</Value></Record>
+		<Record><Key>RegolithRecipe_roast-calcium-nitrate</Key><Value>Calciumnitrat zu Branntkalk rösten</Value></Record>
+		<Record><Key>RegolithRecipe_release-chlorine-from-bleaching-powder</Key><Value>Chlor aus Chlorkalk freisetzen</Value></Record>
+		<Record><Key>RegolithRecipe_hydrolyse-urea</Key><Value>Harnstoff hydrolysieren</Value></Record>
+		<Record><Key>RegolithRecipe_reduce-magnetite-with-carbon-monoxide</Key><Value>Magnetit mit Kohlenmonoxid reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_vaporise-native-sulphur</Key><Value>Gediegenen Schwefel verdampfen</Value></Record>
+		<Record><Key>RegolithRecipe_burn-native-sulphur</Key><Value>Gediegenen Schwefel verbrennen</Value></Record>
+		<Record><Key>RegolithRecipe_hydrogenate-native-sulphur</Key><Value>Gediegenen Schwefel hydrieren</Value></Record>
+		<Record><Key>RegolithRecipe_steam-reform-methane</Key><Value>Methan-Dampfreformierung</Value></Record>
+		<Record><Key>RegolithRecipe_dry-reform-methane</Key><Value>Methan-Trockenreformierung</Value></Record>
+		<Record><Key>RegolithRecipe_pidgeon-magnesium</Key><Value>Magnesium nach Pidgeon</Value></Record>
+		<Record><Key>RegolithRecipe_displace-bromine-with-chlorine</Key><Value>Brom in Sole mit Chlor verdrängen</Value></Record>
+		<Record><Key>RegolithRecipe_reduce-iodate-to-iodide</Key><Value>Iodat mit Schwefeldioxid zu Iodid reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_comproportionate-iodide-and-iodate</Key><Value>Iodid und Iodat ergeben Iod</Value></Record>
+		<Record><Key>RegolithRecipe_iodine-reduced-by-sulphur-dioxide</Key><Value>Schwefeldioxid führt Iod zu Iodid zurück</Value></Record>
+		<Record><Key>RegolithRecipe_roast-vanadiferous-magnetite</Key><Value>vanadiumhaltigen Magnetit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_roast-sphalerite</Key><Value>Sphalerit rösten</Value></Record>
+		<Record><Key>RegolithRecipe_lead-chamber-sulphuric-acid</Key><Value>Schwefelsäure im Bleikammerverfahren herstellen</Value></Record>
+		<Record><Key>RegolithRecipe_peroxide-sulphuric-acid</Key><Value>Schwefelsäure mit Wasserstoffperoxid herstellen</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-sodium-peroxide</Key><Value>Natriumperoxid in Natriumoxid und Sauerstoff zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-sodium-nitrite</Key><Value>Natriumnitrit in Natriumoxid und Stickoxide zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-potassium-nitrite</Key><Value>Kaliumnitrit in Kaliumoxid, Stickstoff und Sauerstoff zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_absorb-hydrogen-sulphide-with-zinc-oxide</Key><Value>Schwefelwasserstoff mit Zinkoxid entfernen</Value></Record>
+		<Record><Key>RegolithRecipe_precipitate-ammonium-metavanadate</Key><Value>Ammoniummetavanadat fällen</Value></Record>
+		<Record><Key>RegolithRecipe_calcine-ammonium-metavanadate</Key><Value>Ammoniummetavanadat kalzinieren</Value></Record>
+		<Record><Key>RegolithRecipe_make-vanadium-catalyst</Key><Value>Vanadiumkatalysator herstellen</Value></Record>
+		<Record><Key>RegolithRecipe_decompose-sodium-nitrate-to-nitrite</Key><Value>Natriumnitrat zu Nitrit zersetzen</Value></Record>
+		<Record><Key>RegolithRecipe_scr-nitric-oxide-with-ammonia</Key><Value>Stickstoffmonoxid mit Ammoniak reduzieren</Value></Record>
+		<Record><Key>RegolithRecipe_oxidise-nitric-oxide</Key><Value>Stickstoffmonoxid oxidieren</Value></Record>
+		<!-- Source: Patches/PrecipitationTankPatches.cs -->
+		<Record><Key>RegolithPrecipNoLiquorInlet</Key><Value>
+Kein Rohr am Laugeneingang ('Flüssigkeitseingang')</Value></Record>
+		<Record><Key>RegolithPrecipNoReagentInlet</Key><Value>
+Kein Rohr am Reagenzeingang.</Value></Record>
+		<Record><Key>RegolithPrecipNoLiquorOutlet</Key><Value>
+Kein Rohr am Mutterlaugenauslass</Value></Record>
+		<Record><Key>RegolithPrecipNeedsVent</Key><Value>
+Gasentlüfter ohne Rohr</Value></Record>
+		<Record><Key>RegolithPrecipNeedsGas</Key><Value>
+Kein {0} am Gaseinlass</Value></Record>
+		<Record><Key>RegolithPrecipTooCold</Key><Value>
+Zu kalt für {0}: braucht {1:0} K oder mehr</Value></Record>
+		<Record><Key>RegolithPrecipTooHot</Key><Value>
+Zu heiß für {0}: braucht {1:0} K oder weniger</Value></Record>
+		<Record><Key>RegolithPrecipLiquid</Key><Value>{0} {1:0.#} L</Value></Record>
+		<Record><Key>RegolithPrecipHeld</Key><Value>Enthalten {0:0.#} / {1:0} L</Value></Record>
+		<Record><Key>RegolithPrecipTemp</Key><Value>
+Inhalt {0:0} K, Soll {1:0} K</Value></Record>
+		<Record><Key>RegolithPrecipEmpty</Key><Value>
+Leer; Soll {0:0} K</Value></Record>
+		<Record><Key>RegolithPrecipRunning</Key><Value>
+Fällung: {0}</Value></Record>
+		<Record><Key>RegolithPrecipSolids</Key><Value>
+Feststoffe wartend: {0}</Value></Record>
+		<Record><Key>RegolithPrecipDraining</Key><Value>
+Hebel offen: läuft ab</Value></Record>
+		<Record><Key>RegolithPrecipGaugeTitle</Key><Value>Flüssigkeitsstand</Value></Record>
+		<Record><Key>RegolithPrecipGaugeText</Key><Value>Flüssigkeit im Tank &lt;color=yellow&gt;{0:0.#} L&lt;/color&gt; von {1:0} L ({2:0} %)</Value></Record>
+		<Record><Key>RegolithPrecipSetDefault</Key><Value>Gehaltene Temperatur &lt;color=yellow&gt;{0:0} K&lt;/color&gt; (Standard)</Value></Record>
+		<Record><Key>RegolithPrecipSet</Key><Value>Gehaltene Temperatur &lt;color=yellow&gt;{0:0} K&lt;/color&gt;</Value></Record>
+		<Record><Key>RegolithPrecipContents</Key><Value>Inhalt jetzt &lt;color=yellow&gt;{0:0} K&lt;/color&gt;</Value></Record>
+		<Record><Key>RegolithPrecipContentsNone</Key><Value>Der Tank ist leer.</Value></Record>
+		<Record><Key>RegolithDoserEmpty</Key><Value>Leer: Nährsalz erforderlich</Value></Record>
+		<Record><Key>RegolithDoserLeft</Key><Value>Salz: {0} im Fach, {1:0} g im Behälter</Value></Record>
+		<Record><Key>RegolithDoserDissolving</Key><Value>
+Löst gerade auf: {0}</Value></Record>
+		<Record><Key>RegolithDoserStrength</Key><Value>
+Stärke {0:0.###} g/L, Ziel {1:0.###} g/L</Value></Record>
+		<Record><Key>RegolithDoserNoWater</Key><Value>
+Wartet auf Wasser in der Leitung.</Value></Record>
+		<Record><Key>RegolithDoserRunDry</Key><Value>
+Kein Salz mehr</Value></Record>
+		<Record><Key>RegolithPlantFeed</Key><Value>Dünger im Wasser: {0:0} % der vollen Gabe (N {1:0}, P {2:0.#}, K {3:0} mg/L; voll sind 105, 15,5, 117,5)</Value></Record>
+		<Record><Key>RegolithPlantHarm</Key><Value>Das Wasser schadet dieser Pflanze: {0}, {1:0.##} {3} (Schaden ab {2:0.##}); Wachstum {4:0} %</Value></Record>
+		<Record><Key>RegolithWaterSalt</Key><Value>zu viel gelöstes Salz</Value></Record>
+		<Record><Key>RegolithWaterAmmonium</Key><Value>zu viel Ammonium</Value></Record>
+		<Record><Key>RegolithWaterAcid</Key><Value>Säure</Value></Record>
+		<Record><Key>RegolithWaterAlkali</Key><Value>Lauge</Value></Record>
+		<Record><Key>RegolithWaterCarbonate</Key><Value>Carbonat</Value></Record>
+		<Record><Key>RegolithWaterChlorine</Key><Value>Bleichlauge (freies Chlor)</Value></Record>
+		<Record><Key>RegolithWaterLithium</Key><Value>Lithium</Value></Record>
+		<Record><Key>RegolithWaterAluminium</Key><Value>Aluminium</Value></Record>
+		<Record><Key>RegolithWaterIodide</Key><Value>Iodid</Value></Record>
+		<Record><Key>RegolithWaterIodate</Key><Value>Iodat</Value></Record>
+		<Record><Key>RegolithWaterPerchlorate</Key><Value>Perchlorat</Value></Record>
+		<Record><Key>RegolithWaterChlorate</Key><Value>Chlorat (ein Unkrautvernichter)</Value></Record>
+		<Record><Key>RegolithWaterFluoride</Key><Value>Fluorid</Value></Record>
+		<Record><Key>RegolithWaterPeroxide</Key><Value>Wasserstoffperoxid</Value></Record>
+		<Record><Key>RegolithScaleFull</Key><Value>Kesselstein: {0:0} % voll</Value></Record>
+		<Record><Key>RegolithScaleDamaging</Key><Value>Kesselstein: {0:0} % voll, Rohr nimmt Schaden</Value></Record>
+		<Record><Key>RegolithScaleWarn</Key><Value>Mit Wasser spülen oder ausbauen</Value></Record>
+		<!-- Source: Patches/PediaRecipes.cs -->
+		<Record><Key>RegolithRecipesGet</Key><Value>Herstellung</Value></Record>
+		<Record><Key>RegolithRecipesHeatCaCl2</Key><Value>Wärmespeicher: in der Raumluft über 29 C liegend schmilzt es und nimmt dabei 18,5 kJ je Stück aus der Luft auf; beim erneuten Erstarren gibt es sie zurück (nicht in Rucksäcken, Spinden oder Maschinenfächern)</Value></Record>
+		<Record><Key>RegolithRecipesHeatCaNO3</Key><Value>Wärmespeicher: in der Raumluft über 42,7 C liegend schmilzt es und nimmt dabei 15,5 kJ je Stück aus der Luft auf; beim erneuten Erstarren gibt es sie zurück (nicht in Rucksäcken, Spinden oder Maschinenfächern)</Value></Record>
+		<Record><Key>RegolithRecipesHeatCaCl2Melt</Key><Value>Wärmespeicher: unter 29 C erstarrt sie wieder und gibt 18,5 kJ für jedes entstehende Stück zurück</Value></Record>
+		<Record><Key>RegolithRecipesHeatCaNO3Melt</Key><Value>Wärmespeicher: unter 42,7 C erstarrt sie wieder und gibt 15,5 kJ für jedes entstehende Stück zurück</Value></Record>
+		<Record><Key>RegolithRecipesUse</Key><Value>Was man damit machen kann</Value></Record>
+		<Record><Key>RegolithRecipesRoute</Key><Value>Empfohlener Weg vom Boden dieser Welt</Value></Record>
+		<Record><Key>RegolithRecipesStart</Key><Value>Ausgangsstoffe: {0}.</Value></Record>
+		<Record><Key>RegolithRecipesNoRoute</Key><Value>Aus dem Boden dieser Welt lässt es sich nicht herstellen.</Value></Record>
+		<Record><Key>RegolithRecipesMore</Key><Value>und {0} weitere Wege</Value></Record>
+		<Record><Key>RegolithRecipesKiln</Key><Value>Ofen</Value></Record>
+		<Record><Key>RegolithRecipesWarmed</Key><Value>Erwärmt</Value></Record>
+		<Record><Key>RegolithRecipesMixed</Key><Value>In Rohr, Tank oder Raum gemischt</Value></Record>
+		<Record><Key>RegolithRecipesWetted</Key><Value>In Wasser</Value></Record>
+		<Record><Key>RegolithRecipesKelvinRange</Key><Value>{0:0}-{1:0} K</Value></Record>
+		<Record><Key>RegolithRecipesKelvinBelow</Key><Value>unter {0:0} K</Value></Record>
+		<Record><Key>RegolithRecipesKelvinFrom</Key><Value>ab {0:0} K</Value></Record>
+		<Record><Key>RegolithRecipesKPaRange</Key><Value>{0:0}-{1:0} kPa</Value></Record>
+		<Record><Key>RegolithRecipesKPaUnder</Key><Value>unter {0:0} kPa</Value></Record>
+		<Record><Key>RegolithRecipesCatalyst</Key><Value>Katalysator {0}</Value></Record>
+		<Record><Key>RegolithRecipesMinerals</Key><Value>Wozu die Minerale dieser Welt dienen</Value></Record>
+		<Record><Key>RegolithRecipesLeads</Key><Value>{0}: führt zu {1}</Value></Record>
+		<Record><Key>RegolithRecipesTurns</Key><Value>{0}: wird zu {1}</Value></Record>
+		<Record><Key>RegolithRecipesNoUse</Key><Value>{0}: noch ohne Verwendung</Value></Record>
+		<Record><Key>RegolithUvLampOutside</Key><Value>Im Freien: kein Ozon sammelt sich</Value></Record>
+		<Record><Key>RegolithUvLampNoOxygen</Key><Value>Kein Sauerstoff hier</Value></Record>
+		<Record><Key>RegolithUvLampAtLimit</Key><Value>Ozongrenze erreicht ({0:0.0} % der Luft)</Value></Record>
+		<Record><Key>RegolithUvLampMaking</Key><Value>Erzeugt Ozon mit {0:0.00000} mol/s</Value></Record>
+		<Record><Key>RegolithPortLiquidInput</Key><Value>Flüssigkeitseingang</Value></Record>
+		<Record><Key>RegolithPortLiquidOutput</Key><Value>Flüssigkeitsausgang</Value></Record>
+		<Record><Key>RegolithPortGasUnused</Key><Value>Gaseingang (ungenutzt)</Value></Record>
+		<Record><Key>RegolithPortHydrogen</Key><Value>Wasserstoffausgang</Value></Record>
+		<Record><Key>RegolithPortChlorine</Key><Value>Chlorausgang</Value></Record>
+		<Record><Key>RegolithPortOxygenIn</Key><Value>Sauerstoffeingang</Value></Record>
+		<Record><Key>RegolithPortOzoneOut</Key><Value>Ozonausgang</Value></Record>
+		<Record><Key>RegolithReactorNotPowered</Key><Value>OHNE STROM: braucht etwa {0:0.#} kW</Value></Record>
+		<Record><Key>RegolithReactorHeat</Key><Value>Zelle {0:0} K, gehalten auf {1:0} K, Verbrauch {2:0.#} kW.</Value></Record>
+		<Record><Key>RegolithReactorMaking</Key><Value>Läuft: {0:0.###} mol Reaktion pro Sekunde.</Value></Record>
+		<Record><Key>RegolithReactorIdle</Key><Value>Leerlauf: wartet auf Zulauf oder Platz.</Value></Record>
+		<Record><Key>RegolithMembraneWarming</Key><Value>Heizt auf: Start bei {0:0} K.</Value></Record>
+		<Record><Key>RegolithMembraneNoFeed</Key><Value>Weder Sole noch Salzsäure in der Zelle</Value></Record>
+		<Record><Key>RegolithMembraneLiquid</Key><Value>Flüssigkeit in der Zelle: {0:0} % des Volumens.</Value></Record>
+		<Record><Key>RegolithCoronaNoOxygen</Key><Value>Kein Sauerstoff in der Zelle</Value></Record>
+		<Record><Key>RegolithCoronaOutsideWindow</Key><Value>Außerhalb des Arbeitsbereichs ({0:0} bis {1:0} K).</Value></Record>
+		<Record><Key>RegolithCoronaAtLimit</Key><Value>Zellengas so ozonreich wie möglich</Value></Record>
+		<Record><Key>RegolithReliefOpen</Key><Value>
+ÜBERDRUCKVENTIL OFFEN: bläst Gas oberhalb von {0:0} kPa in den Raum ab.</Value></Record>
+		<Record><Key>RegolithReliefSet</Key><Value>
+Überdruckventil: bläst bei {0:0} kPa in den Raum ab</Value></Record>
+		<Record><Key>RegolithCoronaHazard</Key><Value>Ozon explodiert über 40 kPa (Funke: 12 kPa)</Value></Record>
+	</Interface>
+</Language>

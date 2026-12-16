@@ -1,0 +1,44 @@
+Key: RegolithGuidePage
+Title: Regolith: de la roca al material
+
+{HEADER:La idea}
+Bajo la capa superficial el terreno es {THING:ItemRegolithStone}, y la superficie es suelo. Ambos son mezclas de minerales. Regolith le permite volver a separar una mezcla en sus minerales y después hacer química real con ellos: tostar, lixiviar, disolver, electrolizar. Toda reacción está balanceada en masa y usa temperaturas y reactivos reales. Una unidad son 100 g de la sustancia.
+
+{HEADER:Cómo extraer los minerales}
+- Roca: pase Piedra por una {THING:StructureRegolithRockCrusher}. Produce grava, arena, estériles y los minerales de esa roca.
+- Suelo: cribe Latas de tierra y Recipientes de residuos en un {THING:StructureRegolithTrommel}. Produce arena, grava, los minerales propios del suelo y estériles.
+- Estériles: viértalos en una {THING:StructureRegolithSpoilTip}, que levanta un montón de terreno real.
+- El mineral de hierro y la ilmenita se esconden en los estériles, la arena y la grava: un {THING:StructureRegolithMagneticSeparator} los extrae.
+- El hielo y el azufre nativo de la roca y el suelo se acumulan al triturar y cribar: 50 mol forman un trozo de hielo.
+- El azufre nativo también crece como vetas en el terreno de Marte, Venus y Vulcano, cristales amarillos en la roca; mínelas como las vetas de hielo. En Venus y Vulcano un montón extraído empieza a fundirse al instante: guárdelo en una mochila.
+
+Lo que contiene cada mundo, y en qué cantidad, está en la página de {LINK:RegolithMineralsPage;minerales por mundo}. La página de cada mineral indica dónde se encuentra.
+
+{HEADER:Las máquinas}
+- {THING:StructureRegolithBasicKiln}: un horno alimentado con carbón para tratamiento térmico: calcinar, tostar, secar.
+- {THING:StructureRegolithElectricKiln}: lo mismo, calentado con electricidad, y puede reducir minerales con hidrógeno o monóxido de carbono.
+- {THING:StructureRegolithLeachTank}: disuelve sales en salmuera, hidrata minerales y lixivia metales de la roca con ácido.
+- {THING:StructureRegolithCrystalliser}: hierve la salmuera hasta secarla y devuelve la sal.
+- {THING:StructureRegolithGasAbsorber}: hace reaccionar un gas en un líquido.
+- {THING:StructureRegolithMembraneCell}: electrólisis cloro-álcali y de ácido clorhídrico: cloro, hidrógeno y sosa cáustica.
+- {THING:StructureRegolithCoronaGenerator}: entra oxígeno, sale ozono, por descarga corona. {THING:StructureRegolithUvLamp} hace un poco de ozono con el aire de la sala.
+- {THING:StructureRegolithClausConverter}: un convertidor catalítico para reacciones de gases que requieren un catalizador sólido. {THING:StructureRegolithHighPressureConverter} es la versión de alta presión.
+- {THING:StructureRegolithAcidPlant}: ácido sulfúrico por el proceso de contacto.
+- {THING:StructureRegolithElectrolyser}: electrólisis de sales fundidas para aluminio, magnesio, sodio y cloro.
+- {THING:StructureRegolithChlorinator} y {THING:StructureRegolithKrollReactor}: titanio.
+- {THING:StructureRegolithPrecastPlant}: moldea hormigón y marscrete en kits de construcción.
+
+{HEADER:Las cadenas de reacciones}
+- {LINK:RegolithMakePage;¿Qué quiere fabricar?}
+- {LINK:RegolithSulphurPage;El azufre y los ácidos}
+- {LINK:RegolithLimePage;Cal, yeso, cemento y hormigón}
+- {LINK:RegolithSaltsPage;Sales, salmueras, cloro y sosa}
+- {LINK:RegolithMetalsPage;Metales: hierro, cobre, plomo, níquel, aluminio, magnesio, titanio}
+- {LINK:RegolithGasPage;Amoníaco, nitrógeno, carbono e hidrógeno}
+- {LINK:RegolithLogicPage;Lógica: leer cualquier gas o líquido}
+
+{HEADER:Lógica (IC10)}
+Cualquier dispositivo con tuberías o una atmósfera interna, del juego o de Regolith, puede informar de la proporción o los moles de cualquier gas o líquido, vanilla o de un mod, con una sola lectura de ranura: ls r0 d0 HASH("regolith:ammonia") 101. Cada página de gas y de líquido muestra su hash. La lista completa de códigos, y por qué el hash va primero, están en {LINK:RegolithLogicPage;la página de lógica}.
+
+{HEADER:Cómo leer las recetas}
+La temperatura indicada para una receta de horno es la más baja a la que funcionará; algunas reacciones son frenadas por su propio gas producto, así que una cámara más caliente o una presión menor de ese gas las hace más rápidas. En estas páginas no se indican las cantidades: las descripciones emergentes de las máquinas y los datos de las recetas tienen las cantidades exactas. Las composiciones del terreno son primeros borradores y pueden cambiar.

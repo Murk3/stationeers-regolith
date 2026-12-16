@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "language": "FR",
+  "gases": {
+    "regolith:liquid_sodium_chloride": {"name": "Chlorure de sodium fondu", "description": "Chlorure de sodium fondu, au-dessus de 801 °C. Il bout vers 1738 K en vapeur de chlorure de sodium, qui s'y recondense. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de chlorure de sodium. Ne le laissez pas geler dans un tuyau."},
+    "regolith:liquid_potassium_chloride": {"name": "Chlorure de potassium fondu", "description": "Chlorure de potassium fondu, au-dessus de 771 °C. Il bout vers 1710 K en vapeur de chlorure de potassium, qui s'y recondense. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de chlorure de potassium. Ne le laissez pas geler dans un tuyau."},
+    "regolith:potassium_chloride_vapour": {"name": "Vapeur de chlorure de potassium", "description": "Ce que le chlorure de potassium fondu devient en bouillant, à très haute température. Il se recondense en lui."},
+    "regolith:liquid_lithium_chloride": {"name": "Chlorure de lithium fondu", "description": "Chlorure de lithium fondu, au-dessus de 610 °C. Il bout vers 1656 K en vapeur de chlorure de lithium, qui s'y recondense. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de chlorure de lithium. Ne le laissez pas geler dans un tuyau."},
+    "regolith:lithium_chloride_vapour": {"name": "Vapeur de chlorure de lithium", "description": "Ce que le chlorure de lithium fondu devient en bouillant, à très haute température. Il se recondense en lui."},
+    "regolith:liquid_sodium_bromide": {"name": "Bromure de sodium fondu", "description": "Bromure de sodium fondu, au-dessus de 747 °C. Il bout vers 1684 K en vapeur de bromure de sodium, qui s'y recondense. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de bromure de sodium. Ne le laissez pas geler dans un tuyau."},
+    "regolith:sodium_bromide_vapour": {"name": "Vapeur de bromure de sodium", "description": "Ce que le bromure de sodium fondu devient en bouillant, à très haute température. Il se recondense en lui."},
+    "regolith:liquid_sodium_iodide": {"name": "Iodure de sodium fondu", "description": "Iodure de sodium fondu, au-dessus de 660 °C. Il bout vers 1576 K en vapeur de iodure de sodium, qui s'y recondense. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de iodure de sodium. Ne le laissez pas geler dans un tuyau."},
+    "regolith:sodium_iodide_vapour": {"name": "Vapeur de iodure de sodium", "description": "Ce que le iodure de sodium fondu devient en bouillant, à très haute température. Il se recondense en lui."},
+    "regolith:liquid_magnesium_chloride": {"name": "Chlorure de magnésium fondu", "description": "Chlorure de magnésium fondu, au-dessus de 714 °C. Il bout vers 1624 K en vapeur de chlorure de magnésium, qui s'y recondense. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de chlorure de magnésium. Ne le laissez pas geler dans un tuyau."},
+    "regolith:magnesium_chloride_vapour": {"name": "Vapeur de chlorure de magnésium", "description": "Ce que le chlorure de magnésium fondu devient en bouillant, à très haute température. Il se recondense en lui."},
+    "regolith:liquid_calcium_chloride": {"name": "Chlorure de calcium fondu", "description": "Chlorure de calcium fondu, au-dessus de 772 °C. Il bout vers 2208 K en vapeur de chlorure de calcium, qui s'y recondense. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de chlorure de calcium. Ne le laissez pas geler dans un tuyau."},
+    "regolith:calcium_chloride_vapour": {"name": "Vapeur de chlorure de calcium", "description": "Ce que le chlorure de calcium fondu devient en bouillant, à très haute température. Il se recondense en lui."},
+    "regolith:liquid_calcium_fluoride": {"name": "Fluorure de calcium fondu", "description": "Fluorure de calcium fondu, au-dessus de 1418 °C. Il bout vers 2806 K en vapeur de fluorure de calcium, qui s'y recondense. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de fluorure de calcium. Ne le laissez pas geler dans un tuyau."},
+    "regolith:calcium_fluoride_vapour": {"name": "Vapeur de fluorure de calcium", "description": "Ce que le fluorure de calcium fondu devient en bouillant, à très haute température. Il se recondense en lui."},
+    "regolith:liquid_sodium_hydroxide": {"name": "Hydroxyde de sodium fondu", "description": "Hydroxyde de sodium fondu, au-dessus de 323 °C. Il bout vers 1830 K en vapeur de hydroxyde de sodium, qui s'y recondense. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de hydroxyde de sodium. Ne le laissez pas geler dans un tuyau."},
+    "regolith:sodium_hydroxide_vapour": {"name": "Vapeur de hydroxyde de sodium", "description": "Ce que le hydroxyde de sodium fondu devient en bouillant, à très haute température. Il se recondense en lui."},
+    "regolith:liquid_lead_sulphide": {"name": "Sulfure de plomb fondu", "description": "Sulfure de plomb fondu, au-dessus de 1113 °C. Il bout vers 1590 K en vapeur de sulfure de plomb, qui s'y recondense. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de sulfure de plomb. Ne le laissez pas geler dans un tuyau."},
+    "regolith:lead_sulphide_vapour": {"name": "Vapeur de sulfure de plomb", "description": "Ce que le sulfure de plomb fondu devient en bouillant, à très haute température. Il se recondense en lui."},
+    "regolith:liquid_sodium_sulphate": {"name": "Sulfate de sodium fondu", "description": "Sulfate de sodium fondu, au-dessus de 884 °C. Il ne bout pas : au-delà de 1473 K environ, il se décompose en oxyde de sodium, dioxyde de soufre et oxygène. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de sulfate de sodium."},
+    "regolith:liquid_potassium_sulphate": {"name": "Sulfate de potassium fondu", "description": "Sulfate de potassium fondu, au-dessus de 1069 °C. Il ne bout pas : au-delà de 1473 K environ, il se décompose en oxyde de potassium, dioxyde de soufre et oxygène. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de sulfate de potassium."},
+    "regolith:liquid_lithium_sulphate": {"name": "Sulfate de lithium fondu", "description": "Sulfate de lithium fondu, au-dessus de 859 °C. Il ne bout pas : au-delà de 1400 K environ, il se décompose en oxyde de lithium, dioxyde de soufre et oxygène. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de sulfate de lithium."},
+    "regolith:liquid_sodium_carbonate": {"name": "Carbonate de sodium fondu", "description": "Carbonate de sodium fondu, au-dessus de 850 °C. Il ne bout pas : au-delà de 1573 K environ, il se décompose en oxyde de sodium et dioxyde de carbone. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de carbonate de sodium."},
+    "regolith:liquid_lithium_carbonate": {"name": "Carbonate de lithium fondu", "description": "Carbonate de lithium fondu, au-dessus de 720 °C. Il ne bout pas : au-delà de 1100 K environ, il se décompose en oxyde de lithium et dioxyde de carbone. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de carbonate de lithium."},
+    "regolith:liquid_lithium_hydroxide": {"name": "Hydroxyde de lithium fondu", "description": "Hydroxyde de lithium fondu, au-dessus de 471 °C. Il ne bout pas : au-delà de 900 K environ, il se décompose en oxyde de lithium et vapeur d'eau. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de hydroxyde de lithium."},
+    "regolith:liquid_sodium_nitrate": {"name": "Nitrate de sodium fondu", "description": "Nitrate de sodium fondu, au-dessus de 308 °C. Il ne bout pas : au-delà de 870 K environ, il se décompose en nitrite de sodium et oxygène. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de nitrate de sodium."},
+    "regolith:liquid_potassium_nitrate": {"name": "Nitrate de potassium fondu", "description": "Nitrate de potassium fondu, au-dessus de 334 °C. Il ne bout pas : au-delà de 870 K environ, il se décompose en nitrite de potassium et oxygène. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de nitrate de potassium."},
+    "regolith:liquid_sodium_sulphide": {"name": "Sulfure de sodium fondu", "description": "Sulfure de sodium fondu, au-dessus de 1172 °C. Il ne bout pas : au-delà de 1700 K environ, il se décompose en vapeur de sodium et vapeur de soufre. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de sulfure de sodium."},
+    "regolith:liquid_sodium_silicate": {"name": "Silicate de sodium fondu", "description": "Silicate de sodium fondu, au-dessus de 1089 °C. Il ne bout pas : au-delà de 1673 K environ, il se décompose en minerai de silicium, vapeur de sodium et oxygène. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de silicate de sodium."},
+    "regolith:liquid_cryolite": {"name": "Cryolithe fondue", "description": "Cryolithe fondue, au-dessus de 1012 °C. Elle ne bout pas : au-delà de 1350 K environ, elle se décompose en fluorure de sodium et vapeur de tétrafluoroaluminate de sodium. Refroidie dans une pièce ou au sol, elle reprend la forme de cristaux de cryolithe."},
+    "regolith:liquid_vanadium_pentoxide": {"name": "Pentoxyde de vanadium fondu", "description": "Pentoxyde de vanadium fondu, au-dessus de 675 °C. Il ne bout pas : au-delà de 1350 K environ, il se décompose en tétroxyde de vanadium et oxygène. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de pentoxyde de vanadium."},
+    "regolith:liquid_iron_sulphide": {"name": "Sulfure de fer fondu", "description": "Sulfure de fer fondu, au-dessus de 1190 °C. Il ne bout pas : au-delà de 1650 K environ, il se décompose en fer spongieux et vapeur de soufre. Refroidi dans une pièce ou au sol, il reprend la forme de cristaux de sulfure de fer."},
+    "regolith:sodium_vapour": {"name": "Vapeur de sodium", "description": "Du sodium dégagé à très haute température quand le sulfure de sodium se décompose. Il ne se condense pas encore dans le jeu."},
+    "regolith:sodium_tetrafluoroaluminate_vapour": {"name": "Vapeur de tétrafluoroaluminate de sodium", "description": "Ce que la cryolithe dégage en se décomposant au-dessus de 1350 K environ, en laissant du fluorure de sodium. Il ne se condense pas dans le jeu."},
+    "regolith:alcohol_vapour": {"name": "Vapeur d'alcool", "description": "Ce que donne l'alcool en s'évaporant. Elle se recondense en alcool liquide et brûle comme lui. Le jeu de base transforme l'alcool qui s'évapore en méthane."},
+    "regolith:sodium_chloride_vapour": {"name": "Vapeur de chlorure de sodium", "description": "Ce que donne le sel fondu en bouillant, à très haute température. Elle se recondense en sel fondu. Le jeu de base transforme le sel qui bout en polluant."},
+    "regolith:sodium_chlorate_solution": {"name": "Solution de chlorate de sodium", "description": "Ce que devient l'eau de Javel en se décomposant à chaud, à côté du sel ; on l'obtient aussi dans un absorbeur de gaz à partir de chlore et de soude chaude. Le cristalliseur la sèche en chlorate de sodium. Un Electrolyzer la fait aussi à partir de saumure et d'eau dès 40 C. Il gèle en glace en dessous de 255 K."},
+    "regolith:sodium_perchlorate_solution": {"name": "Solution de perchlorate de sodium", "description": "Ce que devient la solution de chlorate de sodium dans un électrolyseur, avec dégagement d'hydrogène. Le cristalliseur la sèche en perchlorate de sodium. Toxique pour les plantes. Il gèle en glace en dessous de 239 K."},
+    "regolith:lithium_hydroxide_solution": {"name": "Solution d'hydroxyde de lithium", "description": "Solution caustique d'hydroxyde de lithium. Le cristalliseur la sèche en hydroxyde de lithium monohydraté. Il gèle en glace en dessous de 255 K."},
+    "regolith:liquid_metaphosphoric_acid": {"name": "Acide métaphosphorique", "description": "Une masse fondue épaisse de la forme la plus déshydratée de l'acide phosphorique, obtenue au-dessus de 590 K. Plus froid, l'eau liquide la ramène en arrière en passant par l'acide pyrophosphorique. Il gèle en glace en dessous de 315,5 K."},
+    "regolith:liquid_pyrophosphoric_acid": {"name": "Acide pyrophosphorique", "description": "Deux molécules d'acide phosphorique réunies après le départ d'une eau, au-dessus de 486 K. Au-dessus de 590 K il perd encore de l'eau et devient de l'acide métaphosphorique. Plus froid, l'eau liquide le retransforme en acide phosphorique. Il gèle en glace en dessous de 344,7 K."},
+    "regolith:liquid_phosphoric_acid": {"name": "Acide phosphorique", "description": "Acide phosphorique pur, obtenu en attaquant l'apatite à l'acide sulfurique dans une cuve de lixiviation, d'où il sort accompagné d'eau. Le phosphore des engrais. Il ne bout pas : l'eau s'évapore et l'acide reste. Au-dessus de 486 K il perd de l'eau et devient de l'acide pyrophosphorique. Il gèle en glace en dessous de 315,5 K."},
+    "regolith:hydroiodic_acid": {"name": "Vapeur d'acide iodhydrique", "description": "De l'acide iodhydrique évaporé : iodure d'hydrogène et eau ensemble, dans les proportions de l'acide à 57 pour cent. Elle se recondense en acide. Toxique à respirer et nocive pour les plantes. Il gèle en glace en dessous de 250 K."},
+    "regolith:nitric_oxide": {"name": "Monoxyde d'azote", "description": "Gaz toxique obtenu en brûlant de l'ammoniac sur du minerai de cobalt dans un Convertisseur catalytique. Avec de l'oxygène et de l'eau dans un Absorbeur de gaz, il devient de l'acide nitrique. Il gèle en glace en dessous de 109,5 K."},
+    "regolith:liquid_nitric_oxide": {"name": "Monoxyde d'azote liquide", "description": "Monoxyde d'azote condensé par un grand froid. Il gèle en glace en dessous de 109,5 K."},
+    "regolith:nitrogen_dioxide": {"name": "Dioxyde d'azote", "description": "Gaz toxique brun-rouge : du monoxyde d'azote qui a pris de l'oxygène, ou les fumées de nitrates chauds et d'acide nitrique. Avec du monoxyde d'azote et de la soude caustique ou de la soude, il donne du nitrite de sodium ; seul, du nitrite et du nitrate. Il se condense en dessous de 294 K. Il gèle en glace en dessous de 261,9 K."},
+    "regolith:liquid_nitrogen_dioxide": {"name": "Dioxyde d'azote liquide", "description": "Dioxyde d'azote condensé par le froid ; en réalité surtout du tétroxyde de diazote, ce qu'un modèle à une seule substance ne montre pas. Il gèle en glace en dessous de 261,9 K."},
+    "regolith:liquid_calcium_chloride_hydrate": {"name": "Chlorure de calcium hexahydraté fondu", "description": "Chlorure de calcium hexahydraté fondu dans sa propre eau, au-dessus de 29 °C. En refroidissant il redevient cristaux, au contact de l'eau il donne une solution de chlorure de calcium, et au-dessus de 200 °C il sèche en chlorure de calcium anhydre."},
+    "regolith:calcium_hypochlorite_solution": {"name": "Solution d'hypochlorite de calcium", "description": "Javel au calcium : poudre à blanchir dissoute dans l'eau, ou chlore dans la chaux éteinte et l'eau. Elle fait ce que fait l'eau de Javel. Dès 343 K elle se décompose lentement en chlorate et chlorure de calcium. Nuit aux plantes. Il gèle en glace en dessous de 222 K."},
+    "regolith:calcium_chlorate_solution": {"name": "Solution de chlorate de calcium", "description": "Ce que devient la solution d'hypochlorite de calcium chaude. Le cristalliseur la sèche en chlorate de calcium. Nuit aux plantes. Il gèle en glace en dessous de 246 K."},
+    "regolith:sulphurous_acid_solution": {"name": "Acide sulfureux", "description": "Dioxyde de soufre dissous dans l'eau dans un absorbeur de gaz. Au-delà de 343 K il rend le gaz. Avec de l'oxygène sur cobalt il devient de l'acide sulfurique, et il détruit l'eau de Javel. Il gèle en glace en dessous de 271 K."},
+    "regolith:liquid_calcium_nitrate": {"name": "Nitrate de calcium tétrahydraté fondu", "description": "Cristaux de nitrate de calcium fondus dans leur propre eau, au-dessus de 43 °C. L'eau le change aussitôt en solution ; refroidi dans une pièce ou au sol, il redevient des cristaux. Au-dessus de 405 K, son eau s'évapore dans une pièce, au sol ou dans un four et laisse du nitrate de calcium anhydre."},
+    "regolith:liquid_ammonium_nitrate": {"name": "Nitrate d'ammonium fondu", "description": "ATTENTION : EXPLOSIF À CHAUD. Nitrate d'ammonium fondu, au-dessus de 170 °C. Il se décompose où qu'il soit : lentement dès 480 K en protoxyde d'azote et vapeur, et d'un seul coup dès 570 K en azote, oxygène et vapeur, ce qui fait éclater tuyaux, réservoirs et bouteilles. L'eau le change en solution ; refroidi dans une pièce ou au sol, il redevient des cristaux."},
+    "regolith:calcium_nitrate_solution": {"name": "Solution de nitrate de calcium", "description": "Calcaire dissous dans l'acide nitrique. À faire bouillir dans un Cristallisoir pour obtenir le nitrate de calcium, un apport d'azote pour les plantes. Il gèle en glace en dessous de 244 K."},
+    "regolith:sulphur_dioxide": {
+      "name": "Dioxyde de soufre gazeux",
+      "description": "Un gaz incolore et suffocant issu de la combustion du soufre ou du grillage de minéraux sulfurés. Il est lavé dans un lait de chaux sous forme de gypse. Le marscrete mélangé à chaud en dégage aussi un peu pendant son durcissement. Il gèle en glace en dessous de 197,7 K."
+    },
+    "regolith:liquid_sulphur_dioxide": {
+      "name": "Dioxyde de soufre liquide",
+      "description": "La phase condensée et sous pression du dioxyde de soufre. Il s'évapore en gaz toxique quand il est libéré. Il gèle en glace en dessous de 197,7 K."
+    },
+    "regolith:hydrogen_sulphide": {
+      "name": "Sulfure d'hydrogène gazeux",
+      "description": "Un gaz infect, inflammable et très toxique, issu de la rencontre de minéraux sulfurés avec l'hydrogène. Il brûle en dioxyde de soufre et en vapeur. Le marscrete mélangé à chaud en dégage des traces pendant son durcissement. Il gèle en glace en dessous de 187,7 K."
+    },
+    "regolith:liquid_hydrogen_sulphide": {
+      "name": "Sulfure d'hydrogène liquide",
+      "description": "La phase liquide cryogénique du sulfure d'hydrogène. Il s'évapore en gaz toxique et inflammable. Il gèle en glace en dessous de 187,7 K."
+    },
+    "regolith:sulphur_vapour": {
+      "name": "Soufre gazeux",
+      "description": "Du soufre élémentaire chaud sous forme de gaz. Il se condense en soufre liquide et gèle en morceaux de soufre jaunes, et brûle en dioxyde de soufre."
+    },
+    "regolith:liquid_sulphur": {
+      "name": "Soufre liquide",
+      "description": "Soufre élémentaire fondu. Il gèle en morceaux de soufre sous environ 115 °C et c'est le liant du marscrete."
+    },
+    "regolith:sodium_chloride_solution": {
+      "name": "Solution de chlorure de sodium",
+      "description": "Saumure de sel saturée. Faites-la bouillir à sec dans un Cristalliseur pour récupérer le sel ; de l'eau pure dans le même tuyau la dilue. Il gèle en glace en dessous de 252 K."
+    },
+    "regolith:magnesium_sulphate_solution": {
+      "name": "Solution de sulfate de magnésium",
+      "description": "Saumure saturée de sels d'Epsom. Le sel cristallise quand l'eau est évaporée par ébullition. Il gèle en glace en dessous de 269 K."
+    },
+    "regolith:perchlorate_solution": {
+      "name": "Solution de perchlorate de calcium",
+      "description": "Saumure saturée de perchlorate de calcium. Toxique à boire ; les sels cristallisent quand l'eau est évaporée par ébullition. Il gèle en glace en dessous de 198 K."
+    },
+    "regolith:aluminium_chloride_solution": {
+      "name": "Solution de chlorure d'aluminium",
+      "description": "Aluminium lixivié hors de l'argile calcinée ou de l'anorthite par l'acide chlorhydrique. Faites-la bouillir à sec dans un Cristalliseur pour obtenir du chlorure d'aluminium hexahydraté, qui se grille en alumine. Il gèle en glace en dessous de 214 K."
+    },
+    "regolith:calcium_chloride_solution": {
+      "name": "Solution de chlorure de calcium",
+      "description": "Chlorure de calcium issu de la lixiviation de l'anorthite à l'acide chlorhydrique. Faites-la bouillir à sec dans un Cristalliseur pour obtenir du chlorure de calcium hexahydraté. Il gèle en glace en dessous de 222 K."
+    },
+    "regolith:sodium_carbonate_solution": {
+      "name": "Solution de carbonate de sodium",
+      "description": "Soude lixiviée hors de la cendre noire avec de l'eau dans une Cuve de lixiviation. Faites-la bouillir à sec dans un Cristalliseur pour obtenir du carbonate de sodium monohydraté, qu'un four sèche en cendre de soude. Il gèle en glace en dessous de 271 K."
+    },
+    "regolith:aluminium_sulphate_solution": {
+      "name": "Solution de sulfate d'aluminium",
+      "description": "Aluminium lixivié hors de l'argile calcinée par l'acide sulfurique. Faites-la bouillir à sec dans un Cristalliseur pour obtenir des cristaux de sulfate d'aluminium, qu'un four grille en alumine et en dioxyde de soufre. Il gèle en glace en dessous de 257 K."
+    },
+    "regolith:potassium_sulphate_solution": {
+      "name": "Solution de sulfate de potassium",
+      "description": "La potasse lixiviée hors de l'alunite grillée avec de l'eau, en laissant l'alumine. Faites-la bouillir à sec dans un Cristalliseur pour obtenir du sulfate de potassium. Il gèle en glace en dessous de 271 K."
+    },
+    "regolith:phosphoric_acid_solution": {
+      "name": "Solution d'acide phosphorique (ancienne)",
+      "description": "La solution d'acide phosphorique des versions antérieures. Elle se transforme en acide phosphorique et en eau. Il gèle en glace en dessous de 188 K."
+    },
+    "regolith:sodium_sulphate_solution": {
+      "name": "Solution de sulfate de sodium",
+      "description": "La soude laissée en solution quand l'albite est digérée avec de l'acide sulfurique. Faites-la bouillir à sec dans un Cristalliseur pour obtenir du sulfate de sodium, le début du procédé Leblanc. Il gèle en glace en dessous de 272 K."
+    },
+    "regolith:potassium_nitrate_solution": {
+      "name": "Solution de nitrate de potassium",
+      "description": "Salpêtre dissous à partir du Nitre dans une Cuve de lixiviation. Faites-la bouillir à sec dans un Cristalliseur pour récupérer le sel. Il gèle en glace en dessous de 270 K."
+    },
+    "regolith:potassium_chloride_solution": {
+      "name": "Solution de chlorure de potassium",
+      "description": "Potasse dissoute à partir de la Sylvite dans une Cuve de lixiviation. Faites-la bouillir à sec dans un Cristalliseur pour récupérer le sel. Il gèle en glace en dessous de 262 K."
+    },
+    "regolith:monoammonium_phosphate_solution": {
+      "name": "Solution de phosphate monoammonique",
+      "description": "Solution d'acide phosphorique neutralisée avec un ammoniac dans un Absorbeur de gaz. Faites-la bouillir à sec dans un Cristalliseur pour obtenir du phosphate monoammonique, un engrais. Il gèle en glace en dessous de 269 K."
+    },
+    "regolith:diammonium_phosphate_solution": {
+      "name": "Solution de phosphate diammonique",
+      "description": "Solution d'acide phosphorique neutralisée avec deux ammoniac dans un Absorbeur de gaz. Faites-la bouillir à sec dans un Cristalliseur pour obtenir du phosphate diammonique, l'engrais courant. Il gèle en glace en dessous de 267 K."
+    },
+    "regolith:sodium_hydroxide_solution": {
+      "name": "Solution d'hydroxyde de sodium",
+      "description": "Soude caustique dissoute à partir de l'Hydroxyde de sodium dans une Cuve de lixiviation (une solution saturée, environ moitié caustique). Corrosive. Faites-la bouillir à sec dans un Cristalliseur pour obtenir le solide, ou envoyez-la dans un Absorbeur de gaz pour le chlore, le dioxyde de carbone et le dioxyde de soufre. Il gèle en glace en dessous de 278 K."
+    },
+    "regolith:bleach_solution": {
+      "name": "Eau de Javel",
+      "description": "Hypochlorite de sodium et sel dans l'eau, obtenus par du chlore dans de la soude caustique dans un Absorbeur de gaz. Corrosive et elle dégage du chlore au contact d'un acide. L'ébullition ne chasse que l'eau. Un Electrolyzer la fait aussi à partir de saumure et d'eau sous 40 C. Il gèle en glace en dessous de 243 K."
+    },
+    "regolith:sodium_aluminate_solution": {
+      "name": "Solution d'aluminate de sodium",
+      "description": "La liqueur alcaline issue de la lixiviation du fritté avec une solution de soude dans une Cuve de lixiviation. Dans une cuve de précipitation maintenue sous 360 K, avec de l'eau et du dioxyde de carbone à l'entrée de gaz, elle précipite de l'hydroxyde d'aluminium humide et rend la soude. Il gèle en glace en dessous de 258 K."
+    },
+    "regolith:magnesium_chloride_solution": {
+      "name": "Solution de chlorure de magnésium",
+      "description": "Chlorure de magnésium issu de la lixiviation de l'olivine ou de la serpentine à l'acide chlorhydrique, ou de la dissolution de la bischofite. Faites-la bouillir à sec dans un Cristalliseur pour obtenir de la bischofite. Il gèle en glace en dessous de 257 K."
+    },
+    "regolith:ammonium_nitrate_solution": {"name": "Solution de nitrate d'ammonium", "description": "Nitrate d'ammonium dissous dans l'eau, un engrais azoté. La moitié de son azote est sous forme d'ammonium, nocif pour les plantes en quantité : c'est donc un petit complément à côté d'un autre sel azoté. Faites-la bouillir dans un cristalliseur pour obtenir du nitrate d'ammonium. Il gèle en glace en dessous de 256 K."},
+    "regolith:sodium_nitrate_solution": {"name": "Solution de nitrate de sodium", "description": "Acide nitrique neutralisé par la soude. Un apport d'azote pour les plantes. Évaporez-la dans un cristalliseur pour obtenir le nitrate de sodium. Il gèle en glace en dessous de 255 K."},
+    "regolith:monosodium_phosphate_solution": {"name": "Solution de phosphate monosodique", "description": "Acide phosphorique avec une mesure de soude caustique. Un apport de phosphore pour les plantes. Davantage de soude donne le phosphate disodique. Il gèle en glace en dessous de 263 K."},
+    "regolith:disodium_phosphate_solution": {"name": "Solution de phosphate disodique", "description": "Acide phosphorique avec deux mesures de soude caustique. Un apport de phosphore pour les plantes. Peu de sel pour beaucoup d'eau. Il gèle en glace en dessous de 273 K."},
+    "regolith:trisodium_phosphate_solution": {"name": "Solution de phosphate trisodique", "description": "Acide phosphorique avec trois mesures de soude caustique. Très alcaline. Un acide la ramène au phosphate disodique puis monosodique. Il gèle en glace en dessous de 272 K."},
+    "regolith:sodium_iodide_solution": {"name": "Solution d'iodure de sodium", "description": "Acide iodhydrique neutralisé par la soude. Évaporez-la dans un cristalliseur pour obtenir l'iodure de sodium. Il gèle en glace en dessous de 260 K."},
+    "regolith:sodium_sulphite_solution": {"name": "Solution de sulfite de sodium", "description": "Acide sulfureux neutralisé par la soude. Un acide fort en chasse de nouveau le dioxyde de soufre, toxique. Il gèle en glace en dessous de 270 K."},
+    "regolith:sodium_metavanadate_solution": {"name": "Solution de métavanadate de sodium", "description": "Métavanadate de sodium dissous dans l'eau, lessivé du minerai de vanadium grillé. Précipitez-le avec du sulfate d'ammonium pour obtenir du métavanadate d'ammonium, ou faites-le bouillir dans un Cristalliseur pour du métavanadate de sodium. Les composés du vanadium sont toxiques. Il gèle en glace en dessous de 270 K."},
+    "regolith:sodium_nitrite_solution": {"name": "Solution de nitrite de sodium", "description": "Nitrite de sodium dissous dans l'eau. Avec un sel d'ammonium et un peu d'acide, il dégage de l'azote gazeux. Faites-le bouillir dans un Cristalliseur pour du nitrite de sodium. Les nitrites sont toxiques. Il gèle en glace en dessous de 254 K."},
+    "regolith:lithium_chloride_solution": {"name": "Solution de chlorure de lithium", "description": "Acide chlorhydrique neutralisé par l'hydroxyde ou le carbonate de lithium. Avec une solution de carbonate de sodium dans une cuve de précipitation, il en tombe du carbonate de lithium. Il gèle en glace en dessous de 253 K."},
+    "regolith:ammonium_sulphate_solution": {"name": "Solution de sulfate d'ammonium", "description": "Acide sulfurique avec de l'ammoniac. Un apport d'azote, tout en ammonium, nocif aux plantes en quantité. Évaporez-la dans un cristalliseur pour obtenir le sulfate d'ammonium. Il gèle en glace en dessous de 254 K."},
+    "regolith:ammonium_chloride_solution": {
+      "name": "Solution de chlorure d'ammonium",
+      "description": "L'eau-mère du procédé Solvay, issue de saumure, d'ammoniac et de dioxyde de carbone dans un Absorbeur de gaz, ou de la dissolution du sel ammoniac. Faites-la bouillir à sec dans un Cristalliseur pour obtenir du chlorure d'ammonium, qui chauffé avec de la chaux vive rend l'ammoniac. Il gèle en glace en dessous de 257 K."
+    },
+    "regolith:sodium_bicarbonate_solution": {
+      "name": "Solution de bicarbonate de sodium",
+      "description": "Bicarbonate de sodium dissous dans l'eau : environ 9,6 g pour 100 g. C'est le bicarbonate que le lavage à froid d'un filtre à bande emporte. Il gèle en glace en dessous de 271 K."
+    },
+    "regolith:sulphuric_acid": {
+      "name": "Vapeur d'acide sulfurique",
+      "description": "Acide sulfurique sous forme de vapeur chaude, produit dans l'Usine d'acide. Il se condense en acide liquide dans un tuyau plus froid ou une Chambre de condensation. Il gèle en glace en dessous de 283,5 K."
+    },
+    "regolith:liquid_sulphuric_acid": {
+      "name": "Acide sulfurique",
+      "description": "Acide sulfurique concentré. Corrosif et toxique s'il s'évapore. Sert à fabriquer l'acide chlorhydrique et l'acide fluorhydrique. Il gèle en glace en dessous de 283,5 K. Un Electrolyzer le fait à partir de dioxyde de soufre et d'eau."
+    },
+    "regolith:titanium_tetrachloride": {
+      "name": "Vapeur de tétrachlorure de titane",
+      "description": "Une vapeur lourde et fumante issue de la chloration du rutile. Elle se condense sous environ 409 K. Condensez-la dans une Chambre de condensation, puis faites réagir le liquide avec du magnésium dans une Cornue Kroll pour obtenir du titane. Il gèle en glace en dessous de 249 K."
+    },
+    "regolith:liquid_titanium_tetrachloride": {
+      "name": "Tétrachlorure de titane",
+      "description": "Liquide fumant incolore qui réagit avec l'eau pour donner de l'acide chlorhydrique. L'intermédiaire du titane métal. Il gèle en glace en dessous de 249 K."
+    },
+    "regolith:ammonia": {
+      "name": "Ammoniac gazeux",
+      "description": "Un gaz âcre, incolore et toxique, fabriqué à partir d'azote et d'hydrogène sur un catalyseur de fer à haute pression, ou en chauffant des sels d'ammonium. Il se dissout dans l'eau, se condense sous pression modérée et brûle dans l'oxygène. C'est le début de la chaîne des engrais et de l'acide nitrique. Il gèle en glace en dessous de 195,4 K."
+    },
+    "regolith:liquid_ammonia": {
+      "name": "Ammoniac liquide",
+      "description": "La phase condensée de l'ammoniac. Il s'évapore en gaz toxique quand il est libéré. Il gèle en glace en dessous de 195,4 K."
+    },
+    "regolith:ammonia_solution": {"name": "Solution d'ammoniac", "description": "De l'ammoniac dissous dans l'eau, à 30 % en masse telle qu'elle est produite ; l'eau présente dans la même conduite l'allonge (20 % est une solution plus faible). Elle ne bout pas. Chauffée, elle rend du gaz ammoniac et s'affaiblit ; là où du gaz ammoniac la rencontre à froid, il se dissout de nouveau en dégageant environ 32 kJ par mole. Elle gèle en glace sous environ 189 K (interpolé, non mesuré)."},
+    "regolith:nitric_acid": {
+      "name": "Vapeur d'acide nitrique",
+      "description": "Vapeur corrosive et toxique issue du nitre chauffé avec de l'acide sulfurique. Elle se condense en acide nitrique, un comburant, base des explosifs et des engrais. Il gèle en glace en dessous de 231,6 K."
+    },
+    "regolith:liquid_nitric_acid": {
+      "name": "Acide nitrique",
+      "description": "La phase condensée de l'acide nitrique : un comburant fort et corrosif. Il gèle en glace en dessous de 231,6 K."
+    },
+    "regolith:sodium_bromide_solution": {
+      "name": "Solution de bromure de sodium",
+      "description": "Bromure de sodium dissous à partir du Bromure de sodium dans une Cuve de lixiviation. Le chlore gazeux dans un Absorbeur de gaz la transforme en brome et en solution de chlorure de sodium. Il gèle en glace en dessous de 245 K."
+    },
+    "regolith:hydroiodic_acid_solution": {
+      "name": "Acide iodhydrique",
+      "description": "L'acide concentré, 57 pour cent d'iodure d'hydrogène dans l'eau, qui bout sans changer vers 400 K à 101 kPa. Il se forme quand une quantité mesurée de dioxyde de soufre réduit la lautarite dans un absorbeur de gaz, et c'est l'iodure qui transforme ensuite de la lautarite fraîche en iode. D'un mélange plus faible, l'eau s'évapore d'abord. Il gèle en glace en dessous de 250 K."
+    },
+    "regolith:calcium_iodate_solution": {
+      "name": "Solution d'iodate de calcium",
+      "description": "Lautarite dissoute dans une Cuve de lixiviation. L'iodate de calcium se dissout très peu : cette solution est diluée, environ 42 litres d'eau par objet de 100 g. Un Absorbeur de gaz la transforme en acide iodhydrique puis en iode, et rend l'eau. Il gèle en glace en dessous de 273 K."
+    },
+    "regolith:lithium_sulphate_solution": {
+      "name": "Solution de sulfate de lithium",
+      "description": "Sulfate de lithium dissous dans l'eau, environ 35 g pour 100 g d'eau. Ajoutez une solution de carbonate de sodium à chaud dans une cuve de précipitation pour précipiter le carbonate de lithium. Il gèle en glace en dessous de 250 K."
+    },
+    "regolith:lithium_carbonate_solution": {
+      "name": "Solution de carbonate de lithium",
+      "description": "Carbonate de lithium dissous dans l'eau : très dilué, environ 1,3 g pour 100 g. C'est le lithium qui reste dissous dans la liqueur mère d'une cuve de précipitation et que le lavage à chaud d'un filtre à bande emporte. Il gèle en glace en dessous de 272 K."
+    },
+    "regolith:hydrogen_peroxide": {
+      "name": "Peroxyde d'hydrogène",
+      "description": "La vapeur de peroxyde d'hydrogène, évaporée du liquide. Elle se condense de nouveau quand on la refroidit ou la comprime. Toxique à respirer et nocive pour les plantes. Il gèle en glace en dessous de 272,7 K. ATTENTION : s'enflamme dès qu'il rencontre l'hydrazine."
+    },
+    "regolith:liquid_hydrogen_peroxide": {
+      "name": "Peroxyde d'hydrogène liquide",
+      "description": "Peroxyde d'hydrogène pur. Un absorbeur de gaz le produit à partir de peroxyde de sodium et d'acide sulfurique froid, mélangé à de l'eau à environ 30 pour cent. L'eau s'évapore la première et laisse le peroxyde. Avec du minerai d'argent dans le bac de l'absorbeur, il se décompose en eau et oxygène. Dans l'eau, il nuit aux plantes. Il gèle en glace en dessous de 272,7 K. ATTENTION : s'enflamme dès qu'il rencontre l'hydrazine."
+    }
+  }
+}

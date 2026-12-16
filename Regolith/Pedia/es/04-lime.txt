@@ -1,0 +1,37 @@
+Key: RegolithLimePage
+Title: Cal, yeso, cemento y hormigón
+
+Los minerales de calcio son el grueso de la construcción. Esta página sigue a la caliza y al yeso hasta la cal viva, la escayola, el cemento, el hormigón y el vidrio.
+
+{HEADER:De la caliza a la cal viva}
+- Calcinar caliza: CaCO3 da CaO + CO2. El dióxido de carbono de la cámara se le opone, y con suficiente la reacción se detiene, aunque el horno siga ardiendo. El dióxido de carbono del propio carbón cuenta, así que ventile el horno mientras funciona. Trabajar más caliente sube el límite: con 10 kPa de CO2 se detiene por debajo de 1.030 K, con 100 kPa por debajo de 1.170 K, con 500 kPa por debajo de 1.285 K.
+- La cal viva (CaO) más agua en un {THING:StructureRegolithLeachTank} da cal apagada. La cal apagada por encima de 723 K vuelve a cal viva y vapor.
+- La cal viva retira el dióxido de azufre de una corriente de gas y se convierte en anhidrita (600 a 1.473 K).
+- La dolomita, calcinada por encima de 970 K, da cal viva, magnesia y CO2. La magnesita, por encima de 770 K, da magnesia y CO2.
+
+{HEADER:Yeso, escayola y anhidrita}
+Son tres hidratos del sulfato de calcio. El calor quita agua; el agua en un Tanque de lixiviación la devuelve.
+- Yeso (CaSO4.2H2O), por encima de 380 K en un horno: escayola (CaSO4.0,5H2O) y vapor. El vapor de la cámara se le opone y puede detenerla, así que ventile el horno mientras funciona: con 100 kPa de vapor se detiene por debajo de 425 K, con 500 kPa por debajo de 475 K.
+- Escayola, por encima de 520 K: anhidrita (CaSO4) y vapor. El vapor detiene esta también: con 10 kPa por debajo de 525 K, con 100 kPa por debajo de 625 K, con 500 kPa por debajo de 720 K.
+- La basanita es el mismo compuesto que la escayola, que se encuentra en bruto como cristal duro. El agua en un Tanque de lixiviación la fragua hasta yeso; por encima de 520 K en un horno se seca hasta anhidrita. Se aplica el mismo límite de vapor que a la escayola.
+- La anhidrita más agua en un Tanque de lixiviación da yeso. La escayola más agua también da yeso.
+- La anhidrita por encima de 1.473 K con carbono es una fuente de azufre: véase {LINK:RegolithSulphurPage;El azufre y los ácidos}.
+
+{HEADER:Cemento}
+- El clínker se cuece en un horno a 1.723 K: cal viva más puzolana, o arcilla más cal viva.
+- Cemento Portland: muela clínker con yeso en la {THING:StructureRegolithRockCrusher}. Entra un yeso por cada 19 de clínker, como en el cemento real (cerca del 5 %), y la trituradora guarda algo de yeso en reserva. La molienda no pierde masa.
+- La arcilla calcinada es arcilla horneada por encima de 873 K. Es la materia prima del hormigón geopolimérico y de la alúmina ({LINK:RegolithMetalsPage;Metales}).
+- El cloruro de calcio (anhidro) funciona como acelerador de fraguado en el hormigón.
+
+{HEADER:La Planta de prefabricados}
+Coloque un molde en la tolva de la {THING:StructureRegolithPrecastPlant} para elegir el producto (losa, losa con ventana, rampa, bloque, varios tamaños de bloque). Cada uno puede colarse con un aglomerante distinto. Para un bloque:
+- Portland: cemento Portland, grava, arena y agua, con un poco de cloruro de calcio anhidro como acelerador.
+- Cal y puzolana: cal viva, puzolana, grava, arena y agua.
+- Geopolímero: arcilla calcinada, silicato de sodio, hidróxido de sodio, grava y arena, con un poco de agua, curado en caliente.
+- Oxicloruro de magnesio (cemento Sorel): magnesia, cloruro de magnesio, grava y arena.
+- Oxisulfato de magnesio: magnesia, sulfato de magnesio, grava y arena.
+- Marscrete: arena, grava y azufre (azufre nativo o hielo de azufre), sin agua, mezclado en caliente. El azufre lo liga. El azufre se funde a 115 °C, así que el marscrete se ablanda desde unos 85 °C y cede por encima de 115 °C: manténgalo lejos de las salas de hornos.
+El curado no es limpio: el hormigón desprende un poco de calor y vapor de agua, y el marscrete caliente desprende un poco de dióxido de azufre y sulfuro de hidrógeno, así que ventile una sala cerrada.
+
+{HEADER:Vidrio}
+Vidrio sodocálcico: arena, ceniza de sosa y caliza fundidas por encima de 1.573 K en un horno dan placas de vidrio (salen CO2 y vapor). El bórax es un fundente opcional: con él la masa fundida va más rápida. La ceniza de sosa viene de las rutas Leblanc o Solvay en {LINK:RegolithSaltsPage;Sales}.

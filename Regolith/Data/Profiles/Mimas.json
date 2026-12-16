@@ -1,0 +1,55 @@
+{
+  "world": "Mimas",
+  "status": "draft",
+  "stoneColor": [
+    0.46,
+    0.46,
+    0.49
+  ],
+  "environment": {
+    "water": "frozen",
+    "redox": "reduced",
+    "hydrothermal": "no",
+    "organics": "native",
+    "climate": "cold",
+    "nitrogen": "trace",
+    "sulphur": "trace"
+  },
+  "deflections": {
+    "Hydrocarbon": {
+      "nitrates": 3
+    }
+  },
+  "default": {
+    "soil": {
+      "silica": 0.002, "waterIce": 0.575,
+      "silicate": 0.19,
+      "clay": 0.125,
+      "carbon": 0.016,
+      "ironOxide": 0.03,
+      "pyrrhotite": 0.044,
+      "nickelOre": 0.0024,
+      "cobaltOre": 0.0009,
+      "siderite": 0.008,
+      "dolomite": 0.01
+    },
+    "rock": {
+      "silica": 0.002, "waterIce": 0.70725,
+      "silicate": 0.154,
+      "clay": 0.087,
+      "carbon": 0.011,
+      "ironOxide": 0.017,
+      "pyrrhotite": 0.01725,
+      "nickelOre": 0.0018,
+      "cobaltOre": 0.0006,
+      "siderite": 0.002,
+      "dolomite": 0.0025
+    }
+  },
+  "seeds": {
+    "ammoniumChloride": 0.002,
+    "siderite": 0.008,
+    "albite": 0.02,
+    "lithiumCarbonate": 0.0001
+  }
+}

@@ -1,0 +1,56 @@
+{
+ "stationeers:oxygen": [
+  "Oxidizer"
+ ],
+ "stationeers:nitrogen": [],
+ "stationeers:carbon_dioxide": [],
+ "stationeers:methane": [
+  "Fuel"
+ ],
+ "stationeers:pollutant": [],
+ "stationeers:water": [],
+ "stationeers:nitrous_oxide": [
+  "Oxidizer"
+ ],
+ "stationeers:liquid_nitrogen": [],
+ "stationeers:liquid_oxygen": [
+  "Oxidizer"
+ ],
+ "stationeers:liquid_methane": [
+  "Fuel"
+ ],
+ "stationeers:steam": [],
+ "stationeers:liquid_carbon_dioxide": [],
+ "stationeers:liquid_pollutant": [],
+ "stationeers:liquid_nitrous_oxide": [
+  "Oxidizer"
+ ],
+ "stationeers:hydrogen": [
+  "Fuel"
+ ],
+ "stationeers:liquid_hydrogen": [
+  "Fuel"
+ ],
+ "stationeers:polluted_water": [],
+ "stationeers:hydrazine": [
+  "Hypergolic"
+ ],
+ "stationeers:liquid_hydrazine": [
+  "Hypergolic"
+ ],
+ "stationeers:liquid_alcohol": [
+  "Fuel"
+ ],
+ "stationeers:helium": [],
+ "stationeers:liquid_sodium_chloride": [],
+ "stationeers:silanol": [],
+ "stationeers:liquid_silanol": [],
+ "stationeers:hydrochloric_acid": [],
+ "stationeers:liquid_hydrochloric_acid": [],
+ "stationeers:ozone": [
+  "Oxidizer"
+ ],
+ "stationeers:liquid_ozone": [
+  "Oxidizer"
+ ]
+}

@@ -1,0 +1,151 @@
+[
+  {
+    "schemaVersion": 9,
+    "key": "regolith:alcohol_vapour",
+    "requires": [],
+    "display": {
+      "name": "Alcohol Vapour",
+      "symbol": "C2H5OH",
+      "descriptionKey": "Regolith_AlcoholVapour_Description",
+      "color": "#C68C55",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "AlcoholVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "stationeers:liquid_alcohol"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 33,
+      "molarMassGPerMol": 18,
+      "molarVolumeLiquidLPerMol": 0.058,
+      "latentHeatVaporizationJPerMol": 2000,
+      "latentHeatFusionJPerMol": 400,
+      "heatCapacityRatio": 1.26,
+      "thermalEfficiency": 0.15,
+      "freezingTemperatureK": 231.63084398400878,
+      "minLiquidPressurePa": 6300,
+      "maxLiquidTemperatureK": 423.67517169221526,
+      "minimumLiquidPressureAtMaxTemperaturePa": 1000000,
+      "vaporPressureCoefficientA": 9e-20,
+      "vaporPressureCoefficientB": 8.391884446078986,
+      "inWorldLiquidVolumeMultiplier": 1
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "stationeers:liquid_alcohol",
+      "freezesToIcePrefab": "ItemPureIceLiquidAlcohol",
+      "genericIceAllowed": false,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [
+        "Fuel"
+      ],
+      "autoIgnitionTemperatureK": 673.15,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:sodium_chloride_vapour",
+    "requires": [],
+    "display": {
+      "name": "Sodium Chloride Vapour",
+      "symbol": "NaCl",
+      "descriptionKey": "Regolith_SaltVapour_Description",
+      "color": "#FFEA10",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "SaltVapour",
+        "SodiumChlorideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:sodium_chloride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 58.44,
+      "molarVolumeLiquidLPerMol": 0.0377,
+      "latentHeatVaporizationJPerMol": 161000.0,
+      "latentHeatFusionJPerMol": 28160,
+      "heatCapacityRatio": 1.277,
+      "thermalEfficiency": 0.05,
+      "freezingTemperatureK": 1073.8,
+      "minLiquidPressurePa": 67.056,
+      "maxLiquidTemperatureK": 2273.2,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 5.602127419250648e-48,
+      "vaporPressureCoefficientB": 15.202656469612249,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 70.7
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_sodium_chloride",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  }
+]

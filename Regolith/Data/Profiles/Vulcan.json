@@ -1,0 +1,66 @@
+{
+  "world": "Vulcan",
+  "status": "draft",
+  "aliases": [
+    "Vulcan2"
+  ],
+  "stoneColor": [
+    0.27,
+    0.25,
+    0.24
+  ],
+  "environment": {
+    "water": "none",
+    "redox": "reduced",
+    "hydrothermal": "no",
+    "organics": "impact",
+    "climate": "hot",
+    "nitrogen": "none",
+    "sulphur": "rich"
+  },
+  "seeds": {
+    "sphalerite": 0.002,
+    "bornite": 0.003,
+    "spodumene": 0.0001,
+    "oldhamite": 0.02,
+    "niningerite": 0.02,
+    "albite": 0.03,
+    "olivine": 0.02,
+    "pentlandite": 0.003,
+    "chalcopyrite": 0.002,
+    "apatite": 0.002,
+    "orthopyroxene": 0.05,
+    "augite": 0.01,
+    "pyrrhotite": 0.005,
+    "carbon": 0.01
+  },
+  "default": {
+    "soil": {
+      "fluorite": 0.0012,
+      "silica": 0.05, "silicate": 0.72,
+      "ironOxide": 0.13,
+      "pyrite": 0.04,
+      "anhydrite": 0.03,
+      "copperOre": 0.0045,
+      "nickelOre": 0.0024,
+      "goldOre": 0.00015,
+      "silverOre": 0.0006,
+      "troilite": 0.03
+    },
+    "rock": {
+      "fluorite": 0.003,
+      "silica": 0.02, "silicate": 0.77,
+      "ironOxide": 0.12,
+      "pyrite": 0.06,
+      "copperOre": 0.006,
+      "nickelOre": 0.003,
+      "goldOre": 0.00024,
+      "silverOre": 0.0009,
+      "troilite": 0.03
+    }
+  },
+  "nativeSulphurVeins": {
+    "density": 0.05,
+    "regions": []
+  }
+}

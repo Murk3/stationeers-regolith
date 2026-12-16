@@ -1,0 +1,2288 @@
+[
+  {
+    "id": "calcine-limestone",
+    "input": "ItemRegolithLimestone",
+    "minKelvin": 600,
+    "rate": 0.3,
+    "enthalpy": 178000,
+    "gasOut": {
+      "CarbonDioxide": 1.0
+    },
+    "solidOut": {
+      "ItemRegolithQuicklime": 0.56
+    },
+    "equilibrium": {
+      "gas": "CarbonDioxide",
+      "a": 4190000000.0,
+      "b": 20474
+    }
+  },
+  {
+    "id": "dehydrate-gypsum-to-plaster",
+    "input": "ItemRegolithGypsum",
+    "minKelvin": 380,
+    "rate": 0.5,
+    "enthalpy": 16700,
+    "gasOut": {
+      "Steam": 0.87
+    },
+    "solidOut": {
+      "ItemRegolithPlaster": 0.84
+    },
+    "equilibrium": {
+      "gas": "Steam",
+      "a": 470000000.0,
+      "b": 6500
+    }
+  },
+  {
+    "id": "dehydrate-plaster-to-anhydrite",
+    "input": "ItemRegolithPlaster",
+    "minKelvin": 520,
+    "rate": 0.5,
+    "enthalpy": -500,
+    "gasOut": {
+      "Steam": 0.34
+    },
+    "solidOut": {
+      "ItemRegolithAnhydrite": 0.94
+    },
+    "equilibrium": {
+      "gas": "Steam",
+      "a": 17000000.0,
+      "b": 7500
+    }
+  },
+  {
+    "id": "dehydrate-epsomite",
+    "input": "ItemRegolithEpsomite",
+    "minKelvin": 600,
+    "rate": 0.4,
+    "enthalpy": 64600,
+    "gasOut": {
+      "Steam": 2.8401
+    },
+    "solidOut": {
+      "ItemRegolithMagnesiumSulphate": 0.4884
+    },
+    "equilibrium": {
+      "gas": "Steam",
+      "a": 5300000000.0,
+      "b": 8000
+    }
+  },
+  {
+    "id": "dehydrate-epsomite-to-kieserite",
+    "input": "ItemRegolithEpsomite",
+    "minKelvin": 400,
+    "maxKelvin": 600,
+    "rate": 0.4,
+    "enthalpy": 48600,
+    "gasOut": {
+      "Steam": 2.4344
+    },
+    "solidOut": {
+      "ItemRegolithKieserite": 0.5614
+    },
+    "equilibrium": {
+      "gas": "Steam",
+      "a": 5300000000.0,
+      "b": 8000
+    }
+  },
+  {
+    "id": "roast-pyrite",
+    "input": "ItemRegolithPyrite",
+    "minKelvin": 873,
+    "maxKelvin": 1273,
+    "rate": 0.4,
+    "enthalpy": -690000,
+    "gasIn": {
+      "Oxygen": 2.29
+    },
+    "gasOut": {
+      "regolith:sulphur_dioxide": 1.67
+    },
+    "solidOut": {
+      "ItemIronOre": 0.665
+    }
+  },
+  {
+    "id": "roast-troilite",
+    "input": "ItemRegolithTroilite",
+    "minKelvin": 873,
+    "maxKelvin": 1273,
+    "rate": 0.4,
+    "enthalpy": -600000,
+    "gasIn": {
+      "Oxygen": 1.99
+    },
+    "gasOut": {
+      "regolith:sulphur_dioxide": 1.14
+    },
+    "solidOut": {
+      "ItemIronOre": 0.909
+    }
+  },
+  {
+    "id": "fire-clinker",
+    "input": "ItemRegolithQuicklime",
+    "with": {
+      "ItemRegolithPozzolan": 0.35
+    },
+    "minKelvin": 1723,
+    "rate": 0.2,
+    "enthalpy": 55000,
+    "solidOut": {
+      "ItemRegolithClinker": 1.35
+    }
+  },
+  {
+    "id": "calcine-clay",
+    "input": "ItemRegolithClay",
+    "minKelvin": 873,
+    "rate": 0.3,
+    "enthalpy": 10000,
+    "gasOut": {
+      "Steam": 0.55
+    },
+    "solidOut": {
+      "ItemRegolithCalcinedClay": 0.9
+    }
+  },
+  {
+    "id": "fire-clinker-with-clay",
+    "input": "ItemRegolithClay",
+    "with": {
+      "ItemRegolithQuicklime": 2.56
+    },
+    "minKelvin": 1723,
+    "rate": 0.1,
+    "enthalpy": 150000,
+    "gasOut": {
+      "Steam": 0.55
+    },
+    "solidOut": {
+      "ItemRegolithClinker": 3.46
+    }
+  },
+  {
+    "id": "scrub-so2-with-lime",
+    "input": "ItemRegolithQuicklime",
+    "minKelvin": 600,
+    "maxKelvin": 1473,
+    "rate": 0.1,
+    "enthalpy": -897000,
+    "gasIn": {
+      "regolith:sulphur_dioxide": 1.786,
+      "Oxygen": 0.893
+    },
+    "solidOut": {
+      "ItemRegolithAnhydrite": 2.43
+    }
+  },
+  {
+    "id": "decompose-perchlorate",
+    "input": "ItemRegolithPerchlorate",
+    "minKelvin": 750,
+    "rate": 0.3,
+    "enthalpy": 20000,
+    "gasOut": {
+      "Oxygen": 1.18,
+      "Steam": 1.63
+    },
+    "solidOut": {
+      "ItemRegolithCalciumChlorideAnhydrous": 0.328
+    }
+  },
+  {
+    "id": "decompose-sodium-chlorate",
+    "input": "ItemRegolithSodiumChlorate",
+    "minKelvin": 573,
+    "rate": 0.3,
+    "enthalpy": -42955,
+    "gasOut": {
+      "Oxygen": 1.4093
+    },
+    "solidOut": {
+      "ItemRegolithHalite": 0.549
+    }
+  },
+  {
+    "id": "decompose-sodium-perchlorate",
+    "input": "ItemRegolithSodiumPerchlorate",
+    "minKelvin": 763,
+    "rate": 0.3,
+    "enthalpy": -23170,
+    "gasOut": {
+      "Oxygen": 1.6335
+    },
+    "solidOut": {
+      "ItemRegolithHalite": 0.4773
+    }
+  },
+  {
+    "id": "pyrolyse-pyrite",
+    "input": "ItemRegolithPyrite",
+    "minKelvin": 874,
+    "rate": 0.3,
+    "enthalpy": 50000,
+    "gasMax": {
+      "Oxygen": 0.5
+    },
+    "gasOut": {
+      "regolith:sulphur_vapour": 0.833
+    },
+    "solidOut": {
+      "ItemRegolithTroilite": 0.733
+    }
+  },
+  {
+    "id": "reduce-iron-with-hydrogen",
+    "input": "ItemIronOre",
+    "minKelvin": 1073,
+    "maxKelvin": 1473,
+    "rate": 0.4,
+    "enthalpy": 62500,
+    "gasIn": {
+      "Hydrogen": 1.879
+    },
+    "gasOut": {
+      "Steam": 1.879
+    },
+    "solidOut": {
+      "ItemRegolithSpongeIron": 0.699
+    }
+  },
+  {
+    "id": "reduce-iron-with-carbon-monoxide",
+    "input": "ItemIronOre",
+    "minKelvin": 1073,
+    "maxKelvin": 1473,
+    "rate": 0.4,
+    "enthalpy": -15600,
+    "gasIn": {
+      "coal-gas:carbon_monoxide": 1.879
+    },
+    "gasOut": {
+      "CarbonDioxide": 1.879
+    },
+    "solidOut": {
+      "ItemRegolithSpongeIron": 0.699
+    }
+  },
+  {
+    "id": "smelt-silicon",
+    "input": "ItemRegolithSand",
+    "minKelvin": 1973,
+    "rate": 0.15,
+    "enthalpy": 1148000,
+    "fuel": 0.4,
+    "gasOut": {
+      "coal-gas:carbon_monoxide": 3.33
+    },
+    "solidOut": {
+      "ItemSiliconIngot": 1.0
+    }
+  },
+  {
+    "id": "calcine-magnesium-sulphate",
+    "input": "ItemRegolithMagnesiumSulphate",
+    "minKelvin": 1273,
+    "rate": 0.3,
+    "enthalpy": 240000,
+    "gasOut": {
+      "regolith:sulphur_dioxide": 0.83,
+      "Oxygen": 0.415
+    },
+    "solidOut": {
+      "ItemRegolithMagnesia": 0.335
+    }
+  },
+  {
+    "id": "hargreaves-hydrochloric-acid",
+    "input": "ItemRegolithHalite",
+    "minKelvin": 773,
+    "maxKelvin": 1100,
+    "rate": 0.2,
+    "enthalpy": -180000,
+    "gasIn": {
+      "Steam": 0.855,
+      "regolith:sulphur_dioxide": 0.855,
+      "Oxygen": 0.428
+    },
+    "gasOut": {
+      "HydrochloricAcid": 1.711
+    },
+    "solidOut": {
+      "ItemRegolithSodiumSulphate": 1.215
+    }
+  },
+  {
+    "id": "roast-aluminium-chloride",
+    "input": "ItemRegolithAluminiumChloride",
+    "minKelvin": 1173,
+    "rate": 0.3,
+    "enthalpy": 203000,
+    "gasOut": {
+      "HydrochloricAcid": 1.24,
+      "Steam": 1.86
+    },
+    "solidOut": {
+      "ItemRegolithAlumina": 0.211
+    }
+  },
+  {
+    "id": "chlorinate-magnesia",
+    "input": "ItemRegolithMagnesia",
+    "minKelvin": 673,
+    "maxKelvin": 1000,
+    "rate": 0.2,
+    "enthalpy": -240000,
+    "gasIn": {
+      "HydrochloricAcid": 4.96
+    },
+    "gasOut": {
+      "Steam": 2.48
+    },
+    "solidOut": {
+      "ItemRegolithMagnesiumChloride": 2.36
+    }
+  },
+  {
+    "id": "smelt-ilmenite-to-rutile",
+    "input": "ItemRegolithIlmenite",
+    "minKelvin": 1273,
+    "rate": 0.2,
+    "enthalpy": 170000,
+    "fuel": 0.079,
+    "gasOut": {
+      "coal-gas:carbon_monoxide": 0.659
+    },
+    "solidOut": {
+      "ItemRegolithRutile": 0.527,
+      "ItemRegolithSpongeIron": 0.368
+    }
+  },
+  {
+    "id": "fluorite-to-hydrogen-fluoride",
+    "input": "ItemRegolithFluorite",
+    "minKelvin": 600,
+    "maxKelvin": 1000,
+    "rate": 0.2,
+    "enthalpy": 70000,
+    "gasIn": {
+      "regolith:sulphuric_acid": 1.281
+    },
+    "gasOut": {
+      "halogens:hydrogen_fluoride": 2.562
+    },
+    "solidOut": {
+      "ItemRegolithAnhydrite": 1.744
+    }
+  },
+  {
+    "id": "synthesise-cryolite",
+    "input": "ItemRegolithAlumina",
+    "with": {
+      "ItemRegolithHalite": 3.44
+    },
+    "minKelvin": 573,
+    "maxKelvin": 1000,
+    "rate": 0.1,
+    "enthalpy": -481700,
+    "gasIn": {
+      "halogens:hydrogen_fluoride": 11.77
+    },
+    "gasOut": {
+      "HydrochloricAcid": 5.886,
+      "Steam": 2.943
+    },
+    "solidOut": {
+      "ItemRegolithCryolite": 4.12
+    }
+  },
+  {
+    "id": "cryolite-from-sodium-aluminate",
+    "input": "ItemRegolithSodiumAluminate",
+    "with": {
+      "ItemRegolithSodiumHydroxide": 0.9759
+    },
+    "minKelvin": 573,
+    "maxKelvin": 1000,
+    "rate": 0.1,
+    "enthalpy": -804400,
+    "gasIn": {
+      "halogens:hydrogen_fluoride": 7.3198
+    },
+    "gasOut": {
+      "Steam": 4.8798
+    },
+    "solidOut": {
+      "ItemRegolithCryolite": 2.5612
+    }
+  },
+  {
+    "id": "hall-heroult-aluminium",
+    "group": "electrolyser",
+    "input": "ItemRegolithAlumina",
+    "flux": {
+      "ItemRegolithCryolite": 0.016
+    },
+    "fluxRate": 0.4,
+    "minKelvin": 1200,
+    "rate": 0.035,
+    "enthalpy": 2860000,
+    "fuel": 0.177,
+    "gasOut": {
+      "CarbonDioxide": 1.47
+    },
+    "solidOut": {
+      "ItemRegolithAluminiumIngot": 2.116
+    },
+    "maxKPa": 200
+  },
+  {
+    "id": "electrolyse-magnesium-chloride",
+    "group": "electrolyser",
+    "input": "ItemRegolithMagnesiumChloride",
+    "minKelvin": 950,
+    "rate": 0.05,
+    "enthalpy": 674000,
+    "gasOut": {
+      "halogens:chlorine": 1.05
+    },
+    "solidOut": {
+      "ItemRegolithMagnesiumIngot": 0.255
+    },
+    "maxKPa": 200
+  },
+  {
+    "id": "chlorinate-rutile",
+    "group": "chlorinator",
+    "input": "ItemRegolithRutile",
+    "minKelvin": 1100,
+    "maxKelvin": 1323,
+    "rate": 0.1,
+    "enthalpy": -50000,
+    "fuel": 0.3,
+    "gasIn": {
+      "halogens:chlorine": 2.5
+    },
+    "gasOut": {
+      "regolith:titanium_tetrachloride": 1.25,
+      "coal-gas:carbon_monoxide": 2.5
+    },
+    "maxKPa": 400
+  },
+  {
+    "id": "kroll-reduce-titanium-tetrachloride",
+    "group": "kroll",
+    "input": "ItemRegolithMagnesiumIngot",
+    "minKelvin": 1050,
+    "maxKelvin": 1400,
+    "rate": 0.05,
+    "enthalpy": -1070000,
+    "gasMax": {
+      "Oxygen": 0.5,
+      "Nitrogen": 0.5
+    },
+    "gasIn": {
+      "regolith:titanium_tetrachloride": 2.06
+    },
+    "solidOut": {
+      "ItemRegolithTitaniumSponge": 0.984,
+      "ItemRegolithMagnesiumChloride": 3.91
+    },
+    "maxKPa": 300
+  },
+  {
+    "id": "contact-process-sulphuric-acid",
+    "group": "acid",
+    "gasOnly": true,
+    "minKelvin": 700,
+    "maxKelvin": 780,
+    "rampKelvin": 60,
+    "rate": 0.5,
+    "enthalpy": -230000,
+    "gasIn": {
+      "regolith:sulphur_dioxide": 1.0,
+      "Oxygen": 0.5,
+      "Steam": 1.0
+    },
+    "gasOut": {
+      "regolith:sulphuric_acid": 1.0
+    },
+    "maxKPa": 600,
+    "catalyst": {
+      "ItemRegolithVanadiumCatalyst": {
+        "activity": 1.0,
+        "life": 5000
+      }
+    }
+  },
+  {
+    "id": "reduce-so2-with-hydrogen",
+    "gasOnly": true,
+    "minKelvin": 673,
+    "maxKelvin": 1000,
+    "rampKelvin": 60,
+    "rate": 0.6,
+    "enthalpy": -120000,
+    "gasIn": {
+      "regolith:sulphur_dioxide": 1.0,
+      "Hydrogen": 2.0
+    },
+    "gasOut": {
+      "regolith:sulphur_vapour": 1.0,
+      "Steam": 2.0
+    },
+    "group": "catalytic",
+    "catalyst": {
+      "ItemCobaltOre": {
+        "activity": 1.0,
+        "life": 400
+      }
+    },
+    "maxKPa": 1000
+  },
+  {
+    "id": "reduce-so2-to-h2s-with-hydrogen",
+    "gasOnly": true,
+    "minKelvin": 523,
+    "maxKelvin": 673,
+    "rampKelvin": 40,
+    "rate": 0.6,
+    "enthalpy": -207000,
+    "gasIn": {
+      "regolith:sulphur_dioxide": 1.0,
+      "Hydrogen": 3.0
+    },
+    "gasOut": {
+      "regolith:hydrogen_sulphide": 1.0,
+      "Steam": 2.0
+    },
+    "group": "catalytic",
+    "catalyst": {
+      "ItemCobaltOre": {
+        "activity": 1.0,
+        "life": 400
+      }
+    },
+    "maxKPa": 1000
+  },
+  {
+    "id": "reduce-so2-with-carbon-monoxide",
+    "gasOnly": true,
+    "minKelvin": 773,
+    "maxKelvin": 1000,
+    "rampKelvin": 60,
+    "rate": 0.6,
+    "enthalpy": -200000,
+    "gasIn": {
+      "regolith:sulphur_dioxide": 1.0,
+      "coal-gas:carbon_monoxide": 2.0
+    },
+    "gasOut": {
+      "regolith:sulphur_vapour": 1.0,
+      "CarbonDioxide": 2.0
+    },
+    "group": "catalytic",
+    "catalyst": {
+      "ItemCopperIngot": {
+        "activity": 1.0,
+        "life": 400
+      }
+    },
+    "maxKPa": 1000
+  },
+  {
+    "id": "reduce-so2-with-methane",
+    "gasOnly": true,
+    "minKelvin": 873,
+    "maxKelvin": 1100,
+    "rampKelvin": 60,
+    "rate": 0.6,
+    "enthalpy": -40000,
+    "gasIn": {
+      "regolith:sulphur_dioxide": 1.0,
+      "Methane": 0.5
+    },
+    "gasOut": {
+      "regolith:sulphur_vapour": 1.0,
+      "CarbonDioxide": 0.5,
+      "Steam": 1.0
+    },
+    "group": "catalytic",
+    "catalyst": {
+      "ItemCobaltOre": {
+        "activity": 1.0,
+        "life": 400
+      }
+    },
+    "maxKPa": 1000
+  },
+  {
+    "id": "claus-catalytic-stage",
+    "group": "catalytic",
+    "gasOnly": true,
+    "minKelvin": 480,
+    "maxKelvin": 620,
+    "rampKelvin": 60,
+    "rate": 0.4,
+    "enthalpy": -90000,
+    "gasIn": {
+      "regolith:hydrogen_sulphide": 2.0,
+      "regolith:sulphur_dioxide": 1.0
+    },
+    "gasOut": {
+      "regolith:sulphur_vapour": 3.0,
+      "Steam": 2.0
+    },
+    "catalyst": {
+      "ItemRegolithAlumina": {
+        "activity": 1.0,
+        "life": 300
+      }
+    },
+    "maxKPa": 400
+  },
+  {
+    "id": "leblanc-reduce-sodium-sulphate",
+    "input": "ItemRegolithSodiumSulphate",
+    "fuel": 0.169,
+    "minKelvin": 1273,
+    "rate": 0.2,
+    "enthalpy": 60000,
+    "gasOut": {
+      "CarbonDioxide": 1.408
+    },
+    "solidOut": {
+      "ItemRegolithSodiumSulphide": 0.5494
+    }
+  },
+  {
+    "id": "leblanc-black-ash",
+    "input": "ItemRegolithSodiumSulphide",
+    "with": {
+      "ItemRegolithQuicklime": 0.7186
+    },
+    "minKelvin": 1223,
+    "maxKelvin": 1273,
+    "rate": 0.2,
+    "enthalpy": -20000,
+    "gasIn": {
+      "CarbonDioxide": 1.2814
+    },
+    "solidOut": {
+      "ItemRegolithBlackAsh": 2.2826
+    }
+  },
+  {
+    "id": "dry-soda-monohydrate",
+    "input": "ItemRegolithSodiumCarbonateMonohydrate",
+    "minKelvin": 420,
+    "rate": 0.3,
+    "enthalpy": 15000,
+    "gasOut": {
+      "Steam": 0.8065
+    },
+    "solidOut": {
+      "ItemRegolithSodiumCarbonate": 0.8548
+    }
+  },
+  {
+    "id": "dehydrate-calcium-chloride",
+    "input": "ItemRegolithCalciumChloride",
+    "minKelvin": 600,
+    "rate": 0.3,
+    "enthalpy": 66500,
+    "gasOut": {
+      "Steam": 2.739
+    },
+    "solidOut": {
+      "ItemRegolithCalciumChlorideAnhydrous": 0.5066
+    }
+  },
+  {
+    "id": "calcium-sulphide-with-hydrochloric-acid",
+    "input": "ItemRegolithCalciumSulphide",
+    "minKelvin": 400,
+    "maxKelvin": 900,
+    "rate": 0.2,
+    "enthalpy": -30000,
+    "gasIn": {
+      "HydrochloricAcid": 2.772
+    },
+    "gasOut": {
+      "regolith:hydrogen_sulphide": 1.386
+    },
+    "solidOut": {
+      "ItemRegolithCalciumChlorideAnhydrous": 1.538
+    }
+  },
+  {
+    "id": "roast-aluminium-sulphate",
+    "input": "ItemRegolithAluminiumSulphate",
+    "minKelvin": 1100,
+    "rate": 0.2,
+    "enthalpy": 95000,
+    "gasOut": {
+      "regolith:sulphur_dioxide": 0.45015,
+      "Oxygen": 0.2251,
+      "Steam": 2.7009
+    },
+    "solidOut": {
+      "ItemRegolithAlumina": 0.153
+    }
+  },
+  {
+    "id": "roast-alunite",
+    "input": "ItemRegolithAlunite",
+    "minKelvin": 1100,
+    "rate": 0.2,
+    "enthalpy": 120000,
+    "gasOut": {
+      "regolith:sulphur_dioxide": 0.3621,
+      "Oxygen": 0.181,
+      "Steam": 0.7242
+    },
+    "solidOut": {
+      "ItemRegolithRoastedAlunite": 0.5796
+    }
+  },
+  {
+    "id": "electrolyse-sodium-chloride",
+    "group": "electrolyser",
+    "input": "ItemRegolithHalite",
+    "flux": {
+      "ItemRegolithCalciumChlorideAnhydrous": 0.05
+    },
+    "fluxRate": 0.4,
+    "minKelvin": 873,
+    "rate": 0.05,
+    "enthalpy": 703000,
+    "gasOut": {
+      "halogens:chlorine": 0.8555
+    },
+    "solidOut": {
+      "ItemRegolithSodium": 0.3934
+    },
+    "maxKPa": 200
+  },
+  {
+    "id": "sodium-hydroxide-from-sodium",
+    "input": "ItemRegolithSodium",
+    "minKelvin": 400,
+    "maxKelvin": 453,
+    "rate": 0.1,
+    "enthalpy": -642900,
+    "gasIn": {
+      "Steam": 4.35
+    },
+    "gasOut": {
+      "Hydrogen": 2.175
+    },
+    "solidOut": {
+      "ItemRegolithSodiumHydroxide": 1.74
+    }
+  },
+  {
+    "id": "hydrogen-chloride-synthesis",
+    "gasOnly": true,
+    "minKelvin": 500,
+    "maxKelvin": 1800,
+    "rampKelvin": 60,
+    "rate": 0.3,
+    "enthalpy": -184600,
+    "gasIn": {
+      "Hydrogen": 1.0,
+      "halogens:chlorine": 1.0
+    },
+    "gasOut": {
+      "HydrochloricAcid": 2.0
+    }
+  },
+  {
+    "id": "sodium-silicate-from-soda-ash",
+    "input": "ItemRegolithSodiumCarbonate",
+    "with": {
+      "ItemRegolithSand": 0.567
+    },
+    "minKelvin": 1273,
+    "rate": 0.2,
+    "enthalpy": 80000,
+    "gasOut": {
+      "CarbonDioxide": 0.9435
+    },
+    "solidOut": {
+      "ItemRegolithSodiumSilicate": 1.152
+    }
+  },
+  {
+    "id": "reduce-ilmenite-with-hydrogen",
+    "input": "ItemRegolithIlmenite",
+    "minKelvin": 1073,
+    "maxKelvin": 1473,
+    "rate": 0.2,
+    "enthalpy": 30000,
+    "gasIn": {
+      "Hydrogen": 0.6592
+    },
+    "gasOut": {
+      "Steam": 0.6592
+    },
+    "solidOut": {
+      "ItemRegolithRutile": 0.5265,
+      "ItemRegolithSpongeIron": 0.368
+    }
+  },
+  {
+    "id": "sabatier-methanation",
+    "gasOnly": true,
+    "minKelvin": 500,
+    "maxKelvin": 800,
+    "rampKelvin": 60,
+    "rate": 0.2,
+    "enthalpy": -165000,
+    "gasIn": {
+      "CarbonDioxide": 1.0,
+      "Hydrogen": 4.0
+    },
+    "gasOut": {
+      "Methane": 1.0,
+      "Steam": 2.0
+    },
+    "catalyst": {
+      "ItemNickelIngot": {
+        "activity": 1.0,
+        "life": 600
+      }
+    },
+    "group": "catalytic",
+    "maxKPa": 3000
+  },
+  {
+    "id": "electrolyse-carbon-dioxide",
+    "gasOnly": true,
+    "minKelvin": 1073,
+    "maxKelvin": 1500,
+    "rampKelvin": 60,
+    "rate": 0.1,
+    "enthalpy": 283000,
+    "gasIn": {
+      "CarbonDioxide": 1.0
+    },
+    "gasOut": {
+      "coal-gas:carbon_monoxide": 1.0,
+      "Oxygen": 0.5
+    }
+  },
+  {
+    "id": "water-gas-shift",
+    "group": "catalytic",
+    "gasOnly": true,
+    "minKelvin": 600,
+    "maxKelvin": 800,
+    "rampKelvin": 60,
+    "rate": 0.3,
+    "enthalpy": -41000,
+    "gasIn": {
+      "coal-gas:carbon_monoxide": 1.0,
+      "Steam": 1.0
+    },
+    "gasOut": {
+      "CarbonDioxide": 1.0,
+      "Hydrogen": 1.0
+    },
+    "catalyst": {
+      "ItemIronOre": {
+        "activity": 1.0,
+        "life": 500
+      }
+    },
+    "maxKPa": 3500
+  },
+  {
+    "id": "deacon-chlorine",
+    "group": "catalytic",
+    "gasOnly": true,
+    "minKelvin": 620,
+    "maxKelvin": 760,
+    "rampKelvin": 40,
+    "rate": 0.15,
+    "enthalpy": -114400,
+    "gasIn": {
+      "HydrochloricAcid": 4.0,
+      "Oxygen": 1.0
+    },
+    "gasOut": {
+      "halogens:chlorine": 2.0,
+      "Steam": 2.0
+    },
+    "catalyst": {
+      "ItemCopperIngot": {
+        "activity": 1.0,
+        "life": 400
+      }
+    },
+    "maxKPa": 400
+  },
+  {
+    "id": "hydrogenate-sulphur-vapour",
+    "group": "catalytic",
+    "gasOnly": true,
+    "minKelvin": 500,
+    "maxKelvin": 700,
+    "rampKelvin": 50,
+    "rate": 0.3,
+    "enthalpy": -20000,
+    "gasIn": {
+      "regolith:sulphur_vapour": 1.0,
+      "Hydrogen": 1.0
+    },
+    "gasOut": {
+      "regolith:hydrogen_sulphide": 1.0
+    },
+    "catalyst": {
+      "ItemCobaltOre": {
+        "activity": 1.0,
+        "life": 400
+      }
+    },
+    "maxKPa": 500
+  },
+  {
+    "id": "claus-burn-hydrogen-sulphide",
+    "gasOnly": true,
+    "minKelvin": 1000,
+    "maxKelvin": 1800,
+    "rampKelvin": 100,
+    "rate": 0.3,
+    "enthalpy": -518000,
+    "gasIn": {
+      "regolith:hydrogen_sulphide": 1.0,
+      "Oxygen": 1.5
+    },
+    "gasOut": {
+      "regolith:sulphur_dioxide": 1.0,
+      "Steam": 1.0
+    },
+    "group": "kiln,catalytic"
+  },
+  {
+    "id": "claus-thermal-reaction",
+    "gasOnly": true,
+    "minKelvin": 1100,
+    "maxKelvin": 1600,
+    "rampKelvin": 100,
+    "rate": 0.3,
+    "enthalpy": -90000,
+    "gasIn": {
+      "regolith:hydrogen_sulphide": 2.0,
+      "regolith:sulphur_dioxide": 1.0
+    },
+    "gasOut": {
+      "regolith:sulphur_vapour": 3.0,
+      "Steam": 2.0
+    },
+    "conversionCap": {
+      "gas": "regolith:sulphur_vapour",
+      "of": [
+        "regolith:hydrogen_sulphide",
+        "regolith:sulphur_dioxide"
+      ],
+      "max": 0.65
+    },
+    "group": "kiln,catalytic"
+  },
+  {
+    "id": "thermite-iron-ore",
+    "input": "ItemIronOre",
+    "minKelvin": 1273,
+    "maxKelvin": 3135,
+    "rate": 0.2,
+    "enthalpy": -533200,
+    "with": {
+      "ItemRegolithAluminiumIngot": 1.3516
+    },
+    "solidOut": {
+      "ItemRegolithAlumina": 0.6385,
+      "ItemRegolithSpongeIron": 0.6994
+    }
+  },
+  {
+    "id": "crack-methane",
+    "gasOnly": true,
+    "minKelvin": 1000,
+    "maxKelvin": 1400,
+    "rampKelvin": 100,
+    "rate": 0.2,
+    "enthalpy": 74900,
+    "gasIn": {
+      "Methane": 1.0
+    },
+    "gasOut": {
+      "Hydrogen": 2.0
+    },
+    "solidOut": {
+      "ItemCoalOre": 0.12011
+    },
+    "catalyst": {
+      "ItemNickelIngot": {
+        "activity": 1.0,
+        "life": 150
+      }
+    },
+    "group": "catalytic",
+    "maxKPa": 500
+  },
+  {
+    "id": "boudouard-carbon",
+    "gasOnly": true,
+    "minKelvin": 700,
+    "maxKelvin": 1000,
+    "rampKelvin": 80,
+    "rate": 0.2,
+    "enthalpy": -172500,
+    "gasIn": {
+      "coal-gas:carbon_monoxide": 2.0
+    },
+    "gasOut": {
+      "CarbonDioxide": 1.0
+    },
+    "solidOut": {
+      "ItemCoalOre": 0.12011
+    },
+    "catalyst": {
+      "ItemIronIngot": {
+        "activity": 1.0,
+        "life": 200
+      }
+    },
+    "group": "catalytic",
+    "maxKPa": 3000
+  },
+  {
+    "id": "thermal-reduce-so2-with-hydrogen",
+    "gasOnly": true,
+    "minKelvin": 1000,
+    "maxKelvin": 1500,
+    "rampKelvin": 60,
+    "rate": 0.15,
+    "enthalpy": -120000,
+    "gasIn": {
+      "regolith:sulphur_dioxide": 1.0,
+      "Hydrogen": 2.0
+    },
+    "gasOut": {
+      "regolith:sulphur_vapour": 1.0,
+      "Steam": 2.0
+    },
+    "conversionCap": {
+      "gas": "regolith:sulphur_vapour",
+      "of": [
+        "regolith:sulphur_dioxide"
+      ],
+      "max": 0.65
+    },
+    "maxKPa": 1000
+  },
+  {
+    "id": "thermal-reduce-so2-with-methane",
+    "gasOnly": true,
+    "minKelvin": 1100,
+    "maxKelvin": 1500,
+    "rampKelvin": 60,
+    "rate": 0.15,
+    "enthalpy": -40000,
+    "gasIn": {
+      "regolith:sulphur_dioxide": 1.0,
+      "Methane": 0.5
+    },
+    "gasOut": {
+      "regolith:sulphur_vapour": 1.0,
+      "CarbonDioxide": 0.5,
+      "Steam": 1.0
+    },
+    "conversionCap": {
+      "gas": "regolith:sulphur_vapour",
+      "of": [
+        "regolith:sulphur_dioxide"
+      ],
+      "max": 0.65
+    },
+    "maxKPa": 1000
+  },
+  {
+    "id": "muller-kuhne-anhydrite",
+    "input": "ItemRegolithAnhydrite",
+    "minKelvin": 1473,
+    "rate": 0.15,
+    "enthalpy": 224695,
+    "fuel": 0.0441,
+    "gasOut": {
+      "regolith:sulphur_dioxide": 0.7345,
+      "CarbonDioxide": 0.3673
+    },
+    "solidOut": {
+      "ItemRegolithQuicklime": 0.4119
+    }
+  },
+  {
+    "id": "roast-chalcopyrite",
+    "input": "ItemRegolithChalcopyrite",
+    "minKelvin": 873,
+    "maxKelvin": 1223,
+    "rate": 0.4,
+    "gasIn": {
+      "Oxygen": 1.771
+    },
+    "gasOut": {
+      "regolith:sulphur_dioxide": 1.0899
+    },
+    "solidOut": {
+      "ItemCopperOre": 0.4335,
+      "ItemIronOre": 0.4351
+    },
+    "enthalpy": -527543
+  },
+  {
+    "id": "roast-galena",
+    "input": "ItemRegolithGalena",
+    "minKelvin": 873,
+    "maxKelvin": 1300,
+    "rate": 0.4,
+    "gasIn": {
+      "Oxygen": 0.6269
+    },
+    "gasOut": {
+      "regolith:sulphur_dioxide": 0.418
+    },
+    "solidOut": {
+      "ItemLeadOre": 0.9329
+    },
+    "enthalpy": -172908
+  },
+  {
+    "id": "roast-pentlandite",
+    "input": "ItemRegolithPentlandite",
+    "minKelvin": 873,
+    "maxKelvin": 1273,
+    "rate": 0.4,
+    "gasIn": {
+      "Oxygen": 1.7651
+    },
+    "gasOut": {
+      "regolith:sulphur_dioxide": 1.0364
+    },
+    "solidOut": {
+      "ItemIronOre": 0.4655,
+      "ItemNickelOre": 0.4354
+    },
+    "enthalpy": -583961
+  },
+  {
+    "id": "roast-jarosite",
+    "input": "ItemRegolithJarosite",
+    "minKelvin": 973,
+    "rate": 0.3,
+    "gasOut": {
+      "regolith:sulphur_dioxide": 0.2995,
+      "Oxygen": 0.1498,
+      "Steam": 0.5991
+    },
+    "solidOut": {
+      "ItemRegolithPotassiumSulphate": 0.174,
+      "ItemIronOre": 0.4783
+    },
+    "enthalpy": 140400
+  },
+  {
+    "id": "reduce-magnetite-with-hydrogen",
+    "input": "ItemRegolithMagnetite",
+    "minKelvin": 1073,
+    "maxKelvin": 1473,
+    "rate": 0.4,
+    "gasIn": {
+      "Hydrogen": 1.7276
+    },
+    "gasOut": {
+      "Steam": 1.7276
+    },
+    "solidOut": {
+      "ItemRegolithSpongeIron": 0.7236
+    },
+    "enthalpy": 65304
+  },
+  {
+    "id": "oxidise-magnetite",
+    "input": "ItemRegolithMagnetite",
+    "minKelvin": 673,
+    "maxKelvin": 1573,
+    "rate": 0.3,
+    "gasIn": {
+      "Oxygen": 0.108
+    },
+    "solidOut": {
+      "ItemIronOre": 1.0346
+    },
+    "enthalpy": -50922
+  },
+  {
+    "id": "calcine-magnesite",
+    "input": "ItemRegolithMagnesite",
+    "minKelvin": 773,
+    "rate": 0.3,
+    "gasOut": {
+      "CarbonDioxide": 1.1861
+    },
+    "solidOut": {
+      "ItemRegolithMagnesia": 0.478
+    },
+    "enthalpy": 119400
+  },
+  {
+    "id": "calcine-dolomite",
+    "input": "ItemRegolithDolomite",
+    "minKelvin": 973,
+    "rate": 0.25,
+    "gasOut": {
+      "CarbonDioxide": 1.0846
+    },
+    "solidOut": {
+      "ItemRegolithQuicklime": 0.3041,
+      "ItemRegolithMagnesia": 0.2186
+    },
+    "enthalpy": 163125
+  },
+  {
+    "id": "dehydrate-serpentine",
+    "input": "ItemRegolithSerpentine",
+    "minKelvin": 873,
+    "rate": 0.2,
+    "gasOut": {
+      "Steam": 0.7217
+    },
+    "solidOut": {
+      "ItemRegolithOlivine": 0.7616,
+      "ItemRegolithSand": 0.1084
+    },
+    "enthalpy": 32100
+  },
+  {
+    "id": "dehydrate-kieserite",
+    "input": "ItemRegolithKieserite",
+    "minKelvin": 600,
+    "rate": 0.3,
+    "gasOut": {
+      "Steam": 0.7227
+    },
+    "solidOut": {
+      "ItemRegolithMagnesiumSulphate": 0.8698
+    },
+    "enthalpy": 28400
+  },
+  {
+    "id": "release-methane-from-clathrate",
+    "input": "ItemRegolithMethaneClathrate",
+    "minKelvin": 150,
+    "rate": 0.3,
+    "gasOut": {
+      "Methane": 0.8359,
+      "Water": 4.8065
+    },
+    "enthalpy": 45306,
+    "equilibrium": {
+      "gas": "Methane",
+      "a": 1.245e17,
+      "b": 8620.5,
+      "coldBelow": 273.15,
+      "coldA": 7.9e6,
+      "coldB": 2177
+    }
+  },
+  {
+    "id": "release-ammonia-from-hydrate",
+    "input": "ItemRegolithAmmoniaHydrate",
+    "minKelvin": 176,
+    "rate": 0.3,
+    "gasOut": {
+      "regolith:ammonia": 1.8846,
+      "Water": 3.7692
+    },
+    "enthalpy": 66660
+  },
+  {
+    "id": "decompose-ammonium-sulphate",
+    "input": "ItemRegolithAmmoniumSulphate",
+    "minKelvin": 600,
+    "rate": 0.2,
+    "gasOut": {
+      "regolith:ammonia": 1.5136,
+      "regolith:sulphuric_acid": 0.7568
+    },
+    "enthalpy": 208198
+  },
+  {
+    "id": "decompose-ammonium-chloride",
+    "input": "ItemRegolithAmmoniumChloride",
+    "minKelvin": 613,
+    "rate": 0.3,
+    "gasOut": {
+      "regolith:ammonia": 1.8695,
+      "HydrochloricAcid": 1.8695
+    },
+    "enthalpy": 329040
+  },
+  {
+    "id": "niter-with-sulphuric-acid",
+    "input": "ItemRegolithNiter",
+    "minKelvin": 480,
+    "maxKelvin": 700,
+    "rate": 0.2,
+    "gasIn": {
+      "regolith:sulphuric_acid": 0.4946
+    },
+    "gasOut": {
+      "regolith:nitric_acid": 0.9891
+    },
+    "solidOut": {
+      "ItemRegolithPotassiumSulphate": 0.8618
+    },
+    "enthalpy": 47100
+  },
+  {
+    "id": "mannheim-sylvite",
+    "input": "ItemRegolithSylvite",
+    "minKelvin": 773,
+    "maxKelvin": 1000,
+    "rate": 0.2,
+    "gasIn": {
+      "regolith:sulphuric_acid": 0.6707
+    },
+    "gasOut": {
+      "HydrochloricAcid": 1.3414
+    },
+    "solidOut": {
+      "ItemRegolithPotassiumSulphate": 1.1687
+    },
+    "enthalpy": 43300
+  },
+  {
+    "id": "haber-ammonia",
+    "gasOnly": true,
+    "minKelvin": 650,
+    "maxKelvin": 800,
+    "rampKelvin": 60,
+    "rate": 0.15,
+    "enthalpy": -92200,
+    "gasIn": {
+      "Nitrogen": 1.0,
+      "Hydrogen": 3.0
+    },
+    "gasOut": {
+      "regolith:ammonia": 2.0
+    },
+    "group": "catalytic",
+    "catalyst": {
+      "ItemIronIngot": {
+        "activity": 1.0,
+        "life": 600
+      }
+    },
+    "minRating": 35000,
+    "minKPa": 15000,
+    "maxKPa": 35000
+  },
+  {
+    "id": "lime-ammonium-chloride",
+    "input": "ItemRegolithAmmoniumChloride",
+    "with": {
+      "ItemRegolithQuicklime": 0.5242
+    },
+    "minKelvin": 420,
+    "maxKelvin": 600,
+    "rate": 0.3,
+    "enthalpy": 126100,
+    "gasOut": {
+      "regolith:ammonia": 1.8695,
+      "Steam": 0.9348
+    },
+    "solidOut": {
+      "ItemRegolithCalciumChlorideAnhydrous": 1.037
+    }
+  },
+  {
+    "id": "lime-ammonium-sulphate",
+    "input": "ItemRegolithAmmoniumSulphate",
+    "with": {
+      "ItemRegolithQuicklime": 0.4244
+    },
+    "minKelvin": 420,
+    "maxKelvin": 600,
+    "rate": 0.3,
+    "enthalpy": 36250,
+    "gasOut": {
+      "regolith:ammonia": 1.5136,
+      "Steam": 0.7568
+    },
+    "solidOut": {
+      "ItemRegolithAnhydrite": 1.0303
+    }
+  },
+  {
+    "id": "carbonate-olivine",
+    "input": "ItemRegolithOlivine",
+    "minKelvin": 450,
+    "maxKelvin": 600,
+    "rate": 0.05,
+    "enthalpy": -100400,
+    "minKPa": 1000,
+    "maxKPa": 1900,
+    "gasIn": {
+      "CarbonDioxide": 1.4216
+    },
+    "solidOut": {
+      "ItemRegolithMagnesite": 1.1985,
+      "ItemRegolithSand": 0.427
+    }
+  },
+  {
+    "id": "carbonate-serpentine",
+    "input": "ItemRegolithSerpentine",
+    "minKelvin": 450,
+    "maxKelvin": 600,
+    "rate": 0.05,
+    "enthalpy": -18400,
+    "minKPa": 1000,
+    "maxKPa": 1900,
+    "gasIn": {
+      "CarbonDioxide": 1.0826
+    },
+    "gasOut": {
+      "Steam": 0.7217
+    },
+    "solidOut": {
+      "ItemRegolithMagnesite": 0.9127,
+      "ItemRegolithSand": 0.4336
+    }
+  },
+  {
+    "id": "magnesite-with-sulphuric-acid",
+    "input": "ItemRegolithMagnesite",
+    "minKelvin": 600,
+    "maxKelvin": 700,
+    "rate": 0.2,
+    "enthalpy": -105900,
+    "gasIn": {
+      "regolith:sulphuric_acid": 1.1861
+    },
+    "gasOut": {
+      "CarbonDioxide": 1.1861,
+      "Steam": 1.1861
+    },
+    "solidOut": {
+      "ItemRegolithMagnesiumSulphate": 1.428
+    }
+  },
+  {
+    "id": "neutralise-ammonia-with-hydrochloric-acid",
+    "gasOnly": true,
+    "minKelvin": 300,
+    "maxKelvin": 590,
+    "rampKelvin": 10,
+    "rate": 0.3,
+    "enthalpy": -176200,
+    "gasIn": {
+      "regolith:ammonia": 1.0,
+      "HydrochloricAcid": 1.0
+    },
+    "solidOut": {
+      "ItemRegolithAmmoniumChloride": 0.5349
+    }
+  },
+  {
+    "id": "neutralise-ammonia-with-sulphuric-acid",
+    "gasOnly": true,
+    "minKelvin": 420,
+    "maxKelvin": 590,
+    "rampKelvin": 10,
+    "rate": 0.2,
+    "enthalpy": -354000,
+    "gasIn": {
+      "regolith:ammonia": 2.0,
+      "regolith:sulphuric_acid": 1.0
+    },
+    "solidOut": {
+      "ItemRegolithAmmoniumSulphate": 1.3214
+    }
+  },
+  {
+    "id": "roast-pyrrhotite",
+    "input": "ItemRegolithPyrrhotite",
+    "minKelvin": 873,
+    "maxKelvin": 1273,
+    "rate": 0.4,
+    "enthalpy": -690300,
+    "gasIn": {
+      "Oxygen": 2.0466
+    },
+    "gasOut": {
+      "regolith:sulphur_dioxide": 1.2357
+    },
+    "solidOut": {
+      "ItemIronOre": 0.8633
+    }
+  },
+  {
+    "id": "roast-greigite",
+    "input": "ItemRegolithGreigite",
+    "minKelvin": 873,
+    "maxKelvin": 1273,
+    "rate": 0.4,
+    "enthalpy": -705400,
+    "gasIn": {
+      "Oxygen": 2.113
+    },
+    "gasOut": {
+      "regolith:sulphur_dioxide": 1.3523
+    },
+    "solidOut": {
+      "ItemIronOre": 0.8098
+    }
+  },
+  {
+    "id": "roast-marcasite",
+    "input": "ItemRegolithMarcasite",
+    "minKelvin": 873,
+    "maxKelvin": 1273,
+    "rate": 0.4,
+    "enthalpy": -691700,
+    "gasIn": {
+      "Oxygen": 2.29
+    },
+    "gasOut": {
+      "regolith:sulphur_dioxide": 1.67
+    },
+    "solidOut": {
+      "ItemIronOre": 0.665
+    }
+  },
+  {
+    "id": "calcine-siderite",
+    "input": "ItemRegolithSiderite",
+    "minKelvin": 673,
+    "maxKelvin": 1273,
+    "rate": 0.3,
+    "enthalpy": -56100,
+    "gasIn": {
+      "Oxygen": 0.2158
+    },
+    "gasOut": {
+      "CarbonDioxide": 0.8631
+    },
+    "solidOut": {
+      "ItemIronOre": 0.6892
+    }
+  },
+  {
+    "id": "niningerite-with-hydrochloric-acid",
+    "input": "ItemRegolithNiningerite",
+    "minKelvin": 400,
+    "maxKelvin": 900,
+    "rate": 0.2,
+    "enthalpy": -234000,
+    "gasIn": {
+      "HydrochloricAcid": 3.548
+    },
+    "gasOut": {
+      "regolith:hydrogen_sulphide": 1.774
+    },
+    "solidOut": {
+      "ItemRegolithMagnesiumChloride": 1.689
+    }
+  },
+  {
+    "id": "dehydrate-bassanite",
+    "input": "ItemRegolithBassanite",
+    "minKelvin": 520,
+    "rate": 0.5,
+    "enthalpy": -500,
+    "gasOut": {
+      "Steam": 0.34
+    },
+    "solidOut": {
+      "ItemRegolithAnhydrite": 0.94
+    },
+    "equilibrium": {
+      "gas": "Steam",
+      "a": 17000000.0,
+      "b": 7500
+    }
+  },
+  {
+    "id": "neutralise-ammonia-with-nitric-acid",
+    "gasOnly": true,
+    "minKelvin": 300,
+    "maxKelvin": 440,
+    "rampKelvin": 10,
+    "rate": 0.2,
+    "enthalpy": -184600,
+    "gasIn": {
+      "regolith:ammonia": 1.0,
+      "regolith:nitric_acid": 1.0
+    },
+    "solidOut": {
+      "ItemRegolithAmmoniumNitrate": 0.8004
+    }
+  },
+  {
+    "id": "decompose-ammonium-nitrate",
+    "input": "ItemRegolithAmmoniumNitrate",
+    "minKelvin": 570,
+    "rate": 0.4,
+    "enthalpy": -147400,
+    "gasOut": {
+      "Nitrogen": 1.2494,
+      "Oxygen": 0.6247,
+      "Steam": 2.4988
+    }
+  },
+  {
+    "id": "decompose-ammonium-nitrate-to-nitrous-oxide",
+    "input": "ItemRegolithAmmoniumNitrate",
+    "minKelvin": 480,
+    "maxKelvin": 569,
+    "rate": 0.3,
+    "enthalpy": -44850,
+    "gasOut": {
+      "NitrousOxide": 1.2494,
+      "Steam": 2.4988
+    }
+  },
+  {
+    "id": "chlorinate-polluted-water",
+    "gasOnly": true,
+    "group": "absorber",
+    "minKelvin": 275,
+    "maxKelvin": 365,
+    "rampKelvin": 10,
+    "rate": 20,
+    "enthalpy": 0,
+    "gasIn": {
+      "PollutedWater": 1.0,
+      "halogens:chlorine": 1e-06
+    },
+    "gasOut": {
+      "Water": 1.0,
+      "HydrochloricAcid": 2e-06
+    }
+  },
+  {
+    "id": "absorb-ammonia-monoammonium-phosphate",
+    "gasOnly": true,
+    "group": "absorber",
+    "minKelvin": 275,
+    "maxKelvin": 360,
+    "rampKelvin": 20,
+    "rate": 5,
+    "enthalpy": -90000,
+    "gasIn": {
+      "regolith:liquid_phosphoric_acid": 1.0,
+      "regolith:ammonia": 1.0,
+      "Water": 17.3
+    },
+    "gasOut": {
+      "regolith:monoammonium_phosphate_solution": 1.0
+    }
+  },
+  {
+    "id": "absorb-ammonia-diammonium-phosphate",
+    "gasOnly": true,
+    "group": "absorber",
+    "minKelvin": 275,
+    "maxKelvin": 360,
+    "rampKelvin": 20,
+    "rate": 5,
+    "enthalpy": -150000,
+    "gasIn": {
+      "regolith:liquid_phosphoric_acid": 1.0,
+      "regolith:ammonia": 2.0,
+      "Water": 12.64
+    },
+    "gasOut": {
+      "regolith:diammonium_phosphate_solution": 1.0
+    }
+  },
+  {
+    "id": "absorb-chlorine-bleach",
+    "minKelvin": 275,
+    "maxKelvin": 310,
+    "rate": 2,
+    "enthalpy": -103000,
+    "gasIn": {
+      "halogens:chlorine": 1.0,
+      "regolith:sodium_hydroxide_solution": 2.0,
+      "Water": 17.0
+    },
+    "gasOut": {
+      "regolith:bleach_solution": 1.0
+    },
+    "gasOnly": true,
+    "group": "absorber",
+    "rampKelvin": 10
+  },
+  {
+    "id": "scrub-carbon-dioxide-with-caustic",
+    "minKelvin": 275,
+    "maxKelvin": 340,
+    "rate": 5,
+    "enthalpy": -109500,
+    "gasIn": {
+      "CarbonDioxide": 1.0,
+      "regolith:sodium_hydroxide_solution": 2.0,
+      "Water": 22.32
+    },
+    "gasOut": {
+      "regolith:sodium_carbonate_solution": 1.0
+    },
+    "gasOnly": true,
+    "group": "absorber",
+    "rampKelvin": 10
+  },
+  {
+    "id": "scrub-sulphur-dioxide-with-caustic",
+    "minKelvin": 275,
+    "maxKelvin": 340,
+    "rate": 5,
+    "enthalpy": -435900,
+    "gasIn": {
+      "regolith:sulphur_dioxide": 1.0,
+      "Oxygen": 0.5,
+      "regolith:sodium_hydroxide_solution": 2.0,
+      "Water": 35.32
+    },
+    "gasOut": {
+      "regolith:sodium_sulphate_solution": 1.0
+    },
+    "gasOnly": true,
+    "group": "absorber",
+    "rampKelvin": 10
+  },
+  {
+    "id": "absorb-hydrogen-chloride",
+    "minKelvin": 275,
+    "maxKelvin": 340,
+    "rate": 10,
+    "enthalpy": -1000,
+    "gasIn": {
+      "HydrochloricAcid": 1.0
+    },
+    "gasOut": {
+      "LiquidHydrochloricAcid": 1.0
+    },
+    "gasOnly": true,
+    "group": "absorber",
+    "rampKelvin": 10
+  },
+  {
+    "id": "dehydrate-slaked-lime",
+    "input": "ItemRegolithSlakedLime",
+    "minKelvin": 723,
+    "rate": 0.4,
+    "enthalpy": 98500,
+    "gasOut": {
+      "Steam": 1.3496
+    },
+    "solidOut": {
+      "ItemRegolithQuicklime": 0.7569
+    }
+  },
+  {
+    "id": "carbonate-calcium-sulphide",
+    "input": "ItemRegolithCalciumSulphide",
+    "group": "absorber",
+    "minKelvin": 275,
+    "maxKelvin": 373,
+    "rate": 0.3,
+    "enthalpy": -104000,
+    "gasIn": {
+      "Water": 3.3118,
+      "CarbonDioxide": 1.386
+    },
+    "gasOut": {
+      "regolith:hydrogen_sulphide": 1.386
+    },
+    "solidOut": {
+      "ItemRegolithWetLimestone": 1.3875
+    }
+  },
+  {
+    "id": "chlorinate-slaked-lime",
+    "input": "ItemRegolithSlakedLime",
+    "group": "absorber",
+    "minKelvin": 275,
+    "maxKelvin": 310,
+    "rate": 0.3,
+    "enthalpy": -42200,
+    "gasIn": {
+      "halogens:chlorine": 1.3496
+    },
+    "gasOut": {
+      "Steam": 1.3496
+    },
+    "solidOut": {
+      "ItemRegolithBleachingPowder": 1.714
+    }
+  },
+  {
+    "id": "sinter-anorthite-with-lime",
+    "input": "ItemRegolithAnorthite",
+    "with": {
+      "ItemRegolithQuicklime": 0.8063
+    },
+    "minKelvin": 1573,
+    "maxKelvin": 1673,
+    "rate": 0.1,
+    "enthalpy": -61800,
+    "solidOut": {
+      "ItemRegolithAluminateSinter": 1.806
+    }
+  },
+  {
+    "id": "carbonate-sodium-aluminate",
+    "gasOnly": true,
+    "group": "precipitation",
+    "minKelvin": 275,
+    "maxKelvin": 360,
+    "rate": 2,
+    "enthalpy": -118400,
+    "gasIn": {
+      "regolith:sodium_aluminate_solution": 2.0,
+      "CarbonDioxide": 1.0,
+      "Water": 2.4
+    },
+    "gasOut": {
+      "regolith:sodium_carbonate_solution": 0.956944
+    },
+    "solidOut": {
+      "ItemRegolithWetAluminiumHydroxide": 1.56
+    }
+  },
+  {
+    "id": "calcine-aluminium-hydroxide",
+    "input": "ItemRegolithAluminiumHydroxide",
+    "minKelvin": 573,
+    "rate": 0.4,
+    "enthalpy": 28800,
+    "gasOut": {
+      "Steam": 1.923
+    },
+    "solidOut": {
+      "ItemRegolithAlumina": 0.654
+    }
+  },
+  {
+    "id": "dehydrate-bischofite",
+    "input": "ItemRegolithBischofite",
+    "minKelvin": 600,
+    "rate": 0.3,
+    "enthalpy": 94000,
+    "atmosphere": {
+      "gas": "HydrochloricAcid",
+      "over": "Steam",
+      "ratio": 2.0,
+      "moles": 1.0,
+      "holds": true
+    },
+    "gasOut": {
+      "Steam": 2.951
+    },
+    "solidOut": {
+      "ItemRegolithMagnesiumChloride": 0.4683
+    }
+  },
+  {
+    "id": "hydrolyse-bischofite",
+    "input": "ItemRegolithBischofite",
+    "minKelvin": 510,
+    "maxKelvin": 650,
+    "rate": 0.3,
+    "enthalpy": 195800,
+    "atmosphere": {
+      "gas": "HydrochloricAcid",
+      "over": "Steam",
+      "ratio": 2.0,
+      "moles": 1.0,
+      "holds": false
+    },
+    "gasOut": {
+      "HydrochloricAcid": 0.4919,
+      "Steam": 2.4594
+    },
+    "solidOut": {
+      "ItemRegolithMagnesiumHydroxychloride": 0.3776
+    }
+  },
+  {
+    "id": "roast-bischofite",
+    "input": "ItemRegolithBischofite",
+    "minKelvin": 650,
+    "rate": 0.3,
+    "enthalpy": 247800,
+    "atmosphere": {
+      "gas": "HydrochloricAcid",
+      "over": "Steam",
+      "ratio": 2.0,
+      "moles": 1.0,
+      "holds": false
+    },
+    "gasOut": {
+      "HydrochloricAcid": 0.9838,
+      "Steam": 2.4594
+    },
+    "solidOut": {
+      "ItemRegolithMagnesia": 0.1982
+    },
+    "equilibrium": {
+      "gas": "HydrochloricAcid",
+      "a": 630000000.0,
+      "b": 12700
+    }
+  },
+  {
+    "id": "roast-magnesium-hydroxychloride",
+    "input": "ItemRegolithMagnesiumHydroxychloride",
+    "minKelvin": 650,
+    "rate": 0.3,
+    "enthalpy": 137700,
+    "atmosphere": {
+      "gas": "HydrochloricAcid",
+      "over": "Steam",
+      "ratio": 2.0,
+      "moles": 1.0,
+      "holds": false
+    },
+    "gasOut": {
+      "HydrochloricAcid": 1.3028
+    },
+    "solidOut": {
+      "ItemRegolithMagnesia": 0.525
+    },
+    "equilibrium": {
+      "gas": "HydrochloricAcid",
+      "a": 630000000.0,
+      "b": 12700
+    }
+  },
+  {
+    "id": "chlorinate-magnesium-hydroxychloride",
+    "input": "ItemRegolithMagnesiumHydroxychloride",
+    "minKelvin": 600,
+    "rate": 0.3,
+    "enthalpy": 11500,
+    "atmosphere": {
+      "gas": "HydrochloricAcid",
+      "over": "Steam",
+      "ratio": 2.0,
+      "moles": 1.0,
+      "holds": true
+    },
+    "gasIn": {
+      "HydrochloricAcid": 1.3028
+    },
+    "gasOut": {
+      "Steam": 1.3028
+    },
+    "solidOut": {
+      "ItemRegolithMagnesiumChloride": 1.2404
+    }
+  },
+  {
+    "id": "melt-soda-lime-glass",
+    "input": "ItemRegolithSand",
+    "with": {
+      "ItemRegolithSodiumCarbonate": 0.294,
+      "ItemRegolithLimestone": 0.2777
+    },
+    "flux": {
+      "ItemRegolithBorax": 0.0364
+    },
+    "fluxRate": 0.5,
+    "minKelvin": 1573,
+    "rate": 0.1,
+    "enthalpy": 46600,
+    "gasOut": {
+      "CarbonDioxide": 0.5548,
+      "Steam": 0.0954
+    },
+    "solidOut": {
+      "ItemGlassSheets": 1.347
+    }
+  },
+  {
+    "id": "raschig-hydrazine",
+    "minKelvin": 275,
+    "maxKelvin": 350,
+    "rate": 2,
+    "enthalpy": -150900,
+    "gasIn": {
+      "regolith:ammonia": 2.0,
+      "regolith:bleach_solution": 1.0
+    },
+    "gasOut": {
+      "LiquidHydrazine": 1.0,
+      "regolith:sodium_chloride_solution": 2.0,
+      "Water": 5.1
+    },
+    "gasOnly": true,
+    "group": "absorber",
+    "rampKelvin": 10
+  },
+  {
+    "id": "solvay-sodium-bicarbonate",
+    "minKelvin": 285,
+    "maxKelvin": 315,
+    "rate": 3,
+    "enthalpy": -118000,
+    "gasIn": {
+      "regolith:sodium_chloride_solution": 1.0,
+      "regolith:ammonia": 1.0,
+      "CarbonDioxide": 1.0
+    },
+    "gasOut": {
+      "regolith:ammonium_chloride_solution": 0.871717,
+      "Water": 0.02
+    },
+    "solidOut": {
+      "ItemRegolithWetSodiumBicarbonate": 0.8401
+    },
+    "gasOnly": true,
+    "group": "absorber",
+    "rampKelvin": 10
+  },
+  {
+    "id": "calcine-sodium-bicarbonate",
+    "input": "ItemRegolithSodiumBicarbonate",
+    "minKelvin": 450,
+    "rate": 0.4,
+    "enthalpy": 80700,
+    "gasOut": {
+      "CarbonDioxide": 0.5951,
+      "Steam": 0.5951
+    },
+    "solidOut": {
+      "ItemRegolithSodiumCarbonate": 0.6308
+    }
+  },
+  {
+    "id": "synthesise-urea",
+    "gasOnly": true,
+    "group": "catalytic",
+    "minKelvin": 450,
+    "maxKelvin": 520,
+    "rampKelvin": 20,
+    "rate": 0.1,
+    "enthalpy": -89600,
+    "gasIn": {
+      "regolith:ammonia": 2.0,
+      "CarbonDioxide": 1.0
+    },
+    "gasOut": {
+      "Steam": 1.0
+    },
+    "solidOut": {
+      "ItemRegolithUrea": 0.6006
+    },
+    "minRating": 15000,
+    "minKPa": 12000,
+    "maxKPa": 25000
+  },
+  {
+    "id": "reduce-magnetite-with-carbon-monoxide",
+    "input": "ItemRegolithMagnetite",
+    "minKelvin": 973,
+    "maxKelvin": 1373,
+    "rate": 0.4,
+    "enthalpy": -5900,
+    "gasIn": {
+      "coal-gas:carbon_monoxide": 1.7277
+    },
+    "gasOut": {
+      "CarbonDioxide": 1.7277
+    },
+    "solidOut": {
+      "ItemRegolithSpongeIron": 0.7236
+    }
+  },
+  {
+    "id": "vaporise-native-sulphur",
+    "input": "ItemRegolithNativeSulphur",
+    "minKelvin": 720,
+    "rate": 0.5,
+    "enthalpy": 50800,
+    "gasOut": {
+      "regolith:sulphur_vapour": 3.119
+    }
+  },
+  {
+    "id": "burn-native-sulphur",
+    "input": "ItemRegolithNativeSulphur",
+    "minKelvin": 520,
+    "maxKelvin": 1473,
+    "rate": 0.5,
+    "enthalpy": -925700,
+    "gasIn": {
+      "Oxygen": 3.119
+    },
+    "gasOut": {
+      "regolith:sulphur_dioxide": 3.119
+    }
+  },
+  {
+    "id": "hydrogenate-native-sulphur",
+    "input": "ItemRegolithNativeSulphur",
+    "minKelvin": 600,
+    "maxKelvin": 850,
+    "rate": 0.4,
+    "enthalpy": -64300,
+    "gasIn": {
+      "Hydrogen": 3.119
+    },
+    "gasOut": {
+      "regolith:hydrogen_sulphide": 3.119
+    }
+  },
+  {
+    "id": "steam-reform-methane",
+    "gasOnly": true,
+    "group": "catalytic",
+    "minKelvin": 800,
+    "maxKelvin": 1200,
+    "rampKelvin": 100,
+    "rate": 0.3,
+    "enthalpy": 206000,
+    "gasIn": {
+      "Methane": 1.0,
+      "Steam": 1.0
+    },
+    "gasOut": {
+      "coal-gas:carbon_monoxide": 1.0,
+      "Hydrogen": 3.0
+    },
+    "catalyst": {
+      "ItemNickelIngot": {
+        "activity": 1.0,
+        "life": 600
+      }
+    },
+    "maxKPa": 3000
+  },
+  {
+    "id": "dry-reform-methane",
+    "gasOnly": true,
+    "group": "catalytic",
+    "minKelvin": 1000,
+    "maxKelvin": 1300,
+    "rampKelvin": 100,
+    "rate": 0.2,
+    "enthalpy": 247000,
+    "gasIn": {
+      "Methane": 1.0,
+      "CarbonDioxide": 1.0
+    },
+    "gasOut": {
+      "coal-gas:carbon_monoxide": 2.0,
+      "Hydrogen": 2.0
+    },
+    "catalyst": {
+      "ItemNickelIngot": {
+        "activity": 1.0,
+        "life": 300
+      }
+    },
+    "maxKPa": 3000
+  },
+  {
+    "id": "pidgeon-magnesium",
+    "input": "ItemRegolithMagnesia",
+    "with": {
+      "ItemRegolithQuicklime": 1.391,
+      "ItemSiliconIngot": 0.7453
+    },
+    "minKelvin": 1450,
+    "rate": 0.05,
+    "enthalpy": 195300,
+    "maxKPa": 10,
+    "solidOut": {
+      "ItemRegolithMagnesiumIngot": 0.603,
+      "ItemRegolithTailings": 2.137
+    }
+  },
+  {"id": "reduce-iodate-to-iodide", "gasOnly": true, "group": "absorber", "minKelvin": 275, "maxKelvin": 373, "rampKelvin": 10, "rate": 0.077, "enthalpy": -1149900, "gasIn": {"regolith:calcium_iodate_solution": 1.0, "regolith:sulphur_dioxide": 6.0}, "gasOut": {"regolith:hydroiodic_acid_solution": 2.0, "regolith:liquid_sulphuric_acid": 5.0, "Water": 8995.103}, "solidOut": {"ItemRegolithWetGypsum": 1.7216}},
+  {"id": "comproportionate-iodide-and-iodate", "gasOnly": true, "group": "absorber", "minKelvin": 275, "maxKelvin": 373, "rampKelvin": 10, "rate": 0.077, "enthalpy": -439900, "gasIn": {"regolith:calcium_iodate_solution": 1.0, "regolith:hydroiodic_acid_solution": 10.0, "regolith:liquid_sulphuric_acid": 1.0}, "gasOut": {"halogens:iodine": 6.0, "Water": 9071.375}, "solidOut": {"ItemRegolithWetGypsum": 1.7216}},
+  {"id": "iodine-reduced-by-sulphur-dioxide", "gasOnly": true, "group": "absorber", "minKelvin": 275, "maxKelvin": 373, "rampKelvin": 10, "rate": 2, "enthalpy": -118300, "gasIn": {"halogens:iodine": 1.0, "regolith:sulphur_dioxide": 1.0, "Water": 12.712}, "gasOut": {"regolith:hydroiodic_acid_solution": 2.0, "regolith:liquid_sulphuric_acid": 1.0}},
+  {"id": "displace-bromine-with-chlorine", "gasOnly": true, "group": "absorber", "minKelvin": 293, "maxKelvin": 373, "rampKelvin": 10, "rate": 2, "enthalpy": -91200, "gasIn": {"regolith:sodium_bromide_solution": 2.0, "halogens:chlorine": 1.0, "Water": 5.42}, "gasOut": {"regolith:sodium_chloride_solution": 2.0, "halogens:liquid_bromine": 1.0}},
+  {"id": "precipitate-lithium-carbonate", "group": "precipitation", "gasOnly": true, "minKelvin": 353, "maxKelvin": 373, "rate": 0.2, "enthalpy": 18100, "gasIn": {"regolith:lithium_sulphate_solution": 1.0, "regolith:sodium_carbonate_solution": 1.12, "Water": 21.11}, "gasOut": {"regolith:sodium_sulphate_solution": 0.97076, "regolith:sodium_carbonate_solution": 0.11649, "regolith:lithium_carbonate_solution": 0.080573}, "solidOut": {"ItemRegolithWetLithiumCarbonate": 0.67757}},
+  {"id": "precipitate-lithium-carbonate-from-chloride", "group": "precipitation", "gasOnly": true, "minKelvin": 353, "maxKelvin": 373, "rate": 0.2, "enthalpy": 18200, "gasIn": {"regolith:lithium_chloride_solution": 2.0, "regolith:sodium_carbonate_solution": 1.12}, "gasOut": {"regolith:sodium_chloride_solution": 1.8744, "regolith:sodium_carbonate_solution": 0.112464, "regolith:lithium_carbonate_solution": 0.037904, "Water": 2.527}, "solidOut": {"ItemRegolithWetChlorideLithiumCarbonate": 0.70921}},
+  {"id": "calcine-spodumene", "input": "ItemRegolithSpodumene", "minKelvin": 1273, "rate": 0.3, "enthalpy": 16770, "solidOut": {"ItemRegolithBetaSpodumene": 1.0}},
+  {"id": "roast-spodumene-with-sulphuric-acid", "input": "ItemRegolithBetaSpodumene", "minKelvin": 448, "maxKelvin": 573, "rate": 0.2, "enthalpy": 0, "gasIn": {"regolith:sulphuric_acid": 0.2687}, "solidOut": {"ItemRegolithRoastedSpodumene": 1.2635}},
+  {"id": "carbonate-slaked-lime", "group": "absorber", "input": "ItemRegolithSlakedLime", "minKelvin": 275, "maxKelvin": 373, "rate": 0.3, "enthalpy": -95400, "gasIn": {"CarbonDioxide": 1.3497}, "solidOut": {"ItemRegolithLimestone": 1.3509}, "gasOut": {"Steam": 1.3497}},
+  {"id": "dry-gas-with-calcium-chloride", "group": "absorber", "input": "ItemRegolithCalciumChlorideAnhydrous", "minKelvin": 275, "maxKelvin": 300, "rate": 0.3, "enthalpy": -118400, "gasIn": {"Steam": 5.406}, "solidOut": {"ItemRegolithCalciumChloride": 1.974}},
+  {"id": "take-up-water-with-calcium-chloride", "group": "absorber", "input": "ItemRegolithCalciumChlorideAnhydrous", "minKelvin": 275, "maxKelvin": 300, "rate": 0.3, "enthalpy": -75150, "gasIn": {"Water": 5.406}, "solidOut": {"ItemRegolithCalciumChloride": 1.974}},
+  {"id": "oxidise-ammonia-to-nitric-oxide", "group": "catalytic", "gasOnly": true, "minKelvin": 1000, "maxKelvin": 1150, "rampKelvin": 60, "rate": 0.5, "enthalpy": -235500, "maxKPa": 1000, "gasIn": {"regolith:ammonia": 1.0, "Oxygen": 1.2}, "gasOut": {"regolith:nitric_oxide": 0.9, "Nitrogen": 0.05, "Steam": 1.5}, "catalyst": {"ItemCobaltOre": {"activity": 1.0, "life": 400}}},
+  {"id": "absorb-nitric-oxide", "group": "absorber", "gasOnly": true, "minKelvin": 275, "maxKelvin": 340, "rampKelvin": 20, "rate": 5, "enthalpy": -121500, "gasIn": {"regolith:nitric_oxide": 1.0, "Oxygen": 0.75, "Water": 0.5}, "gasOut": {"regolith:liquid_nitric_acid": 1.0}},
+  {"id": "limestone-with-nitric-acid", "group": "absorber", "input": "ItemRegolithLimestone", "minKelvin": 275, "maxKelvin": 355, "rate": 0.3, "enthalpy": -81000, "gasIn": {"regolith:liquid_nitric_acid": 1.9983, "Water": 6.514}, "gasOut": {"regolith:calcium_nitrate_solution": 0.9991, "CarbonDioxide": 0.9991}},
+  {"id": "release-chlorine-from-bleaching-powder", "group": "absorber", "input": "ItemRegolithBleachingPowder", "minKelvin": 275, "maxKelvin": 310, "rate": 0.3, "enthalpy": -61300, "gasIn": {"HydrochloricAcid": 1.575}, "solidOut": {"ItemRegolithCalciumChlorideAnhydrous": 0.874}, "gasOut": {"halogens:chlorine": 0.7875, "Steam": 0.7875}},
+  {"id": "hydrolyse-urea", "input": "ItemRegolithUrea", "minKelvin": 473, "maxKelvin": 673, "rate": 0.3, "enthalpy": 149200, "gasIn": {"Steam": 1.665}, "gasOut": {"regolith:ammonia": 3.33, "CarbonDioxide": 1.665}},
+  {"id": "dehydrate-calcium-nitrate", "input": "ItemRegolithCalciumNitrate", "minKelvin": 405, "rate": 0.2, "enthalpy": 35100, "gasOut": {"Steam": 1.6939}, "solidOut": {"ItemRegolithCalciumNitrateAnhydrous": 0.6949}, "equilibrium": {"gas": "Steam", "a": 139000000.0, "b": 5720}},
+  {"id": "boil-molten-calcium-chloride", "gasOnly": true, "minKelvin": 473, "rate": 0.0847, "enthalpy": 105100, "gasIn": {"regolith:liquid_calcium_chloride_hydrate": 1.0}, "gasOut": {"Steam": 6.0}, "solidOut": {"ItemRegolithCalciumChlorideAnhydrous": 1.1098}},
+  {"id": "boil-molten-calcium-nitrate", "gasOnly": true, "minKelvin": 405, "rate": 0.0847, "enthalpy": 46300, "gasIn": {"regolith:liquid_calcium_nitrate": 1.0}, "gasOut": {"Steam": 4.0}, "solidOut": {"ItemRegolithCalciumNitrateAnhydrous": 1.6409}, "equilibrium": {"gas": "Steam", "a": 139000000.0, "b": 5720}},
+  {"id": "roast-calcium-nitrate", "input": "ItemRegolithCalciumNitrateAnhydrous", "minKelvin": 775, "rate": 0.2, "enthalpy": 294800, "gasOut": {"regolith:nitric_oxide": 1.2189, "Oxygen": 0.9141}, "solidOut": {"ItemRegolithQuicklime": 0.3418}, "equilibrium": {"gas": "regolith:nitric_oxide", "a": 42000000000.0, "b": 16620}},
+  {"id": "roast-bornite", "input": "ItemRegolithBornite", "minKelvin": 873, "maxKelvin": 1223, "rate": 0.4, "enthalpy": -399700, "gasIn": {"Oxygen": 1.4448}, "gasOut": {"regolith:sulphur_dioxide": 0.7971}, "solidOut": {"ItemCopperOre": 0.7926, "ItemIronOre": 0.1591}},
+  {"id": "roast-malachite", "input": "ItemRegolithMalachite", "minKelvin": 560, "rate": 0.4, "enthalpy": 45900, "gasOut": {"CarbonDioxide": 0.4523, "Steam": 0.4523}, "solidOut": {"ItemCopperOre": 0.7195}},
+  {"id": "burn-sodium-to-peroxide", "input": "ItemRegolithSodium", "minKelvin": 523, "maxKelvin": 673, "rate": 0.05, "enthalpy": -1111200, "gasIn": {"Oxygen": 2.1749}, "solidOut": {"ItemRegolithSodiumPeroxide": 1.696}},
+  {"id": "scrub-carbon-dioxide-with-sodium-peroxide", "group": "absorber", "input": "ItemRegolithSodiumPeroxide", "minKelvin": 273, "maxKelvin": 373, "rate": 0.3, "enthalpy": -290200, "gasIn": {"CarbonDioxide": 1.2824}, "gasOut": {"Oxygen": 0.6412}, "solidOut": {"ItemRegolithSodiumCarbonate": 1.3592}},
+  {"id": "hydrogen-peroxide-from-sodium-peroxide", "group": "absorber", "input": "ItemRegolithSodiumPeroxide", "minKelvin": 273, "maxKelvin": 295, "rate": 0.3, "enthalpy": -328000, "gasIn": {"regolith:liquid_sulphuric_acid": 1.2824, "Water": 57.465}, "gasOut": {"regolith:sodium_sulphate_solution": 1.2824, "regolith:liquid_hydrogen_peroxide": 1.2824, "Water": 5.655}},
+  {"id": "decompose-hydrogen-peroxide", "gasOnly": true, "group": "absorber", "minKelvin": 273, "maxKelvin": 373, "rampKelvin": 10, "rate": 1, "enthalpy": -98000, "gasIn": {"regolith:liquid_hydrogen_peroxide": 1.0}, "gasOut": {"Water": 1.0, "Oxygen": 0.5}, "catalyst": {"ItemSilverOre": {"activity": 1.0, "life": 400}}},
+  {"id": "hydrazine-from-urea", "group": "absorber", "input": "ItemRegolithUrea", "minKelvin": 330, "maxKelvin": 373, "rate": 0.2, "enthalpy": -301500, "gasIn": {"regolith:bleach_solution": 1.6651, "regolith:sodium_hydroxide_solution": 3.3302, "Water": 30.343}, "gasOut": {"LiquidHydrazine": 1.6651, "regolith:sodium_chloride_solution": 3.3302, "regolith:sodium_carbonate_solution": 1.6651}},
+  {"id": "chlorate-from-chlorine-and-hot-caustic", "gasOnly": true, "group": "absorber", "minKelvin": 343, "maxKelvin": 353, "rampKelvin": 2, "rate": 0.667, "enthalpy": -422800, "gasIn": {"halogens:chlorine": 3.0, "regolith:sodium_hydroxide_solution": 6.0, "Water": 51.06}, "gasOut": {"regolith:sodium_chlorate_solution": 1.0, "regolith:sodium_chloride_solution": 5.0}},
+  {"id": "oxygen-from-bleach-over-cobalt", "gasOnly": true, "group": "absorber", "minKelvin": 273, "maxKelvin": 373, "rampKelvin": 10, "rate": 1, "enthalpy": -60000, "gasIn": {"regolith:bleach_solution": 1.0}, "gasOut": {"regolith:sodium_chloride_solution": 2.0, "Water": 4.1, "Oxygen": 0.5}, "catalyst": {"ItemCobaltOre": {"activity": 1.0, "life": 400}}},
+  {"id": "hydrolyse-sodium-aluminate", "gasOnly": true, "group": "precipitation", "minKelvin": 328, "maxKelvin": 348, "rate": 0.2, "enthalpy": -19700, "gasIn": {"regolith:sodium_aluminate_solution": 2.0}, "gasOut": {"regolith:sodium_aluminate_solution": 0.97785, "regolith:sodium_hydroxide_solution": 0.97785, "Water": 9.7392}, "solidOut": {"ItemRegolithWetCausticAluminiumHydroxide": 0.78}},
+  {"id": "lithium-hydroxide-from-lithium-sulphate", "gasOnly": true, "group": "precipitation", "minKelvin": 268, "maxKelvin": 283, "rate": 0.2, "enthalpy": -79500, "gasIn": {"regolith:lithium_sulphate_solution": 1.0, "regolith:sodium_hydroxide_solution": 2.0, "Water": 9.22}, "gasOut": {"regolith:lithium_hydroxide_solution": 2.0}, "solidOut": {"ItemRegolithGlaubersSalt": 3.222}},
+  {"id": "dry-glaubers-salt", "input": "ItemRegolithGlaubersSalt", "minKelvin": 373, "rate": 0.4, "enthalpy": 50300, "gasOut": {"Steam": 3.1037}, "solidOut": {"ItemRegolithSodiumSulphate": 0.4409}},
+  {"id": "dry-lithium-hydroxide", "input": "ItemRegolithLithiumHydroxideMonohydrate", "minKelvin": 383, "rate": 0.4, "enthalpy": 60300, "gasOut": {"Steam": 2.3832}, "solidOut": {"ItemRegolithLithiumHydroxide": 0.5708}},
+  {"id": "scrub-carbon-dioxide-with-lithium-hydroxide", "group": "absorber", "input": "ItemRegolithLithiumHydroxide", "minKelvin": 273, "maxKelvin": 373, "rate": 0.3, "enthalpy": -196900, "gasIn": {"CarbonDioxide": 2.0877}, "gasOut": {"Steam": 2.0877}, "solidOut": {"ItemRegolithLithiumCarbonate": 1.5426}},
+  {"id": "magnesite-with-sulphuric-acid-to-kieserite", "input": "ItemRegolithMagnesite", "minKelvin": 400, "maxKelvin": 600, "rate": 0.2, "enthalpy": -152500, "gasIn": {"regolith:sulphuric_acid": 1.1861}, "gasOut": {"CarbonDioxide": 1.1861}, "solidOut": {"ItemRegolithKieserite": 1.6413}},
+  {"id": "clean-polluted-water-with-bleach", "group": "absorber", "gasOnly": true, "minKelvin": 275, "maxKelvin": 365, "rate": 20, "enthalpy": 0, "gasIn": {"PollutedWater": 1.0, "regolith:bleach_solution": 1e-06}, "gasOut": {"Water": 1.0000041, "regolith:sodium_chloride_solution": 2e-06}, "rampKelvin": 10},
+  {"id": "clean-polluted-water-with-calcium-hypochlorite", "group": "absorber", "gasOnly": true, "minKelvin": 275, "maxKelvin": 365, "rate": 20, "enthalpy": 0, "gasIn": {"PollutedWater": 1.0, "regolith:calcium_hypochlorite_solution": 1e-06}, "gasOut": {"Water": 1.0000141, "regolith:calcium_chloride_solution": 1e-06}, "rampKelvin": 10},
+  {"id": "chlorinate-slaked-lime-in-water", "group": "absorber", "input": "ItemRegolithSlakedLime", "minKelvin": 275, "maxKelvin": 310, "rate": 0.3, "enthalpy": -42200, "gasIn": {"halogens:chlorine": 1.3497, "Water": 28.479}, "gasOut": {"regolith:calcium_hypochlorite_solution": 1.3497}},
+  {"id": "oxygen-from-calcium-hypochlorite-over-cobalt", "group": "absorber", "gasOnly": true, "minKelvin": 273, "maxKelvin": 373, "rate": 1, "enthalpy": -60000, "gasIn": {"regolith:calcium_hypochlorite_solution": 1.0}, "gasOut": {"regolith:calcium_chloride_solution": 1.0, "Water": 14.1, "Oxygen": 0.5}, "catalyst": {"ItemCobaltOre": {"activity": 1.0, "life": 400}}, "rampKelvin": 10},
+  {"id": "raschig-hydrazine-with-calcium-hypochlorite", "group": "absorber", "gasOnly": true, "minKelvin": 275, "maxKelvin": 350, "rate": 2, "enthalpy": -150900, "gasIn": {"regolith:ammonia": 2.0, "regolith:calcium_hypochlorite_solution": 1.0}, "gasOut": {"LiquidHydrazine": 1.0, "regolith:calcium_chloride_solution": 1.0, "Water": 15.1}, "rampKelvin": 10},
+  {"id": "dissolve-sulphur-dioxide", "group": "absorber", "gasOnly": true, "minKelvin": 275, "maxKelvin": 323, "rate": 2, "enthalpy": -27000, "gasIn": {"regolith:sulphur_dioxide": 1.0, "Water": 32.0}, "gasOut": {"regolith:sulphurous_acid_solution": 1.0}, "rampKelvin": 10},
+  {"id": "oxidise-sulphurous-acid-over-cobalt", "group": "absorber", "gasOnly": true, "minKelvin": 275, "maxKelvin": 333, "rate": 1, "enthalpy": -204400, "gasIn": {"regolith:sulphurous_acid_solution": 1.0, "Oxygen": 0.5}, "gasOut": {"regolith:liquid_sulphuric_acid": 1.0, "Water": 31.0}, "catalyst": {"ItemCobaltOre": {"activity": 1.0, "life": 400}}, "rampKelvin": 10},
+  {"id": "destroy-bleach-with-sulphurous-acid", "group": "absorber", "gasOnly": true, "minKelvin": 275, "maxKelvin": 333, "rate": 2, "enthalpy": -264400, "gasIn": {"regolith:sulphurous_acid_solution": 1.0, "regolith:bleach_solution": 1.0}, "gasOut": {"regolith:sodium_chloride_solution": 2.0, "regolith:liquid_sulphuric_acid": 1.0, "Water": 35.1}, "rampKelvin": 10},
+  {"id": "destroy-calcium-hypochlorite-with-sulphurous-acid", "group": "absorber", "gasOnly": true, "minKelvin": 275, "maxKelvin": 333, "rate": 2, "enthalpy": -210900, "gasIn": {"regolith:sulphurous_acid_solution": 1.0, "regolith:calcium_hypochlorite_solution": 1.0}, "gasOut": {"LiquidHydrochloricAcid": 2.0, "Water": 51.1}, "solidOut": {"ItemRegolithGypsum": 1.7217}, "rampKelvin": 10},
+  {"id": "decompose-calcium-chlorate", "input": "ItemRegolithCalciumChlorate", "minKelvin": 623, "rate": 0.2, "enthalpy": -11100, "gasOut": {"Oxygen": 1.2345, "Steam": 0.823}, "solidOut": {"ItemRegolithCalciumChlorideAnhydrous": 0.4567}},
+  {"id": "chlor-alkali-membrane-cell", "group": "membrane", "gasOnly": true, "minKelvin": 353, "maxKelvin": 380, "rampKelvin": 10, "rate": 0.03, "enthalpy": 578910, "gasIn": {"regolith:sodium_chloride_solution": 2.0}, "gasOut": {"halogens:chlorine": 1.0, "Hydrogen": 1.0, "regolith:sodium_hydroxide_solution": 2.0, "Water": 11.92}},
+  {"id": "hydrochloric-acid-membrane-cell", "group": "membrane", "gasOnly": true, "minKelvin": 353, "maxKelvin": 380, "rampKelvin": 10, "rate": 0.03, "enthalpy": 385940, "gasIn": {"LiquidHydrochloricAcid": 2.0}, "gasOut": {"halogens:chlorine": 1.0, "Hydrogen": 1.0}},
+  {"id": "bosch-carbon", "group": "catalytic", "gasOnly": true, "minKelvin": 800, "maxKelvin": 950, "rampKelvin": 60, "rate": 0.2, "enthalpy": -90200, "gasIn": {"CarbonDioxide": 1.0, "Hydrogen": 2.0}, "gasOut": {"Steam": 2.0}, "solidOut": {"ItemCoalOre": 0.12011}, "catalyst": {"ItemIronIngot": {"activity": 1.0, "life": 183}}, "maxKPa": 3000},
+  {"id": "corona-ozone", "group": "corona", "gasOnly": true, "minKelvin": 250, "maxKelvin": 320, "rampKelvin": 10, "rate": 0.004, "enthalpy": 2764685, "gasIn": {"Oxygen": 3.0}, "gasOut": {"Ozone": 2.0}, "conversionCap": {"gas": "Ozone", "of": ["Oxygen"], "max": 0.069}},
+  {"id": "neutralise-hydrochloric-acid-with-caustic", "minKelvin": 275, "maxKelvin": 340, "rate": 5, "enthalpy": -130700, "gasIn": {"HydrochloricAcid": 1.0, "regolith:sodium_hydroxide_solution": 1.0, "Water": 5.961}, "gasOut": {"regolith:sodium_chloride_solution": 1.0}, "gasOnly": true, "group": "absorber", "rampKelvin": 10},
+  {"id": "causticise-soda-ash-with-slaked-lime", "group": "absorber", "input": "ItemRegolithSlakedLime", "minKelvin": 275, "maxKelvin": 373, "rate": 0.3, "enthalpy": -6802, "gasIn": {"regolith:sodium_carbonate_solution": 1.3497}, "gasOut": {"regolith:sodium_hydroxide_solution": 2.4294, "regolith:sodium_carbonate_solution": 0.135, "Water": 28.326}, "solidOut": {"ItemRegolithLimestone": 1.2157, "ItemRegolithSlakedLime": 0.1}},
+  {"id": "roast-vanadiferous-magnetite", "input": "ItemRegolithVanadiferousMagnetite", "with": {"ItemRegolithSodiumCarbonate": 0.0087412}, "minKelvin": 1073, "rate": 0.3, "enthalpy": -53057, "gasIn": {"Oxygen": 0.11489}, "gasOut": {"CarbonDioxide": 0.0082472}, "solidOut": {"ItemRegolithRoastedVanadiumOre": 1.0419}},
+  {"id": "precipitate-ammonium-metavanadate", "group": "precipitation", "gasOnly": true, "minKelvin": 288, "maxKelvin": 308, "rate": 0.2, "enthalpy": 0, "gasIn": {"regolith:sodium_metavanadate_solution": 1.0, "regolith:ammonium_sulphate_solution": 0.55}, "gasOut": {"regolith:sodium_sulphate_solution": 0.43841, "regolith:ammonium_sulphate_solution": 0.056561, "regolith:sodium_metavanadate_solution": 0.019312, "Water": 19.301}, "solidOut": {"ItemRegolithWetAmmoniumMetavanadate": 1.1464}},
+  {"id": "calcine-ammonium-metavanadate", "input": "ItemRegolithAmmoniumMetavanadate", "minKelvin": 723, "maxKelvin": 900, "rate": 0.3, "enthalpy": 94888, "gasOut": {"regolith:ammonia": 0.85485, "Steam": 0.42742}, "solidOut": {"ItemRegolithVanadiumPentoxide": 0.7774}},
+  {"id": "make-vanadium-catalyst", "input": "ItemRegolithVanadiumPentoxide", "with": {"ItemRegolithSand": 13.286}, "minKelvin": 673, "rate": 0.2, "enthalpy": 0, "solidOut": {"ItemRegolithVanadiumCatalyst": 14.286}},
+  {"id": "decompose-sodium-nitrate-to-nitrite", "input": "ItemRegolithSodiumNitrate", "minKelvin": 873, "rate": 0.2, "enthalpy": 128486, "gasOut": {"Oxygen": 0.5883}, "solidOut": {"ItemRegolithSodiumNitrite": 0.81186}, "equilibrium": {"gas": "Oxygen", "a": 249900000000.0, "b": 26269.0}},
+  {"id": "scr-nitric-oxide-with-ammonia", "group": "catalytic", "gasOnly": true, "minKelvin": 520, "maxKelvin": 700, "rampKelvin": 40, "rate": 0.5, "enthalpy": -407100, "maxKPa": 1000, "gasIn": {"regolith:nitric_oxide": 1.0, "regolith:ammonia": 1.0, "Oxygen": 0.25}, "gasOut": {"Nitrogen": 1.0, "Steam": 1.5}, "catalyst": {"ItemRegolithVanadiumCatalyst": {"activity": 1.0, "life": 400}}},
+  {"id": "oxidise-nitric-oxide", "group": "absorber", "gasOnly": true, "minKelvin": 275, "maxKelvin": 430, "rampKelvin": 20, "rate": 2, "enthalpy": -57190, "gasIn": {"regolith:nitric_oxide": 1.0, "Oxygen": 0.5}, "gasOut": {"regolith:nitrogen_dioxide": 1.0}},
+  {"id": "roast-sphalerite", "input": "ItemRegolithSphalerite", "minKelvin": 1173, "maxKelvin": 1273, "rate": 0.4, "enthalpy": -452884, "gasIn": {"Oxygen": 1.5394}, "gasOut": {"regolith:sulphur_dioxide": 1.0263}, "solidOut": {"ItemRegolithZincOxide": 0.83517}},
+  {"id": "absorb-hydrogen-sulphide-with-zinc-oxide", "group": "catalytic", "gasOnly": true, "minKelvin": 473, "maxKelvin": 673, "rampKelvin": 30, "rate": 0.5, "enthalpy": -76716, "gasIn": {"regolith:hydrogen_sulphide": 1.0}, "gasOut": {"Steam": 1.0}, "catalyst": {"ItemRegolithZincOxide": {"activity": 1.0, "life": 1.2288}}},
+  {"id": "lead-chamber-sulphuric-acid", "group": "absorber", "gasOnly": true, "minKelvin": 313, "maxKelvin": 353, "rampKelvin": 10, "rate": 1.0, "enthalpy": -174300, "gasIn": {"regolith:sulphur_dioxide": 1.0, "regolith:nitrogen_dioxide": 1.0, "Water": 1.0}, "gasOut": {"regolith:liquid_sulphuric_acid": 1.0, "regolith:nitric_oxide": 1.0}},
+  {"id": "peroxide-sulphuric-acid", "group": "absorber", "gasOnly": true, "minKelvin": 273, "maxKelvin": 353, "rampKelvin": 10, "rate": 1.0, "enthalpy": -329400, "gasIn": {"regolith:sulphur_dioxide": 1.0, "regolith:liquid_hydrogen_peroxide": 1.0}, "gasOut": {"regolith:liquid_sulphuric_acid": 1.0}},
+  {"id": "decompose-sodium-peroxide", "input": "ItemRegolithSodiumPeroxide", "minKelvin": 823, "rate": 0.3, "enthalpy": 123942, "gasOut": {"Oxygen": 0.64119}, "solidOut": {"ItemRegolithSodiumOxide": 0.79482}},
+  {"id": "decompose-sodium-nitrite", "input": "ItemRegolithSodiumNitrite", "minKelvin": 773, "rate": 0.3, "enthalpy": 309565, "gasOut": {"regolith:nitric_oxide": 0.72464, "regolith:nitrogen_dioxide": 0.72464}, "solidOut": {"ItemRegolithSodiumOxide": 0.44913}},
+  {"id": "decompose-potassium-nitrite", "input": "ItemRegolithPotassiumNitrite", "minKelvin": 1073, "rate": 0.3, "enthalpy": 221152, "gasOut": {"Nitrogen": 0.58754, "Oxygen": 0.88132}, "solidOut": {"ItemRegolithPotassiumOxide": 0.55347}}
+]

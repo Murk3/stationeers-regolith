@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "language": "DE",
+  "gases": {
+    "regolith:liquid_sodium_chloride": {"name": "Geschmolzenes Natriumchlorid", "description": "Schmelze von Natriumchlorid, über 801 °C. Sie siedet bei etwa 1738 K zu Natriumchlorid-Dampf, der wieder zu ihr kondensiert. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Natriumchlorid-Kristallen. In einem Rohr nicht gefrieren lassen."},
+    "regolith:liquid_potassium_chloride": {"name": "Geschmolzenes Kaliumchlorid", "description": "Schmelze von Kaliumchlorid, über 771 °C. Sie siedet bei etwa 1710 K zu Kaliumchlorid-Dampf, der wieder zu ihr kondensiert. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Kaliumchlorid-Kristallen. In einem Rohr nicht gefrieren lassen."},
+    "regolith:potassium_chloride_vapour": {"name": "Kaliumchlorid-Dampf", "description": "Was die Schmelze von Kaliumchlorid bei sehr hoher Temperatur abgibt. Es kondensiert wieder zu ihr."},
+    "regolith:liquid_lithium_chloride": {"name": "Geschmolzenes Lithiumchlorid", "description": "Schmelze von Lithiumchlorid, über 610 °C. Sie siedet bei etwa 1656 K zu Lithiumchlorid-Dampf, der wieder zu ihr kondensiert. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Lithiumchlorid-Kristallen. In einem Rohr nicht gefrieren lassen."},
+    "regolith:lithium_chloride_vapour": {"name": "Lithiumchlorid-Dampf", "description": "Was die Schmelze von Lithiumchlorid bei sehr hoher Temperatur abgibt. Es kondensiert wieder zu ihr."},
+    "regolith:liquid_sodium_bromide": {"name": "Geschmolzenes Natriumbromid", "description": "Schmelze von Natriumbromid, über 747 °C. Sie siedet bei etwa 1684 K zu Natriumbromid-Dampf, der wieder zu ihr kondensiert. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Natriumbromid-Kristallen. In einem Rohr nicht gefrieren lassen."},
+    "regolith:sodium_bromide_vapour": {"name": "Natriumbromid-Dampf", "description": "Was die Schmelze von Natriumbromid bei sehr hoher Temperatur abgibt. Es kondensiert wieder zu ihr."},
+    "regolith:liquid_sodium_iodide": {"name": "Geschmolzenes Natriumiodid", "description": "Schmelze von Natriumiodid, über 660 °C. Sie siedet bei etwa 1576 K zu Natriumiodid-Dampf, der wieder zu ihr kondensiert. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Natriumiodid-Kristallen. In einem Rohr nicht gefrieren lassen."},
+    "regolith:sodium_iodide_vapour": {"name": "Natriumiodid-Dampf", "description": "Was die Schmelze von Natriumiodid bei sehr hoher Temperatur abgibt. Es kondensiert wieder zu ihr."},
+    "regolith:liquid_magnesium_chloride": {"name": "Geschmolzenes Magnesiumchlorid", "description": "Schmelze von Magnesiumchlorid, über 714 °C. Sie siedet bei etwa 1624 K zu Magnesiumchlorid-Dampf, der wieder zu ihr kondensiert. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Magnesiumchlorid-Kristallen. In einem Rohr nicht gefrieren lassen."},
+    "regolith:magnesium_chloride_vapour": {"name": "Magnesiumchlorid-Dampf", "description": "Was die Schmelze von Magnesiumchlorid bei sehr hoher Temperatur abgibt. Es kondensiert wieder zu ihr."},
+    "regolith:liquid_calcium_chloride": {"name": "Geschmolzenes Calciumchlorid", "description": "Schmelze von Calciumchlorid, über 772 °C. Sie siedet bei etwa 2208 K zu Calciumchlorid-Dampf, der wieder zu ihr kondensiert. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Calciumchlorid-Kristallen. In einem Rohr nicht gefrieren lassen."},
+    "regolith:calcium_chloride_vapour": {"name": "Calciumchlorid-Dampf", "description": "Was die Schmelze von Calciumchlorid bei sehr hoher Temperatur abgibt. Es kondensiert wieder zu ihr."},
+    "regolith:liquid_calcium_fluoride": {"name": "Geschmolzenes Calciumfluorid", "description": "Schmelze von Calciumfluorid, über 1418 °C. Sie siedet bei etwa 2806 K zu Calciumfluorid-Dampf, der wieder zu ihr kondensiert. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Calciumfluorid-Kristallen. In einem Rohr nicht gefrieren lassen."},
+    "regolith:calcium_fluoride_vapour": {"name": "Calciumfluorid-Dampf", "description": "Was die Schmelze von Calciumfluorid bei sehr hoher Temperatur abgibt. Es kondensiert wieder zu ihr."},
+    "regolith:liquid_sodium_hydroxide": {"name": "Geschmolzenes Natriumhydroxid", "description": "Schmelze von Natriumhydroxid, über 323 °C. Sie siedet bei etwa 1830 K zu Natriumhydroxid-Dampf, der wieder zu ihr kondensiert. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Natriumhydroxid-Kristallen. In einem Rohr nicht gefrieren lassen."},
+    "regolith:sodium_hydroxide_vapour": {"name": "Natriumhydroxid-Dampf", "description": "Was die Schmelze von Natriumhydroxid bei sehr hoher Temperatur abgibt. Es kondensiert wieder zu ihr."},
+    "regolith:liquid_lead_sulphide": {"name": "Geschmolzenes Bleisulfid", "description": "Schmelze von Bleisulfid, über 1113 °C. Sie siedet bei etwa 1590 K zu Bleisulfid-Dampf, der wieder zu ihr kondensiert. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Bleisulfid-Kristallen. In einem Rohr nicht gefrieren lassen."},
+    "regolith:lead_sulphide_vapour": {"name": "Bleisulfid-Dampf", "description": "Was die Schmelze von Bleisulfid bei sehr hoher Temperatur abgibt. Es kondensiert wieder zu ihr."},
+    "regolith:liquid_sodium_sulphate": {"name": "Geschmolzenes Natriumsulfat", "description": "Schmelze von Natriumsulfat, über 884 °C. Sie siedet nicht: über etwa 1473 K zerfällt sie in Natriumoxid, Schwefeldioxid und Sauerstoff. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Natriumsulfat-Kristallen."},
+    "regolith:liquid_potassium_sulphate": {"name": "Geschmolzenes Kaliumsulfat", "description": "Schmelze von Kaliumsulfat, über 1069 °C. Sie siedet nicht: über etwa 1473 K zerfällt sie in Kaliumoxid, Schwefeldioxid und Sauerstoff. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Kaliumsulfat-Kristallen."},
+    "regolith:liquid_lithium_sulphate": {"name": "Geschmolzenes Lithiumsulfat", "description": "Schmelze von Lithiumsulfat, über 859 °C. Sie siedet nicht: über etwa 1400 K zerfällt sie in Lithiumoxid, Schwefeldioxid und Sauerstoff. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Lithiumsulfat-Kristallen."},
+    "regolith:liquid_sodium_carbonate": {"name": "Geschmolzenes Natriumcarbonat", "description": "Schmelze von Natriumcarbonat, über 850 °C. Sie siedet nicht: über etwa 1573 K zerfällt sie in Natriumoxid und Kohlendioxid. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Natriumcarbonat-Kristallen."},
+    "regolith:liquid_lithium_carbonate": {"name": "Geschmolzenes Lithiumcarbonat", "description": "Schmelze von Lithiumcarbonat, über 720 °C. Sie siedet nicht: über etwa 1100 K zerfällt sie in Lithiumoxid und Kohlendioxid. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Lithiumcarbonat-Kristallen."},
+    "regolith:liquid_lithium_hydroxide": {"name": "Geschmolzenes Lithiumhydroxid", "description": "Schmelze von Lithiumhydroxid, über 471 °C. Sie siedet nicht: über etwa 900 K zerfällt sie in Lithiumoxid und Wasserdampf. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Lithiumhydroxid-Kristallen."},
+    "regolith:liquid_sodium_nitrate": {"name": "Geschmolzenes Natriumnitrat", "description": "Schmelze von Natriumnitrat, über 308 °C. Sie siedet nicht: über etwa 870 K zerfällt sie in Natriumnitrit und Sauerstoff. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Natriumnitrat-Kristallen."},
+    "regolith:liquid_potassium_nitrate": {"name": "Geschmolzenes Kaliumnitrat", "description": "Schmelze von Kaliumnitrat, über 334 °C. Sie siedet nicht: über etwa 870 K zerfällt sie in Kaliumnitrit und Sauerstoff. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Kaliumnitrat-Kristallen."},
+    "regolith:liquid_sodium_sulphide": {"name": "Geschmolzenes Natriumsulfid", "description": "Schmelze von Natriumsulfid, über 1172 °C. Sie siedet nicht: über etwa 1700 K zerfällt sie in Natriumdampf und Schwefeldampf. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Natriumsulfid-Kristallen."},
+    "regolith:liquid_sodium_silicate": {"name": "Geschmolzenes Natriumsilikat", "description": "Schmelze von Natriumsilikat, über 1089 °C. Sie siedet nicht: über etwa 1673 K zerfällt sie in Siliziumerz, Natriumdampf und Sauerstoff. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Natriumsilikat-Kristallen."},
+    "regolith:liquid_cryolite": {"name": "Geschmolzenes Kryolith", "description": "Schmelze von Kryolith, über 1012 °C. Sie siedet nicht: über etwa 1350 K zerfällt sie in Natriumfluorid und Natriumtetrafluoroaluminat-Dampf. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Kryolith-Kristallen."},
+    "regolith:liquid_vanadium_pentoxide": {"name": "Geschmolzenes Vanadiumpentoxid", "description": "Schmelze von Vanadiumpentoxid, über 675 °C. Sie siedet nicht: über etwa 1350 K zerfällt sie in Vanadiumtetroxid und Sauerstoff. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Vanadiumpentoxid-Kristallen."},
+    "regolith:liquid_iron_sulphide": {"name": "Geschmolzenes Eisensulfid", "description": "Schmelze von Eisensulfid, über 1190 °C. Sie siedet nicht: über etwa 1650 K zerfällt sie in Eisenschwamm und Schwefeldampf. In einem Raum oder auf dem Boden abgekühlt, erstarrt sie wieder zu Eisensulfid-Kristallen."},
+    "regolith:sodium_vapour": {"name": "Natriumdampf", "description": "Natrium, bei sehr hoher Temperatur abgegeben, wenn Natriumsulfid zerfällt. Es kondensiert im Spiel noch nicht."},
+    "regolith:sodium_tetrafluoroaluminate_vapour": {"name": "Natriumtetrafluoroaluminat-Dampf", "description": "Was Kryolith über etwa 1350 K beim Zerfall abgibt; zurück bleibt Natriumfluorid. Es kondensiert im Spiel nicht."},
+    "regolith:alcohol_vapour": {"name": "Alkoholdampf", "description": "Das, wozu Alkohol verdampft. Er kondensiert wieder zu flüssigem Alkohol und brennt wie dieser. Das Grundspiel macht aus verdampfendem Alkohol Methan."},
+    "regolith:sodium_chloride_vapour": {"name": "Natriumchloriddampf", "description": "Das, wozu geschmolzenes Salz bei sehr hohen Temperaturen siedet. Er kondensiert wieder zu Salzschmelze. Das Grundspiel macht aus siedendem Salz Schadstoff."},
+    "regolith:sodium_chlorate_solution": {"name": "Natriumchloratlösung", "description": "Daraus wird Bleiche, wenn sie heiß zerfällt, neben Salz; außerdem im Gasabsorber aus Chlor und heißer Natronlauge hergestellt. Der Kristallisator trocknet sie zu Natriumchlorat. Ein Electrolyzer macht sie auch ab 40 C aus Salzsole und Wasser. Unter 255 K gefriert es zu Eis."},
+    "regolith:sodium_perchlorate_solution": {"name": "Natriumperchlorat-Lösung", "description": "Daraus wird Natriumchlorat-Lösung im Elektrolyseur, wobei Wasserstoff frei wird. Der Kristallisator trocknet sie zu Natriumperchlorat. Giftig für Pflanzen. Unter 239 K gefriert es zu Eis."},
+    "regolith:lithium_hydroxide_solution": {"name": "Lithiumhydroxid-Lösung", "description": "Ätzende Lösung von Lithiumhydroxid. Der Kristallisator trocknet sie zu Lithiumhydroxid-Monohydrat. Unter 255 K gefriert es zu Eis."},
+    "regolith:liquid_metaphosphoric_acid": {"name": "Metaphosphorsäure", "description": "Eine zähe Schmelze der am stärksten entwässerten Phosphorsäure, über 590 K gebildet. Flüssiges Wasser macht sie bei niedrigerer Temperatur über Pyrophosphorsäure wieder rückgängig. Unter 315,5 K gefriert es zu Eis."},
+    "regolith:liquid_pyrophosphoric_acid": {"name": "Pyrophosphorsäure", "description": "Zwei verbundene Moleküle Phosphorsäure, nach Abgabe eines Wassers über 486 K. Über 590 K gibt sie weiteres Wasser ab und wird zu Metaphosphorsäure. Flüssiges Wasser macht sie bei niedrigerer Temperatur wieder zu Phosphorsäure. Unter 344,7 K gefriert es zu Eis."},
+    "regolith:liquid_phosphoric_acid": {"name": "Phosphorsäure", "description": "Reine Phosphorsäure, durch Aufschluss von Apatit mit Schwefelsäure im Laugungstank gewonnen, den sie zusammen mit Wasser verlässt. Der Phosphor des Düngers. Sie siedet nicht: das Wasser verdampft und die Säure bleibt. Über 486 K gibt sie Wasser ab und wird zu Pyrophosphorsäure. Unter 315,5 K gefriert es zu Eis."},
+    "regolith:hydroiodic_acid": {"name": "Iodwasserstoffsäuredampf", "description": "Verdampfte Iodwasserstoffsäure: Iodwasserstoff und Wasser zusammen, im Verhältnis der 57-prozentigen Säure. Er kondensiert wieder zur Säure. Beim Einatmen giftig und pflanzenschädlich. Unter 250 K gefriert es zu Eis."},
+    "regolith:nitric_oxide": {"name": "Stickstoffmonoxid", "description": "Giftiges Gas aus Ammoniak, das in einem Katalysatorkonverter über Kobalterz verbrannt wird. Mit Sauerstoff und Wasser wird es im Gasabsorber zu Salpetersäure. Unter 109,5 K gefriert es zu Eis."},
+    "regolith:liquid_nitric_oxide": {"name": "Flüssiges Stickstoffmonoxid", "description": "In großer Kälte kondensiertes Stickstoffmonoxid. Unter 109,5 K gefriert es zu Eis."},
+    "regolith:nitrogen_dioxide": {"name": "Stickstoffdioxid", "description": "Giftiges rotbraunes Gas: Stickstoffmonoxid, das Sauerstoff aufgenommen hat, oder die Dämpfe heißer Nitrate und der Salpetersäure. Mit Stickstoffmonoxid und Lauge oder Soda ergibt es Natriumnitrit; allein ergibt es Nitrit und Nitrat. Unter 294 K kondensiert es. Unter 261,9 K gefriert es zu Eis."},
+    "regolith:liquid_nitrogen_dioxide": {"name": "Flüssiges Stickstoffdioxid", "description": "Durch Kälte kondensiertes Stickstoffdioxid; in Wirklichkeit überwiegend Distickstofftetroxid, was ein Modell mit nur einem Stoff nicht zeigt. Unter 261,9 K gefriert es zu Eis."},
+    "regolith:liquid_calcium_chloride_hydrate": {"name": "Geschmolzenes Calciumchlorid-Hexahydrat", "description": "In seinem eigenen Wasser geschmolzenes Calciumchlorid-Hexahydrat, über 29 °C. Beim Abkühlen erstarrt es wieder zu Kristallen, mit Wasser wird es zu Calciumchloridlösung, und über 200 °C dampft es zu wasserfreiem Calciumchlorid ein."},
+    "regolith:calcium_hypochlorite_solution": {"name": "Calciumhypochlorit-Lösung", "description": "Bleichlauge mit Calcium: in Wasser gelöster Chlorkalk, oder Chlor in Löschkalk und Wasser. Sie tut, was Bleichlauge tut. Ab 343 K zerfällt sie langsam zu Calciumchlorat und Calciumchlorid. Schadet Pflanzen. Unter 222 K gefriert es zu Eis."},
+    "regolith:calcium_chlorate_solution": {"name": "Calciumchlorat-Lösung", "description": "Das, wozu heiße Calciumhypochlorit-Lösung zerfällt. Der Kristallisator trocknet sie zu Calciumchlorat. Schadet Pflanzen. Unter 246 K gefriert es zu Eis."},
+    "regolith:sulphurous_acid_solution": {"name": "Schweflige Säure", "description": "Im Gasabsorber in Wasser gelöstes Schwefeldioxid. Über 343 K gibt sie das Gas wieder ab. Mit Sauerstoff über Cobalt wird sie zu Schwefelsäure, und sie zerstört Bleichlauge. Unter 271 K gefriert es zu Eis."},
+    "regolith:liquid_calcium_nitrate": {"name": "Geschmolzenes Calciumnitrat-Tetrahydrat", "description": "Calciumnitratkristalle, über 43 °C im eigenen Kristallwasser geschmolzen. Wasser macht daraus sofort Lösung; in einem Raum oder am Boden abgekühlt, erstarrt es wieder zu Kristallen. Über 405 K kocht in einem Raum, am Boden oder im Ofen das Wasser aus, zurück bleibt wasserfreies Calciumnitrat."},
+    "regolith:liquid_ammonium_nitrate": {"name": "Geschmolzenes Ammoniumnitrat", "description": "WARNUNG: HEISS EXPLOSIV. Ammoniumnitrat, über 170 °C geschmolzen. Es zersetzt sich, wo immer es ist: ab 480 K langsam zu Lachgas und Dampf, ab 570 K schlagartig zu Stickstoff, Sauerstoff und Dampf, was Rohre, Tanks und Kanister bersten lässt. Wasser macht daraus Lösung; in einem Raum oder am Boden abgekühlt, erstarrt es wieder zu Kristallen."},
+    "regolith:calcium_nitrate_solution": {"name": "Calciumnitratlösung", "description": "In Salpetersäure gelöster Kalkstein. Im Kristallisator eingekocht ergibt sie Calciumnitrat, Stickstoffdünger für Pflanzen. Unter 244 K gefriert es zu Eis."},
+    "regolith:sulphur_dioxide": {
+      "name": "Schwefeldioxid",
+      "description": "Ein farbloses, stechend riechendes Gas, das beim Verbrennen von Schwefel oder beim Rösten von Sulfidmineralen entsteht. Es wird in einer Kalkmilch als Gips ausgewaschen. Heiß gemischtes Marscrete gibt beim Aushärten ebenfalls etwas davon ab. Unter 197,7 K gefriert es zu Eis."
+    },
+    "regolith:liquid_sulphur_dioxide": {
+      "name": "Flüssiges Schwefeldioxid",
+      "description": "Die kondensierte, unter Druck stehende Phase von Schwefeldioxid. Beim Freisetzen verdampft es zu einem giftigen Gas. Unter 197,7 K gefriert es zu Eis."
+    },
+    "regolith:hydrogen_sulphide": {
+      "name": "Schwefelwasserstoff",
+      "description": "Ein übelriechendes, brennbares, hochgiftiges Gas, das entsteht, wenn Sulfidminerale auf Wasserstoff treffen. Es verbrennt zu Schwefeldioxid und Dampf. Heiß gemischtes Marscrete gibt beim Aushärten Spuren davon ab. Unter 187,7 K gefriert es zu Eis."
+    },
+    "regolith:liquid_hydrogen_sulphide": {
+      "name": "Flüssiger Schwefelwasserstoff",
+      "description": "Die kryogene flüssige Phase von Schwefelwasserstoff. Sie verdampft zu einem giftigen, brennbaren Gas. Unter 187,7 K gefriert es zu Eis."
+    },
+    "regolith:sulphur_vapour": {
+      "name": "Schwefel",
+      "description": "Heißer elementarer Schwefel als Gas. Er kondensiert zu flüssigem Schwefel, erstarrt zu gelben Schwefelbrocken und verbrennt zu Schwefeldioxid."
+    },
+    "regolith:liquid_sulphur": {
+      "name": "Flüssiger Schwefel",
+      "description": "Geschmolzener elementarer Schwefel. Er erstarrt unter etwa 115 °C zu Schwefelbrocken und ist das Bindemittel für Marscrete."
+    },
+    "regolith:sodium_chloride_solution": {
+      "name": "Natriumchlorid-Lösung",
+      "description": "Gesättigte Salzsole. Koche sie in einem Kristallisator ein, um das Salz zurückzubekommen; reines Wasser im selben Rohr verdünnt sie. Unter 252 K gefriert es zu Eis."
+    },
+    "regolith:magnesium_sulphate_solution": {
+      "name": "Magnesiumsulfat-Lösung",
+      "description": "Gesättigte Sole aus Bittersalz. Das Salz kristallisiert aus, wenn das Wasser abgekocht wird. Unter 269 K gefriert es zu Eis."
+    },
+    "regolith:perchlorate_solution": {
+      "name": "Calciumperchlorat-Lösung",
+      "description": "Gesättigte Calciumperchlorat-Sole. Giftig beim Trinken; die Salze kristallisieren aus, wenn das Wasser abgekocht wird. Unter 198 K gefriert es zu Eis."
+    },
+    "regolith:aluminium_chloride_solution": {
+      "name": "Aluminiumchlorid-Lösung",
+      "description": "Aluminium, durch Salzsäure aus kalziniertem Ton oder Anorthit ausgelaugt. Koche sie in einem Kristallisator zu Aluminiumchlorid-Hexahydrat ein, das zu Tonerde geröstet wird. Unter 214 K gefriert es zu Eis."
+    },
+    "regolith:calcium_chloride_solution": {
+      "name": "Calciumchlorid-Lösung",
+      "description": "Calciumchlorid aus dem Auslaugen von Anorthit mit Salzsäure. Koche sie in einem Kristallisator zu Calciumchlorid-Hexahydrat ein. Unter 222 K gefriert es zu Eis."
+    },
+    "regolith:sodium_carbonate_solution": {
+      "name": "Natriumcarbonat-Lösung",
+      "description": "Soda, mit Wasser in einem Laugungsbehälter aus Rohsoda ausgelaugt. Koche sie in einem Kristallisator zu Natriumcarbonat-Monohydrat ein, das ein Brennofen zu Soda trocknet. Unter 271 K gefriert es zu Eis."
+    },
+    "regolith:aluminium_sulphate_solution": {
+      "name": "Aluminiumsulfat-Lösung",
+      "description": "Aluminium, durch Schwefelsäure aus kalziniertem Ton ausgelaugt. Koche sie in einem Kristallisator zu Aluminiumsulfat-Kristallen ein, die ein Brennofen zu Tonerde und Schwefeldioxid röstet. Unter 257 K gefriert es zu Eis."
+    },
+    "regolith:potassium_sulphate_solution": {
+      "name": "Kaliumsulfat-Lösung",
+      "description": "Das Kali, das mit Wasser aus geröstetem Alunit ausgelaugt wird, wobei die Tonerde zurückbleibt. Koche sie in einem Kristallisator zu Kaliumsulfat ein. Unter 271 K gefriert es zu Eis."
+    },
+    "regolith:phosphoric_acid_solution": {
+      "name": "Phosphorsäurelösung (alt)",
+      "description": "Die Phosphorsäurelösung früherer Versionen. Sie wird zu Phosphorsäure und Wasser. Unter 188 K gefriert es zu Eis."
+    },
+    "regolith:sodium_sulphate_solution": {
+      "name": "Natriumsulfat-Lösung",
+      "description": "Die Soda, die in Lösung bleibt, wenn Albit mit Schwefelsäure aufgeschlossen wird. Koche sie in einem Kristallisator zu Natriumsulfat ein, dem Beginn des Leblanc-Verfahrens. Unter 272 K gefriert es zu Eis."
+    },
+    "regolith:potassium_nitrate_solution": {
+      "name": "Kaliumnitrat-Lösung",
+      "description": "Salpeter, in einem Laugungsbehälter aus Kalisalpeter gelöst. Koche sie in einem Kristallisator ein, um das Salz zurückzubekommen. Unter 270 K gefriert es zu Eis."
+    },
+    "regolith:potassium_chloride_solution": {
+      "name": "Kaliumchlorid-Lösung",
+      "description": "Kali, in einem Laugungsbehälter aus Sylvin gelöst. Koche sie in einem Kristallisator ein, um das Salz zurückzubekommen. Unter 262 K gefriert es zu Eis."
+    },
+    "regolith:monoammonium_phosphate_solution": {
+      "name": "Monoammoniumphosphat-Lösung",
+      "description": "Phosphorsäure-Lösung, in einem Gasabsorber mit einem Ammoniak neutralisiert. Koche sie in einem Kristallisator zu Monoammoniumphosphat ein, einem Dünger. Unter 269 K gefriert es zu Eis."
+    },
+    "regolith:diammonium_phosphate_solution": {
+      "name": "Diammoniumphosphat-Lösung",
+      "description": "Phosphorsäure-Lösung, in einem Gasabsorber mit zwei Ammoniak neutralisiert. Koche sie in einem Kristallisator zu Diammoniumphosphat ein, dem üblichen Dünger. Unter 267 K gefriert es zu Eis."
+    },
+    "regolith:sodium_hydroxide_solution": {
+      "name": "Natriumhydroxid-Lösung",
+      "description": "Ätznatron, in einem Laugungsbehälter aus Natriumhydroxid gelöst (eine gesättigte Lösung, etwa zur Hälfte Ätznatron). Ätzend. Koche sie in einem Kristallisator zum Feststoff ein oder führe sie in einen Gasabsorber für Chlor, Kohlendioxid und Schwefeldioxid. Unter 278 K gefriert es zu Eis."
+    },
+    "regolith:bleach_solution": {
+      "name": "Bleichlauge",
+      "description": "Natriumhypochlorit und Salz in Wasser, hergestellt durch Einleiten von Chlor in Ätznatron in einem Gasabsorber. Ätzend, und mit Säure setzt sie Chlor frei. Beim Kochen entweicht nur das Wasser. Ein Electrolyzer macht sie auch unter 40 C aus Salzsole und Wasser. Unter 243 K gefriert es zu Eis."
+    },
+    "regolith:sodium_aluminate_solution": {
+      "name": "Natriumaluminat-Lösung",
+      "description": "Die alkalische Lauge aus dem Auslaugen von Sinter mit Sodalösung in einem Laugungsbehälter. In einem Fällungstank unter 360 K fällt sie mit Wasser und mit Kohlendioxid am Gaseingang feuchtes Aluminiumhydroxid aus und gibt die Soda zurück. Unter 258 K gefriert es zu Eis."
+    },
+    "regolith:magnesium_chloride_solution": {
+      "name": "Magnesiumchlorid-Lösung",
+      "description": "Magnesiumchlorid aus dem Auslaugen von Olivin oder Serpentin mit Salzsäure oder aus dem Lösen von Bischofit. Koche sie in einem Kristallisator zu Bischofit ein. Unter 257 K gefriert es zu Eis."
+    },
+    "regolith:ammonium_nitrate_solution": {"name": "Ammoniumnitratlösung", "description": "In Wasser gelöstes Ammoniumnitrat, ein Stickstoffdünger. Die Hälfte seines Stickstoffs ist Ammonium, das Pflanzen in größerer Menge schadet; daher ist es nur eine kleine Ergänzung neben einem anderen Stickstoffsalz. Im Kristallisator eingedampft ergibt sie Ammoniumnitrat. Unter 256 K gefriert es zu Eis."},
+    "regolith:sodium_nitrate_solution": {"name": "Natriumnitratlösung", "description": "Mit Lauge oder Soda neutralisierte Salpetersäure. Stickstoffnahrung für Pflanzen. Im Kristallisator eingedampft ergibt sie Natriumnitrat. Unter 255 K gefriert es zu Eis."},
+    "regolith:monosodium_phosphate_solution": {"name": "Mononatriumphosphatlösung", "description": "Phosphorsäure mit einem Anteil Natronlauge. Phosphornahrung für Pflanzen. Mehr Lauge macht Dinatriumphosphat daraus. Unter 263 K gefriert es zu Eis."},
+    "regolith:disodium_phosphate_solution": {"name": "Dinatriumphosphatlösung", "description": "Phosphorsäure mit zwei Anteilen Natronlauge. Phosphornahrung für Pflanzen. Wenig Salz auf viel Wasser. Unter 273 K gefriert es zu Eis."},
+    "regolith:trisodium_phosphate_solution": {"name": "Trinatriumphosphatlösung", "description": "Phosphorsäure mit drei Anteilen Natronlauge. Stark alkalisch. Säure führt sie zurück zu Di- und Mononatriumphosphat. Unter 272 K gefriert es zu Eis."},
+    "regolith:sodium_iodide_solution": {"name": "Natriumiodidlösung", "description": "Mit Lauge oder Soda neutralisierte Iodwasserstoffsäure. Im Kristallisator eingedampft ergibt sie Natriumiodid. Unter 260 K gefriert es zu Eis."},
+    "regolith:sodium_sulphite_solution": {"name": "Natriumsulfitlösung", "description": "Mit Lauge oder Soda neutralisierte schweflige Säure. Jede starke Säure treibt das giftige Schwefeldioxid wieder aus. Unter 270 K gefriert es zu Eis."},
+    "regolith:sodium_metavanadate_solution": {"name": "Natriummetavanadatlösung", "description": "In Wasser gelöstes Natriummetavanadat, aus geröstetem Vanadiumerz ausgelaugt. Mit Ammoniumsulfat fällt man Ammoniummetavanadat aus; im Kristallisator eingekocht gibt es Natriummetavanadat. Vanadiumverbindungen sind giftig. Unter 270 K gefriert es zu Eis."},
+    "regolith:sodium_nitrite_solution": {"name": "Natriumnitritlösung", "description": "In Wasser gelöstes Natriumnitrit. Mit einem Ammoniumsalz und etwas Säure gibt es Stickstoffgas ab. Im Kristallisator eingekocht gibt es Natriumnitrit. Nitrite sind giftig. Unter 254 K gefriert es zu Eis."},
+    "regolith:lithium_chloride_solution": {"name": "Lithiumchloridlösung", "description": "Mit Lithiumhydroxid oder -carbonat neutralisierte Salzsäure. Mit Sodalösung im Fällungstank fällt Lithiumcarbonat aus. Unter 253 K gefriert es zu Eis."},
+    "regolith:ammonium_sulphate_solution": {"name": "Ammoniumsulfatlösung", "description": "Schwefelsäure mit Ammoniak. Stickstoffnahrung, ganz als Ammonium, das Pflanzen in Menge schadet. Im Kristallisator eingedampft ergibt sie Ammoniumsulfat. Unter 254 K gefriert es zu Eis."},
+    "regolith:ammonium_chloride_solution": {
+      "name": "Ammoniumchlorid-Lösung",
+      "description": "Die Mutterlauge des Solvay-Verfahrens, aus Sole, Ammoniak und Kohlendioxid in einem Gasabsorber oder aus gelöstem Salmiak. Koche sie in einem Kristallisator zu Ammoniumchlorid ein, das mit Branntkalk erhitzt das Ammoniak zurückgibt. Unter 257 K gefriert es zu Eis."
+    },
+    "regolith:sodium_bicarbonate_solution": {
+      "name": "Natriumhydrogencarbonat-Lösung",
+      "description": "Natriumhydrogencarbonat in Wasser gelöst: etwa 9,6 g je 100 g. Das ist das Hydrogencarbonat, das die kalte Wäsche eines Bandfilters mitnimmt. Unter 271 K gefriert es zu Eis."
+    },
+    "regolith:sulphuric_acid": {
+      "name": "Schwefelsäuredampf",
+      "description": "Schwefelsäure als heißer Dampf, in der Säureanlage hergestellt. Er kondensiert in einem kühleren Rohr oder einer Kondensationskammer zu flüssiger Säure. Unter 283,5 K gefriert es zu Eis."
+    },
+    "regolith:liquid_sulphuric_acid": {
+      "name": "Schwefelsäure",
+      "description": "Konzentrierte Schwefelsäure. Ätzend und giftig, wenn sie verdampft. Dient zur Herstellung von Salzsäure und Flusssäure. Unter 283,5 K gefriert es zu Eis. Ein Electrolyzer macht sie aus Schwefeldioxid und Wasser."
+    },
+    "regolith:titanium_tetrachloride": {
+      "name": "Titantetrachlorid-Dampf",
+      "description": "Ein schwerer, rauchender Dampf aus dem Chlorieren von Rutil. Er kondensiert unter etwa 409 K. Kondensiere ihn in einer Kondensationskammer und lasse die Flüssigkeit dann in einer Kroll-Retorte mit Magnesium zu Titan reagieren. Unter 249 K gefriert es zu Eis."
+    },
+    "regolith:liquid_titanium_tetrachloride": {
+      "name": "Titantetrachlorid",
+      "description": "Farblose rauchende Flüssigkeit, die mit Wasser zu Salzsäure reagiert. Das Zwischenprodukt von Titanmetall. Unter 249 K gefriert es zu Eis."
+    },
+    "regolith:ammonia": {
+      "name": "Ammoniak",
+      "description": "Ein stechendes, farbloses, giftiges Gas, hergestellt aus Stickstoff und Wasserstoff über einem Eisenkatalysator bei hohem Druck oder durch Erhitzen von Ammoniumsalzen. Es löst sich in Wasser, kondensiert bei mäßigem Druck und brennt in Sauerstoff. Es ist der Beginn der Dünger- und Salpetersäurekette. Unter 195,4 K gefriert es zu Eis."
+    },
+    "regolith:liquid_ammonia": {
+      "name": "Flüssiges Ammoniak",
+      "description": "Die kondensierte Phase von Ammoniak. Beim Freisetzen verdampft es zu einem giftigen Gas. Unter 195,4 K gefriert es zu Eis."
+    },
+    "regolith:ammonia_solution": {"name": "Ammoniaklösung", "description": "Ammoniak in Wasser gelöst, so wie es entsteht zu 30 Gewichtsprozent; Wasser in derselben Leitung verdünnt sie (20 % ist eine schwächere Lösung). Sie siedet nicht. Erhitzt gibt sie Ammoniakgas ab und wird schwächer; trifft kaltes Ammoniakgas auf sie, löst es sich wieder und gibt etwa 32 kJ je Mol ab. Unter etwa 189 K (interpoliert, nicht gemessen) gefriert sie zu Eis."},
+    "regolith:nitric_acid": {
+      "name": "Salpetersäuredampf",
+      "description": "Ätzender, giftiger Dampf aus mit Schwefelsäure erhitztem Kalisalpeter. Er kondensiert zu Salpetersäure, einem Oxidationsmittel und dem Stoff für Sprengstoffe und Dünger. Unter 231,6 K gefriert es zu Eis."
+    },
+    "regolith:liquid_nitric_acid": {
+      "name": "Salpetersäure",
+      "description": "Die kondensierte Phase von Salpetersäure: ein starkes, ätzendes Oxidationsmittel. Unter 231,6 K gefriert es zu Eis."
+    },
+    "regolith:sodium_bromide_solution": {
+      "name": "Natriumbromid-Lösung",
+      "description": "Natriumbromid, in einem Laugungsbehälter aus Natriumbromid gelöst. Chlorgas im Gasabsorber macht daraus Brom und Natriumchlorid-Lösung. Unter 245 K gefriert es zu Eis."
+    },
+    "regolith:hydroiodic_acid_solution": {
+      "name": "Iodwasserstoffsäure",
+      "description": "Die konzentrierte Säure, 57 Prozent Iodwasserstoff in Wasser, die bei 101 kPa unverändert bei etwa 400 K siedet. Sie entsteht, wenn eine bemessene Menge Schwefeldioxid im Gasabsorber Lautarit reduziert, und ist das Iodid, das später frischen Lautarit zu Iod macht. Aus einer schwächeren Mischung verdampft zuerst das Wasser. Unter 250 K gefriert es zu Eis."
+    },
+    "regolith:calcium_iodate_solution": {
+      "name": "Calciumiodat-Lösung",
+      "description": "In einem Laugungsbehälter gelöster Lautarit. Calciumiodat löst sich kaum, daher ist die Lösung dünn: etwa 42 Liter Wasser tragen jedes 100-g-Stück. Ein Gasabsorber macht daraus Iodwasserstoffsäure und dann Iod und gibt das Wasser zurück. Unter 273 K gefriert es zu Eis."
+    },
+    "regolith:lithium_sulphate_solution": {
+      "name": "Lithiumsulfat-Lösung",
+      "description": "Lithiumsulfat in Wasser gelöst, etwa 35 g je 100 g Wasser. Gib in einem Fällungstank heiß Natriumcarbonat-Lösung zu, um Lithiumcarbonat auszufällen. Unter 250 K gefriert es zu Eis."
+    },
+    "regolith:lithium_carbonate_solution": {
+      "name": "Lithiumcarbonat-Lösung",
+      "description": "Lithiumcarbonat in Wasser gelöst: sehr verdünnt, etwa 1,3 g je 100 g. Das ist das Lithium, das in der Mutterlauge eines Fällungstanks gelöst bleibt und das die heiße Wäsche eines Bandfilters mitnimmt. Unter 272 K gefriert es zu Eis."
+    },
+    "regolith:hydrogen_peroxide": {
+      "name": "Wasserstoffperoxid",
+      "description": "Der Dampf von Wasserstoffperoxid, aus der Flüssigkeit verdampft. Beim Abkühlen oder Verdichten kondensiert er wieder. Beim Einatmen giftig und pflanzenschädlich. Unter 272,7 K gefriert es zu Eis. WARNUNG: entzündet sich sofort, wenn es auf Hydrazin trifft."
+    },
+    "regolith:liquid_hydrogen_peroxide": {
+      "name": "Flüssiges Wasserstoffperoxid",
+      "description": "Reines Wasserstoffperoxid. Der Gasabsorber stellt es aus Natriumperoxid und kalter Schwefelsäure her, mit Wasser auf etwa 30 Prozent gemischt. Das Wasser verdampft zuerst, das Peroxid bleibt zurück. Mit Silbererz im Behälter des Absorbers zerfällt es zu Wasser und Sauerstoff. In Wasser schadet es Pflanzen. Unter 272,7 K gefriert es zu Eis. WARNUNG: entzündet sich sofort, wenn es auf Hydrazin trifft."
+    }
+  }
+}

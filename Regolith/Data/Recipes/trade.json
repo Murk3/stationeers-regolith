@@ -1,0 +1,2734 @@
+{
+ "offersPerVisit": 15,
+ "slots": [
+  "BasicTrader",
+  "MediumTrader",
+  "LargeTrader"
+ ],
+ "traders": [
+  {
+   "id": "RegolithMineralsTrader",
+   "weight": 0.5,
+   "items": [
+    {
+     "prefab": "ItemRegolithTailings",
+     "sell": 0.05,
+     "buy": 0.04,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSoilBag",
+     "sell": 0.2,
+     "buy": 0.15,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithClay",
+     "sell": 0.4,
+     "buy": 0.32,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPozzolan",
+     "sell": 0.4,
+     "buy": 0.32,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithWetLimestone",
+     "sell": 10.4,
+     "buy": 8.3,
+     "sells": false,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithWetGypsum",
+     "sell": 5.03,
+     "buy": 4.0,
+     "sells": false,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLimestone",
+     "sell": 0.5,
+     "buy": 0.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSoilCan",
+     "sell": 7.18,
+     "buy": 5.7,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithAlbite",
+     "sell": 0.5,
+     "buy": 0.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithOrthoclase",
+     "sell": 0.5,
+     "buy": 0.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAugite",
+     "sell": 0.5,
+     "buy": 0.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithOrthopyroxene",
+     "sell": 0.5,
+     "buy": 0.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithOlivine",
+     "sell": 0.6,
+     "buy": 0.48,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSerpentine",
+     "sell": 0.6,
+     "buy": 0.48,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithGypsum",
+     "sell": 0.6,
+     "buy": 0.48,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithBassanite",
+     "sell": 0.7,
+     "buy": 0.56,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAnhydrite",
+     "sell": 0.7,
+     "buy": 0.56,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAnorthite",
+     "sell": 0.8,
+     "buy": 0.64,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithDolomite",
+     "sell": 0.8,
+     "buy": 0.64,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMagnesite",
+     "sell": 1,
+     "buy": 0.62,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithJarosite",
+     "sell": 1,
+     "buy": 0.8,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithEpsomite",
+     "sell": 1,
+     "buy": 0.77,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMethaneClathrate",
+     "sell": 1,
+     "buy": 0.8,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAlunite",
+     "sell": 1.2,
+     "buy": 0.96,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithKieserite",
+     "sell": 1.2,
+     "buy": 0.96,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAmmoniaHydrate",
+     "sell": 1.2,
+     "buy": 0.96,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithBischofite",
+     "sell": 1.5,
+     "buy": 0.71,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithNativeSulphur",
+     "sell": 1.5,
+     "buy": 1.2,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPerchlorate",
+     "sell": 1.5,
+     "buy": 1.2,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSylvite",
+     "sell": 2,
+     "buy": 1.6,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithNiter",
+     "sell": 2,
+     "buy": 1.6,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithBorax",
+     "sell": 2,
+     "buy": 1.6,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithApatite",
+     "sell": 2,
+     "buy": 1.6,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithFluorite",
+     "sell": 2,
+     "buy": 1.6,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCryolite",
+     "sell": 3,
+     "buy": 2.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLautarite",
+     "sell": 3,
+     "buy": 2.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithHalite",
+     "sell": 4,
+     "buy": 3.2,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPyrite",
+     "sell": 1,
+     "buy": 0.8,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithTroilite",
+     "sell": 1,
+     "buy": 0.8,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPyrrhotite",
+     "sell": 1,
+     "buy": 0.8,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMarcasite",
+     "sell": 1,
+     "buy": 0.8,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithGreigite",
+     "sell": 1,
+     "buy": 0.8,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMagnetite",
+     "sell": 1,
+     "buy": 0.8,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSiderite",
+     "sell": 1,
+     "buy": 0.8,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithChalcopyrite",
+     "sell": 1.2,
+     "buy": 0.96,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMalachite",
+     "sell": 1.2,
+     "buy": 0.96,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithBornite",
+     "sell": 1.4,
+     "buy": 1.12,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithNiningerite",
+     "sell": 1.5,
+     "buy": 1.2,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithIlmenite",
+     "sell": 2,
+     "buy": 1.6,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSphalerite",
+     "sell": 2,
+     "buy": 1.6,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithGalena",
+     "sell": 2.5,
+     "buy": 2.0,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithRutile",
+     "sell": 2.5,
+     "buy": 2.0,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPentlandite",
+     "sell": 3,
+     "buy": 2.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSpodumene",
+     "sell": 3,
+     "buy": 2.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithVanadiferousMagnetite",
+     "sell": 3,
+     "buy": 2.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    }
+   ]
+  },
+  {
+   "id": "RegolithChemicalsTrader",
+   "items": [
+    {
+     "prefab": "ItemRegolithCalcinedClay",
+     "sell": 0.69,
+     "buy": 0.55,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithQuicklime",
+     "sell": 1.3,
+     "buy": 1.04,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPlaster",
+     "sell": 1.11,
+     "buy": 0.89,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCalciumSulphide",
+     "sell": 9.25,
+     "buy": 7.4,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSlakedLime",
+     "sell": 1.42,
+     "buy": 1.14,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSpongeIron",
+     "sell": 2.05,
+     "buy": 1.64,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithGlaubersSalt",
+     "sell": 22.5,
+     "buy": 18,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCalciumChloride",
+     "sell": 0.89,
+     "buy": 0.71,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithClinker",
+     "sell": 1.67,
+     "buy": 1.34,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMagnesia",
+     "sell": 3.14,
+     "buy": 2.5,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMagnesiumSulphate",
+     "sell": 1.52,
+     "buy": 1.22,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMagnesiumHydroxychloride",
+     "sell": 5.94,
+     "buy": 4.8,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithRoastedAlunite",
+     "sell": 3.09,
+     "buy": 2.5,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPortlandCement",
+     "sell": 2.32,
+     "buy": 1.86,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCalciumChlorideAnhydrous",
+     "sell": 1.42,
+     "buy": 1.14,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithZincOxide",
+     "sell": 4.0,
+     "buy": 3.2,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithBlackAsh",
+     "sell": 5.54,
+     "buy": 4.4,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAluminateSinter",
+     "sell": 1.6,
+     "buy": 1.28,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithBetaSpodumene",
+     "sell": 4.68,
+     "buy": 3.7,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithRoastedSpodumene",
+     "sell": 5.91,
+     "buy": 4.7,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithRoastedVanadiumOre",
+     "sell": 4.67,
+     "buy": 3.7,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithWetSodiumBicarbonate",
+     "sell": 4.04,
+     "buy": 3.2,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCrudeSodiumBicarbonate",
+     "sell": 5.81,
+     "buy": 4.6,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumBicarbonateFilterCake",
+     "sell": 5.81,
+     "buy": 4.6,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithWetAluminiumHydroxide",
+     "sell": 17.7,
+     "buy": 14,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithWetCausticAluminiumHydroxide",
+     "sell": 17.7,
+     "buy": 14,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCrudeAluminiumHydroxide",
+     "sell": 25.4,
+     "buy": 20,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCrudeCausticAluminiumHydroxide",
+     "sell": 25.5,
+     "buy": 20,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAluminiumHydroxideFilterCake",
+     "sell": 25.4,
+     "buy": 20,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithWetLithiumCarbonate",
+     "sell": 7.32,
+     "buy": 5.9,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithWetChlorideLithiumCarbonate",
+     "sell": 7.39,
+     "buy": 5.9,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithWetAmmoniumMetavanadate",
+     "sell": 546.0,
+     "buy": 437,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCrudeLithiumCarbonate",
+     "sell": 10.5,
+     "buy": 8.4,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCrudeChlorideLithiumCarbonate",
+     "sell": 6,
+     "buy": 4.8,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCrudeAmmoniumMetavanadate",
+     "sell": 784.0,
+     "buy": 627,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLithiumCarbonateFilterCake",
+     "sell": 10.5,
+     "buy": 8.4,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAmmoniumMetavanadateFilterCake",
+     "sell": 784.0,
+     "buy": 627,
+     "sells": false,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumBicarbonate",
+     "sell": 8.35,
+     "buy": 6.7,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumCarbonateMonohydrate",
+     "sell": 6.2,
+     "buy": 5.0,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumSulphate",
+     "sell": 2.28,
+     "buy": 1.82,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumCarbonate",
+     "sell": 11.3,
+     "buy": 9.0,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPotassiumSulphate",
+     "sell": 0.06,
+     "buy": 0.05,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumNitrate",
+     "sell": 5.38,
+     "buy": 4.3,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCalciumNitrate",
+     "sell": 3.54,
+     "buy": 2.8,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAmmoniumSulphate",
+     "sell": 1.28,
+     "buy": 1.02,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAmmoniumChloride",
+     "sell": 0.65,
+     "buy": 0.52,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAluminiumChloride",
+     "sell": 1.17,
+     "buy": 0.94,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAluminiumSulphate",
+     "sell": 0.95,
+     "buy": 0.76,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumSilicate",
+     "sell": 15.5,
+     "buy": 12,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumSulphite",
+     "sell": 3,
+     "buy": 2.4,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithBleachingPowder",
+     "sell": 1.97,
+     "buy": 1.58,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumHydroxide",
+     "sell": 10.5,
+     "buy": 8.4,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumSulphide",
+     "sell": 7.09,
+     "buy": 5.7,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCalciumNitrateAnhydrous",
+     "sell": 8.28,
+     "buy": 6.6,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAmmoniumNitrate",
+     "sell": 2.38,
+     "buy": 1.9,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithUrea",
+     "sell": 2.24,
+     "buy": 1.79,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMonoammoniumPhosphate",
+     "sell": 8.39,
+     "buy": 6.7,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithDiammoniumPhosphate",
+     "sell": 7.96,
+     "buy": 6.4,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumNitrite",
+     "sell": 10.2,
+     "buy": 8.2,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumFluoride",
+     "sell": 4,
+     "buy": 3.2,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumAluminate",
+     "sell": 18.3,
+     "buy": 15,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumBromide",
+     "sell": 4,
+     "buy": 3.2,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAluminiumHydroxide",
+     "sell": 36.6,
+     "buy": 29,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMonosodiumPhosphate",
+     "sell": 5,
+     "buy": 4.0,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithDisodiumPhosphate",
+     "sell": 5,
+     "buy": 4.0,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithTrisodiumPhosphate",
+     "sell": 5,
+     "buy": 4.0,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPotassiumNitrite",
+     "sell": 5,
+     "buy": 4.0,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumChlorate",
+     "sell": 28.0,
+     "buy": 22,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCalciumChlorate",
+     "sell": 5,
+     "buy": 4.0,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAlumina",
+     "sell": 7.52,
+     "buy": 6.0,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMagnesiumChloride",
+     "sell": 2.01,
+     "buy": 1.61,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumIodide",
+     "sell": 6,
+     "buy": 4.8,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumOxide",
+     "sell": 31.2,
+     "buy": 25,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPotassiumOxide",
+     "sell": 6,
+     "buy": 4.8,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumPerchlorate",
+     "sell": 7,
+     "buy": 5.6,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumPeroxide",
+     "sell": 15.9,
+     "buy": 13,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLithiumSulphate",
+     "sell": 48.6,
+     "buy": 39,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumMetavanadate",
+     "sell": 470.0,
+     "buy": 376,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodium",
+     "sell": 17.0,
+     "buy": 14,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLithiumCarbonate",
+     "sell": 15.1,
+     "buy": 12,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLithiumChloride",
+     "sell": 12,
+     "buy": 9.6,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLithiumHydroxideMonohydrate",
+     "sell": 7.71,
+     "buy": 6.2,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAmmoniumMetavanadate",
+     "sell": 1128.0,
+     "buy": 902,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLithiumHydroxide",
+     "sell": 21.1,
+     "buy": 17,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithVanadiumPentoxide",
+     "sell": 2267.0,
+     "buy": 1814,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithVanadiumTetroxide",
+     "sell": 15,
+     "buy": 12,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLithiumOxide",
+     "sell": 16,
+     "buy": 13,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithVanadiumCatalyst",
+     "sell": 248.0,
+     "buy": 198,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    }
+   ]
+  },
+  {
+   "id": "RegolithMetalsTrader",
+   "items": [
+    {
+     "prefab": "ItemRegolithTitaniumSponge",
+     "sell": 34.6,
+     "buy": 28,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAluminiumIngot",
+     "sell": 6.44,
+     "buy": 5.2,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMagnesiumIngot",
+     "sell": 11.5,
+     "buy": 9.2,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithTitaniumIngot",
+     "sell": 27.0,
+     "buy": 22,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithAluminiumSheets",
+     "sell": 4.63,
+     "buy": 3.7,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemKitRegolithAluminiumHullWall",
+     "sell": 4.63,
+     "buy": 3.7,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithAluminiumDoor",
+     "sell": 15.7,
+     "buy": 13,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithBusBarAluminium",
+     "sell": 161.0,
+     "buy": 129,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithTitaniumSheets",
+     "sell": 19.4,
+     "buy": 16,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumHullWall",
+     "sell": 19.4,
+     "buy": 16,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumPipe",
+     "sell": 19.4,
+     "buy": 16,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumPipeLiquid",
+     "sell": 19.4,
+     "buy": 16,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumInsulatedPipe",
+     "sell": 41.3,
+     "buy": 33,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumInsulatedLiquidPipe",
+     "sell": 41.3,
+     "buy": 33,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumDoor",
+     "sell": 45.3,
+     "buy": 36,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumPipeUtility",
+     "sell": 194.0,
+     "buy": 155,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumPipeUtilityLiquid",
+     "sell": 194.0,
+     "buy": 155,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumInsulatedPipeUtility",
+     "sell": 196.0,
+     "buy": 157,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumInsulatedPipeUtilityLiquid",
+     "sell": 196.0,
+     "buy": 157,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithTitaniumGasCanisterEmpty",
+     "sell": 194.0,
+     "buy": 155,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithTitaniumLiquidCanisterEmpty",
+     "sell": 194.0,
+     "buy": 155,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithTitaniumGasCanisterSmart",
+     "sell": 592.0,
+     "buy": 474,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithTitaniumLiquidCanisterSmart",
+     "sell": 592.0,
+     "buy": 474,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumTank",
+     "sell": 788.0,
+     "buy": 630,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumTankInsulated",
+     "sell": 863.0,
+     "buy": 690,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumLiquidTank",
+     "sell": 788.0,
+     "buy": 630,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumLiquidTankInsulated",
+     "sell": 863.0,
+     "buy": 690,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumDynamicCanister",
+     "sell": 777.0,
+     "buy": 622,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumDynamicLiquidCanister",
+     "sell": 777.0,
+     "buy": 622,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumDynamicMKIILiquidCanister",
+     "sell": 1383.0,
+     "buy": 1106,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumDynamicGasTankAdvanced",
+     "sell": 1383.0,
+     "buy": 1106,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithPlasterCladding",
+     "sell": 3.61,
+     "buy": 2.9,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteSlab",
+     "sell": 1.56,
+     "buy": 1.25,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteSlab",
+     "sell": 1.61,
+     "buy": 1.29,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithPlasterCladdingWindow",
+     "sell": 3.61,
+     "buy": 2.9,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteSlabFastSet",
+     "sell": 2.57,
+     "buy": 2.1,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteRamp",
+     "sell": 4.34,
+     "buy": 3.5,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteRamp",
+     "sell": 5.06,
+     "buy": 4.0,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteBlock",
+     "sell": 5.79,
+     "buy": 4.6,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteBlock",
+     "sell": 6.79,
+     "buy": 5.4,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteWindow",
+     "sell": 1.17,
+     "buy": 0.94,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteWindow",
+     "sell": 1.31,
+     "buy": 1.05,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithFlameRetardantCladding",
+     "sell": 3.01,
+     "buy": 2.4,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteWindowFastSet",
+     "sell": 2.01,
+     "buy": 1.61,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteBlock1x2",
+     "sell": 11.5,
+     "buy": 9.2,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteBlock1x2",
+     "sell": 13.5,
+     "buy": 11,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteBlock1x3",
+     "sell": 17.3,
+     "buy": 14,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteBlock1x3",
+     "sell": 20.3,
+     "buy": 16,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteBlock1x4",
+     "sell": 23.1,
+     "buy": 18,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteBlock1x4",
+     "sell": 27.1,
+     "buy": 22,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteBlock2x2",
+     "sell": 23.1,
+     "buy": 18,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteBlock2x2",
+     "sell": 27.1,
+     "buy": 22,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteBlock1x5",
+     "sell": 28.9,
+     "buy": 23,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteBlock1x5",
+     "sell": 33.9,
+     "buy": 27,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteBlock2x4",
+     "sell": 46.3,
+     "buy": 37,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteBlock2x4",
+     "sell": 54.3,
+     "buy": 43,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteBlock3x3",
+     "sell": 52.1,
+     "buy": 42,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteBlock3x3",
+     "sell": 61.1,
+     "buy": 49,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteBlock1x10",
+     "sell": 57.9,
+     "buy": 46,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteBlock1x10",
+     "sell": 67.9,
+     "buy": 54,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithConcreteBlock2x5",
+     "sell": 57.9,
+     "buy": 46,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMarscreteBlock2x5",
+     "sell": 67.9,
+     "buy": 54,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithMouldSlab",
+     "sell": 17.9,
+     "buy": 14,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithMouldRamp",
+     "sell": 21.5,
+     "buy": 17,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithMouldBlock",
+     "sell": 14.3,
+     "buy": 11,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithMouldWindow",
+     "sell": 21.5,
+     "buy": 17,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithBusBar",
+     "sell": 32.3,
+     "buy": 26,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithDryPowderExtinguisher",
+     "sell": 10.7,
+     "buy": 8.6,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithSpoilTip",
+     "sell": 17.9,
+     "buy": 14,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithBulkHopper",
+     "sell": 35.5,
+     "buy": 28,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithSilo",
+     "sell": 93.4,
+     "buy": 75,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithOxygenCandle",
+     "sell": 17.9,
+     "buy": 14,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithUvLamp",
+     "sell": 23.0,
+     "buy": 18,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithBasicKiln",
+     "sell": 57.5,
+     "buy": 46,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithNutrientDoser",
+     "sell": 17.2,
+     "buy": 14,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithCo2Rack",
+     "sell": 8.98,
+     "buy": 7.2,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithRockCrusher",
+     "sell": 82.6,
+     "buy": 66,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTrommel",
+     "sell": 55.7,
+     "buy": 45,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithLeachTank",
+     "sell": 55.7,
+     "buy": 45,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithBeltFilter",
+     "sell": 63.9,
+     "buy": 51,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithLeadAcidBattery",
+     "sell": 199.0,
+     "buy": 159,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithCrystalliser",
+     "sell": 70.0,
+     "buy": 56,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithPrecipitationTank",
+     "sell": 53.9,
+     "buy": 43,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithPaddleDryer",
+     "sell": 63.9,
+     "buy": 51,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithPrecastPlant",
+     "sell": 115.0,
+     "buy": 92,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMagneticSeparator",
+     "sell": 51.7,
+     "buy": 41,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithCoronaGenerator",
+     "sell": 576.0,
+     "buy": 461,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithElectricKiln",
+     "sell": 205.0,
+     "buy": 164,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithGasAbsorber",
+     "sell": 230.0,
+     "buy": 184,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithClausConverter",
+     "sell": 71.1,
+     "buy": 57,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithChlorinator",
+     "sell": 341.0,
+     "buy": 273,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMembraneCell",
+     "sell": 576.0,
+     "buy": 461,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithAcidPlant",
+     "sell": 240.0,
+     "buy": 192,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithAirSeparator",
+     "sell": 244.0,
+     "buy": 195,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithHighPressureConverter",
+     "sell": 254.0,
+     "buy": 203,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithElectrolyser",
+     "sell": 576.0,
+     "buy": 461,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithKrollReactor",
+     "sell": 800,
+     "buy": 640,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemIronIngot",
+     "sell": 1.25,
+     "buy": 1.0,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemCopperIngot",
+     "sell": 1.5,
+     "buy": 1.2,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemSiliconIngot",
+     "sell": 1.75,
+     "buy": 1.09,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemLeadIngot",
+     "sell": 3,
+     "buy": 2.4,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemNickelIngot",
+     "sell": 4.5,
+     "buy": 3.6,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemCobaltIngot",
+     "sell": 4.5,
+     "buy": 3.6,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    }
+   ]
+  },
+  {
+   "id": "RegolithAggregatesTrader",
+   "weight": 2,
+   "items": [
+    {
+     "prefab": "ItemRegolithStone",
+     "sell": 0.2,
+     "buy": 0.15,
+     "sells": false,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "buyPool": 10
+    },
+    {
+     "prefab": "ItemRegolithGravel",
+     "sell": 0.2,
+     "buy": 0.15,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "pool": 10,
+     "buyPool": 11
+    },
+    {
+     "prefab": "ItemRegolithSand",
+     "sell": 0.28,
+     "buy": 0.15,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "pool": 11,
+     "buyPool": 12
+    },
+    {
+     "prefab": "ItemRegolithStoneMars",
+     "sell": 0.38,
+     "buy": 0.3,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "pool": 0,
+     "buyPool": 0
+    },
+    {
+     "prefab": "ItemRegolithStoneEuropa",
+     "sell": 2.35,
+     "buy": 1.88,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "pool": 0,
+     "buyPool": 0
+    },
+    {
+     "prefab": "ItemRegolithClay",
+     "sell": 0.4,
+     "buy": 0.32,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": false,
+     "pool": 0
+    },
+    {
+     "prefab": "ItemRegolithStoneLunar",
+     "sell": 0.41,
+     "buy": 0.33,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "pool": 1,
+     "buyPool": 0
+    },
+    {
+     "prefab": "ItemRegolithStoneTitan",
+     "sell": 2,
+     "buy": 1.6,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "pool": 1,
+     "buyPool": 1
+    },
+    {
+     "prefab": "ItemRegolithLimestone",
+     "sell": 0.5,
+     "buy": 0.4,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": false,
+     "pool": 1
+    },
+    {
+     "prefab": "ItemRegolithStoneVenus",
+     "sell": 0.39,
+     "buy": 0.31,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "pool": 2,
+     "buyPool": 1
+    },
+    {
+     "prefab": "ItemRegolithStoneMimas",
+     "sell": 2.2,
+     "buy": 1.76,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "pool": 2,
+     "buyPool": 1
+    },
+    {
+     "prefab": "ItemRegolithGypsum",
+     "sell": 0.6,
+     "buy": 0.48,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": false,
+     "pool": 2
+    },
+    {
+     "prefab": "ItemRegolithStoneVulcan",
+     "sell": 0.42,
+     "buy": 0.34,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "pool": 3,
+     "buyPool": 2
+    },
+    {
+     "prefab": "ItemRegolithStoneAntarctica",
+     "sell": 0.55,
+     "buy": 0.44,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": true,
+     "pool": 3,
+     "buyPool": 2
+    },
+    {
+     "prefab": "ItemRegolithOlivine",
+     "sell": 0.6,
+     "buy": 0.48,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true,
+     "buys": false,
+     "pool": 3
+    }
+   ]
+  },
+  {
+   "id": "RegolithExoticsTrader",
+   "slots": [
+    "ExoticsTrader"
+   ],
+   "items": [
+    {
+     "prefab": "ItemRegolithTitaniumIngot",
+     "sell": 27.0,
+     "buy": 22,
+     "sells": true,
+     "min": 50,
+     "max": 50,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithTitaniumGasCanisterSmart",
+     "sell": 592.0,
+     "buy": 474,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithTitaniumLiquidCanisterSmart",
+     "sell": 592.0,
+     "buy": 474,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumDynamicMKIILiquidCanister",
+     "sell": 1383.0,
+     "buy": 1106,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithTitaniumDynamicGasTankAdvanced",
+     "sell": 1383.0,
+     "buy": 1106,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithLithiumHydroxide",
+     "sell": 21.1,
+     "buy": 17,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLithiumOxide",
+     "sell": 16,
+     "buy": 13,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithVanadiumPentoxide",
+     "sell": 2267.0,
+     "buy": 1814,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithVanadiumCatalyst",
+     "sell": 248.0,
+     "buy": 198,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemKitRegolithKrollReactor",
+     "sell": 800,
+     "buy": 640,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithElectrolyser",
+     "sell": 576.0,
+     "buy": 461,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithHighPressureConverter",
+     "sell": 254.0,
+     "buy": 203,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithAcidPlant",
+     "sell": 240.0,
+     "buy": 192,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithAirSeparator",
+     "sell": 244.0,
+     "buy": 195,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemKitRegolithMembraneCell",
+     "sell": 576.0,
+     "buy": 461,
+     "sells": false,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    }
+   ]
+  },
+  {
+   "id": "RegolithConsumablesTrader",
+   "slots": [
+    "UtilityTrader"
+   ],
+   "items": [
+    {
+     "prefab": "ItemRegolithNiter",
+     "sell": 2,
+     "buy": 1.6,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSylvite",
+     "sell": 2,
+     "buy": 1.6,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCalciumNitrate",
+     "sell": 3.54,
+     "buy": 2.8,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithCalciumNitrateAnhydrous",
+     "sell": 8.28,
+     "buy": 6.6,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMonoammoniumPhosphate",
+     "sell": 8.39,
+     "buy": 6.7,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithDiammoniumPhosphate",
+     "sell": 7.96,
+     "buy": 6.4,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithPotassiumSulphate",
+     "sell": 0.06,
+     "buy": 0.05,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithMagnesiumSulphate",
+     "sell": 1.52,
+     "buy": 1.22,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithKieserite",
+     "sell": 1.2,
+     "buy": 0.96,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithEpsomite",
+     "sell": 1,
+     "buy": 0.77,
+     "sells": true,
+     "min": 200,
+     "max": 200,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithLithiumHydroxide",
+     "sell": 21.1,
+     "buy": 17,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumPeroxide",
+     "sell": 15.9,
+     "buy": 13,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumChlorate",
+     "sell": 28.0,
+     "buy": 22,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithSodiumBicarbonate",
+     "sell": 8.35,
+     "buy": 6.7,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    },
+    {
+     "prefab": "ItemRegolithDryPowderExtinguisher",
+     "sell": 10.7,
+     "buy": 8.6,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithBusBar",
+     "sell": 32.3,
+     "buy": 26,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithBusBarAluminium",
+     "sell": 161.0,
+     "buy": 129,
+     "sells": true,
+     "min": 1,
+     "max": 4,
+     "bulk": false
+    },
+    {
+     "prefab": "ItemRegolithVanadiumCatalyst",
+     "sell": 248.0,
+     "buy": 198,
+     "sells": true,
+     "min": 100,
+     "max": 100,
+     "bulk": true
+    }
+   ]
+  }
+ ]
+}

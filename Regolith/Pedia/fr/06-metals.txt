@@ -1,0 +1,48 @@
+Key: RegolithMetalsPage
+Title: Métaux : fer, cuivre, plomb, nickel, aluminium, magnésium, titane
+
+{HEADER:Fer}
+- Sources de minerai de fer : la magnétite (au-dessus de 673 K avec un peu d'oxygène), la sidérite (au-dessus de 673 K, en donnant du CO2), et les sulfures grillés ({LINK:RegolithSulphurPage;Le soufre et les acides}). Le minerai de fer et l'ilménite peuvent être extraits des résidus avec un {THING:StructureRegolithMagneticSeparator}.
+- Réduction directe en fer spongieux, dans un four à 1 073 à 1 473 K : minerai de fer + hydrogène (la vapeur s'échappe) ou minerai de fer + monoxyde de carbone (le dioxyde de carbone s'échappe). La magnétite se réduit de la même façon (hydrogène 1 073 à 1 473 K, monoxyde de carbone 973 à 1 373 K).
+- Thermite : le minerai de fer plus des lingots d'aluminium au-dessus de 1 273 K donne de l'alumine et du fer spongieux et beaucoup de chaleur (Fe2O3 + 2 Al donne Al2O3 + 2 Fe). La chambre se chauffe d'elle-même.
+- Le fer spongieux porte le même fer que le minerai dont il est issu, donc un fourneau du jeu de base le fond en lingots de fer et, avec du carbone au ratio d'acier propre au jeu, en acier.
+
+{HEADER:Cuivre, plomb et nickel}
+Les minéraux sulfurés sont les vrais minerais de ces métaux. Grillez-les dans un four avec de l'oxygène au-dessus de 873 K : la chalcopyrite donne du minerai de cuivre, du minerai de fer et du dioxyde de soufre ; la galène donne du minerai de plomb ; la pentlandite donne du minerai de nickel et du minerai de fer. Les minerais sortent sous forme des minerais propres au jeu, fondus comme d'habitude. Le dioxyde de soufre alimente la chaîne des acides. La bornite donne surtout du minerai de cuivre. La malachite, des mondes plus humides, se grille à partir de 560 K en minerai de cuivre, dioxyde de carbone et vapeur.
+
+{HEADER:Silicium}
+Le sable avec du carbone dans un four au-dessus de 1 973 K donne des lingots de silicium et du monoxyde de carbone. Le minerai de silicium est du quartz : le concasseur le broie en sable.
+
+{HEADER:Aluminium}
+L'aluminium est fait à partir d'alumine, et l'alumine a plusieurs voies, chacune à partir d'une roche différente :
+- Argile : cuisez au-dessus de 873 K en argile calcinée, puis lixiviez-la dans une {THING:StructureRegolithLeachTank} avec de l'acide chlorhydrique (donnant une saumure de chlorure d'aluminium) ou de l'acide sulfurique (sulfate d'aluminium). Récupérez le sel dans le Cristalliseur, puis grillez-le : le chlorure d'aluminium au-dessus de 1 173 K donne de l'alumine et du chlorure d'hydrogène ; le sulfate d'aluminium au-dessus de 1 100 K donne de l'alumine, du dioxyde de soufre et de la vapeur.
+- Anorthite : lixiviez à l'acide chlorhydrique pour obtenir des saumures de chlorure d'aluminium et de chlorure de calcium ; ou frittez-la avec de la chaux vive à 1 573 K en aluminate fritté et lixiviez-le avec une solution de carbonate de sodium. Dans une cuve de précipitation maintenue sous 360 K, avec de l'eau et du dioxyde de carbone à l'entrée de gaz, cette liqueur précipite alors de l'hydroxyde d'aluminium humide. Lavez-le dans un filtre à bande avec de l'eau à 343 K au moins, séchez-le et calcinez-le au-dessus de 573 K en alumine.
+- Alunite : grillez au-dessus de 1 100 K en alunite grillée, puis lixiviez-la à l'eau : alumine plus solution de sulfate de potassium.
+- Albite et orthose : digérez à chaud avec de l'acide sulfurique pour obtenir du sulfate d'aluminium ; il reste de la silice.
+Puis l'{THING:StructureRegolithElectrolyser} : l'alumine et le carbone avec un peu de cryolite comme fondant donnent de l'aluminium et du dioxyde de carbone au-dessus de 1 200 K (Hall-Héroult). Placez d'abord une barre omnibus ; elle s'use pendant que la cellule fonctionne. Sans cryolite la cellule tourne à 40 % de sa vitesse. La cryolite est fabriquée dans un four à 573 à 1 000 K à partir d'alumine, d'halite et de fluorure d'hydrogène (qui vient de la fluorine et de l'acide sulfurique).
+
+{HEADER:Magnésium}
+- La magnésie (MgO) vient de la calcination de la magnésite ou de la dolomite, ou du sulfate de magnésium au-dessus de 1 273 K, ou du grillage de la bischofite ou de l'hydroxychlorure de magnésium au-dessus de 650 K, le chlorure d'hydrogène étant pompé.
+- Le chlorure de magnésium vient de la magnésie et de l'acide chlorhydrique gazeux (673 à 1 000 K), de la bischofite, de la niningérite, ou de l'olivine et de la serpentine lixiviées à l'acide chlorhydrique.
+- L'Électrolyseur scinde le chlorure de magnésium anhydre au-dessus de 950 K en lingots de magnésium et en chlore.
+- Ou le procédé Pidgeon dans un four : magnésie + chaux vive + silicium au-dessus de 1 450 K sous vide (10 kPa ou moins) donne du magnésium et des résidus.
+
+{HEADER:Titane}
+- L'ilménite donne du rutile et du fer spongieux, soit fondue avec du carbone à 1 273 K, soit réduite à l'hydrogène à 1 073 à 1 473 K.
+- Chlorateur : le rutile, le carbone et le chlore gazeux, au-dessus de 1 100 K, donnent de la vapeur de tétrachlorure de titane et du monoxyde de carbone. Refroidissez le flux sous 409 K dans une Chambre de condensation pour obtenir le liquide.
+- Cornue Kroll : le tétrachlorure est réduit avec des lingots de magnésium sous argon ou hélium : éponge de titane et chlorure de magnésium. Le chlorure de magnésium retourne à l'Électrolyseur, donc le magnésium est recyclé. L'argon vient du Capteur de gaz traces ; l'hélium d'un marchand convient aussi. L'éponge ne sort qu'après une cuisson sous vide de 20 secondes (sous 2 kPa), et est fondue en lingots de titane (deux par élément d'éponge).
+- Les lingots de titane entrent dans le garnissage : Convertisseur catalytique haute pression.
+
+{HEADER:Zinc}
+- Minerai : sphalérite (sulfure de zinc, ZnS), un minerai en traces de Mars, Vulcain et l'Antarctique. Il est concassé dans la roche et tamisé dans le sol.
+- Grillage : dans un four entre 1 173 et 1 273 K avec de l'oxygène, ZnS + 1,5 O2 donne ZnO + SO2 et dégage environ 453 kJ par pièce. L'oxyde de zinc est une poudre blanche ; le dioxyde de soufre peut alimenter la chaîne de l'acide. Omis : les concentrés réels contiennent du fer, qui forme de la ferrite de zinc difficile à lixivier, et un peu de sulfate de zinc se forme à plus basse température. La fenêtre et les chaleurs ont été vérifiées le 11 décembre (un grillage en lit fluidisé tourne à 900 à 950 C).
+- Épurateur : un lit d'oxyde de zinc dans le convertisseur catalytique retire le sulfure d'hydrogène d'un flux de gaz, ZnO + H2S donne ZnS + vapeur, 473 à 673 K (les lits du commerce tournent à 200 à 400 C), en dégageant environ 77 kJ par mole. Mettez l'oxyde de zinc dans la trémie comme lit. Le lit s'use en travaillant, une mole de sulfure d'hydrogène par mole d'oxyde de zinc (une pièce contient 1,23 mol, la conversion totale ; les vrais lits sont changés à 20 à 35 % de leur poids en soufre, environ 0,6 à 1,1 mol), et le sulfure de zinc formé n'est pas rendu : le zinc et le soufre sont perdus. (Un vrai lit n'est pas régénéré par grillage : on le remplace quand il est épuisé, et le lit usé est un déchet solide qui contient le sulfure.)
+
+{HEADER:Vanadium}
+- Minerai : magnétite vanadifère, le minerai en traces de la Lune, de Mars et de l'Antarctique (magnétite avec du vanadium dans ses cristaux). Elle est broyée de la roche et criblée du sol. Le séparateur magnétique ne la sort pas.
+- Grillage à la soude, dans un four à 1 073 K ou plus avec de l'oxygène : V2O3 + Na2CO3 + O2 donnent 2 NaVO3 + CO2, et la magnétite devient de l'oxyde de fer brun-rouge. Le grillage réel emploie plus de soude, ne convertit que 65 à 85 % du vanadium et est suivi d'une épuration du chrome, de la silice et de l'alumine ; rien de cela n'est modélisé.
+- Lessivez le grillé à l'eau dans une cuve de lixiviation : solution de métavanadate de sodium, l'oxyde de fer reste sous forme de minerai de fer.
+- Précipitation : la solution de métavanadate de sodium avec une solution de sulfate d'ammonium donne du métavanadate d'ammonium dans une cuve de précipitation (288 à 308 K) ; lavez-le dans un filtre à bande.
+- Calcinez le métavanadate d'ammonium dans un four à 723 K ou plus : pentoxyde de vanadium, ammoniac (à recycler) et vapeur.
+- Le catalyseur : pentoxyde de vanadium cuit avec du sable (673 K) à 7 % sur silice. C'est le lit catalytique de l'Usine d'acide (procédé de contact) et de la réaction de l'oxyde nitrique avec l'ammoniac. Le catalyseur réel porte aussi un promoteur de sulfate de potassium ou de césium, qui est omis.
+- Le pentoxyde de vanadium, le métavanadate d'ammonium et la poussière du catalyseur sont toxiques si on les respire.

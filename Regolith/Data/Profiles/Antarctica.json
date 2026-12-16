@@ -1,0 +1,65 @@
+{
+  "world": "Antarctica",
+  "status": "draft",
+  "aliases": [
+    "ant2"
+  ],
+  "stoneColor": [
+    0.42,
+    0.4,
+    0.38
+  ],
+  "environment": {
+    "water": "liquid",
+    "redox": "oxidised",
+    "hydrothermal": "yes",
+    "organics": "native",
+    "climate": "cold",
+    "nitrogen": "trace",
+    "sulphur": "trace"
+  },
+  "traceGases": { "noble-gases:argon": 0.97 },
+  "default": {
+    "soil": {
+      "silica": 0.08,
+      "silicate": 0.466,
+      "waterIce": 0.2,
+      "clay": 0.08,
+      "ironOxide": 0.06,
+      "calcite": 0.04,
+      "gypsum": 0.03,
+      "halite": 0.02,
+      "carbon": 0.02,
+      "pyrrhotite": 0.004
+    },
+    "rock": {
+      "silica": 0.12,
+      "silicate": 0.469,
+      "ironOxide": 0.1,
+      "clay": 0.06,
+      "calcite": 0.04,
+      "carbon": 0.04,
+      "gypsum": 0.02,
+      "dolomite": 0.02,
+      "halite": 0.01,
+      "magnetite": 0.01,
+      "albite": 0.06,
+      "orthoclase": 0.05,
+      "pyrrhotite": 0.001
+    }
+  },
+  "seeds": {
+    "sphalerite": 0.0001,
+    "vanadiumMagnetite": 0.002,
+    "malachite": 0.002,
+    "spodumene": 0.002,
+    "siderite": 0.008,
+    "marcasite": 0.004,
+    "pyrrhotite": 0.004,
+    "borax": 0.003,
+    "lautarite": 0.0006,
+    "augite": 0.02,
+    "lithiumCarbonate": 0.0001,
+    "sylvite": 0.004
+  }
+}

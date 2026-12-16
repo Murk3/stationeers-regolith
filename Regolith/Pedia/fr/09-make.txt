@@ -1,0 +1,23 @@
+Key: RegolithMakePage
+Title: Que voulez-vous fabriquer ?
+
+Chaque page d'objet, de gaz ou de liquide se termine désormais par jusqu'à trois parties : Comment l'obtenir, Ce qu'on peut en faire et, quand il faut plus d'une étape, la Chaîne conseillée à partir du sol de ce monde, qui part de ce que l'on peut creuser, pomper ou extraire. Pour savoir à quoi sert chaque minéral extrait, voyez {LINK:RegolithMineralsPage;les minéraux par monde}.
+
+Cliquez sur un nom ci-dessous pour ouvrir sa page et lire la chaîne. Pour un gaz ou un liquide, cherchez son nom dans la Stationpédia.
+
+{HEADER:Métaux}
+{THING:ItemIronIngot}, {THING:ItemCopperIngot}, {THING:ItemNickelIngot}, {THING:ItemLeadIngot}, {THING:ItemSilverIngot}, {THING:ItemGoldIngot}, {THING:ItemSiliconIngot}, {THING:ItemRegolithAluminiumIngot}, {THING:ItemRegolithMagnesiumIngot}, {THING:ItemRegolithTitaniumIngot}
+
+{HEADER:Construction}
+{THING:ItemKitRegolithConcreteSlab}, {THING:ItemKitRegolithConcreteSlabFastSet}, {THING:ItemKitRegolithMarscreteSlab}, {THING:ItemKitRegolithPlasterCladding}, {THING:ItemRegolithPortlandCement}, {THING:ItemGlassSheets}, {THING:ItemKitRegolithAluminiumHullWall}, {THING:ItemKitRegolithTitaniumHullWall}
+
+{HEADER:Nourrir les plantes}
+Le {THING:StructureRegolithNutrientDoser} dissout un sel dans l'eau que boit une plante.
+- Azote (N): {THING:ItemRegolithCalciumNitrate}, {THING:ItemRegolithAmmoniumNitrate}, {THING:ItemRegolithAmmoniumChloride}, {THING:ItemRegolithNiter}
+- Azote et phosphore (N et P): {THING:ItemRegolithMonoammoniumPhosphate}, {THING:ItemRegolithDiammoniumPhosphate}
+- Potassium (K): {THING:ItemRegolithPotassiumSulphate}, {THING:ItemRegolithSylvite}, {THING:ItemRegolithNiter}
+- Magnésium: {THING:ItemRegolithMagnesiumSulphate}, {THING:ItemRegolithKieserite}, {THING:ItemRegolithEpsomite}
+
+{HEADER:Produits chimiques et carburants}
+{THING:ItemRegolithSodiumHydroxide}, {THING:ItemRegolithLithiumCarbonate}, {THING:ItemRegolithLithiumHydroxide}
+Gaz et liquides, par recherche : acide sulfurique, acide nitrique, ammoniac, hydrazine.

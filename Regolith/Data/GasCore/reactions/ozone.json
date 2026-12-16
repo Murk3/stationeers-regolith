@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "reactions": [
+    {
+      "id": "regolith:ozone_hydrazine_hydrazine_gas",
+      "ownerGas": "stationeers:ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "stationeers:hydrazine",
+          "moles": 3,
+          "role": "Hypergolic"
+        },
+        {
+          "gas": "stationeers:ozone",
+          "moles": 4,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:nitrogen",
+          "moles": 3,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 6,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 2307840,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_hydrazine_hydrazine_liquid",
+      "ownerGas": "stationeers:liquid_ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "stationeers:hydrazine",
+          "moles": 3,
+          "role": "Hypergolic"
+        },
+        {
+          "gas": "stationeers:liquid_ozone",
+          "moles": 4,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:nitrogen",
+          "moles": 3,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 6,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 2307840,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_hydrazine_liquid_hydrazine_gas",
+      "ownerGas": "stationeers:ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "stationeers:liquid_hydrazine",
+          "moles": 3,
+          "role": "Hypergolic"
+        },
+        {
+          "gas": "stationeers:ozone",
+          "moles": 4,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:nitrogen",
+          "moles": 3,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 6,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 2307840,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_hydrazine_liquid_hydrazine_liquid",
+      "ownerGas": "stationeers:liquid_ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "stationeers:liquid_hydrazine",
+          "moles": 3,
+          "role": "Hypergolic"
+        },
+        {
+          "gas": "stationeers:liquid_ozone",
+          "moles": 4,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:nitrogen",
+          "moles": 3,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 6,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 2307840,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_ammonia_ammonia_gas",
+      "ownerGas": "stationeers:ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "regolith:ammonia",
+          "moles": 2,
+          "role": "Reactant"
+        },
+        {
+          "gas": "stationeers:ozone",
+          "moles": 1,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:nitrogen",
+          "moles": 1,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 776270,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_ammonia_ammonia_liquid",
+      "ownerGas": "stationeers:liquid_ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "regolith:ammonia",
+          "moles": 2,
+          "role": "Reactant"
+        },
+        {
+          "gas": "stationeers:liquid_ozone",
+          "moles": 1,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:nitrogen",
+          "moles": 1,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 776270,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_ammonia_liquid_ammonia_gas",
+      "ownerGas": "stationeers:ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "regolith:liquid_ammonia",
+          "moles": 2,
+          "role": "Reactant"
+        },
+        {
+          "gas": "stationeers:ozone",
+          "moles": 1,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:nitrogen",
+          "moles": 1,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 776270,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_ammonia_liquid_ammonia_liquid",
+      "ownerGas": "stationeers:liquid_ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "regolith:liquid_ammonia",
+          "moles": 2,
+          "role": "Reactant"
+        },
+        {
+          "gas": "stationeers:liquid_ozone",
+          "moles": 1,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:nitrogen",
+          "moles": 1,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 776270,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_alcohol_liquid_alcohol_gas",
+      "ownerGas": "stationeers:ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "stationeers:liquid_alcohol",
+          "moles": 1,
+          "role": "Reactant"
+        },
+        {
+          "gas": "stationeers:ozone",
+          "moles": 2,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:carbon_dioxide",
+          "moles": 2,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 1562700,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_alcohol_liquid_alcohol_liquid",
+      "ownerGas": "stationeers:liquid_ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "stationeers:liquid_alcohol",
+          "moles": 1,
+          "role": "Reactant"
+        },
+        {
+          "gas": "stationeers:liquid_ozone",
+          "moles": 2,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:carbon_dioxide",
+          "moles": 2,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 1562700,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_alcohol_alcohol_vapour_gas",
+      "ownerGas": "stationeers:ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "regolith:alcohol_vapour",
+          "moles": 1,
+          "role": "Reactant"
+        },
+        {
+          "gas": "stationeers:ozone",
+          "moles": 2,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:carbon_dioxide",
+          "moles": 2,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 1562700,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_alcohol_alcohol_vapour_liquid",
+      "ownerGas": "stationeers:liquid_ozone",
+      "priority": 1000,
+      "trigger": "Hypergolic",
+      "inputs": [
+        {
+          "gas": "regolith:alcohol_vapour",
+          "moles": 1,
+          "role": "Reactant"
+        },
+        {
+          "gas": "stationeers:liquid_ozone",
+          "moles": 2,
+          "role": "Oxidizer"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:carbon_dioxide",
+          "moles": 2,
+          "kind": "Product"
+        },
+        {
+          "gas": "stationeers:steam",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 1562700,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    },
+    {
+      "id": "regolith:ozone_explosion_spark",
+      "ownerGas": "stationeers:ozone",
+      "priority": 1000,
+      "trigger": "AutoIgnitionOrSpark",
+      "inputs": [
+        {
+          "gas": "stationeers:ozone",
+          "moles": 2,
+          "role": "Reactant"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:oxygen",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 285340,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": [
+          {
+            "gas": "stationeers:ozone",
+            "minimumPa": 12000
+          }
+        ]
+      },
+      "autoIgnition": {
+        "temperatureK": 378.15,
+        "minimumTotalPressurePa": null,
+        "partialPressures": [
+          {
+            "gas": "stationeers:ozone",
+            "minimumPa": 12000
+          }
+        ]
+      }
+    },
+    {
+      "id": "regolith:ozone_detonation",
+      "ownerGas": "stationeers:ozone",
+      "priority": 1000,
+      "trigger": "AutoIgnition",
+      "inputs": [
+        {
+          "gas": "stationeers:ozone",
+          "moles": 2,
+          "role": "Reactant"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:oxygen",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 285340,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": [
+          {
+            "gas": "stationeers:ozone",
+            "minimumPa": 40500
+          }
+        ]
+      },
+      "autoIgnition": {
+        "temperatureK": 0,
+        "minimumTotalPressurePa": null,
+        "partialPressures": [
+          {
+            "gas": "stationeers:ozone",
+            "minimumPa": 40500
+          }
+        ]
+      }
+    },
+    {
+      "id": "regolith:liquid_ozone_explosion",
+      "ownerGas": "stationeers:liquid_ozone",
+      "priority": 1000,
+      "trigger": "Spark",
+      "inputs": [
+        {
+          "gas": "stationeers:liquid_ozone",
+          "moles": 2,
+          "role": "Reactant"
+        }
+      ],
+      "outputs": [
+        {
+          "gas": "stationeers:oxygen",
+          "moles": 3,
+          "kind": "Product"
+        }
+      ],
+      "energyJPerReactionMole": 285340,
+      "thermalEfficiency": 1,
+      "constraints": {
+        "minimumTemperatureK": null,
+        "minimumTotalPressurePa": null,
+        "partialPressures": []
+      }
+    }
+  ]
+}

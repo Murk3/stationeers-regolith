@@ -1,0 +1,48 @@
+Key: RegolithMetalsPage
+Title: Metals: iron, copper, lead, nickel, aluminium, magnesium, titanium
+
+{HEADER:Iron}
+- Sources of iron ore: magnetite (above 673 K with a little oxygen), siderite (above 673 K, giving CO2), and the roasted sulphides ({LINK:RegolithSulphurPage;Sulphur and the acids}). Iron ore and ilmenite can be pulled out of tailings with a {THING:StructureRegolithMagneticSeparator}.
+- Direct reduction to sponge iron, in a kiln at 1,073 to 1,473 K: iron ore + hydrogen (steam leaves) or iron ore + carbon monoxide (carbon dioxide leaves). Magnetite reduces the same way (hydrogen 1,073 to 1,473 K, carbon monoxide 973 to 1,373 K).
+- Thermite: iron ore plus aluminium ingots above 1,273 K gives alumina and sponge iron and a lot of heat (Fe2O3 + 2 Al gives Al2O3 + 2 Fe). The chamber heats itself.
+- Sponge iron carries the same iron as the ore it was made from, so a vanilla furnace smelts it into iron ingots and, with carbon at the game's own steel ratio, steel.
+
+{HEADER:Copper, lead and nickel}
+The sulphide minerals are the real ores of these metals. Roast them in a kiln with oxygen above 873 K: chalcopyrite gives copper ore, iron ore and sulphur dioxide; galena gives lead ore; pentlandite gives nickel ore and iron ore. The ores come out as the game's own ores, smelted as usual. The sulphur dioxide feeds the acid chain. Bornite gives mostly copper ore. Malachite, from wetter worlds, roasts from 560 K to copper ore, carbon dioxide and steam.
+
+{HEADER:Silicon}
+Sand with carbon in a kiln above 1,973 K gives silicon ingots and carbon monoxide. Silicon Ore is quartz: the Rock Crusher grinds it to sand.
+
+{HEADER:Aluminium}
+Aluminium is made from alumina, and alumina has several routes, each from a different rock:
+- Clay: bake above 873 K to calcined clay, then leach it in a {THING:StructureRegolithLeachTank} with hydrochloric acid (giving aluminium chloride brine) or sulphuric acid (aluminium sulphate). Recover the salt in the Crystalliser, then roast it: aluminium chloride above 1,173 K gives alumina and hydrogen chloride; aluminium sulphate above 1,100 K gives alumina, sulphur dioxide and steam.
+- Anorthite: leach with hydrochloric acid for aluminium chloride and calcium chloride brines; or sinter it with quicklime at 1,573 K to aluminate sinter and leach that with sodium carbonate solution. In a Precipitation Tank held below 360 K, with water and with carbon dioxide on its gas inlet, that liquor then drops wet aluminium hydroxide. Wash it on a Belt Filter with water at 343 K or more, dry it, and calcine it above 573 K to alumina.
+- Alunite: roast above 1,100 K to roasted alunite, then leach it with water: alumina plus potassium sulphate solution.
+- Albite and orthoclase: digest hot with sulphuric acid for aluminium sulphate; silica is left.
+Then the {THING:StructureRegolithElectrolyser}: alumina and carbon with a little cryolite as flux give aluminium and carbon dioxide above 1,200 K (Hall-Heroult). Fit a bus bar first; it wears while the cell runs. Without cryolite the cell runs at 40 percent speed. Cryolite is made in a kiln at 573 to 1,000 K from alumina, halite and hydrogen fluoride (which comes from fluorite and sulphuric acid).
+
+{HEADER:Magnesium}
+- Magnesia (MgO) comes from calcining magnesite or dolomite, or from magnesium sulphate above 1,273 K, or from roasting bischofite or magnesium hydroxychloride above 650 K with the hydrogen chloride pumped away.
+- Magnesium chloride comes from magnesia and hydrochloric acid gas (673 to 1,000 K), from bischofite, from niningerite, or from olivine and serpentine leached with hydrochloric acid.
+- The Electrolyser splits anhydrous magnesium chloride above 950 K into magnesium ingots and chlorine.
+- Or the Pidgeon process in a kiln: magnesia + quicklime + silicon above 1,450 K under vacuum (10 kPa or less) gives magnesium and tailings.
+
+{HEADER:Titanium}
+- Ilmenite gives rutile and sponge iron, either smelted with carbon at 1,273 K or reduced with hydrogen at 1,073 to 1,473 K.
+- Chlorinator: rutile, carbon and chlorine gas, above 1,100 K, give titanium tetrachloride vapour and carbon monoxide. Cool the stream below 409 K in a Condensation Chamber for the liquid.
+- Kroll Retort: the tetrachloride is reduced with magnesium ingots under argon or helium: titanium sponge and magnesium chloride. The magnesium chloride goes back to the Electrolyser, so the magnesium is recycled. Argon comes from the Trace Gas Capture unit; a trader's helium does the same job. The sponge leaves only after a 20 second vacuum bake (under 2 kPa), and is melted into titanium ingots (two from each item of sponge).
+- Titanium ingots go into the lining of the High-Pressure Catalytic Converter.
+
+{HEADER:Zinc}
+- Ore: sphalerite (zinc sulphide, ZnS), a trace ore of Mars, Vulcan and Antarctica. It is crushed out of rock and screened out of soil.
+- Roast: in a kiln at 1,173 to 1,273 K with oxygen, ZnS + 1.5 O2 gives ZnO + SO2 and gives out about 453 kJ for each item. The zinc oxide is a white powder; the sulphur dioxide can feed the acid chain. Left out: real concentrates carry iron, which makes zinc ferrite that is hard to leach, and some zinc sulphate forms at lower temperatures. The window and the heats were checked on 11 December (a fluidised-bed roast runs at 900 to 950 C).
+- Scrubber: a Catalytic Converter bed of Zinc Oxide takes hydrogen sulphide out of a gas stream, ZnO + H2S gives ZnS + steam, 473 to 673 K (commercial beds run at 200 to 400 C), giving out about 77 kJ a mole. Feed the zinc oxide into the bin as the bed. The bed is worn away as it works, one mole of hydrogen sulphide for each mole of zinc oxide (an item holds 1.23 mol, the full conversion; real beds are changed at 20 to 35 % of their weight in sulphur, about 0.6 to 1.1 mol), and the zinc sulphide it makes is not given back: the zinc and the sulphur are lost. (A real bed is not roasted back: it is replaced when spent, and the spent bed is solid waste holding the sulphide.)
+
+{HEADER:Vanadium}
+- Ore: vanadiferous magnetite, the trace ore of the Moon, Mars and Antarctica (magnetite with vanadium inside its crystals). It is crushed out of rock and screened out of soil. The mineral is not pulled out by the Magnetic Separator.
+- Roast with soda ash, in a kiln at 1,073 K or more with oxygen: V2O3 + Na2CO3 + O2 gives 2 NaVO3 + CO2, and the magnetite turns to red-brown iron oxide. The real roast uses more soda ash, converts only 65 to 85 % of the vanadium and is followed by a clean-up of chromium, silica and alumina; none of that is modelled.
+- Leach the roast with water in a Leach Tank: sodium metavanadate solution, and the iron oxide left behind as iron ore.
+- Precipitate: sodium metavanadate solution with ammonium sulphate solution gives ammonium metavanadate in a Precipitation Tank (288 to 308 K); wash it in a Belt Filter.
+- Calcine the ammonium metavanadate in a kiln at 723 K or more: vanadium pentoxide, ammonia (to recycle) and steam.
+- The catalyst: vanadium pentoxide fired with sand (673 K) as 7 % on silica. It is the catalyst bed of the Acid Plant (contact process) and of the nitric oxide and ammonia reaction. The real catalyst also carries a potassium or caesium sulphate promoter, which is left out.
+- Vanadium pentoxide, ammonium metavanadate and the catalyst dust are toxic when breathed.

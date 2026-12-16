@@ -1,0 +1,198 @@
+[
+ {
+  "liquid": "regolith:liquid_sodium_sulphate",
+  "name": "Sodium Sulphate",
+  "limitKelvin": 1473,
+  "gas": {
+   "regolith:sulphur_dioxide": 1.0,
+   "Oxygen": 0.5
+  },
+  "solid": {
+   "ItemRegolithSodiumOxide": 0.6198
+  },
+  "joules": 672900,
+  "itemsPerMole": {
+   "ItemRegolithSodiumOxide": 0.6198
+  }
+ },
+ {
+  "liquid": "regolith:liquid_potassium_sulphate",
+  "name": "Potassium Sulphate",
+  "limitKelvin": 1473,
+  "gas": {
+   "regolith:sulphur_dioxide": 1.0,
+   "Oxygen": 0.5
+  },
+  "solid": {
+   "ItemRegolithPotassiumOxide": 0.942
+  },
+  "joules": 777900,
+  "itemsPerMole": {
+   "ItemRegolithPotassiumOxide": 0.942
+  }
+ },
+ {
+  "liquid": "regolith:liquid_lithium_sulphate",
+  "name": "Lithium Sulphate",
+  "limitKelvin": 1400,
+  "gas": {
+   "regolith:sulphur_dioxide": 1.0,
+   "Oxygen": 0.5
+  },
+  "solid": {
+   "ItemRegolithLithiumOxide": 0.2988
+  },
+  "joules": 540900,
+  "itemsPerMole": {
+   "ItemRegolithLithiumOxide": 0.2988
+  }
+ },
+ {
+  "liquid": "regolith:liquid_sodium_carbonate",
+  "name": "Sodium Carbonate",
+  "limitKelvin": 1573,
+  "gas": {
+   "CarbonDioxide": 1.0
+  },
+  "solid": {
+   "ItemRegolithSodiumOxide": 0.6198
+  },
+  "joules": 323000,
+  "itemsPerMole": {
+   "ItemRegolithSodiumOxide": 0.6198
+  }
+ },
+ {
+  "liquid": "regolith:liquid_lithium_carbonate",
+  "name": "Lithium Carbonate",
+  "limitKelvin": 1100,
+  "gas": {
+   "CarbonDioxide": 1.0
+  },
+  "solid": {
+   "ItemRegolithLithiumOxide": 0.2988
+  },
+  "joules": 223800,
+  "itemsPerMole": {
+   "ItemRegolithLithiumOxide": 0.2988
+  }
+ },
+ {
+  "liquid": "regolith:liquid_lithium_hydroxide",
+  "name": "Lithium Hydroxide",
+  "limitKelvin": 900,
+  "gas": {
+   "Steam": 0.5
+  },
+  "solid": {
+   "ItemRegolithLithiumOxide": 0.1494
+  },
+  "joules": 64700,
+  "itemsPerMole": {
+   "ItemRegolithLithiumOxide": 0.1494
+  }
+ },
+ {
+  "liquid": "regolith:liquid_sodium_nitrate",
+  "name": "Sodium Nitrate",
+  "limitKelvin": 870,
+  "gas": {
+   "Oxygen": 0.5
+  },
+  "solid": {
+   "ItemRegolithSodiumNitrite": 0.69
+  },
+  "joules": 109300,
+  "itemsPerMole": {
+   "ItemRegolithSodiumNitrite": 0.69
+  }
+ },
+ {
+  "liquid": "regolith:liquid_potassium_nitrate",
+  "name": "Potassium Nitrate",
+  "limitKelvin": 870,
+  "gas": {
+   "Oxygen": 0.5
+  },
+  "solid": {
+   "ItemRegolithPotassiumNitrite": 0.851
+  },
+  "joules": 115500,
+  "itemsPerMole": {
+   "ItemRegolithPotassiumNitrite": 0.851
+  }
+ },
+ {
+  "liquid": "regolith:liquid_sodium_sulphide",
+  "name": "Sodium Sulphide",
+  "limitKelvin": 1700,
+  "gas": {
+   "regolith:sodium_vapour": 2.0,
+   "regolith:sulphur_vapour": 1.0
+  },
+  "solid": {},
+  "joules": 667000,
+  "itemsPerMole": {}
+ },
+ {
+  "liquid": "regolith:liquid_cryolite",
+  "name": "Cryolite",
+  "limitKelvin": 1350,
+  "gas": {
+   "regolith:sodium_tetrafluoroaluminate_vapour": 1.0
+  },
+  "solid": {
+   "ItemRegolithSodiumFluoride": 0.8398
+  },
+  "joules": 325000,
+  "itemsPerMole": {
+   "ItemRegolithSodiumFluoride": 0.8398
+  }
+ },
+ {
+  "liquid": "regolith:liquid_vanadium_pentoxide",
+  "name": "Vanadium Pentoxide",
+  "limitKelvin": 1350,
+  "gas": {
+   "Oxygen": 0.5
+  },
+  "solid": {
+   "ItemRegolithVanadiumTetroxide": 1.6588
+  },
+  "joules": 123400,
+  "itemsPerMole": {
+   "ItemRegolithVanadiumTetroxide": 1.6588
+  }
+ },
+ {
+  "liquid": "regolith:liquid_iron_sulphide",
+  "name": "Iron Sulphide",
+  "limitKelvin": 1650,
+  "gas": {
+   "regolith:sulphur_vapour": 1.0
+  },
+  "solid": {
+   "ItemRegolithSpongeIron": 0.5585
+  },
+  "joules": 164000,
+  "itemsPerMole": {
+   "ItemRegolithSpongeIron": 0.5585
+  }
+ },
+ {
+  "liquid": "regolith:liquid_sodium_silicate",
+  "name": "Sodium Silicate",
+  "limitKelvin": 1673,
+  "gas": {
+   "regolith:sodium_vapour": 2.0,
+   "Oxygen": 0.5
+  },
+  "solid": {
+   "ItemSiliconOre": 0.6008
+  },
+  "joules": 858600,
+  "itemsPerMole": {
+   "ItemSiliconOre": 0.6008
+  }
+ }
+]

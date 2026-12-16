@@ -1,0 +1,334 @@
+REGOLITH: NOTES FOR WORLD AND MAP MODDERS
+=========================================
+
+You can give your world its own minerals, regions, trace gases, recipes and a Stone that traders sell, with data files alone, no code. A one-page start is in WORLD-MODDING-QUICKSTART.txt. This file is the full reference.
+
+Regolith reads these files from every enabled mod, its own included:
+
+  In your mod folder                         What it does
+  -----------------------------------------  ----------------------------------------------------------------
+  Regolith/Profiles/<anything>.json          one world's environment, minerals, regions, trace gases, stone
+                                             colour and native sulphur veins
+  Regolith/Chemistry/associations.json       extra or replaced ore-to-mineral multipliers, region-name words
+                                             and mineral gates (merged with Regolith's own)
+  Regolith/Chemistry/precipitates.json       wet-item entries for the Belt Filter (advanced; see the file
+                                             Regolith ships)
+  Regolith/Recipes/kiln.json                 extra kiln, converter, electrolyser, absorber and other machine
+                                             recipes
+  Regolith/Recipes/precast.json              extra Precast Plant recipes
+  GameData/Language/*.xml                    your own text, the game's usual way
+
+A recipe or precipitate with the same "id" as an earlier one replaces it; the mod that loads later wins. The file name of a profile does not matter, only its "world" field.
+
+If your world has no profile it uses a plain generic one (silicate 0.80, iron oxide 0.15, pyrite 0.01, gypsum 0.02, calcite 0.02, soil and rock alike), so your map works before you ship a profile.
+
+Regolith is single-player in intent. In a multiplayer session it logs a warning and its machine state is not shown to clients.
+
+
+FIRST: FIND YOUR WORLD'S ID
+---------------------------
+The profile's "world" must be the id the game gives your world. Load the world once and look in BepInEx\LogOutput.log for:
+
+  [Regolith] World 'YourId' uses profile 'generic'.
+
+'YourId' is what goes in "world". Ids are not case sensitive. If one planet has several map ids (as Mars has its tutorial maps) list the others under "aliases" and they use the same profile. An alias never replaces a profile that already claims that id; a "world" id always does. When two mods ship a profile for the same world id, the mod that loads later wins.
+
+Other lines to look for:
+  [Regolith] Profile 'YourId' loaded (N regions, status draft).     your file was read
+  [Regolith] Profile <file> skipped: ...                            the file was broken (bad JSON, or no "world" or "default"); nothing of it is used
+  [Regolith] <file>: <layer> fractions sum to ...                   a layer does not sum to 1. The log says "treated as relative weights";
+                                                                    that is true for computed regions, but soil is used as written
+                                                                    (see WHAT THE NUMBERS DO)
+  [Regolith] Region X on World computed (ores: ...)                 a region was worked out; the next lines list the minerals that changed
+
+
+THE ONE THING TO UNDERSTAND: WHO DECIDES WHAT IS ON A WORLD
+-----------------------------------------------------------
+Three levels, and they are easy to confuse:
+
+  1. The world decides which minerals exist, through its profile's "default" soil and rock plus its "seeds".
+  2. A region (a deep-mining region such as Copper or Ice) reshapes the world's default using the shared ore table. It can only change minerals the world already has.
+  3. A gate is a rule per mineral that looks at your world's "environment" flags. It stops a region from raising a mineral the environment does not allow, and it stops a seed the world should not have.
+
+GATES NEVER ADD A MINERAL TO A WORLD. If a mineral is not in your "default" and not in your "seeds", it is not on your world, and "the Ice ore raises kieserite" does nothing there. A seed that fails its gate is dropped without a message. Gates do not remove anything from a default either: a mineral you write into "default" stays there whatever the gate says.
+
+
+PROFILE FILE
+------------
+    {
+      "world": "MyWorld",
+      "status": "draft",
+      "aliases": ["OtherMapIdOnTheSamePlanet"],
+      "regionSet": "MyDeepMiningRegions",
+      "stoneColor": [0.5, 0.4, 0.3],
+      "environment": { "water": "liquid", "redox": "oxidised", "hydrothermal": "yes", "organics": "impact", "climate": "cold", "nitrogen": "trace", "sulphur": "trace" },
+      "traceGases": { "noble-gases:argon": 0.047 },
+      "seeds": { "olivine": 0.02, "apatite": 0.003 },
+      "default": { "soil": { "silicate": 0.8, "ironOxide": 0.15, "gypsum": 0.05 }, "rock": { "silicate": 0.85, "ironOxide": 0.15 } },
+      "regions": { "MyRegionId": { "mix": { "Iron": 1 }, "soil": { }, "rock": { } } },
+      "deflections": { "Gold": { "alunite": 6 } },
+      "nativeSulphurVeins": { "density": 0.05, "regions": [] }
+    }
+
+  Field               Needed   What it is
+  ------------------  -------  ---------------------------------------------------------------------------
+  world               yes      the world id (see above)
+  default             yes      the world's baseline "soil" and "rock" (see WHAT THE NUMBERS DO)
+  status              no       free text, only shown in the log
+  aliases             no       other world ids that use this profile
+  regionSet           no       the id of your map's deep-mining region set. Without it Regolith never looks
+                               up regions: every spot uses "default"
+  stoneColor          no       [r, g, b], 0 to 1: the mid-tone colour of the Stone item on this world.
+                               Without it, a warm brown (0.72, 0.49, 0.31). Not three numbers: ignored, with
+                               a warning
+  environment         no       flags that decide the gates (see ENVIRONMENT FLAGS). A flag you leave out
+                               never blocks anything
+  seeds               no       trace minerals the default lacks (see SEEDS)
+  regions             no       regions written by hand (see REGIONS)
+  deflections         no       replaces one multiplier of the shared table for your world only: ore name,
+                               then mineral, then multiplier
+  traceGases          no       see TRACE GASES
+  nativeSulphurVeins  no       see NATIVE SULPHUR VEINS
+  methaneClathrateVeins  no    same form as nativeSulphurVeins: veins that give Methane Clathrate (drawn as ice; Titan has them)
+  stone               no       your world's Stone as something traders sell (see SELLING YOUR WORLD'S STONE)
+
+
+WHAT THE NUMBERS DO
+-------------------
+Soil and rock are used differently.
+
+SOIL (screened by the Trommel). A mineral's soil number is its share of the soil: 0.02 means 2 items of that mineral for every 100 soil items screened. The Trommel first takes its sand (0.5) and gravel (0.2) shares (yields.json); the minerals have what is left, 0.3, between them, and a soil whose minerals add up to more than that is cut short. Silicate and ironOxide in soil have no item and no effect on yield. Write soil that sums to 1 so a hand-written layer and a computed one agree (computed layers are always brought to a sum of 1).
+
+ROCK (crushed from Stone in the Rock Crusher). The crusher makes gravel (0.6) and sand (0.3) from every stone, and the remaining 0.1 is the "mineral fraction". That fraction is split among the rock's non-bulk minerals in proportion to their numbers. Silicate and ironOxide are the bulk and do not take part in the split, so for rock only the ratios between the other minerals matter. How big the mineral fraction is comes from Regolith's own yields.json for the whole game; a world cannot make its stone richer overall, only change which minerals are in it.
+
+ICE (new since 0.1.25). waterIce, carbonDioxideIce, methaneIce, sulphurDioxideIce and nitrogenIce (for very cold worlds) are ices, not minerals. The Rock Crusher and the Trommel take the ice share of the stone or soil out first, as ice items of 50 mol each (moles = share x 100 g per stone or soil item / molar mass), and crush or screen only what is left, so on an icy world gravel and sand fall by the ice share. The ice shares are part of the layer's sum of 1, taken from the filler (give waterIce the remainder). methaneClathrate (CH4 with 5.75 H2O) and ammoniaHydrate (NH3 with 2 H2O) are ordinary minerals with their own items. Put ammoniaHydrate in "rock" only if you want it from drilling, not from soil.
+
+NAMES WITH NO ITEM OR NO MACHINE OUTPUT become tailings (waste):
+  - silicate and ironOxide have no item.
+  - spodumene has an item but neither the Trommel nor the Rock Crusher outputs it yet.
+  - perchlorate comes only from soil (the Rock Crusher has no output for it).
+  - nativeSulphur comes only from rock (the Trommel has none). It is never seeded into soil.
+A mineral with no output still counts in the split, so it takes its share of the mineral fraction as tailings.
+
+The trace vanilla ores (copperOre, leadOre, nickelOre, silverOre, goldOre, cobaltOre) work like any mineral and come out as the vanilla ores. "carbon" comes out as the vanilla Coal Ore.
+
+Mined Stone and Soil remember their world and region. What they yield is looked up in the profile when they are crushed or screened, so editing a profile changes what stone already mined gives. A tag from a different world, or from a region the profile does not know, uses the world's default.
+
+
+ENVIRONMENT FLAGS
+-----------------
+  Flag           Values
+  -------------  ------------------------
+  water          none, frozen, liquid
+  redox          reduced, mixed, oxidised
+  hydrothermal   no, yes
+  organics       none, impact, native
+  climate        cold, mild, hot
+  nitrogen       none, trace, rich
+  sulphur        none, trace, rich
+
+A flag you leave out never blocks anything. Values are compared without regard to case; Regolith does not check that a value is one of these, so a typo is simply a value no gate accepts. You may add flags of your own: a gate you write (in your associations.json) can test them.
+
+
+GATES
+-----
+Each mineral may have a gate in associations.json. A gate is a list of clauses. Clauses are alternatives (OR). Inside a clause every flag must match, and a flag may list several values. A flag your world does not set counts as a match.
+
+  - [{"hydrothermal":["yes"]},{"sulphur":["rich"]}] is hydrothermal OR sulphur-rich.
+  - [{"hydrothermal":["yes"],"water":["liquid"]}] is both.
+  - A mineral with no gate passes everywhere.
+
+Regolith ships gates for 46 names (mostly minerals, and waterIce). A gate in your file replaces Regolith's gate for that mineral completely; it is not merged clause by clause.
+
+
+SEEDS
+-----
+A seed gives a mineral your default lacks a tiny share, if its gate passes and Regolith knows the name. It is added to the default and to every hand-written region that lacks the mineral, soil and rock separately, once, when the profiles load. Soil gets the full value and rock gets a quarter of it. The share comes out of the layer's bulk filler (the larger of silicate and waterIce; never below 0.01). A mineral already in the layer is never changed. "nativeSulphur" is rock-only.
+
+A seed with an unknown name, or one a gate blocks, is dropped without a message. If a seed does not show up, check the gate first, then the spelling against the list below.
+
+
+REGIONS
+-------
+A deep-mining region is looked up from the position being mined: Regolith asks the game which regions of "regionSet" contain the spot, and uses the first that it knows. It knows a region if it is written in your "regions" or if its id names ores (below). Anywhere else the spot uses "default".
+
+A region gets its soil and rock like this:
+  - If you write both "soil" and "rock" for it, they are used exactly as written ("mix" is then ignored).
+  - If you write only one of them, that one is used as written and the other is worked out.
+  - Otherwise both are worked out from your default (the next section).
+
+The ores in a region (its "mix"):
+  - Give "mix": { "Iron": 1, "Copper": 2 } in the region's entry. The numbers are relative weights. Use the ore names in the table below; "Hydrocarbon" is the coal ore (writing "Coal" in a mix does nothing).
+  - Or name them in the region's id: the part after the last "Region" is split into capitalised words, and each word found in the table's "regionNames" counts one share. "MarsDeepMiningRegionIronCopperSilicon" is Iron, Copper and Silicon, equal shares. In an id the words Coal and Hydrocarbon both mean the coal ore.
+
+Ores: Iron, Silicon, Copper, Gold, Silver, Lead, Nickel, Cobalt, Hydrocarbon (Coal), Uranium, Ice.
+
+
+HOW A REGION IS WORKED OUT
+--------------------------
+  1. Take the world's default (soil or rock), brought to a sum of 1, plus the seeds the gates allow.
+  2. The filler is the larger of silicate and waterIce. It is not changed in this step.
+  3. For every other mineral: factor = 1 + the sum over the region's ores of (ore share x (multiplier - 1)). A multiplier above 1 is skipped if your world fails that mineral's gate; one below 1 always applies. Multipliers come from the shared table, or from your "deflections" if you give one for that ore and mineral.
+  4. New share = old share x factor, but not below 2 percent of the old share, and not rising by more than 0.12 (absolute) in one region.
+  5. If the non-filler minerals together exceed 0.95, they are scaled down to 0.95. The filler takes the rest.
+
+A mineral not in your default (or seeds) has no share to multiply, so nothing happens to it.
+
+
+THE SHARED TABLE: Regolith/Chemistry/associations.json
+------------------------------------------------------
+    {
+      "ores":        { "Iron": { "magnetite": 4, "silicate": 0.8 }, "Ice": { "kieserite": 2 } },
+      "regionNames": { "Iron": "Iron", "Coal": "Hydrocarbon" },
+      "gates":       { "kieserite": [ { "water": ["frozen", "liquid"], "climate": ["cold", "mild"] } ] }
+    }
+
+  - "ores": for each ore, a multiplier per mineral. Above 1 raises the mineral in a region rich in that ore, below 1 lowers it. A mineral not listed counts as 1.
+  - "regionNames": a word found in a region id, and the ore it stands for.
+  - "gates": see GATES.
+Your file is merged into Regolith's: each (ore, mineral) multiplier you give replaces the shipped one and the rest stay; each regionNames word replaces the shipped one; each gate replaces the shipped gate for that mineral. A key beginning with an underscore, such as "_note", is ignored. To change a number for your own world only, use "deflections" in your profile instead: it affects nobody else.
+
+
+NAMES YOU CAN USE IN A PROFILE
+------------------------------
+The name in a profile, and the item it makes (as listed in the game):
+
+  calcite Limestone; gypsum; anhydrite; epsomite; halite; pyrite; troilite; clay;
+  perchlorate Calcium Perchlorate; anorthite; ilmenite; fluorite; alunite; chalcopyrite; bornite;
+  malachite; galena; pentlandite; nitrates Niter; ammoniumSulphate Ammonium Sulphate;
+  ammoniumChloride Ammonium Chloride; apatite; kieserite; jarosite; magnetite; olivine; augite;
+  lithiumCarbonate Lithium Carbonate; spodumene; orthopyroxene; serpentine; magnesite; dolomite;
+  sylvite; pyrrhotite; greigite; marcasite; siderite; albite; orthoclase; borax; niningerite;
+  bassanite; lautarite; sodiumBromide Sodium Bromide; oldhamite Calcium Sulphide;
+  nativeSulphur Native Sulphur; carbon Coal Ore (vanilla)
+
+  Trace vanilla ores: copperOre, leadOre, nickelOre, silverOre, goldOre, cobaltOre (the vanilla ores of those metals)
+  Bulk and filler, with no item: silicate, ironOxide
+  Free silica (quartz), taken off first: silica. Screened soil gives it as Sand with 5 % Silicon Ore, crushed Stone as 85 % Silicon Ore and 15 % Sand.
+  Ices (ice items, taken out first): waterIce, carbonDioxideIce, methaneIce, sulphurDioxideIce, nitrogenIce
+  Ice minerals: methaneClathrate, ammoniaHydrate
+
+Names are case sensitive. A name not on this list in a "default" or "regions" layer yields nothing (it has no item), and as a seed it is ignored.
+
+
+TRACE GASES
+-----------
+"traceGases" gives the world's outside air gases the game's own world file leaves out, as PARTIAL PRESSURES in kPa, by GasCore gas key (for example "noble-gases:argon", "noble-gases:neon", "coal-gas:carbon_monoxide", "regolith:ammonia"). Only the Trace Gas Capture mode of the Air Separator uses them, and only outdoors (not in a sealed room): it draws these gases alongside the cell's own air, in proportion to the same share, in addition to what the air already holds.
+
+The rule decided for Regolith's own worlds is the real mole fraction of the gas times the game's outdoor pressure on the map. Regolith's profiles follow it.
+
+
+STONE COLOUR
+------------
+"stoneColor" tints the Stone item, its model and its icons, once when the world loads. Give the mid-tone colour as [r, g, b] from 0 to 1.
+
+
+SELLING YOUR WORLD'S STONE
+--------------------------
+Regolith's Aggregates trader sells rock from other worlds (Mars Stone, Lunar Stone and so on), so players can buy minerals their own world lacks. To add yours, put a "stone" block in your profile:
+
+    "stone": {
+      "name": "Ceres Stone",
+      "description": "Ordinary rock from Ceres: clay, carbonates and water ice.",
+      "texture": "CeresStone_tex.png",
+      "icon": "CeresStone.png",
+      "price": 0.6
+    }
+
+  Field        Needed   What it is
+  -----------  -------  ---------------------------------------------------------------------------------
+  name         yes      the item's name, as players see it (one name, shown in every language)
+  description  no       the item's description. Without it, a general one
+  texture      no       a PNG for the rock itself, beside your profile (the path is relative to the
+                        profile file and must stay inside your mod's folder). It is painted on the same
+                        lump as Stone: copy the layout of Art/out/Items/ItemRegolithStone_tex.png from
+                        Regolith's folder. Without it, Stone's texture tinted with your "stoneColor"
+  icon         no       a PNG for the inventory icon. Without it, Stone's icon tinted with your "stoneColor"
+  price        no       what a trader charges for one. Without it, Regolith works the price out from
+                        your rock: what one Stone crushes into, at what traders pay for it, less 15 %.
+                        A trader buys it back at 80 % of the price
+
+So this is enough on its own:
+
+    "stone": { "name": "Ceres Stone" }
+
+What you get:
+  - an item called ItemRegolithStone_<your world id, lower case, letters and digits only>. The name comes from
+    "world", so you can rename the stone later without players losing theirs; changing "world" does lose them
+  - the Rock Crusher sorts it as your profile's "default" rock, on any world
+  - it joins the Aggregates trader, taking its turn in the same offers as the other worlds' stones. It only
+    needs your mod enabled: players see it whichever world they are playing
+
+The log says what was made and at what price:
+
+  [Regolith] Ceres Stone (ItemRegolithStone_ceres, world 'Ceres'): traders sell it at 0.6; the price worked out from what it crushes into is 0.52.
+
+If you set "price" below the worked-out figure, players can buy your Stone, crush it and sell the output for easy money. Water ice counts at 0.3 a mole, so an icy rock is worth several times a dry one.
+
+One Stone per profile. A "stone" block on one of the eight worlds Regolith already sells (Mars2, Lunar, Venus, Vulcan, Europa, Mimas, Titan, Antarctica) is ignored.
+
+
+NATIVE SULPHUR VEINS
+--------------------
+"nativeSulphurVeins": { "density": 0.05, "regions": [] } adds Regolith's native sulphur vein to your world's minable list as veins are generated.
+  - density is the vanilla minables density (0.6 for the default surface ores). Zero or no entry: no native sulphur veins.
+  - regions: region ids (the ids of your region set) that may hold the vein. An empty list means everywhere.
+The list is changed as the game generates vein clusters, so terrain generated before the profile was in place may not gain them.
+
+
+RECIPES
+-------
+Regolith/Recipes/kiln.json is a list of recipes. The file Regolith ships (Regolith/Recipes/kiln.json in the mod folder) has 146 working examples of every kind; copy one. The main fields:
+
+  id             a unique name; a later recipe with the same id replaces the earlier one.
+                 Its display name is the language key RegolithRecipe_<id>; without one the id is tidied up.
+  input          the item prefab name that is heated (not for gasOnly recipes)
+  group          the machine family: "kiln" (both kilns, the default), "electrolyser", "kroll", "acid",
+                 "catalytic", "absorber", "precipitation" or "chlorinator". A gas-only recipe may name
+                 several, comma separated
+  minKelvin      the temperature it starts at (default 600)    maxKelvin  the reaction reverses above this
+  rate           items per second (moles of reaction per second for gasOnly)
+  enthalpy       joules per item absorbed; negative releases heat
+  gasIn, gasOut  moles of each gas consumed or given off, per item (per mole of reaction for gasOnly).
+                 Keys are the game's own gas names (Oxygen, Steam, CarbonDioxide) or GasCore keys
+                 (regolith:sulphur_dioxide)
+  solidOut       items made per input item (the real mass ratio, so mass never grows)
+  with, flux     other solid items consumed per input item (flux is optional and slows the recipe to
+                 fluxRate of its speed without it)
+  fuel           carbon fuel items consumed per input item
+  gasMin, gasMax the recipe runs only while the chamber holds at least / at most this many moles
+  atmosphere     a protective atmosphere by proportion: { gas, over, ratio, moles, holds }
+  equilibrium    { gas, a, b }: the rate falls to zero as that gas's partial pressure reaches
+                 a x exp(-b / T) kPa, so an unpumped kiln stalls
+  minKPa, maxKPa the chamber pressure window; minRating the machine's pressure rating needed
+  gasOnly        no solid input: runs on the chamber's gases alone
+  rampKelvin     gasOnly: conversion is full between minKelvin and maxKelvin and falls off over this
+  catalyst       gasOnly: { item: { activity, life } }, a catalyst bed held in the machine, worn away slowly
+  conversionCap  gasOnly: { gas, of: [...], max }, stops at that share of the listed gases
+
+Regolith/Recipes/precast.json lists Precast Plant recipes. Each has "id", "mould" (the mould item), "seconds", "yield", "default" and "variants" (alternative ingredient sets: "name", "kit" (the item made), "ingredients" (item: amount), "water", "heated", "accelerator", "acceleration"). A recipe with the same id replaces the earlier one.
+
+Item names in recipes are prefab names (ItemRegolithLimestone, ItemCoalOre).
+
+
+A CHECKLIST FOR A NEW WORLD
+---------------------------
+  1. Load the world once with no profile and read its id from the log line "World '...' uses profile 'generic'".
+  2. Set the "environment" flags honestly; they decide every gate.
+  3. Write the "default" soil and rock from what is known about the real body. Do not put water-bearing minerals (gypsum, clay, epsomite) in the default of a dry world. Make each soil layer sum to 1.
+  4. Add every mineral you want as a trace through "seeds". The default alone is not enough if you want regions to enrich it, and a multiplier cannot create a mineral.
+  5. Set "regionSet" to your map's deep-mining region set, and either write each region or give its id ore words.
+  6. Check the log for "Profile '...' loaded" and for warnings. A seed that does not appear usually failed its gate or is misspelt.
+  7. Test what comes out: crush Stone and screen Soil in a Rock Crusher and a Trommel. A mineral listed with no output (see WHAT THE NUMBERS DO) comes out as tailings.
+
+
+GASCORE GAS ICE VEINS ARE SWITCHED OFF BY DEFAULT
+-------------------------------------------------
+Other GasCore packs (Halogens: chlorine, bromine, iodine, fluorine; Noble Gas: neon, argon, krypton, xenon, radon) give their gases planetary ice or ore veins ("terrainOreDensity" 0.05). Regolith makes those gases from real chemistry, so finding pure frozen chlorine in the ground would skip the whole chain. The file GasCore/patches/regolith-no-gas-ice-veins.json sets "terrainOreDensity" to 0 for those nine gases. It changes only newly generated terrain: veins already in an existing save stay.
+
+To bring the veins back, either delete that file (restart the game), or ship your own GasCore patch for the same gases and choose it when GasCore asks which overlapping patch wins (stored in BepInEx/config/GasCore/PatchSelections.json). A gas from a pack that is not installed is simply skipped. A gas from a pack added later is not covered until it is added to the patch file.
+
+
+MORE
+----
+The repository's DESIGN-NOTES-WORLD-PROFILES.md has the full explanation and the reasons; DESIGN-NOTES-REGION-CHEMISTRY.md has the shared table's sources.

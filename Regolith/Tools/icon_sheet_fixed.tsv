@@ -1,0 +1,25 @@
+P|The base game	Oxygen	file		icon-oxygen.png	icon-liquidoxygen.png
+P|The base game	Nitrogen	file		icon-nitrogen.png	icon-LiquidNitrogen.png
+P|The base game	Carbon Dioxide	file		icon-carbondioxide.png	icon-liquidcarbondioxide.png
+P|The base game	Methane	file		icon-Methane.png	icon-LiquidMethane.png
+P|The base game	Hydrogen	file		icon-Hydrogen.png	icon-LiquidHydrogen.png
+P|The base game	Pollutant	file		icon-pollutant.png	icon-liquidpollutant.png
+P|The base game	Nitrous Oxide	file		icon-nitrousoxide.png	icon-LiquidNitrousoxide.png
+P|The base game	Steam / Water	file		icon-water.png	icon-LiquidWater.png
+P|The base game	Polluted Water	file		icon-pollutedwater.png	
+P|The base game	Ozone	file		icon-Ozone.png	icon-LiquidOzone.png
+P|The base game	Helium	file		icon-Helium.png	
+P|The base game	Hydrazine	file		icon-Hydrazine.png	icon-LiquidHydrazine.png
+P|The base game	Hydrochloric Acid	file		icon-HydrochloricAcid.png	icon-LiquidHydrochloricAcid.png
+P|The base game	Silanol	file		icon-Silanol.png	icon-LiquidSilanol.png
+P|The base game	Alcohol	file			icon-LiquidAlcohol.png
+P|The base game	Sodium Chloride	file			icon-LiquidSodiumChloride.png
+P|GasCore pack chemicals	Chlorine (GC Halogens)	gc	Cl2	#A6D820	#A6D820
+P|GasCore pack chemicals	Hydrogen Fluoride (GC Halogens)	gc	HF	#ABA000	#ABA000
+P|GasCore pack chemicals	Bromine (GC Halogens)	gc	Br2	#A83C24	#A83C24
+P|GasCore pack chemicals	Iodine (GC Halogens)	gc	I2	#8E4FBF	#8E4FBF
+P|GasCore pack chemicals	Argon (GC Noble Gas)	gc	Ar	#80A8FF	#80A8FF
+P|GasCore pack chemicals	Neon (GC Noble Gas)	gc	Ne	#FF6B8A	#FF6B8A
+P|GasCore pack chemicals	Krypton (GC Noble Gas)	gc	Kr	#B68CFF	#B68CFF
+P|GasCore pack chemicals	Xenon (GC Noble Gas)	gc	Xe	#6DD5D2	#6DD5D2
+P|GasCore pack chemicals	Carbon Monoxide (GC Coal Gas)	gc	CO	#B9C0C7	#B9C0C7

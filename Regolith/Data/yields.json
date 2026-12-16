@@ -1,0 +1,96 @@
+{
+  "mining": {
+    "deepStoneFraction": 0.9
+  },
+  "crusherCoarse": {
+    "gravel": 0.6,
+    "sand": 0.3,
+    "stoneItems": 2
+  },
+  "crusherFine": {
+    "pozzolan": 1.0
+  },
+  "spoil": {
+    "itemsPerVoxel": 100,
+    "settleSeconds": 30,
+    "tints": {
+      "tailings": [0.0, 0.0],
+      "gravel": [0.62, 0.15],
+      "sand": [0.11, 1.0],
+      "limestone": [0.14, 0.7],
+      "pozzolan": [0.08, 0.3],
+      "quicklime": [0.5, 0.15]
+    }
+  },
+  "trommel": {
+    "sand": 0.5,
+    "gravel": 0.2
+  },
+  "pieces": {
+    "foundation": [0, 0, 0],
+    "wall": [0, 0, 0],
+    "ramp": [0, 0, 0]
+  },
+  "deepMiner": {
+    "stoneChance": 0.4,
+    "soilChance": 0.1,
+    "stoneQuantity": 8,
+    "soilAmount": 100
+  },
+  "machinePower": {
+    "separatorWatts": 100
+  },
+  "structures": {
+    "concreteWallKPa": 150,
+    "marscreteWallKPa": 170,
+    "leakMolPerKPaSecond": 0.0001,
+    "leadAcidCapacityFraction": 1.6666667,
+    "leadAcidAcidMoles": 50,
+    "leadAcidFlowMolPerSecond": 2
+  },
+  "brine": {
+    "leachItemsPerSecond": 0.1,
+    "crystalliserHeaterWatts": 5000,
+    "crystalliserStoreLitres": 20
+  },
+  "precast": {
+    "sulphurIceMoles": 50,
+    "sulphurCapMoles": 400,
+    "liquidSulphurPerTick": 5,
+    "waterPerTick": 5,
+    "heaterWatts": 1000,
+    "offgasFraction": 0.002,
+    "sulphurDioxideShare": 0.7,
+    "waterVapourFraction": 0.05,
+    "hydrationHeatPerItem": 100000
+  },
+  "kiln": {
+    "fuelMolesPerUnit": 8.33,
+    "burnMolesPerSecond": 0.2,
+    "carbonEnergyPerMole": 393500,
+    "ignitionKelvin": 480,
+    "calcineUnitsPerSecond": 0.3,
+    "calcineEnthalpyPerMole": 178000,
+    "fuelCap": 60,
+    "chargeCap": 60,
+    "emitBatch": 10,
+    "ratingKPa": 2000,
+    "heavyRatingKPa": 60795,
+    "electrolyserRatingKPa": 1000,
+    "krollRatingKPa": 6000,
+    "chlorinatorRatingKPa": 5000,
+    "acidRatingKPa": 8000,
+    "converterRatingKPa": 15000,
+    "highPressureRatingKPa": 60000,
+    "heatLossFactor": 0.15,
+    "reagentCap": 25,
+    "electricHeaterWatts": 20000,
+    "electricTargetKelvin": 1173,
+    "failureDamage": 600,
+    "explosionForceScale": 0.15,
+    "explosionRadiusScale": 0.7,
+    "carbonEnergyPerMoleCO": 110500,
+    "oxygenRichFraction": 0.12,
+    "oxygenStarvedFraction": 0.02
+  }
+}

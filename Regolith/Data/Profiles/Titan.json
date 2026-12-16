@@ -1,0 +1,70 @@
+{
+  "world": "Titan",
+  "status": "draft",
+  "stoneColor": [
+    0.45,
+    0.38,
+    0.3
+  ],
+  "regionSet": "TitanDeepMiningRegions",
+  "traceGases": { "noble-gases:argon": 0.0085, "coal-gas:carbon_monoxide": 0.0124 },
+  "environment": {
+    "water": "frozen",
+    "redox": "reduced",
+    "hydrothermal": "no",
+    "organics": "native",
+    "climate": "cold",
+    "nitrogen": "rich",
+    "sulphur": "trace"
+  },
+  "default": {
+    "soil": {
+      "silica": 0.002, "waterIce": 0.526,
+      "methaneClathrate": 0.022,
+      "carbon": 0.18,
+      "ammoniumSulphate": 0.04,
+      "ammoniumChloride": 0.02,
+      "epsomite": 0.04,
+      "nitrates": 0.03,
+      "silicate": 0.1,
+      "clay": 0.03,
+      "halite": 0.005
+    },
+    "rock": {
+      "silica": 0.002, "waterIce": 0.624,
+      "methaneClathrate": 0.044,
+      "ammoniaHydrate": 0.03,
+      "carbon": 0.1,
+      "ammoniumSulphate": 0.04,
+      "ammoniumChloride": 0.02,
+      "epsomite": 0.05,
+      "nitrates": 0.01,
+      "silicate": 0.06,
+      "clay": 0.02,
+      "halite": 0.005
+    }
+  },
+  "methaneClathrateVeins": {
+    "density": 0.15,
+    "regions": []
+  },
+  "regions": {
+    "TitanDeepMiningRegionMix": {
+      "mix": {
+        "Iron": 0.4,
+        "Copper": 0.21,
+        "Gold": 0.08,
+        "Hydrocarbon": 0.15,
+        "Silicon": 0.1,
+        "Cobalt": 0.01,
+        "Silver": 0.02,
+        "Nickel": 0.02,
+        "Lead": 0.01
+      }
+    }
+  },
+  "seeds": {
+    "pyrrhotite": 0.003,
+    "lithiumCarbonate": 0.0001
+  }
+}

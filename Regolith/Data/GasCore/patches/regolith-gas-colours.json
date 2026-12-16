@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "gasPatches": [
+    {"id": "regolith:colour-chlorine", "targetGas": "halogens:chlorine", "changes": {"display": {"color": "#A6D820"}}},
+    {"id": "regolith:colour-liquid-chlorine", "targetGas": "halogens:liquid_chlorine", "changes": {"display": {"color": "#A6D820"}}},
+    {"id": "regolith:colour-fluorine", "targetGas": "halogens:fluorine", "changes": {"display": {"color": "#F5F29A"}}},
+    {"id": "regolith:colour-liquid-fluorine", "targetGas": "halogens:liquid_fluorine", "changes": {"display": {"color": "#F5F29A"}}},
+    {"id": "regolith:colour-hydrogen-fluoride", "targetGas": "halogens:hydrogen_fluoride", "changes": {"display": {"color": "#ABA000"}}},
+    {"id": "regolith:colour-liquid-hydrogen-fluoride", "targetGas": "halogens:liquid_hydrogen_fluoride", "changes": {"display": {"color": "#ABA000"}}},
+    {"id": "regolith:colour-liquid-bromine", "targetGas": "halogens:liquid_bromine", "changes": {"display": {"color": "#A83C24"}}},
+    {"id": "regolith:colour-liquid-iodine", "targetGas": "halogens:liquid_iodine", "changes": {"display": {"color": "#8E4FBF"}}},
+    {"id": "regolith:colour-radon", "targetGas": "noble-gases:radon", "changes": {"display": {"color": "#4F7D34"}}},
+    {"id": "regolith:colour-liquid-radon", "targetGas": "noble-gases:liquid_radon", "changes": {"display": {"color": "#4F7D34"}}},
+    {"id": "regolith:colour-liquid-neon", "targetGas": "noble-gases:liquid_neon", "changes": {"display": {"color": "#FF6B8A"}}},
+    {"id": "regolith:colour-liquid-argon", "targetGas": "noble-gases:liquid_argon", "changes": {"display": {"color": "#80A8FF"}}},
+    {"id": "regolith:colour-liquid-krypton", "targetGas": "noble-gases:liquid_krypton", "changes": {"display": {"color": "#B68CFF"}}},
+    {"id": "regolith:colour-liquid-xenon", "targetGas": "noble-gases:liquid_xenon", "changes": {"display": {"color": "#6DD5D2"}}},
+    {"id": "regolith:colour-liquid-carbon-monoxide", "targetGas": "coal-gas:liquid_carbon_monoxide", "changes": {"display": {"color": "#B9C0C7"}}}
+  ],
+  "reactionPatches": []
+}

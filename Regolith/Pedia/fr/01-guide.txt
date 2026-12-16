@@ -1,0 +1,44 @@
+Key: RegolithGuidePage
+Title: Regolith : de la roche au matériau
+
+{HEADER:L'idée}
+Sous la couche de surface, le sol est de la {THING:ItemRegolithStone}, et la surface est de la terre. Les deux sont des mélanges de minéraux. Regolith vous permet de retrier un mélange en ses minéraux puis de faire de la vraie chimie avec eux : griller, lixivier, dissoudre, électrolyser. Chaque réaction est équilibrée en masse et utilise de vraies températures et de vrais réactifs. Un objet représente 100 g de la substance.
+
+{HEADER:Extraire les minéraux}
+- Roche : passez la Pierre dans un {THING:StructureRegolithRockCrusher}. Il produit du gravier, du sable, des résidus et les minéraux de cette roche.
+- Terre : criblez les Bidons de terre et les Réservoirs de terre dans un {THING:StructureRegolithTrommel}. Il produit du sable, du gravier, les minéraux propres à la terre et des résidus.
+- Résidus : déversez-les sur un {THING:StructureRegolithSpoilTip}, qui bâtit un tas de terrain réel.
+- Le minerai de fer et l'ilménite se cachent dans les résidus, le sable et le gravier : un {THING:StructureRegolithMagneticSeparator} les en extrait.
+- La glace et le soufre natif contenus dans la roche et le sol s’additionnent au concassage et au criblage : 50 mol font un morceau de glace.
+- Le soufre natif pousse aussi en veines dans le sol de Mars, de Vénus et de Vulcain, des cristaux jaunes dans la roche ; minez-les comme des veines de glace. Sur Vénus et Vulcain, un tas miné commence à fondre aussitôt : mettez-le dans un sac.
+
+Ce que chaque monde contient, et en quelle quantité, se trouve sur la page {LINK:RegolithMineralsPage;minéraux par monde}. La page propre à chaque minéral indique où il se trouve.
+
+{HEADER:Les machines}
+- {THING:StructureRegolithBasicKiln} : un four à charbon pour le traitement thermique : calcination, grillage, séchage.
+- {THING:StructureRegolithElectricKiln} : le même, chauffé à l'électricité, et il peut réduire des minerais avec de l'hydrogène ou du monoxyde de carbone.
+- {THING:StructureRegolithLeachTank} : dissout les sels en saumure, hydrate les minéraux et lixivie les métaux hors de la roche avec de l'acide.
+- {THING:StructureRegolithCrystalliser} : fait bouillir la saumure à sec et rend le sel.
+- {THING:StructureRegolithGasAbsorber} : fait réagir un gaz dans un liquide.
+- {THING:StructureRegolithMembraneCell} : électrolyse chlore-soude et de l'acide chlorhydrique : chlore, hydrogène et soude.
+- {THING:StructureRegolithCoronaGenerator} : l'oxygène entre, l'ozone sort, par décharge corona. {THING:StructureRegolithUvLamp} fait un peu d'ozone avec l'air de la pièce.
+- {THING:StructureRegolithClausConverter} : un convertisseur catalytique pour les réactions de gaz qui demandent un catalyseur solide. {THING:StructureRegolithHighPressureConverter} en est la version haute pression.
+- {THING:StructureRegolithAcidPlant} : l'acide sulfurique par le procédé de contact.
+- {THING:StructureRegolithElectrolyser} : électrolyse en sels fondus pour l'aluminium, le magnésium, le sodium et le chlore.
+- {THING:StructureRegolithChlorinator} et {THING:StructureRegolithKrollReactor} : le titane.
+- {THING:StructureRegolithPrecastPlant} : coule le béton et le marscrete en kits de construction.
+
+{HEADER:Les chaînes de réactions}
+- {LINK:RegolithMakePage;Que voulez-vous fabriquer ?}
+- {LINK:RegolithSulphurPage;Le soufre et les acides}
+- {LINK:RegolithLimePage;Chaux, gypse, ciment et béton}
+- {LINK:RegolithSaltsPage;Sels, saumures, chlore et soude}
+- {LINK:RegolithMetalsPage;Métaux : fer, cuivre, plomb, nickel, aluminium, magnésium, titane}
+- {LINK:RegolithGasPage;Ammoniac, azote, carbone et hydrogène}
+- {LINK:RegolithLogicPage;Logique : lire n'importe quel gaz ou liquide}
+
+{HEADER:Logique (IC10)}
+Tout appareil muni de tuyaux ou d'une atmosphère interne, du jeu ou de Regolith, peut indiquer le ratio ou les moles de n'importe quel gaz ou liquide, vanilla ou ajouté, avec une seule lecture d'emplacement : ls r0 d0 HASH("regolith:ammonia") 101. Chaque page de gaz et de liquide affiche son hachage. La liste complète des codes, et pourquoi le hachage vient en premier, sont sur {LINK:RegolithLogicPage;la page de logique}.
+
+{HEADER:Lire les recettes}
+Une température donnée pour une recette de four est la plus basse à laquelle elle tournera ; certaines réactions sont freinées par leur propre gaz produit, donc une chambre plus chaude ou une pression plus faible de ce gaz les rend plus rapides. Les quantités ne sont pas indiquées dans ces pages : les info-bulles des machines et les données des recettes donnent les quantités exactes. Les compositions du sol sont des premières ébauches et peuvent changer.

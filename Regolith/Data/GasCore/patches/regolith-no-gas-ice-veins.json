@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "gasPatches": [
+    {
+      "id": "regolith:no-ice-veins-chlorine",
+      "targetGas": "halogens:chlorine",
+      "changes": {
+        "gameplay": {
+          "terrainOreDensity": 0
+        }
+      }
+    },
+    {
+      "id": "regolith:no-ice-veins-bromine",
+      "targetGas": "halogens:bromine",
+      "changes": {
+        "gameplay": {
+          "terrainOreDensity": 0
+        }
+      }
+    },
+    {
+      "id": "regolith:no-ice-veins-iodine",
+      "targetGas": "halogens:iodine",
+      "changes": {
+        "gameplay": {
+          "terrainOreDensity": 0
+        }
+      }
+    },
+    {
+      "id": "regolith:no-ice-veins-fluorine",
+      "targetGas": "halogens:fluorine",
+      "changes": {
+        "gameplay": {
+          "terrainOreDensity": 0
+        }
+      }
+    },
+    {
+      "id": "regolith:no-ice-veins-neon",
+      "targetGas": "noble-gases:neon",
+      "changes": {
+        "gameplay": {
+          "terrainOreDensity": 0
+        }
+      }
+    },
+    {
+      "id": "regolith:no-ice-veins-argon",
+      "targetGas": "noble-gases:argon",
+      "changes": {
+        "gameplay": {
+          "terrainOreDensity": 0
+        }
+      }
+    },
+    {
+      "id": "regolith:no-ice-veins-krypton",
+      "targetGas": "noble-gases:krypton",
+      "changes": {
+        "gameplay": {
+          "terrainOreDensity": 0
+        }
+      }
+    },
+    {
+      "id": "regolith:no-ice-veins-xenon",
+      "targetGas": "noble-gases:xenon",
+      "changes": {
+        "gameplay": {
+          "terrainOreDensity": 0
+        }
+      }
+    },
+    {
+      "id": "regolith:no-ice-veins-radon",
+      "targetGas": "noble-gases:radon",
+      "changes": {
+        "gameplay": {
+          "terrainOreDensity": 0
+        }
+      }
+    }
+  ],
+  "reactionPatches": []
+}

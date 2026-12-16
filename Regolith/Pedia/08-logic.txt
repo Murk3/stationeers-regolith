@@ -1,0 +1,27 @@
+Key: RegolithLogicPage
+Title: Logic: reading any gas or liquid
+
+Any device that has pipes or an internal atmosphere (a tank, a furnace, a filtration machine, every Regolith machine) can report the ratio or the moles of any gas or liquid, the game's own or a modded one, with one IC10 instruction. There is no separate logic field for each chemical.
+
+{HEADER:The read}
+- ls r0 d0 HASH("regolith:ammonia") 101 puts the ratio of ammonia at the device's input pipe in r0.
+- ls r0 d0 HASH("Oxygen") 100 is the ratio of oxygen inside the device.
+- ls r0 d0 HASH("regolith:sodium_bromide_solution") 110 is the moles of that brine inside the device, for example a tank.
+- Over every device of a kind: lbs r0 HASH("StructureRegolithGasAbsorber") HASH("regolith:ammonia") 103 Average.
+- The second value is the gas's name as a hash. Every gas and liquid page in the Stationpedia shows that hash, with a copy link, the same as item pages do, and you can search the pedia for it. HASH("name") gives the same number.
+- Vanilla gases are named as the game names them: Oxygen, Nitrogen, LiquidNitrogen, Steam. Every other gas is named by its GasCore key, the text in the recipes: regolith:sulphur_dioxide, halogens:chlorine, regolith:sodium_hydroxide_solution.
+- A ratio is the gas's moles divided by all the moles of gases and liquids in that atmosphere, the same as the game's own Ratio fields. A gas the device does not hold, or a hash that is no gas, reads 0.
+
+{HEADER:The codes}
+Ratio: 100 inside the device, 101 input pipe, 102 second input pipe, 103 output pipe, 104 second output pipe.
+Moles: 110 inside the device, 111 input, 112 second input, 113 output, 114 second output.
+To read them by name, define them once: define RatioContained 100, define RatioInput 101, define RatioOutput 103, define MolesContained 110, define MolesInput 111, define MolesOutput 113, and so on.
+
+{HEADER:Why the hash comes before the code}
+The game's slot read is ls register device slotIndex slotType, in that order, and that order cannot be changed. The code looks like a slot and the hash looks like a type, so ls r0 d0 101 HASH("...") would read more naturally. It cannot work: the slot type is a one-byte value (0 to 255) and cannot hold a hash, which is a 32-bit number. Only the slot index is a full integer. So the hash goes in the slot index place and the code in the slot type place. Real slot reads are not affected: ls r0 d0 0 Occupied still reads slot 0, because the codes 100 to 114 are not slot types the game uses.
+
+{HEADER:Notes}
+- A device that has no such atmosphere fails with the game's usual incorrect-logic-type error. A device that has it but has no pipe joined reads 0.
+- The game's console and logic reader screens do not list these reads. They work in IC10 and in the slot-reading logic devices.
+- GasCore adds its own instructions, lgratio, lgmoles and lgpressure with gas_* constants. They read the device's own atmosphere only; this read adds the input and output pipes and works with HASH.
+- Partial pressure is not offered here.

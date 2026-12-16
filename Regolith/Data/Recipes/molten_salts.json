@@ -1,0 +1,232 @@
+[
+ {
+  "name": "Sodium Chloride",
+  "melt": "regolith:liquid_sodium_chloride",
+  "item": "ItemRegolithHalite",
+  "molesPerItem": 1.71116,
+  "meltKelvin": 1073.85,
+  "freezeKelvin": 1073.8,
+  "fusionJoulesPerMole": 28160,
+  "boils": true
+ },
+ {
+  "name": "Potassium Chloride",
+  "melt": "regolith:liquid_potassium_chloride",
+  "item": "ItemRegolithSylvite",
+  "molesPerItem": 1.34138,
+  "meltKelvin": 1044.05,
+  "freezeKelvin": 1044.0,
+  "fusionJoulesPerMole": 26280,
+  "boils": true
+ },
+ {
+  "name": "Lithium Chloride",
+  "melt": "regolith:liquid_lithium_chloride",
+  "item": "ItemRegolithLithiumChloride",
+  "molesPerItem": 2.35905,
+  "meltKelvin": 883.05,
+  "freezeKelvin": 883.0,
+  "fusionJoulesPerMole": 19830,
+  "boils": true
+ },
+ {
+  "name": "Sodium Bromide",
+  "melt": "regolith:liquid_sodium_bromide",
+  "item": "ItemRegolithSodiumBromide",
+  "molesPerItem": 0.97191,
+  "meltKelvin": 1020.05,
+  "freezeKelvin": 1020.0,
+  "fusionJoulesPerMole": 26110,
+  "boils": true
+ },
+ {
+  "name": "Sodium Iodide",
+  "melt": "regolith:liquid_sodium_iodide",
+  "item": "ItemRegolithSodiumIodide",
+  "molesPerItem": 0.66716,
+  "meltKelvin": 933.05,
+  "freezeKelvin": 933.0,
+  "fusionJoulesPerMole": 23600,
+  "boils": true
+ },
+ {
+  "name": "Magnesium Chloride",
+  "melt": "regolith:liquid_magnesium_chloride",
+  "item": "ItemRegolithMagnesiumChloride",
+  "molesPerItem": 1.05031,
+  "meltKelvin": 987.05,
+  "freezeKelvin": 987.0,
+  "fusionJoulesPerMole": 43100,
+  "boils": true
+ },
+ {
+  "name": "Calcium Chloride",
+  "melt": "regolith:liquid_calcium_chloride",
+  "item": "ItemRegolithCalciumChlorideAnhydrous",
+  "molesPerItem": 0.90106,
+  "meltKelvin": 1045.05,
+  "freezeKelvin": 1045.0,
+  "fusionJoulesPerMole": 28540,
+  "boils": true
+ },
+ {
+  "name": "Calcium Fluoride",
+  "melt": "regolith:liquid_calcium_fluoride",
+  "item": "ItemRegolithFluorite",
+  "molesPerItem": 1.28074,
+  "meltKelvin": 1691.05,
+  "freezeKelvin": 1691.0,
+  "fusionJoulesPerMole": 29710,
+  "boils": true
+ },
+ {
+  "name": "Sodium Hydroxide",
+  "melt": "regolith:liquid_sodium_hydroxide",
+  "item": "ItemRegolithSodiumHydroxide",
+  "molesPerItem": 2.5,
+  "meltKelvin": 596.05,
+  "freezeKelvin": 596.0,
+  "fusionJoulesPerMole": 6580,
+  "boils": true
+ },
+ {
+  "name": "Lead Sulphide",
+  "melt": "regolith:liquid_lead_sulphide",
+  "item": "ItemRegolithGalena",
+  "molesPerItem": 0.41794,
+  "meltKelvin": 1386.55,
+  "freezeKelvin": 1386.5,
+  "fusionJoulesPerMole": 18830,
+  "boils": true
+ },
+ {
+  "name": "Sodium Sulphate",
+  "melt": "regolith:liquid_sodium_sulphate",
+  "item": "ItemRegolithSodiumSulphate",
+  "molesPerItem": 0.70403,
+  "meltKelvin": 1157.05,
+  "freezeKelvin": 1157.0,
+  "fusionJoulesPerMole": 35010,
+  "boils": false
+ },
+ {
+  "name": "Potassium Sulphate",
+  "melt": "regolith:liquid_potassium_sulphate",
+  "item": "ItemRegolithPotassiumSulphate",
+  "molesPerItem": 0.57386,
+  "meltKelvin": 1342.05,
+  "freezeKelvin": 1342.0,
+  "fusionJoulesPerMole": 42840,
+  "boils": false
+ },
+ {
+  "name": "Lithium Sulphate",
+  "melt": "regolith:liquid_lithium_sulphate",
+  "item": "ItemRegolithLithiumSulphate",
+  "molesPerItem": 0.90959,
+  "meltKelvin": 1132.05,
+  "freezeKelvin": 1132.0,
+  "fusionJoulesPerMole": 37030,
+  "boils": false
+ },
+ {
+  "name": "Sodium Carbonate",
+  "melt": "regolith:liquid_sodium_carbonate",
+  "item": "ItemRegolithSodiumCarbonate",
+  "molesPerItem": 0.94349,
+  "meltKelvin": 1123.05,
+  "freezeKelvin": 1123.0,
+  "fusionJoulesPerMole": 29660,
+  "boils": false
+ },
+ {
+  "name": "Lithium Carbonate",
+  "melt": "regolith:liquid_lithium_carbonate",
+  "item": "ItemRegolithLithiumCarbonate",
+  "molesPerItem": 1.35336,
+  "meltKelvin": 993.05,
+  "freezeKelvin": 993.0,
+  "fusionJoulesPerMole": 44770,
+  "boils": false
+ },
+ {
+  "name": "Lithium Hydroxide",
+  "melt": "regolith:liquid_lithium_hydroxide",
+  "item": "ItemRegolithLithiumHydroxide",
+  "molesPerItem": 4.17537,
+  "meltKelvin": 744.3499999999999,
+  "freezeKelvin": 744.3,
+  "fusionJoulesPerMole": 20880,
+  "boils": false
+ },
+ {
+  "name": "Sodium Nitrate",
+  "melt": "regolith:liquid_sodium_nitrate",
+  "item": "ItemRegolithSodiumNitrate",
+  "molesPerItem": 1.17661,
+  "meltKelvin": 581.05,
+  "freezeKelvin": 581.0,
+  "fusionJoulesPerMole": 15900,
+  "boils": false
+ },
+ {
+  "name": "Potassium Nitrate",
+  "melt": "regolith:liquid_potassium_nitrate",
+  "item": "ItemRegolithNiter",
+  "molesPerItem": 0.98912,
+  "meltKelvin": 607.05,
+  "freezeKelvin": 607.0,
+  "fusionJoulesPerMole": 9200,
+  "boils": false
+ },
+ {
+  "name": "Sodium Sulphide",
+  "melt": "regolith:liquid_sodium_sulphide",
+  "item": "ItemRegolithSodiumSulphide",
+  "molesPerItem": 1.28139,
+  "meltKelvin": 1445.05,
+  "freezeKelvin": 1445.0,
+  "fusionJoulesPerMole": 19250,
+  "boils": false
+ },
+ {
+  "name": "Sodium Silicate",
+  "melt": "regolith:liquid_sodium_silicate",
+  "item": "ItemRegolithSodiumSilicate",
+  "molesPerItem": 0.81927,
+  "meltKelvin": 1362.05,
+  "freezeKelvin": 1362.0,
+  "fusionJoulesPerMole": 51800,
+  "boils": false
+ },
+ {
+  "name": "Cryolite",
+  "melt": "regolith:liquid_cryolite",
+  "item": "ItemRegolithCryolite",
+  "molesPerItem": 0.47633,
+  "meltKelvin": 1285.05,
+  "freezeKelvin": 1285.0,
+  "fusionJoulesPerMole": 110000,
+  "boils": false
+ },
+ {
+  "name": "Vanadium Pentoxide",
+  "melt": "regolith:liquid_vanadium_pentoxide",
+  "item": "ItemRegolithVanadiumPentoxide",
+  "molesPerItem": 0.54981,
+  "meltKelvin": 948.05,
+  "freezeKelvin": 948.0,
+  "fusionJoulesPerMole": 65000,
+  "boils": false
+ },
+ {
+  "name": "Iron Sulphide",
+  "melt": "regolith:liquid_iron_sulphide",
+  "item": "ItemRegolithTroilite",
+  "molesPerItem": 1.13753,
+  "meltKelvin": 1463.05,
+  "freezeKelvin": 1463.0,
+  "fusionJoulesPerMole": 31460,
+  "boils": false
+ }
+]

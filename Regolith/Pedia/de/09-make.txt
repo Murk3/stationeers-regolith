@@ -1,0 +1,23 @@
+Key: RegolithMakePage
+Title: Was wollen Sie herstellen?
+
+Jede Seite eines Gegenstands, Gases oder einer Flüssigkeit endet jetzt mit bis zu drei Abschnitten: Herstellung, Was man damit machen kann und, wenn mehr als ein Schritt nötig ist, Empfohlener Weg vom Boden dieser Welt, beginnend mit dem, was man graben, pumpen oder abbauen kann. Wozu jedes ausgegrabene Mineral gut ist, steht unter {LINK:RegolithMineralsPage;Minerale nach Welt}.
+
+Klicken Sie unten auf einen Namen, um seine Seite zu öffnen und den Weg zu lesen. Gase und Flüssigkeiten finden Sie über die Suche der Stationpedia.
+
+{HEADER:Metalle}
+{THING:ItemIronIngot}, {THING:ItemCopperIngot}, {THING:ItemNickelIngot}, {THING:ItemLeadIngot}, {THING:ItemSilverIngot}, {THING:ItemGoldIngot}, {THING:ItemSiliconIngot}, {THING:ItemRegolithAluminiumIngot}, {THING:ItemRegolithMagnesiumIngot}, {THING:ItemRegolithTitaniumIngot}
+
+{HEADER:Bauen}
+{THING:ItemKitRegolithConcreteSlab}, {THING:ItemKitRegolithConcreteSlabFastSet}, {THING:ItemKitRegolithMarscreteSlab}, {THING:ItemKitRegolithPlasterCladding}, {THING:ItemRegolithPortlandCement}, {THING:ItemGlassSheets}, {THING:ItemKitRegolithAluminiumHullWall}, {THING:ItemKitRegolithTitaniumHullWall}
+
+{HEADER:Pflanzen düngen}
+Der {THING:StructureRegolithNutrientDoser} löst ein Salz im Wasser, das eine Pflanze trinkt.
+- Stickstoff (N): {THING:ItemRegolithCalciumNitrate}, {THING:ItemRegolithAmmoniumNitrate}, {THING:ItemRegolithAmmoniumChloride}, {THING:ItemRegolithNiter}
+- Stickstoff und Phosphor (N und P): {THING:ItemRegolithMonoammoniumPhosphate}, {THING:ItemRegolithDiammoniumPhosphate}
+- Kalium (K): {THING:ItemRegolithPotassiumSulphate}, {THING:ItemRegolithSylvite}, {THING:ItemRegolithNiter}
+- Magnesium: {THING:ItemRegolithMagnesiumSulphate}, {THING:ItemRegolithKieserite}, {THING:ItemRegolithEpsomite}
+
+{HEADER:Chemikalien und Treibstoffe}
+{THING:ItemRegolithSodiumHydroxide}, {THING:ItemRegolithLithiumCarbonate}, {THING:ItemRegolithLithiumHydroxide}
+Gase und Flüssigkeiten, über die Suche: Schwefelsäure, Salpetersäure, Ammoniak, Hydrazin.

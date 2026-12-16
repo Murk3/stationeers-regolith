@@ -1,0 +1,190 @@
+[
+  {
+    "id": "lithium_carbonate",
+    "product": "ItemRegolithLithiumCarbonate",
+    "productMolPerItem": 1.353,
+    "productGramsPerMol": 73.89,
+    "cakeWaterMol": 1.85,
+    "wash": {
+      "waterMol": 11.1,
+      "minKelvin": 333
+    },
+    "dissolvedGramsPer100gWater": 0.85,
+    "entrained": [
+      {
+        "liquid": "regolith:sodium_sulphate_solution",
+        "mol": 0.043155,
+        "litresPerMol": 0.737,
+        "waterMol": 40.4,
+        "saltItem": "ItemRegolithSodiumSulphate",
+        "saltItemPerMol": 1.4204
+      },
+      {
+        "liquid": "regolith:sodium_carbonate_solution",
+        "mol": 0.0051787,
+        "litresPerMol": 0.5,
+        "waterMol": 27.4,
+        "saltItem": "ItemRegolithSodiumCarbonate",
+        "saltItemPerMol": 1.0599
+      },
+      {
+        "liquid": "regolith:lithium_carbonate_solution",
+        "mol": 0.0035819,
+        "litresPerMol": 5.59,
+        "waterMol": 308.4,
+        "saltItem": "ItemRegolithLithiumCarbonate",
+        "saltItemPerMol": 0.7389
+      }
+    ],
+    "dissolvedLiquid": "regolith:lithium_carbonate_solution",
+    "dissolvedWaterMol": 308.4
+  },
+  {
+    "id": "aluminium_hydroxide",
+    "product": "ItemRegolithAluminiumHydroxide",
+    "productMolPerItem": 1.282,
+    "productGramsPerMol": 78.0,
+    "cakeWaterMol": 0.757,
+    "wash": {
+      "waterMol": 11.1,
+      "minKelvin": 343
+    },
+    "entrained": [
+      {
+        "liquid": "regolith:sodium_carbonate_solution",
+        "mol": 0.0276,
+        "litresPerMol": 0.5,
+        "waterMol": 27.4,
+        "saltItem": "ItemRegolithSodiumCarbonate",
+        "saltItemPerMol": 1.0599
+      }
+    ]
+  },
+  {
+    "id": "sodium_bicarbonate",
+    "product": "ItemRegolithSodiumBicarbonate",
+    "productMolPerItem": 1.1904,
+    "productGramsPerMol": 84.01,
+    "cakeWaterMol": 1.218,
+    "wash": {
+      "waterMol": 7.22,
+      "minKelvin": 275
+    },
+    "dissolvedGramsPer100gWater": 7.98,
+    "entrained": [
+      {
+        "liquid": "regolith:ammonium_chloride_solution",
+        "mol": 0.1527,
+        "litresPerMol": 0.184,
+        "waterMol": 7.98,
+        "saltItem": "ItemRegolithAmmoniumChloride",
+        "saltItemPerMol": 0.5349
+      }
+    ],
+    "dissolvedLiquid": "regolith:sodium_bicarbonate_solution",
+    "dissolvedWaterMol": 48.57
+  },
+  {
+    "id": "calcium_carbonate",
+    "product": "ItemRegolithLimestone",
+    "productMolPerItem": 0.9991,
+    "productGramsPerMol": 100.09,
+    "dryOnly": true,
+    "entrained": [
+      {
+        "liquid": "Water",
+        "mol": 1.3878,
+        "litresPerMol": 0.018,
+        "waterMol": 1
+      }
+    ],
+    "colour": [0.9, 0.9, 0.86]
+  },
+  {
+    "id": "gypsum",
+    "product": "ItemRegolithGypsum",
+    "productMolPerItem": 0.5808,
+    "productGramsPerMol": 172.17,
+    "dryOnly": true,
+    "entrained": [
+      {
+        "liquid": "Water",
+        "mol": 1.85,
+        "litresPerMol": 0.018,
+        "waterMol": 1
+      }
+    ]
+  },
+  {
+    "id": "aluminium_hydroxide_caustic",
+    "product": "ItemRegolithAluminiumHydroxide",
+    "name": "CausticAluminiumHydroxide",
+    "colour": [0.82, 0.81, 0.69],
+    "sharedCake": true,
+    "productMolPerItem": 1.282,
+    "productGramsPerMol": 78.0,
+    "cakeWaterMol": 0.757,
+    "wash": { "waterMol": 11.1, "minKelvin": 343 },
+    "entrained": [
+      { "liquid": "regolith:sodium_aluminate_solution", "mol": 0.0284, "litresPerMol": 0.2532, "waterMol": 14, "saltItem": "ItemRegolithSodiumAluminate", "saltItemPerMol": 0.8197 },
+      { "liquid": "regolith:sodium_hydroxide_solution", "mol": 0.0284, "litresPerMol": 0.0536, "waterMol": 2.04, "saltItem": "ItemRegolithSodiumHydroxide", "saltItemPerMol": 0.4 },
+      { "liquid": "Water", "mol": 0.283, "litresPerMol": 0.018, "waterMol": 1 }
+    ]
+  },
+  {
+    "id": "lithium_carbonate_chloride",
+    "product": "ItemRegolithLithiumCarbonate",
+    "name": "ChlorideLithiumCarbonate",
+    "sharedCake": true,
+    "productMolPerItem": 1.353,
+    "productGramsPerMol": 73.89,
+    "cakeWaterMol": 1.85,
+    "wash": { "waterMol": 11.1, "minKelvin": 333 },
+    "dissolvedGramsPer100gWater": 0.85,
+    "dissolvedLiquid": "regolith:lithium_carbonate_solution",
+    "dissolvedWaterMol": 308.4,
+    "entrained": [
+      { "liquid": "regolith:sodium_chloride_solution", "mol": 0.17710, "litresPerMol": 0.184, "waterMol": 9, "saltItem": "ItemRegolithHalite", "saltItemPerMol": 0.5844 },
+      { "liquid": "regolith:sodium_carbonate_solution", "mol": 0.010626, "litresPerMol": 0.5, "waterMol": 27.4, "saltItem": "ItemRegolithSodiumCarbonate", "saltItemPerMol": 1.0599 },
+      { "liquid": "regolith:lithium_carbonate_solution", "mol": 0.0035812, "litresPerMol": 5.59, "waterMol": 308.4, "saltItem": "ItemRegolithLithiumCarbonate", "saltItemPerMol": 0.7389 }
+    ]
+  },
+  {
+    "id": "ammonium_metavanadate",
+    "product": "ItemRegolithAmmoniumMetavanadate",
+    "productMolPerItem": 0.85485,
+    "productGramsPerMol": 116.98,
+    "cakeWaterMol": 1.85,
+    "wash": {
+      "waterMol": 11.1,
+      "minKelvin": 283
+    },
+    "dissolvedGramsPer100gWater": 0.5,
+    "entrained": [
+      {
+        "liquid": "regolith:sodium_sulphate_solution",
+        "mol": 0.045,
+        "litresPerMol": 0.737,
+        "waterMol": 40.4,
+        "saltItem": "ItemRegolithSodiumSulphate",
+        "saltItemPerMol": 1.4204
+      },
+      {
+        "liquid": "regolith:sodium_metavanadate_solution",
+        "mol": 0.0006,
+        "litresPerMol": 0.655,
+        "waterMol": 35.07,
+        "saltItem": "ItemRegolithSodiumMetavanadate",
+        "saltItemPerMol": 1.2193
+      },
+      {
+        "liquid": "regolith:ammonium_sulphate_solution",
+        "mol": 0.003,
+        "litresPerMol": 0.247,
+        "waterMol": 9.65,
+        "saltItem": "ItemRegolithAmmoniumSulphate",
+        "saltItemPerMol": 1.3214
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+Key: RegolithSulphurPage
+Title: Sulphur and the acids
+
+Sulphur is the hub of the mod. Sulphur dioxide (SO2) makes sulphuric acid; sulphuric acid makes most of the other acids and many salts; and elemental sulphur binds marscrete. This page follows sulphur from the ground to the acids.
+
+{HEADER:Where sulphur comes from}
+- Native sulphur ({THING:ItemRegolithNativeSulphur}): the element itself. Straight into a {THING:StructureRegolithPrecastPlant} for marscrete. In a kiln it melts and vaporises (above 720 K), burns to sulphur dioxide with oxygen (above 520 K), or gives hydrogen sulphide with hydrogen (600 to 850 K).
+- Sulphide minerals, roasted in a kiln with oxygen above 873 K: pyrite and marcasite (FeS2) give iron ore and SO2; troilite, pyrrhotite and greigite give iron ore and SO2; chalcopyrite, galena and pentlandite give their metal ores, iron ore and SO2. Without air, pyrite above 874 K gives troilite and sulphur vapour. Bornite, a richer copper sulphide, roasts like chalcopyrite.
+- Anhydrite (CaSO4): above 1,473 K with carbon in a kiln (the Muller-Kuhne process, 2 CaSO4 + C to 2 CaO + 2 SO2 + CO2) it gives SO2 and quicklime. So a world with sulphate rock and no sulphides still has sulphur.
+- Jarosite and alunite release SO2 and steam when roasted; calcium sulphide and niningerite give hydrogen sulphide when treated with hydrochloric acid gas (400 to 900 K).
+
+{HEADER:Sulphuric acid}
+- Contact process in the {THING:StructureRegolithAcidPlant}: 2 SO2 + O2 + 2 H2O gives 2 H2SO4 vapour, 700 to 780 K. In industry the catalyst is vanadium(V) oxide; the Acid Plant holds a bed of {THING:ItemRegolithVanadiumCatalyst}, loaded through its feed bin, and does not run without it. It wears away slowly. Condense the vapour in a Condensation Chamber downstream. The reaction gives off more heat than the heater supplies, so the plant is cooled by water and gives off steam.
+- Lead chamber process, with no vanadium, in the {THING:StructureRegolithGasAbsorber}: SO2 + NO2 + liquid water gives liquid H2SO4 + NO, 313 to 353 K, giving out 174 kJ a mole. The nitric oxide goes back to nitrogen dioxide in a second absorber (NO + O2, the oxidising recipe) and returns, so the nitrogen oxides only carry the oxygen. It needs liquid water because the reaction happens in the droplets. The real chambers made acid of only 62 to 70 % and lost about 1 % of the nitrogen oxide a pass; here the acid is pure and the carrier never runs out, and it is much slower than the contact process in reality (about 1,000 times the volume).
+- Peroxide route, with no vanadium and no catalyst metal, in the {THING:StructureRegolithGasAbsorber}: SO2 + liquid H2O2 gives liquid H2SO4, 273 to 353 K, giving out 329 kJ a mole (a lot: the chamber warms fast). The real reaction runs in solution and is speeded only by acid, which is not modelled because the acid is the product. Real plants use it to clean flue gas with 0.1 to 50 % peroxide and make 30 to 74 % acid; here pure peroxide makes pure acid and the dilution heat is left out. Hydrogen peroxide comes from Europa's peroxide ice or from sodium peroxide and acid (which uses acid up, so it cannot start the chain). The real Mimas ice holds only a trace.
+- Ammonium sulphate above 600 K splits into ammonia and sulphuric acid vapour, in a kiln.
+- Spent sulphur dioxide can be scrubbed with quicklime back to anhydrite (600 to 1,473 K), or with caustic soda solution in the {THING:StructureRegolithGasAbsorber}.
+
+{HEADER:What sulphuric acid makes}
+- Hydrochloric acid: Mannheim process, sylvite plus sulphuric acid vapour, 773 to 1,000 K, with potassium sulphate as the by-product.
+- Nitric acid: niter plus sulphuric acid vapour, 480 to 700 K, with potassium sulphate.
+- Nitric acid without niter: ammonia and oxygen over cobalt ore in the Catalytic Converter (1,000 to 1,150 K) give nitric oxide, which with oxygen and water in the {THING:StructureRegolithGasAbsorber} becomes nitric acid. Limestone in the absorber's bin turns that into calcium nitrate solution, and the Crystalliser into Calcium Nitrate. Above 405 K a kiln boils the water off Calcium Nitrate, leaving Anhydrous Calcium Nitrate; the melt does the same in a hot room. Roasted from 775 K that gives quicklime, nitric oxide and oxygen, which the absorber can turn back into nitric acid. Both kiln steps stop if their own gas builds up, so vent as you go. Drying: with 200 kPa of steam it stops below 425 K, with 500 kPa below 455 K. Roasting: with 100 kPa of nitric oxide it stops below 835 K, with 500 kPa below 910 K.
+- Hydrogen fluoride: fluorite plus sulphuric acid vapour, 600 to 1,000 K, with anhydrite. The start of the cryolite supply (see {LINK:RegolithMetalsPage;Metals}).
+- Phosphoric acid: apatite digested with sulphuric acid and water in a {THING:StructureRegolithLeachTank}, giving phosphoric acid with water beside it and liquid hydrogen fluoride; gypsum is left over. The water boils off and the acid stays.
+- Hot phosphoric acid breaks down wherever it is: above 486 K it gives off water and becomes pyrophosphoric acid, above 590 K metaphosphoric acid, about 1 percent of it a second. Liquid water turns them back when cooler.
+- Magnesium sulphate: magnesite plus sulphuric acid vapour, 400 to 700 K, or olivine and serpentine leached with the acid in a Leach Tank. A Crystalliser boils magnesium sulphate brine down to kieserite, the one-water crystal; a kiln above 600 K dries it.
+- Aluminium sulphate: albite and orthoclase digested hot with the acid, leaving silica ({LINK:RegolithMetalsPage;Metals}).
+- A {THING:StructureRegolithLeadAcidBattery} holds sulphuric acid as its working fluid.
+
+{HEADER:Hydrogen sulphide and the Claus process}
+Hydrogen sulphide (H2S) is a sulphur source and a hazard. The real Claus process turns it into sulphur in two stages:
+- Burn one third of it: H2S + 1.5 O2 gives SO2 + H2O, 1,000 to 1,800 K, no catalyst.
+- Then 2 H2S + SO2 gives 3 S + 2 H2O: first the thermal stage in a kiln at 1,100 to 1,600 K, then the catalytic stage over alumina in a {THING:StructureRegolithClausConverter}, 480 to 620 K. Alumina is the real catalyst and it is modelled: a bed holds one catalyst at a time and it wears slowly.
+
+{HEADER:Sulphur dioxide back to sulphur}
+- With hydrogen, carbon monoxide or methane. In a kiln, at 1,000 K and above with hydrogen (1,100 K with methane), no catalyst, about 65 percent conversion. In a catalytic converter the conversion goes further. The real catalyst is cobalt-molybdenum on alumina; cobalt ore stands in for it with hydrogen or methane, and copper is the catalyst with carbon monoxide.
+- To hydrogen sulphide with hydrogen at 523 to 673 K (cobalt ore bed).
+- Sulphur vapour plus hydrogen over a cobalt ore bed (500 to 700 K) gives hydrogen sulphide.

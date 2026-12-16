@@ -1,0 +1,470 @@
+[
+  {
+    "id": "slab",
+    "mould": "ItemRegolithMouldSlab",
+    "seconds": 20,
+    "yield": 1,
+    "variants": [
+      {
+        "name": "portland",
+        "kit": "ItemKitRegolithConcreteSlab",
+        "ingredients": {
+          "ItemRegolithPortlandCement": 0.5,
+          "ItemRegolithGravel": 1.5,
+          "ItemRegolithSand": 0.5
+        },
+        "water": 3.75,
+        "accelerators": [
+          {
+            "items": {
+              "ItemRegolithCalciumChlorideAnhydrous": 0.01
+            },
+            "acceleration": 0.6
+          },
+          {
+            "items": {
+              "ItemRegolithCalciumNitrate": 0.005
+            },
+            "acceleration": 0.3
+          },
+          {
+            "items": {
+              "ItemRegolithSodiumAluminate": 0.01
+            },
+            "acceleration": 0.3,
+            "kit": "ItemKitRegolithConcreteSlabFastSet"
+          }
+        ]
+      },
+      {
+        "name": "lime-pozzolan",
+        "kit": "ItemKitRegolithConcreteSlab",
+        "ingredients": {
+          "ItemRegolithQuicklime": 0.38,
+          "ItemRegolithPozzolan": 0.38,
+          "ItemRegolithGravel": 1.5,
+          "ItemRegolithSand": 0.5
+        },
+        "water": 4.38,
+        "accelerators": [
+          {
+            "items": {
+              "ItemRegolithCalciumChlorideAnhydrous": 0.015
+            },
+            "acceleration": 0.6
+          }
+        ]
+      },
+      {
+        "name": "geopolymer",
+        "kit": "ItemKitRegolithConcreteSlab",
+        "ingredients": {
+          "ItemRegolithCalcinedClay": 0.5,
+          "ItemRegolithSodiumSilicate": 0.1,
+          "ItemRegolithSodiumHydroxide": 0.03,
+          "ItemRegolithGravel": 1.5,
+          "ItemRegolithSand": 0.5
+        },
+        "water": 2.62,
+        "heated": true
+      },
+      {
+        "name": "magnesium oxychloride",
+        "kit": "ItemKitRegolithConcreteSlab",
+        "ingredients": {
+          "ItemRegolithMagnesia": 0.38,
+          "ItemRegolithMagnesiumChloride": 0.17,
+          "ItemRegolithGravel": 1.5,
+          "ItemRegolithSand": 0.5
+        },
+        "water": 2.62
+      },
+      {
+        "name": "magnesium oxysulphate",
+        "kit": "ItemKitRegolithConcreteSlab",
+        "ingredients": {
+          "ItemRegolithMagnesia": 0.38,
+          "ItemRegolithMagnesiumSulphate": 0.227,
+          "ItemRegolithGravel": 1.5,
+          "ItemRegolithSand": 0.5
+        },
+        "water": 2.26
+      },
+      {
+        "name": "marscrete",
+        "kit": "ItemKitRegolithMarscreteSlab",
+        "ingredients": {
+          "ItemRegolithSand": 0.83,
+          "ItemRegolithGravel": 1.25,
+          "@sulphur": 1.33
+        },
+        "heated": true
+      },
+      {
+        "name": "plaster cladding",
+        "kit": "ItemKitRegolithPlasterCladding",
+        "ingredients": {
+          "ItemRegolithPlaster": 2,
+          "ItemRegolithSand": 1
+        },
+        "water": 14
+      },
+      {
+        "name": "flame-retardant cladding (aluminium hydroxide)",
+        "kit": "ItemKitRegolithFlameRetardantCladding",
+        "ingredients": {
+          "ItemRegolithPlaster": 1.6,
+          "ItemRegolithAluminiumHydroxide": 0.6,
+          "ItemRegolithSand": 0.8
+        },
+        "water": 11.2
+      },
+      {
+        "name": "flame-retardant cladding (monoammonium phosphate)",
+        "kit": "ItemKitRegolithFlameRetardantCladding",
+        "ingredients": {
+          "ItemRegolithPlaster": 1.6,
+          "ItemRegolithMonoammoniumPhosphate": 0.6,
+          "ItemRegolithSand": 0.8
+        },
+        "water": 11.2
+      },
+      {
+        "name": "flame-retardant cladding (diammonium phosphate)",
+        "kit": "ItemKitRegolithFlameRetardantCladding",
+        "ingredients": {
+          "ItemRegolithPlaster": 1.6,
+          "ItemRegolithDiammoniumPhosphate": 0.6,
+          "ItemRegolithSand": 0.8
+        },
+        "water": 11.2
+      },
+      {
+        "name": "flame-retardant cladding (magnesium oxychloride)",
+        "kit": "ItemKitRegolithFlameRetardantCladding",
+        "ingredients": {
+          "ItemRegolithMagnesia": 0.38,
+          "ItemRegolithMagnesiumChloride": 0.17,
+          "ItemRegolithSand": 2
+        },
+        "water": 2.62
+      }
+    ]
+  },
+  {
+    "id": "window",
+    "mould": "ItemRegolithMouldWindow",
+    "seconds": 25,
+    "yield": 1,
+    "variants": [
+      {
+        "name": "portland",
+        "kit": "ItemKitRegolithConcreteWindow",
+        "ingredients": {
+          "ItemRegolithPortlandCement": 0.38,
+          "ItemRegolithGravel": 1.25,
+          "ItemRegolithSand": 0.5
+        },
+        "water": 3.25,
+        "accelerators": [
+          {
+            "items": {
+              "ItemRegolithCalciumChlorideAnhydrous": 0.007
+            },
+            "acceleration": 0.6
+          },
+          {
+            "items": {
+              "ItemRegolithCalciumNitrate": 0.0038
+            },
+            "acceleration": 0.3
+          },
+          {
+            "items": {
+              "ItemRegolithSodiumAluminate": 0.007
+            },
+            "acceleration": 0.3,
+            "kit": "ItemKitRegolithConcreteWindowFastSet"
+          }
+        ]
+      },
+      {
+        "name": "lime-pozzolan",
+        "kit": "ItemKitRegolithConcreteWindow",
+        "ingredients": {
+          "ItemRegolithQuicklime": 0.25,
+          "ItemRegolithPozzolan": 0.25,
+          "ItemRegolithGravel": 1.25,
+          "ItemRegolithSand": 0.5
+        },
+        "water": 3.75,
+        "accelerators": [
+          {
+            "items": {
+              "ItemRegolithCalciumChlorideAnhydrous": 0.01
+            },
+            "acceleration": 0.6
+          }
+        ]
+      },
+      {
+        "name": "geopolymer",
+        "kit": "ItemKitRegolithConcreteWindow",
+        "ingredients": {
+          "ItemRegolithCalcinedClay": 0.38,
+          "ItemRegolithSodiumSilicate": 0.07,
+          "ItemRegolithSodiumHydroxide": 0.02,
+          "ItemRegolithGravel": 1.25,
+          "ItemRegolithSand": 0.5
+        },
+        "water": 2.27,
+        "heated": true
+      },
+      {
+        "name": "magnesium oxychloride",
+        "kit": "ItemKitRegolithConcreteWindow",
+        "ingredients": {
+          "ItemRegolithMagnesia": 0.28,
+          "ItemRegolithMagnesiumChloride": 0.13,
+          "ItemRegolithGravel": 1.25,
+          "ItemRegolithSand": 0.5
+        },
+        "water": 2.27
+      },
+      {
+        "name": "magnesium oxysulphate",
+        "kit": "ItemKitRegolithConcreteWindow",
+        "ingredients": {
+          "ItemRegolithMagnesia": 0.28,
+          "ItemRegolithMagnesiumSulphate": 0.167,
+          "ItemRegolithGravel": 1.25,
+          "ItemRegolithSand": 0.5
+        },
+        "water": 1.67
+      },
+      {
+        "name": "marscrete",
+        "kit": "ItemKitRegolithMarscreteWindow",
+        "ingredients": {
+          "ItemRegolithSand": 0.67,
+          "ItemRegolithGravel": 1,
+          "@sulphur": 1.09
+        },
+        "heated": true
+      },
+      {
+        "name": "plaster cladding",
+        "kit": "ItemKitRegolithPlasterCladdingWindow",
+        "ingredients": {
+          "ItemRegolithPlaster": 2,
+          "ItemRegolithSand": 1
+        },
+        "water": 12
+      }
+    ]
+  },
+  {
+    "id": "ramp",
+    "mould": "ItemRegolithMouldRamp",
+    "seconds": 25,
+    "yield": 1,
+    "variants": [
+      {
+        "name": "portland",
+        "kit": "ItemKitRegolithConcreteRamp",
+        "ingredients": {
+          "ItemRegolithPortlandCement": 1.5,
+          "ItemRegolithGravel": 4.5,
+          "ItemRegolithSand": 1.5
+        },
+        "water": 11.25,
+        "accelerators": [
+          {
+            "items": {
+              "ItemRegolithCalciumChlorideAnhydrous": 0.03
+            },
+            "acceleration": 0.6
+          },
+          {
+            "items": {
+              "ItemRegolithCalciumNitrate": 0.015
+            },
+            "acceleration": 0.3
+          },
+          {
+            "items": {
+              "ItemRegolithSodiumAluminate": 0.03
+            },
+            "acceleration": 0.3
+          }
+        ]
+      },
+      {
+        "name": "lime-pozzolan",
+        "kit": "ItemKitRegolithConcreteRamp",
+        "ingredients": {
+          "ItemRegolithQuicklime": 1,
+          "ItemRegolithPozzolan": 1,
+          "ItemRegolithGravel": 4.5,
+          "ItemRegolithSand": 1.5
+        },
+        "water": 13,
+        "accelerators": [
+          {
+            "items": {
+              "ItemRegolithCalciumChlorideAnhydrous": 0.04
+            },
+            "acceleration": 0.6
+          }
+        ]
+      },
+      {
+        "name": "geopolymer",
+        "kit": "ItemKitRegolithConcreteRamp",
+        "ingredients": {
+          "ItemRegolithCalcinedClay": 1.5,
+          "ItemRegolithSodiumSilicate": 0.3,
+          "ItemRegolithSodiumHydroxide": 0.07,
+          "ItemRegolithGravel": 4.5,
+          "ItemRegolithSand": 1.5
+        },
+        "water": 7.88,
+        "heated": true
+      },
+      {
+        "name": "magnesium oxychloride",
+        "kit": "ItemKitRegolithConcreteRamp",
+        "ingredients": {
+          "ItemRegolithMagnesia": 1.12,
+          "ItemRegolithMagnesiumChloride": 0.53,
+          "ItemRegolithGravel": 4.5,
+          "ItemRegolithSand": 1.5
+        },
+        "water": 7.88
+      },
+      {
+        "name": "magnesium oxysulphate",
+        "kit": "ItemKitRegolithConcreteRamp",
+        "ingredients": {
+          "ItemRegolithMagnesia": 1.12,
+          "ItemRegolithMagnesiumSulphate": 0.669,
+          "ItemRegolithGravel": 4.5,
+          "ItemRegolithSand": 1.5
+        },
+        "water": 6.67
+      },
+      {
+        "name": "marscrete",
+        "kit": "ItemKitRegolithMarscreteRamp",
+        "ingredients": {
+          "ItemRegolithSand": 3,
+          "ItemRegolithGravel": 4,
+          "@sulphur": 3.91
+        },
+        "heated": true
+      }
+    ]
+  },
+  {
+    "id": "block",
+    "mould": "ItemRegolithMouldBlock",
+    "seconds": 15,
+    "yield": 1,
+    "variants": [
+      {
+        "name": "portland",
+        "kit": "ItemKitRegolithConcreteBlock",
+        "ingredients": {
+          "ItemRegolithPortlandCement": 2,
+          "ItemRegolithGravel": 6,
+          "ItemRegolithSand": 2
+        },
+        "water": 14,
+        "accelerators": [
+          {
+            "items": {
+              "ItemRegolithCalciumChlorideAnhydrous": 0.04
+            },
+            "acceleration": 0.6
+          },
+          {
+            "items": {
+              "ItemRegolithCalciumNitrate": 0.02
+            },
+            "acceleration": 0.3
+          },
+          {
+            "items": {
+              "ItemRegolithSodiumAluminate": 0.04
+            },
+            "acceleration": 0.3
+          }
+        ]
+      },
+      {
+        "name": "lime-pozzolan",
+        "kit": "ItemKitRegolithConcreteBlock",
+        "ingredients": {
+          "ItemRegolithQuicklime": 1.33,
+          "ItemRegolithPozzolan": 1.33,
+          "ItemRegolithGravel": 6,
+          "ItemRegolithSand": 2
+        },
+        "water": 16,
+        "accelerators": [
+          {
+            "items": {
+              "ItemRegolithCalciumChlorideAnhydrous": 0.053
+            },
+            "acceleration": 0.6
+          }
+        ]
+      },
+      {
+        "name": "geopolymer",
+        "kit": "ItemKitRegolithConcreteBlock",
+        "ingredients": {
+          "ItemRegolithCalcinedClay": 2,
+          "ItemRegolithSodiumSilicate": 0.4,
+          "ItemRegolithSodiumHydroxide": 0.1,
+          "ItemRegolithGravel": 6,
+          "ItemRegolithSand": 2
+        },
+        "water": 9.8,
+        "heated": true
+      },
+      {
+        "name": "magnesium oxychloride",
+        "kit": "ItemKitRegolithConcreteBlock",
+        "ingredients": {
+          "ItemRegolithMagnesia": 1.5,
+          "ItemRegolithMagnesiumChloride": 0.7,
+          "ItemRegolithGravel": 6,
+          "ItemRegolithSand": 2
+        },
+        "water": 9.8
+      },
+      {
+        "name": "magnesium oxysulphate",
+        "kit": "ItemKitRegolithConcreteBlock",
+        "ingredients": {
+          "ItemRegolithMagnesia": 1.5,
+          "ItemRegolithMagnesiumSulphate": 0.896,
+          "ItemRegolithGravel": 6,
+          "ItemRegolithSand": 2
+        },
+        "water": 8.93
+      },
+      {
+        "name": "marscrete",
+        "kit": "ItemKitRegolithMarscreteBlock",
+        "ingredients": {
+          "ItemRegolithSand": 4,
+          "ItemRegolithGravel": 6,
+          "@sulphur": 5.0
+        },
+        "heated": true
+      }
+    ]
+  }
+]

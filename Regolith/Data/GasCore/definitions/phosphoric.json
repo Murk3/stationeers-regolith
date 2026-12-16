@@ -1,0 +1,221 @@
+[
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_phosphoric_acid",
+    "requires": [],
+    "display": {
+      "name": "Phosphoric Acid",
+      "symbol": "LH3PO4",
+      "descriptionKey": "Regolith_LiquidPhosphoricAcid_Description",
+      "color": "#F2613D",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LH3PO4"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_phosphoric_acid"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 145,
+      "molarMassGPerMol": 97.995,
+      "molarVolumeLiquidLPerMol": 0.0525,
+      "latentHeatVaporizationJPerMol": 60000,
+      "latentHeatFusionJPerMol": 13400,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 315.5,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1500.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.414e-30,
+      "vaporPressureCoefficientB": 12.338,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 313,
+      "traderSellPricePer100Moles": 391.0
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_pyrophosphoric_acid",
+    "requires": [],
+    "display": {
+      "name": "Pyrophosphoric Acid",
+      "symbol": "LH4P2O7",
+      "descriptionKey": "Regolith_LiquidPyrophosphoricAcid_Description",
+      "color": "#A65B00",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LH4P2O7"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_pyrophosphoric_acid"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 218,
+      "molarMassGPerMol": 177.975,
+      "molarVolumeLiquidLPerMol": 0.0937,
+      "latentHeatVaporizationJPerMol": 60000,
+      "latentHeatFusionJPerMol": 20000,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 344.7,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1500.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.414e-30,
+      "vaporPressureCoefficientB": 12.338,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 16,
+      "traderSellPricePer100Moles": 20.0
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_metaphosphoric_acid",
+    "requires": [],
+    "display": {
+      "name": "Metaphosphoric Acid",
+      "symbol": "LHPO3",
+      "descriptionKey": "Regolith_LiquidMetaphosphoricAcid_Description",
+      "color": "#730028",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LHPO3"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_metaphosphoric_acid"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 73,
+      "molarMassGPerMol": 79.98,
+      "molarVolumeLiquidLPerMol": 0.036,
+      "latentHeatVaporizationJPerMol": 60000,
+      "latentHeatFusionJPerMol": 15000,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 315.5,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1500.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.414e-30,
+      "vaporPressureCoefficientB": 12.338,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 16,
+      "traderSellPricePer100Moles": 20.0
+    }
+  }
+]

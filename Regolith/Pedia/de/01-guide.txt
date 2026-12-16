@@ -1,0 +1,44 @@
+Key: RegolithGuidePage
+Title: Regolith: vom Gestein zum Werkstoff
+
+{HEADER:Die Idee}
+Unter der Oberflächenschicht besteht der Boden aus {THING:ItemRegolithStone}, und die Oberfläche ist Erde. Beides sind Gemische aus Mineralen. Mit Regolith sortierst du ein Gemisch wieder in seine Minerale auf und betreibst dann echte Chemie damit: rösten, laugen, lösen, elektrolysieren. Jede Reaktion ist massenbilanziert und verwendet echte Temperaturen und echte Reagenzien. Eine Einheit sind 100 g des Stoffes.
+
+{HEADER:Die Minerale gewinnen}
+- Gestein: Gib Gestein durch einen {THING:StructureRegolithRockCrusher}. Er macht Schotter, Sand, Abgänge und die Minerale dieses Gesteins.
+- Erde: Siebe Erdkanister und Schmutzkanister in einem {THING:StructureRegolithTrommel}. Er macht Sand, Schotter, die eigenen Minerale der Erde und Abgänge.
+- Abgänge: Kippe sie auf eine {THING:StructureRegolithSpoilTip}, die einen Haufen echten Geländes aufbaut.
+- Eisenerz und Ilmenit verstecken sich in Abgängen, Sand und Schotter: Ein {THING:StructureRegolithMagneticSeparator} zieht sie heraus.
+- Eis und gediegener Schwefel in Gestein und Boden sammeln sich beim Brechen und Sieben: 50 mol ergeben ein Eisstück.
+- Gediegener Schwefel wächst auf Mars, Venus und Vulkan auch als Adern im Boden, gelbe Kristalle im Gestein; baue sie ab wie Eisadern. Auf Venus und Vulkan beginnt ein abgebauter Haufen sofort zu schmelzen: ab in einen Beutel.
+
+Was jede Welt enthält und wie viel, steht auf der Seite {LINK:RegolithMineralsPage;Minerale nach Welt}. Die eigene Seite jedes Minerals sagt, wo es vorkommt.
+
+{HEADER:Die Maschinen}
+- {THING:StructureRegolithBasicKiln}: ein kohlebefeuerter Brennofen für Wärmebehandlung: kalzinieren, rösten, trocknen.
+- {THING:StructureRegolithElectricKiln}: dasselbe, elektrisch beheizt, und er kann Erze mit Wasserstoff oder Kohlenmonoxid reduzieren.
+- {THING:StructureRegolithLeachTank}: löst Salze zu Sole, hydratisiert Minerale und laugt mit Säure Metalle aus Gestein aus.
+- {THING:StructureRegolithCrystalliser}: kocht Sole trocken und gibt das Salz zurück.
+- {THING:StructureRegolithGasAbsorber}: lässt ein Gas in eine Flüssigkeit hinein reagieren.
+- {THING:StructureRegolithMembraneCell}: Chloralkali- und Salzsäure-Elektrolyse: Chlor, Wasserstoff und Natronlauge.
+- {THING:StructureRegolithCoronaGenerator}: Sauerstoff hinein, Ozon heraus, durch Koronaentladung. {THING:StructureRegolithUvLamp} macht aus der Raumluft ein wenig Ozon.
+- {THING:StructureRegolithClausConverter}: ein katalytischer Konverter für Gasreaktionen, die einen festen Katalysator brauchen. {THING:StructureRegolithHighPressureConverter} ist die Hochdruckversion.
+- {THING:StructureRegolithAcidPlant}: Schwefelsäure nach dem Kontaktverfahren.
+- {THING:StructureRegolithElectrolyser}: Schmelzflusselektrolyse für Aluminium, Magnesium, Natrium und Chlor.
+- {THING:StructureRegolithChlorinator} und {THING:StructureRegolithKrollReactor}: Titan.
+- {THING:StructureRegolithPrecastPlant}: gießt Beton und Marscrete zu Bau-Kits.
+
+{HEADER:Die Reaktionsketten}
+- {LINK:RegolithMakePage;Was wollen Sie herstellen?}
+- {LINK:RegolithSulphurPage;Schwefel und die Säuren}
+- {LINK:RegolithLimePage;Kalk, Gips, Zement und Beton}
+- {LINK:RegolithSaltsPage;Salze, Solen, Chlor und Soda}
+- {LINK:RegolithMetalsPage;Metalle: Eisen, Kupfer, Blei, Nickel, Aluminium, Magnesium, Titan}
+- {LINK:RegolithGasPage;Ammoniak, Stickstoff, Kohlenstoff und Wasserstoff}
+- {LINK:RegolithLogicPage;Logik: ein beliebiges Gas oder eine Flüssigkeit lesen}
+
+{HEADER:Logik (IC10)}
+Jedes Gerät mit Rohren oder einer inneren Atmosphäre, aus dem Spiel oder von Regolith, kann das Verhältnis oder die Mol eines beliebigen Gases oder einer Flüssigkeit melden, Vanilla oder aus einer Mod, mit einem Slot-Lesebefehl: ls r0 d0 HASH("regolith:ammonia") 101. Jede Gas- und Flüssigkeitsseite zeigt ihren Hash. Die vollständige Liste der Codes und warum der Hash zuerst kommt stehen auf {LINK:RegolithLogicPage;der Logik-Seite}.
+
+{HEADER:Die Rezepte lesen}
+Eine Temperatur, die bei einem Brennofenrezept angegeben ist, ist die niedrigste, bei der es läuft; manche Reaktionen werden durch ihr eigenes Produktgas gebremst, sodass eine heißere Kammer oder ein niedrigerer Druck dieses Gases sie schneller macht. Mengen sind auf diesen Seiten nicht aufgeführt: Die Tooltips der Maschinen und die Rezeptdaten enthalten die genauen Mengen. Die Zusammensetzungen des Bodens sind erste Entwürfe und können sich ändern.

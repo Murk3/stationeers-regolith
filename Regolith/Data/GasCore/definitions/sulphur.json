@@ -1,0 +1,526 @@
+[
+  {
+    "schemaVersion": 9,
+    "key": "regolith:sulphur_dioxide",
+    "requires": [],
+    "display": {
+      "name": "Sulphur Dioxide",
+      "symbol": "SO2",
+      "descriptionKey": "Regolith_SulphurDioxide_Description",
+      "color": "#9A9A2E",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "SO2",
+        "SulphurDioxide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:sulphur_dioxide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 39.9,
+      "molarMassGPerMol": 64.066,
+      "molarVolumeLiquidLPerMol": 0.0439,
+      "latentHeatVaporizationJPerMol": 24900,
+      "latentHeatFusionJPerMol": 7400,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0.12,
+      "freezingTemperatureK": 197.7,
+      "minLiquidPressurePa": 1670,
+      "maxLiquidTemperatureK": 263.1,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.75e-33,
+      "vaporPressureCoefficientB": 14.37,
+      "inWorldLiquidVolumeMultiplier": 1
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_sulphur_dioxide",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.05,
+      "plantHarmfulPartialPressureKPa": 0.1,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 11,
+      "traderSellPricePer100Moles": 13.3
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sulphur_dioxide",
+    "requires": [],
+    "display": {
+      "name": "Liquid Sulphur Dioxide",
+      "symbol": "LSO2",
+      "descriptionKey": "Regolith_LiquidSulphurDioxide_Description",
+      "color": "#9A9A2E",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LSO2",
+        "LiquidSulphurDioxide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:sulphur_dioxide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 39.9,
+      "molarMassGPerMol": 64.066,
+      "molarVolumeLiquidLPerMol": 0.0439,
+      "latentHeatVaporizationJPerMol": 24900,
+      "latentHeatFusionJPerMol": 7400,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 197.7,
+      "minLiquidPressurePa": 1670,
+      "maxLiquidTemperatureK": 263.1,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.75e-33,
+      "vaporPressureCoefficientB": 14.37,
+      "inWorldLiquidVolumeMultiplier": 7.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:sulphur_dioxide",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.05,
+      "plantHarmfulPartialPressureKPa": 0.1,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 8.0,
+      "traderSellPricePer100Moles": 10.0
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:hydrogen_sulphide",
+    "requires": [],
+    "display": {
+      "name": "Hydrogen Sulphide",
+      "symbol": "H2S",
+      "descriptionKey": "Regolith_HydrogenSulphide_Description",
+      "color": "#6E5326",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "H2S",
+        "HydrogenSulphide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:hydrogen_sulphide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 34.2,
+      "molarMassGPerMol": 34.08,
+      "molarVolumeLiquidLPerMol": 0.0357,
+      "latentHeatVaporizationJPerMol": 18700,
+      "latentHeatFusionJPerMol": 2380,
+      "heatCapacityRatio": 1.32,
+      "thermalEfficiency": 0.12,
+      "freezingTemperatureK": 187.7,
+      "minLiquidPressurePa": 23200,
+      "maxLiquidTemperatureK": 212.8,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 2.3e-26,
+      "vaporPressureCoefficientB": 11.74,
+      "inWorldLiquidVolumeMultiplier": 1
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_hydrogen_sulphide",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [
+        "Fuel"
+      ],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": [
+        {
+          "id": "regolith:hydrogen_sulphide_oxygen",
+          "ownerGas": "regolith:hydrogen_sulphide",
+          "priority": 1000,
+          "trigger": "Spark",
+          "inputs": [
+            {
+              "gas": "regolith:hydrogen_sulphide",
+              "moles": 2,
+              "role": "Fuel"
+            },
+            {
+              "gas": "stationeers:oxygen",
+              "moles": 3,
+              "role": "Oxidizer"
+            }
+          ],
+          "outputs": [
+            {
+              "gas": "regolith:sulphur_dioxide",
+              "moles": 2,
+              "kind": "Product"
+            },
+            {
+              "gas": "stationeers:steam",
+              "moles": 2,
+              "kind": "Product"
+            }
+          ],
+          "energyJPerReactionMole": 1036000,
+          "thermalEfficiency": 0.2,
+          "constraints": {
+            "minimumTemperatureK": null,
+            "minimumTotalPressurePa": null,
+            "partialPressures": []
+          }
+        }
+      ]
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.01,
+      "plantHarmfulPartialPressureKPa": 0.05,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 1.08,
+      "traderSellPricePer100Moles": 1.35
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_hydrogen_sulphide",
+    "requires": [],
+    "display": {
+      "name": "Liquid Hydrogen Sulphide",
+      "symbol": "LH2S",
+      "descriptionKey": "Regolith_LiquidHydrogenSulphide_Description",
+      "color": "#6E5326",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LH2S",
+        "LiquidHydrogenSulphide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:hydrogen_sulphide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 34.2,
+      "molarMassGPerMol": 34.08,
+      "molarVolumeLiquidLPerMol": 0.0357,
+      "latentHeatVaporizationJPerMol": 18700,
+      "latentHeatFusionJPerMol": 2380,
+      "heatCapacityRatio": 1.32,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 187.7,
+      "minLiquidPressurePa": 23200,
+      "maxLiquidTemperatureK": 212.8,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 2.3e-26,
+      "vaporPressureCoefficientB": 11.74,
+      "inWorldLiquidVolumeMultiplier": 6.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:hydrogen_sulphide",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.01,
+      "plantHarmfulPartialPressureKPa": 0.05,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 6.4,
+      "traderSellPricePer100Moles": 8.0
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:sulphur_vapour",
+    "requires": [],
+    "display": {
+      "name": "Sulphur",
+      "symbol": "S",
+      "descriptionKey": "Regolith_SulphurVapour_Description",
+      "color": "#E0C020",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "S",
+        "SulphurVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:sulphur_vapour"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 24.0,
+      "molarMassGPerMol": 32.06,
+      "molarVolumeLiquidLPerMol": 0.0178,
+      "latentHeatVaporizationJPerMol": 9600,
+      "latentHeatFusionJPerMol": 1720,
+      "heatCapacityRatio": 1.67,
+      "thermalEfficiency": 0.12,
+      "freezingTemperatureK": 388.4,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 650.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.104e-61,
+      "vaporPressureCoefficientB": 22.384,
+      "inWorldLiquidVolumeMultiplier": 1
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_sulphur",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [
+        "Fuel"
+      ],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": [
+        {
+          "id": "regolith:sulphur_vapour_oxygen",
+          "ownerGas": "regolith:sulphur_vapour",
+          "priority": 1000,
+          "trigger": "AutoIgnitionOrSpark",
+          "inputs": [
+            {
+              "gas": "regolith:sulphur_vapour",
+              "moles": 1,
+              "role": "Fuel"
+            },
+            {
+              "gas": "stationeers:oxygen",
+              "moles": 1,
+              "role": "Oxidizer"
+            }
+          ],
+          "outputs": [
+            {
+              "gas": "regolith:sulphur_dioxide",
+              "moles": 1,
+              "kind": "Product"
+            }
+          ],
+          "energyJPerReactionMole": 297000,
+          "thermalEfficiency": 0.2,
+          "constraints": {
+            "minimumTemperatureK": null,
+            "minimumTotalPressurePa": null,
+            "partialPressures": []
+          },
+          "autoIgnition": {
+            "temperatureK": 505.15,
+            "minimumTotalPressurePa": null,
+            "partialPressures": []
+          }
+        }
+      ]
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.5,
+      "plantHarmfulPartialPressureKPa": 0.5,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 6.7,
+      "traderSellPricePer100Moles": 8.37
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sulphur",
+    "requires": [],
+    "display": {
+      "name": "Liquid Sulphur",
+      "symbol": "LS",
+      "descriptionKey": "Regolith_LiquidSulphur_Description",
+      "color": "#E0C020",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LS",
+        "LiquidSulphur"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:sulphur_vapour"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 24.0,
+      "molarMassGPerMol": 32.06,
+      "molarVolumeLiquidLPerMol": 0.0178,
+      "latentHeatVaporizationJPerMol": 9600,
+      "latentHeatFusionJPerMol": 1720,
+      "heatCapacityRatio": 1.67,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 388.4,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 650.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.104e-61,
+      "vaporPressureCoefficientB": 22.384,
+      "inWorldLiquidVolumeMultiplier": 400.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:sulphur_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.5,
+      "plantHarmfulPartialPressureKPa": 0.5,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 8.0,
+      "traderSellPricePer100Moles": 10.0
+    }
+  }
+]

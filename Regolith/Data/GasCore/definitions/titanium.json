@@ -1,0 +1,150 @@
+[
+  {
+    "schemaVersion": 9,
+    "key": "regolith:titanium_tetrachloride",
+    "requires": [],
+    "display": {
+      "name": "Titanium Tetrachloride Vapour",
+      "symbol": "TiCl4",
+      "descriptionKey": "Regolith_TitaniumTetrachloride_Description",
+      "color": "#F4F2EA",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "TiCl4",
+        "TitaniumTetrachlorideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:titanium_tetrachloride"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 145.0,
+      "molarMassGPerMol": 189.68,
+      "molarVolumeLiquidLPerMol": 0.11,
+      "latentHeatVaporizationJPerMol": 36200,
+      "latentHeatFusionJPerMol": 7400,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0.12,
+      "freezingTemperatureK": 249.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 409.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 2.986e-36,
+      "vaporPressureCoefficientB": 14.37,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_titanium_tetrachloride",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.05,
+      "plantHarmfulPartialPressureKPa": 0.05,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 481,
+      "traderSellPricePer100Moles": 601.0
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_titanium_tetrachloride",
+    "requires": [],
+    "display": {
+      "name": "Titanium Tetrachloride",
+      "symbol": "LTiCl4",
+      "descriptionKey": "Regolith_LiquidTitaniumTetrachloride_Description",
+      "color": "#F4F2EA",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LTiCl4",
+        "TitaniumTetrachloride"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:titanium_tetrachloride"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 145.0,
+      "molarMassGPerMol": 189.68,
+      "molarVolumeLiquidLPerMol": 0.11,
+      "latentHeatVaporizationJPerMol": 36200,
+      "latentHeatFusionJPerMol": 7400,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 249.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 409.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 2.986e-36,
+      "vaporPressureCoefficientB": 14.37,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:titanium_tetrachloride",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.05,
+      "plantHarmfulPartialPressureKPa": 0.05,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 48,
+      "traderSellPricePer100Moles": 60.0
+    }
+  }
+]

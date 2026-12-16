@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "language": "EN",
+  "gases": {
+    "regolith:liquid_sodium_chloride": {"name": "Molten Sodium Chloride", "description": "Sodium Chloride melted, above 801 °C. It boils at about 1738 K into Sodium Chloride Vapour, which condenses back to it. Cooled in a room or on the floor it sets back into Sodium Chloride crystals. Do not let it freeze in a pipe."},
+    "regolith:liquid_potassium_chloride": {"name": "Molten Potassium Chloride", "description": "Potassium Chloride melted, above 771 °C. It boils at about 1710 K into Potassium Chloride Vapour, which condenses back to it. Cooled in a room or on the floor it sets back into Potassium Chloride crystals. Do not let it freeze in a pipe."},
+    "regolith:potassium_chloride_vapour": {"name": "Potassium Chloride Vapour", "description": "What Molten Potassium Chloride boils into, at very high temperature. It condenses back to it."},
+    "regolith:liquid_lithium_chloride": {"name": "Molten Lithium Chloride", "description": "Lithium Chloride melted, above 610 °C. It boils at about 1656 K into Lithium Chloride Vapour, which condenses back to it. Cooled in a room or on the floor it sets back into Lithium Chloride crystals. Do not let it freeze in a pipe."},
+    "regolith:lithium_chloride_vapour": {"name": "Lithium Chloride Vapour", "description": "What Molten Lithium Chloride boils into, at very high temperature. It condenses back to it."},
+    "regolith:liquid_sodium_bromide": {"name": "Molten Sodium Bromide", "description": "Sodium Bromide melted, above 747 °C. It boils at about 1684 K into Sodium Bromide Vapour, which condenses back to it. Cooled in a room or on the floor it sets back into Sodium Bromide crystals. Do not let it freeze in a pipe."},
+    "regolith:sodium_bromide_vapour": {"name": "Sodium Bromide Vapour", "description": "What Molten Sodium Bromide boils into, at very high temperature. It condenses back to it."},
+    "regolith:liquid_sodium_iodide": {"name": "Molten Sodium Iodide", "description": "Sodium Iodide melted, above 660 °C. It boils at about 1576 K into Sodium Iodide Vapour, which condenses back to it. Cooled in a room or on the floor it sets back into Sodium Iodide crystals. Do not let it freeze in a pipe."},
+    "regolith:sodium_iodide_vapour": {"name": "Sodium Iodide Vapour", "description": "What Molten Sodium Iodide boils into, at very high temperature. It condenses back to it."},
+    "regolith:liquid_magnesium_chloride": {"name": "Molten Magnesium Chloride", "description": "Magnesium Chloride melted, above 714 °C. It boils at about 1624 K into Magnesium Chloride Vapour, which condenses back to it. Cooled in a room or on the floor it sets back into Magnesium Chloride crystals. Do not let it freeze in a pipe."},
+    "regolith:magnesium_chloride_vapour": {"name": "Magnesium Chloride Vapour", "description": "What Molten Magnesium Chloride boils into, at very high temperature. It condenses back to it."},
+    "regolith:liquid_calcium_chloride": {"name": "Molten Calcium Chloride", "description": "Calcium Chloride melted, above 772 °C. It boils at about 2208 K into Calcium Chloride Vapour, which condenses back to it. Cooled in a room or on the floor it sets back into Calcium Chloride crystals. Do not let it freeze in a pipe."},
+    "regolith:calcium_chloride_vapour": {"name": "Calcium Chloride Vapour", "description": "What Molten Calcium Chloride boils into, at very high temperature. It condenses back to it."},
+    "regolith:liquid_calcium_fluoride": {"name": "Molten Calcium Fluoride", "description": "Calcium Fluoride melted, above 1418 °C. It boils at about 2806 K into Calcium Fluoride Vapour, which condenses back to it. Cooled in a room or on the floor it sets back into Calcium Fluoride crystals. Do not let it freeze in a pipe."},
+    "regolith:calcium_fluoride_vapour": {"name": "Calcium Fluoride Vapour", "description": "What Molten Calcium Fluoride boils into, at very high temperature. It condenses back to it."},
+    "regolith:liquid_sodium_hydroxide": {"name": "Molten Sodium Hydroxide", "description": "Sodium Hydroxide melted, above 323 °C. It boils at about 1830 K into Sodium Hydroxide Vapour, which condenses back to it. Cooled in a room or on the floor it sets back into Sodium Hydroxide crystals. Do not let it freeze in a pipe."},
+    "regolith:sodium_hydroxide_vapour": {"name": "Sodium Hydroxide Vapour", "description": "What Molten Sodium Hydroxide boils into, at very high temperature. It condenses back to it."},
+    "regolith:liquid_lead_sulphide": {"name": "Molten Lead Sulphide", "description": "Lead Sulphide melted, above 1113 °C. It boils at about 1590 K into Lead Sulphide Vapour, which condenses back to it. Cooled in a room or on the floor it sets back into Lead Sulphide crystals. Do not let it freeze in a pipe."},
+    "regolith:lead_sulphide_vapour": {"name": "Lead Sulphide Vapour", "description": "What Molten Lead Sulphide boils into, at very high temperature. It condenses back to it."},
+    "regolith:liquid_sodium_sulphate": {"name": "Molten Sodium Sulphate", "description": "Sodium Sulphate melted, above 884 °C. It does not boil: pushed past about 1473 K it breaks down into Sodium Oxide, sulphur dioxide and oxygen. Cooled in a room or on the floor it sets back into Sodium Sulphate crystals."},
+    "regolith:liquid_potassium_sulphate": {"name": "Molten Potassium Sulphate", "description": "Potassium Sulphate melted, above 1069 °C. It does not boil: pushed past about 1473 K it breaks down into Potassium Oxide, sulphur dioxide and oxygen. Cooled in a room or on the floor it sets back into Potassium Sulphate crystals."},
+    "regolith:liquid_lithium_sulphate": {"name": "Molten Lithium Sulphate", "description": "Lithium Sulphate melted, above 859 °C. It does not boil: pushed past about 1400 K it breaks down into Lithium Oxide, sulphur dioxide and oxygen. Cooled in a room or on the floor it sets back into Lithium Sulphate crystals."},
+    "regolith:liquid_sodium_carbonate": {"name": "Molten Sodium Carbonate", "description": "Sodium Carbonate melted, above 850 °C. It does not boil: pushed past about 1573 K it breaks down into Sodium Oxide and carbon dioxide. Cooled in a room or on the floor it sets back into Sodium Carbonate crystals."},
+    "regolith:liquid_lithium_carbonate": {"name": "Molten Lithium Carbonate", "description": "Lithium Carbonate melted, above 720 °C. It does not boil: pushed past about 1100 K it breaks down into Lithium Oxide and carbon dioxide. Cooled in a room or on the floor it sets back into Lithium Carbonate crystals."},
+    "regolith:liquid_lithium_hydroxide": {"name": "Molten Lithium Hydroxide", "description": "Lithium Hydroxide melted, above 471 °C. It does not boil: pushed past about 900 K it breaks down into Lithium Oxide and steam. Cooled in a room or on the floor it sets back into Lithium Hydroxide crystals."},
+    "regolith:liquid_sodium_nitrate": {"name": "Molten Sodium Nitrate", "description": "Sodium Nitrate melted, above 308 °C. It does not boil: pushed past about 870 K it breaks down into Sodium Nitrite and oxygen. Cooled in a room or on the floor it sets back into Sodium Nitrate crystals."},
+    "regolith:liquid_potassium_nitrate": {"name": "Molten Potassium Nitrate", "description": "Potassium Nitrate melted, above 334 °C. It does not boil: pushed past about 870 K it breaks down into Potassium Nitrite and oxygen. Cooled in a room or on the floor it sets back into Potassium Nitrate crystals."},
+    "regolith:liquid_sodium_sulphide": {"name": "Molten Sodium Sulphide", "description": "Sodium Sulphide melted, above 1172 °C. It does not boil: pushed past about 1700 K it breaks down into Sodium Vapour and Sulphur Vapour. Cooled in a room or on the floor it sets back into Sodium Sulphide crystals."},
+    "regolith:liquid_sodium_silicate": {"name": "Molten Sodium Silicate", "description": "Sodium Silicate melted, above 1089 °C. It does not boil: pushed past about 1673 K it breaks down into Silicon Ore, Sodium Vapour and oxygen. Cooled in a room or on the floor it sets back into Sodium Silicate crystals."},
+    "regolith:liquid_cryolite": {"name": "Molten Cryolite", "description": "Cryolite melted, above 1012 °C. It does not boil: pushed past about 1350 K it breaks down into Sodium Fluoride and Sodium Tetrafluoroaluminate Vapour. Cooled in a room or on the floor it sets back into Cryolite crystals."},
+    "regolith:liquid_vanadium_pentoxide": {"name": "Molten Vanadium Pentoxide", "description": "Vanadium Pentoxide melted, above 675 °C. It does not boil: pushed past about 1350 K it breaks down into Vanadium Tetroxide and oxygen. Cooled in a room or on the floor it sets back into Vanadium Pentoxide crystals."},
+    "regolith:liquid_iron_sulphide": {"name": "Molten Iron Sulphide", "description": "Iron Sulphide melted, above 1190 °C. It does not boil: pushed past about 1650 K it breaks down into Sponge Iron and Sulphur Vapour. Cooled in a room or on the floor it sets back into Iron Sulphide crystals."},
+    "regolith:sodium_vapour": {"name": "Sodium Vapour", "description": "Sodium boiled off at very high temperature, from sodium sulphide breaking down. It does not condense in the game yet."},
+    "regolith:sodium_tetrafluoroaluminate_vapour": {"name": "Sodium Tetrafluoroaluminate Vapour", "description": "What cryolite gives off when it breaks down above about 1350 K, leaving sodium fluoride. It does not condense in the game."},
+    "regolith:alcohol_vapour": {"name": "Alcohol Vapour", "description": "What alcohol evaporates into. It condenses back to liquid alcohol and burns as it does. The base game turns evaporating alcohol into methane."},
+    "regolith:sodium_chloride_vapour": {"name": "Sodium Chloride Vapour", "description": "What molten salt boils into, at very high temperatures. It condenses back to molten salt. The base game turns boiling salt into Pollutant."},
+    "regolith:sodium_chlorate_solution": {"name": "Sodium Chlorate Solution", "description": "What bleach becomes as it breaks down hot, beside salt; also made from chlorine and hot caustic soda in a Gas Absorber. The Crystalliser dries it to Sodium Chlorate. An Electrolyzer also makes it from salt brine and water at 40 C and above. It freezes to ice below 255 K."},
+    "regolith:sodium_perchlorate_solution": {"name": "Sodium Perchlorate Solution", "description": "What Sodium Chlorate Solution becomes in an Electrolyzer, giving off hydrogen. The Crystalliser dries it to Sodium Perchlorate. Toxic to plants. It freezes to ice below 239 K."},
+    "regolith:lithium_hydroxide_solution": {"name": "Lithium Hydroxide Solution", "description": "Caustic solution of lithium hydroxide. The Crystalliser dries it to Lithium Hydroxide Monohydrate. It freezes to ice below 255 K."},
+    "regolith:liquid_metaphosphoric_acid": {"name": "Metaphosphoric Acid", "description": "A thick melt of the most dehydrated phosphoric acid, made above 590 K. Liquid water turns it back, through pyrophosphoric acid, when cooler. It freezes to ice below 315.5 K."},
+    "regolith:liquid_pyrophosphoric_acid": {"name": "Pyrophosphoric Acid", "description": "Two molecules of phosphoric acid joined, with one water driven off, above 486 K. Above 590 K it gives off more water and becomes metaphosphoric acid. Liquid water turns it back into phosphoric acid when cooler. It freezes to ice below 344.7 K."},
+    "regolith:liquid_phosphoric_acid": {"name": "Phosphoric Acid", "description": "Pure phosphoric acid, made by digesting apatite with sulphuric acid in a Leach Tank, where it leaves with water beside it. The fertiliser phosphorus. It does not boil: water boils off and the acid stays. Above 486 K it gives off water and becomes pyrophosphoric acid. It freezes to ice below 315.5 K."},
+    "regolith:hydroiodic_acid": {"name": "Hydroiodic Acid Vapour", "description": "Hydroiodic acid boiled off: hydrogen iodide and water together, in the make-up of the 57 percent acid. It condenses back into the acid. Toxic to breathe and harmful to plants. It freezes to ice below 250 K."},
+    "regolith:nitric_oxide": {"name": "Nitric Oxide", "description": "Toxic gas made by burning ammonia over cobalt ore in a Catalytic Converter. With oxygen and water in a Gas Absorber it becomes nitric acid. It freezes to ice below 109.5 K."},
+    "regolith:liquid_nitric_oxide": {"name": "Liquid Nitric Oxide", "description": "Nitric oxide condensed by deep cold. It freezes to ice below 109.5 K."},
+    "regolith:nitrogen_dioxide": {"name": "Nitrogen Dioxide", "description": "Toxic red-brown gas: nitric oxide that has taken up oxygen, or the fumes of hot nitrates and nitric acid. With nitric oxide and caustic soda or soda ash it makes sodium nitrite; alone it gives nitrite and nitrate. Below 294 K it condenses. It freezes to ice below 261.9 K."},
+    "regolith:liquid_nitrogen_dioxide": {"name": "Liquid Nitrogen Dioxide", "description": "Nitrogen dioxide condensed by cold; really mostly dinitrogen tetroxide, which a one-substance model does not show. It freezes to ice below 261.9 K."},
+    "regolith:liquid_calcium_chloride_hydrate": {"name": "Molten Calcium Chloride Hexahydrate", "description": "Calcium Chloride Hexahydrate melted in its own water, above 29 °C. It sets back into crystals when cooled, becomes Calcium Chloride Solution where it meets water, and boils dry to anhydrous calcium chloride above 200 °C."},
+    "regolith:calcium_hypochlorite_solution": {"name": "Calcium Hypochlorite Solution", "description": "Bleach made with calcium: Bleaching Powder dissolved in water, or chlorine into slaked lime and water. It does what bleach does. Hot, from 343 K, it slowly breaks down into calcium chlorate and calcium chloride. Harms plants. It freezes to ice below 222 K."},
+    "regolith:calcium_chlorate_solution": {"name": "Calcium Chlorate Solution", "description": "What hot Calcium Hypochlorite Solution breaks down into. The Crystalliser dries it to Calcium Chlorate. Harms plants. It freezes to ice below 246 K."},
+    "regolith:sulphurous_acid_solution": {"name": "Sulphurous Acid", "description": "Sulphur dioxide dissolved in water in a Gas Absorber. Warmed past 343 K it gives the gas back. Over cobalt with oxygen it becomes sulphuric acid, and it destroys bleach. It freezes to ice below 271 K."},
+    "regolith:liquid_calcium_nitrate": {"name": "Molten Calcium Nitrate Tetrahydrate", "description": "Calcium Nitrate crystals melted in their own water, above 43 °C. Water turns it into solution at once; cooled in a room or on the floor it sets back into crystals. Above 405 K its water boils off in a room, on the floor or in a kiln, leaving Anhydrous Calcium Nitrate."},
+    "regolith:liquid_ammonium_nitrate": {"name": "Molten Ammonium Nitrate", "description": "WARNING: EXPLOSIVE WHEN HOT. Ammonium Nitrate melted, above 170 °C. It decomposes wherever it is: slowly from 480 K to nitrous oxide and steam, and all at once from 570 K to nitrogen, oxygen and steam, which bursts a pipe, tank or canister. Water turns it into solution; cooled in a room or on the floor it sets back into crystals."},
+    "regolith:calcium_nitrate_solution": {"name": "Calcium Nitrate Solution", "description": "Limestone dissolved in nitric acid. Boil it in a Crystalliser for Calcium Nitrate, a nitrogen feed for plants. It freezes to ice below 244 K."},
+    "regolith:sulphur_dioxide": {
+      "name": "Sulphur Dioxide",
+      "description": "A colourless, choking gas from burning sulphur or roasting sulphide minerals. It scrubs out in a lime slurry as gypsum. Hot-mixed marscrete also gives off a little while it cures. It freezes to ice below 197.7 K."
+    },
+    "regolith:liquid_sulphur_dioxide": {
+      "name": "Liquid Sulphur Dioxide",
+      "description": "The condensed, pressurised phase of sulphur dioxide. It boils off to a toxic gas when released. It freezes to ice below 197.7 K."
+    },
+    "regolith:hydrogen_sulphide": {
+      "name": "Hydrogen Sulphide",
+      "description": "A foul, flammable, highly toxic gas from sulphide minerals meeting hydrogen. It burns to sulphur dioxide and steam. Hot-mixed marscrete gives off a trace while it cures. It freezes to ice below 187.7 K."
+    },
+    "regolith:liquid_hydrogen_sulphide": {
+      "name": "Liquid Hydrogen Sulphide",
+      "description": "The cryogenic liquid phase of hydrogen sulphide. It boils off to a toxic, flammable gas. It freezes to ice below 187.7 K."
+    },
+    "regolith:sulphur_vapour": {
+      "name": "Sulphur",
+      "description": "Hot elemental sulphur as a gas. It condenses to liquid sulphur and freezes to yellow sulphur lumps, and burns to sulphur dioxide."
+    },
+    "regolith:liquid_sulphur": {
+      "name": "Liquid Sulphur",
+      "description": "Molten elemental sulphur. It freezes to sulphur lumps below about 115 C and is the binder for marscrete."
+    },
+    "regolith:sodium_chloride_solution": {
+      "name": "Sodium Chloride Solution",
+      "description": "Saturated salt brine. Boil it away in a Crystalliser to get the salt back; plain water in the same pipe dilutes it. It freezes to ice below 252 K."
+    },
+    "regolith:magnesium_sulphate_solution": {
+      "name": "Magnesium Sulphate Solution",
+      "description": "Saturated brine of Epsom salts. The salt crystallises out when the water is boiled off. It freezes to ice below 269 K."
+    },
+    "regolith:perchlorate_solution": {
+      "name": "Calcium Perchlorate Solution",
+      "description": "Saturated brine of calcium perchlorate. Toxic to drink; the salts crystallise out when the water is boiled off. It freezes to ice below 198 K."
+    },
+    "regolith:aluminium_chloride_solution": {
+      "name": "Aluminium Chloride Solution",
+      "description": "Aluminium leached out of calcined clay or anorthite by hydrochloric acid. Boil it away in a Crystalliser for aluminium chloride hexahydrate, which roasts to alumina. It freezes to ice below 214 K."
+    },
+    "regolith:calcium_chloride_solution": {
+      "name": "Calcium Chloride Solution",
+      "description": "Calcium chloride from leaching anorthite with hydrochloric acid. Boil it away in a Crystalliser for calcium chloride hexahydrate. It freezes to ice below 222 K."
+    },
+    "regolith:sodium_carbonate_solution": {
+      "name": "Sodium Carbonate Solution",
+      "description": "Soda leached out of black ash with water in a Leach Tank. Boil it away in a Crystalliser for sodium carbonate monohydrate, which a kiln dries to soda ash. It freezes to ice below 271 K."
+    },
+    "regolith:aluminium_sulphate_solution": {
+      "name": "Aluminium Sulphate Solution",
+      "description": "Aluminium leached out of calcined clay by sulphuric acid. Boil it away in a Crystalliser for aluminium sulphate crystals, which a kiln roasts to alumina and sulphur dioxide. It freezes to ice below 257 K."
+    },
+    "regolith:potassium_sulphate_solution": {
+      "name": "Potassium Sulphate Solution",
+      "description": "The potash leached out of roasted alunite with water, leaving the alumina behind. Boil it away in a Crystalliser for potassium sulphate. It freezes to ice below 271 K."
+    },
+    "regolith:phosphoric_acid_solution": {
+      "name": "Phosphoric Acid Solution (old)",
+      "description": "The phosphoric acid solution of earlier versions. It turns into phosphoric acid and water. It freezes to ice below 188 K."
+    },
+    "regolith:sodium_sulphate_solution": {
+      "name": "Sodium Sulphate Solution",
+      "description": "The soda left in solution when albite is digested with sulphuric acid. Boil it away in a Crystalliser for sodium sulphate, the start of the Leblanc process. It freezes to ice below 272 K."
+    },
+    "regolith:potassium_nitrate_solution": {
+      "name": "Potassium Nitrate Solution",
+      "description": "Saltpetre dissolved from Niter in a Leach Tank. Boil it away in a Crystalliser to get the salt back. It freezes to ice below 270 K."
+    },
+    "regolith:potassium_chloride_solution": {
+      "name": "Potassium Chloride Solution",
+      "description": "Potash dissolved from Sylvite in a Leach Tank. Boil it away in a Crystalliser to get the salt back. It freezes to ice below 262 K."
+    },
+    "regolith:monoammonium_phosphate_solution": {
+      "name": "Monoammonium Phosphate Solution",
+      "description": "Phosphoric acid solution neutralised with one ammonia in a Gas Absorber. Boil it away in a Crystalliser for monoammonium phosphate, a fertiliser. It freezes to ice below 269 K."
+    },
+    "regolith:diammonium_phosphate_solution": {
+      "name": "Diammonium Phosphate Solution",
+      "description": "Phosphoric acid solution neutralised with two ammonia in a Gas Absorber. Boil it away in a Crystalliser for diammonium phosphate, the common fertiliser. It freezes to ice below 267 K."
+    },
+    "regolith:sodium_hydroxide_solution": {
+      "name": "Sodium Hydroxide Solution",
+      "description": "Caustic soda dissolved from Sodium Hydroxide in a Leach Tank (a saturated solution, about half caustic). Corrosive. Boil it away in a Crystalliser for the solid, or take it into a Gas Absorber for chlorine, carbon dioxide and sulphur dioxide. It freezes to ice below 278 K."
+    },
+    "regolith:bleach_solution": {
+      "name": "Bleach",
+      "description": "Sodium hypochlorite and salt in water, made by chlorine into caustic soda in a Gas Absorber. Corrosive and it gives off chlorine with acid. Boiling it only drives off the water. An Electrolyzer also makes it from salt brine and water below 40 C. It freezes to ice below 243 K."
+    },
+    "regolith:sodium_aluminate_solution": {
+      "name": "Sodium Aluminate Solution",
+      "description": "The alkaline liquor from leaching sinter with soda solution in a Leach Tank. In a Precipitation Tank held below 360 K, with water and with carbon dioxide on the gas inlet, it precipitates wet aluminium hydroxide and gives the soda back. It freezes to ice below 258 K."
+    },
+    "regolith:magnesium_chloride_solution": {
+      "name": "Magnesium Chloride Solution",
+      "description": "Magnesium chloride from leaching olivine or serpentine with hydrochloric acid, or from dissolving bischofite. Boil it away in a Crystalliser for bischofite. It freezes to ice below 257 K."
+    },
+    "regolith:ammonium_nitrate_solution": {"name": "Ammonium Nitrate Solution", "description": "Ammonium nitrate dissolved in water, a nitrogen feed. Half its nitrogen is ammonium, which harms plants in quantity, so it is a small top-up beside another nitrogen salt. Boil it away in a Crystalliser for Ammonium Nitrate. It freezes to ice below 256 K."},
+    "regolith:sodium_nitrate_solution": {"name": "Sodium Nitrate Solution", "description": "Nitric acid neutralised with caustic soda or soda. A nitrogen feed for plants. Boil it away in a Crystalliser for Sodium Nitrate. It freezes to ice below 255 K."},
+    "regolith:monosodium_phosphate_solution": {"name": "Monosodium Phosphate Solution", "description": "Phosphoric acid with one measure of caustic soda. A phosphorus feed for plants. More caustic soda turns it into disodium phosphate. It freezes to ice below 263 K."},
+    "regolith:disodium_phosphate_solution": {"name": "Disodium Phosphate Solution", "description": "Phosphoric acid with two measures of caustic soda. A phosphorus feed for plants. It holds little salt for much water. It freezes to ice below 273 K."},
+    "regolith:trisodium_phosphate_solution": {"name": "Trisodium Phosphate Solution", "description": "Phosphoric acid with three measures of caustic soda. Strongly alkaline. Acid steps it back down to disodium and monosodium phosphate. It freezes to ice below 272 K."},
+    "regolith:sodium_iodide_solution": {"name": "Sodium Iodide Solution", "description": "Hydroiodic acid neutralised with caustic soda or soda. Boil it away in a Crystalliser for Sodium Iodide. It freezes to ice below 260 K."},
+    "regolith:sodium_sulphite_solution": {"name": "Sodium Sulphite Solution", "description": "Sulphurous acid neutralised with caustic soda or soda. Any strong acid drives the sulphur dioxide, which is toxic, out of it again. It freezes to ice below 270 K."},
+    "regolith:sodium_metavanadate_solution": {"name": "Sodium Metavanadate Solution", "description": "Sodium metavanadate dissolved in water, leached from roasted vanadium ore. Precipitate it with ammonium sulphate for ammonium metavanadate, or boil it away in a Crystalliser for Sodium Metavanadate. Vanadium compounds are toxic. It freezes to ice below 270 K."},
+    "regolith:sodium_nitrite_solution": {"name": "Sodium Nitrite Solution", "description": "Sodium nitrite dissolved in water. With an ammonium salt and a little acid it gives off nitrogen gas. Boil it away in a Crystalliser for Sodium Nitrite. Nitrites are toxic. It freezes to ice below 254 K."},
+    "regolith:lithium_chloride_solution": {"name": "Lithium Chloride Solution", "description": "Hydrochloric acid neutralised with lithium hydroxide or lithium carbonate. With soda ash solution in a Precipitation Tank it throws down lithium carbonate. It freezes to ice below 253 K."},
+    "regolith:ammonium_sulphate_solution": {"name": "Ammonium Sulphate Solution", "description": "Sulphuric acid with ammonia. A nitrogen feed, all of it ammonium, which harms plants in quantity. Boil it away in a Crystalliser for Ammonium Sulphate. It freezes to ice below 254 K."},
+    "regolith:ammonium_chloride_solution": {
+      "name": "Ammonium Chloride Solution",
+      "description": "The mother liquor of the Solvay process, from brine, ammonia and carbon dioxide in a Gas Absorber, or from dissolving sal ammoniac. Boil it away in a Crystalliser for ammonium chloride, which heated with quicklime gives the ammonia back. It freezes to ice below 257 K."
+    },
+    "regolith:sodium_bicarbonate_solution": {
+      "name": "Sodium Bicarbonate Solution",
+      "description": "Sodium bicarbonate dissolved in water: about 9.6 g per 100 g. It is the bicarbonate that the cold wash of a Belt Filter carries away. It freezes to ice below 271 K."
+    },
+    "regolith:sulphuric_acid": {
+      "name": "Sulphuric Acid Vapour",
+      "description": "Sulphuric acid as a hot vapour, made in the Acid Plant. It condenses to liquid acid in a cooler pipe or a Condensation Chamber. It freezes to ice below 283.5 K."
+    },
+    "regolith:liquid_sulphuric_acid": {
+      "name": "Sulphuric Acid",
+      "description": "Concentrated sulphuric acid. Corrosive and toxic if it boils off. Used to make hydrochloric and hydrofluoric acid. It freezes to ice below 283.5 K. An Electrolyzer makes it from sulphur dioxide and water."
+    },
+    "regolith:titanium_tetrachloride": {
+      "name": "Titanium Tetrachloride Vapour",
+      "description": "A heavy, fuming vapour from chlorinating rutile. It condenses below about 409 K. Condense it in a Condensation Chamber, then react the liquid with magnesium in a Kroll Retort for titanium. It freezes to ice below 249 K."
+    },
+    "regolith:liquid_titanium_tetrachloride": {
+      "name": "Titanium Tetrachloride",
+      "description": "Colourless fuming liquid that reacts with water to give hydrochloric acid. The intermediate of titanium metal. It freezes to ice below 249 K."
+    },
+    "regolith:ammonia": {
+      "name": "Ammonia",
+      "description": "A sharp, colourless, toxic gas made from nitrogen and hydrogen over an iron catalyst at high pressure, or by heating ammonium salts. It dissolves in water, condenses under moderate pressure, and burns in oxygen. It is the start of the fertiliser and nitric acid chain. It freezes to ice below 195.4 K."
+    },
+    "regolith:liquid_ammonia": {
+      "name": "Liquid Ammonia",
+      "description": "The condensed phase of ammonia. It boils off to a toxic gas when released. It freezes to ice below 195.4 K."
+    },
+    "regolith:ammonia_solution": {"name": "Ammonia Solution", "description": "Ammonia dissolved in water, 30 % by weight as it is made; water in the same pipe thins it (20 % is a weaker solution). It does not boil. Heated, it gives ammonia gas back and gets weaker; where ammonia gas meets it cool, the gas dissolves again and gives out about 32 kJ for each mole. It freezes as ice below about 189 K (interpolated, not measured)."},
+    "regolith:nitric_acid": {
+      "name": "Nitric Acid Vapour",
+      "description": "Corrosive, toxic vapour from niter heated with sulphuric acid. It condenses to nitric acid, an oxidiser and the stuff of explosives and fertiliser. It freezes to ice below 231.6 K."
+    },
+    "regolith:liquid_nitric_acid": {
+      "name": "Nitric Acid",
+      "description": "The condensed phase of nitric acid: a strong, corrosive oxidiser. It freezes to ice below 231.6 K."
+    },
+    "regolith:sodium_bromide_solution": {
+      "name": "Sodium Bromide Solution",
+      "description": "Sodium bromide dissolved from Sodium Bromide in a Leach Tank. Chlorine gas in a Gas Absorber turns it into bromine and sodium chloride solution. It freezes to ice below 245 K."
+    },
+    "regolith:hydroiodic_acid_solution": {
+      "name": "Hydroiodic Acid",
+      "description": "The concentrated acid, 57 percent hydrogen iodide in water, which boils unchanged at about 400 K at 101 kPa. It forms when a measured amount of sulphur dioxide reduces lautarite in a Gas Absorber, and it is the iodide that later turns fresh lautarite into iodine. Water boils off a weaker mix first. It freezes to ice below 250 K."
+    },
+    "regolith:calcium_iodate_solution": {
+      "name": "Calcium Iodate Solution",
+      "description": "Lautarite dissolved in a Leach Tank. Calcium iodate dissolves very little, so this solution is dilute: about 42 litres of water carry each 100 g item. A Gas Absorber turns it into hydroiodic acid and then iodine, and returns the water. It freezes to ice below 273 K."
+    },
+    "regolith:lithium_sulphate_solution": {
+      "name": "Lithium Sulphate Solution",
+      "description": "Lithium sulphate dissolved in water, about 35 g per 100 g of water. Add sodium carbonate solution in a Precipitation Tank, hot, to precipitate lithium carbonate. It freezes to ice below 250 K."
+    },
+    "regolith:lithium_carbonate_solution": {
+      "name": "Lithium Carbonate Solution",
+      "description": "Lithium carbonate dissolved in water: very dilute, about 1.3 g per 100 g. It is the lithium that stays dissolved in the mother liquor of a Precipitation Tank and that the hot wash of a Belt Filter carries away. It freezes to ice below 272 K."
+    },
+    "regolith:hydrogen_peroxide": {
+      "name": "Hydrogen Peroxide",
+      "description": "The vapour of hydrogen peroxide, boiled off the liquid. It condenses back when cooled or compressed. Toxic to breathe and harmful to plants. It freezes to ice below 272.7 K. WARNING: it ignites the instant it meets hydrazine."
+    },
+    "regolith:liquid_hydrogen_peroxide": {
+      "name": "Liquid Hydrogen Peroxide",
+      "description": "Pure hydrogen peroxide. A Gas Absorber makes it from Sodium Peroxide and cold sulphuric acid, mixed with water to about 30 percent. Water boils off first, leaving the peroxide. With Silver Ore in the absorber's bin it breaks down into water and oxygen. In water it harms plants. It freezes to ice below 272.7 K. WARNING: it ignites the instant it meets hydrazine."
+    }
+  }
+}

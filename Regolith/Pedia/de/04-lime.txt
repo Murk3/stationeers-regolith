@@ -1,0 +1,37 @@
+Key: RegolithLimePage
+Title: Kalk, Gips, Zement und Beton
+
+Calciumminerale sind der Hauptbestandteil des Bauens. Diese Seite folgt Kalkstein und Gips zu Branntkalk, Stuckgips, Zement, Beton und Glas.
+
+{HEADER:Kalkstein zu Branntkalk}
+- Kalkstein kalzinieren: CaCO3 ergibt CaO + CO2. Kohlendioxid in der Kammer drückt dagegen, und bei genug davon stoppt die Reaktion, auch wenn der Brennofen noch brennt. Das Kohlendioxid aus der Kohle zählt mit, also entlüfte den Brennofen im Betrieb. Heißer fahren hebt die Grenze an: Bei 10 kPa CO2 stoppt sie unter 1.030 K, bei 100 kPa unter 1.170 K, bei 500 kPa unter 1.285 K.
+- Branntkalk (CaO) plus Wasser in einem {THING:StructureRegolithLeachTank} ergibt Löschkalk. Löschkalk über 723 K wird wieder zu Branntkalk und Dampf.
+- Branntkalk nimmt Schwefeldioxid aus einem Gasstrom auf und wird zu Anhydrit (600 bis 1.473 K).
+- Dolomit, über 970 K kalziniert, ergibt Branntkalk, Magnesia und CO2. Magnesit ergibt über 770 K Magnesia und CO2.
+
+{HEADER:Gips, Stuckgips und Anhydrit}
+Das sind drei Hydrate von Calciumsulfat. Hitze nimmt Wasser weg; Wasser im Laugungsbehälter gibt es zurück.
+- Gips (CaSO4.2H2O), über 380 K im Brennofen: Stuckgips (CaSO4.0.5H2O) und Dampf. Dampf in der Kammer drückt dagegen und kann es stoppen, also entlüfte den Brennofen im Betrieb: Bei 100 kPa Dampf stoppt es unter 425 K, bei 500 kPa unter 475 K.
+- Stuckgips, über 520 K: Anhydrit (CaSO4) und Dampf. Auch diese Reaktion wird von Dampf gestoppt: bei 10 kPa unter 525 K, bei 100 kPa unter 625 K, bei 500 kPa unter 720 K.
+- Bassanit ist dieselbe Verbindung wie Stuckgips, roh gefunden als harter Kristall. Wasser im Laugungsbehälter lässt ihn zu Gips abbinden; über 520 K im Brennofen trocknet er zu Anhydrit. Es gilt dieselbe Dampfgrenze wie bei Stuckgips.
+- Anhydrit plus Wasser im Laugungsbehälter ergibt Gips. Stuckgips plus Wasser ergibt ebenfalls Gips.
+- Anhydrit über 1.473 K mit Kohlenstoff ist eine Schwefelquelle: siehe {LINK:RegolithSulphurPage;Schwefel und die Säuren}.
+
+{HEADER:Zement}
+- Klinker wird im Brennofen bei 1.723 K gebrannt: Branntkalk plus Puzzolan oder Ton plus Branntkalk.
+- Portlandzement: Mahle Klinker mit Gips im {THING:StructureRegolithRockCrusher}. Ein Gips geht auf je 19 Klinker hinein, wie bei echtem Zement (etwa 5 %), und der Brecher hält etwas Gips in Reserve. Das Mahlen verliert keine Masse.
+- Kalzinierter Ton ist Ton, der über 873 K gebacken wurde. Er ist der Einsatzstoff für Geopolymerbeton und für Tonerde ({LINK:RegolithMetalsPage;Metalle}).
+- Calciumchlorid (wasserfrei) wirkt als Abbindebeschleuniger im Beton.
+
+{HEADER:Das Fertigteilwerk}
+Stecke eine Gussform auf die Rutsche des {THING:StructureRegolithPrecastPlant}, um das Produkt zu wählen (Platte, Fensterplatte, Rampe, Block, mehrere Blockgrößen). Jedes kann aus einem anderen Bindemittel gegossen werden. Für einen Block:
+- Portland: Portlandzement, Schotter, Sand und Wasser, mit etwas wasserfreiem Calciumchlorid als Beschleuniger.
+- Kalk-Puzzolan: Branntkalk, Puzzolan, Schotter, Sand und Wasser.
+- Geopolymer: kalzinierter Ton, Natriumsilikat, Natriumhydroxid, Schotter und Sand, mit etwas Wasser, heiß ausgehärtet.
+- Magnesiumoxychlorid (Sorelzement): Magnesia, Magnesiumchlorid, Schotter und Sand.
+- Magnesiumoxysulfat: Magnesia, Magnesiumsulfat, Schotter und Sand.
+- Marscrete: Sand, Schotter und Schwefel (gediegener Schwefel oder Schwefeleis), kein Wasser, heiß gemischt. Der Schwefel bindet es. Schwefel schmilzt bei 115 °C, daher wird Marscrete ab etwa 85 °C weich und gibt über 115 °C nach: Halte es aus Ofenräumen fern.
+Das Aushärten ist nicht sauber: Beton gibt etwas Wärme und Wasserdampf ab, und heißes Marscrete gibt etwas Schwefeldioxid und Schwefelwasserstoff ab, also lüfte einen geschlossenen Raum.
+
+{HEADER:Glas}
+Natron-Kalk-Glas: Sand, Soda und Kalkstein, im Brennofen über 1.573 K geschmolzen, ergeben Glasplatten (CO2 und Dampf entweichen). Borax ist ein optionales Flussmittel: Mit ihm läuft die Schmelze schneller. Soda kommt aus den Leblanc- oder Solvay-Routen in {LINK:RegolithSaltsPage;Salze}.

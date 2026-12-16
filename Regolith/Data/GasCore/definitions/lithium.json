@@ -1,0 +1,148 @@
+[
+  {
+    "schemaVersion": 9,
+    "key": "regolith:lithium_sulphate_solution",
+    "requires": [],
+    "display": {
+      "name": "Lithium Sulphate Solution",
+      "symbol": "Li2SO4",
+      "descriptionKey": "Regolith_LithiumSulphateSolution_Description",
+      "color": "#D21E1E",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "Li2SO4Solution"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:lithium_sulphate_solution"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 1260.0,
+      "molarMassGPerMol": 425.0,
+      "molarVolumeLiquidLPerMol": 0.364,
+      "latentHeatVaporizationJPerMol": 140000,
+      "latentHeatFusionJPerMol": 54000,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 250,
+      "minLiquidPressurePa": 3144,
+      "maxLiquidTemperatureK": 650.419253,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 3.57335772728e-19,
+      "vaporPressureCoefficientB": 7.90030107708,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "stationeers:steam",
+      "evaporationRatio": 0.05714285714285714,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 3464,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:lithium_carbonate_solution",
+    "requires": [],
+    "display": {
+      "name": "Lithium Carbonate Solution",
+      "symbol": "Li2CO3",
+      "descriptionKey": "Regolith_LithiumCarbonateSolution_Description",
+      "color": "#E178C3",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "Li2CO3Solution"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:lithium_carbonate_solution"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 22204.8,
+      "molarMassGPerMol": 5629.6,
+      "molarVolumeLiquidLPerMol": 5.59,
+      "latentHeatVaporizationJPerMol": 2467200,
+      "latentHeatFusionJPerMol": 54000,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 272,
+      "minLiquidPressurePa": 6644,
+      "maxLiquidTemperatureK": 643.714076,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 3.8782059839e-19,
+      "vaporPressureCoefficientB": 7.90030107708,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "stationeers:steam",
+      "evaporationRatio": 0.00324254215304799,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 301,
+      "traderSellPricePer100Moles": null
+    }
+  }
+]

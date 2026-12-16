@@ -1,0 +1,44 @@
+Key: RegolithGuidePage
+Title: Regolith: from rock to material
+
+{HEADER:The idea}
+Under the surface layer the ground is {THING:ItemRegolithStone}, and the surface is soil. Both are mixtures of minerals. Regolith lets you sort a mixture back into its minerals and then do real chemistry with them: roast, leach, dissolve, electrolyse. Every reaction is mass balanced and uses real temperatures and real reagents. One item is 100 g of the substance.
+
+{HEADER:Getting the minerals out}
+- Rock: put Stone through a {THING:StructureRegolithRockCrusher}. It makes gravel, sand, tailings and the minerals of that rock.
+- Soil: screen Soil Cans and Dirt Canisters in a {THING:StructureRegolithTrommel}. It makes sand, gravel, the soil's own minerals and tailings.
+- Tailings: dump them on a {THING:StructureRegolithSpoilTip}, which builds a heap of real terrain.
+- Iron ore and ilmenite hide in tailings, sand and gravel: a {THING:StructureRegolithMagneticSeparator} pulls them out.
+- Ice and native sulphur held in rock and soil add up as you crush and screen: 50 mol makes one ice item.
+- Native sulphur also grows as veins in the ground on Mars, Venus and Vulcan, yellow crystals in rock; mine them like ice veins. On Venus and Vulcan a mined pile starts melting at once: get it into a pack.
+
+What each world holds, and how much, is on the {LINK:RegolithMineralsPage;minerals by world} page. Each mineral's own page says where it is found.
+
+{HEADER:The machines}
+- {THING:StructureRegolithBasicKiln}: a coal-fired kiln for heat treatment: calcining, roasting, drying.
+- {THING:StructureRegolithElectricKiln}: the same, heated by electricity, and it can reduce ores with hydrogen or carbon monoxide.
+- {THING:StructureRegolithLeachTank}: dissolves salts into brine, hydrates minerals, and leaches metals out of rock with acid.
+- {THING:StructureRegolithCrystalliser}: boils brine dry and gives the salt back.
+- {THING:StructureRegolithGasAbsorber}: reacts a gas into a liquid.
+- {THING:StructureRegolithMembraneCell}: chlor-alkali and hydrochloric acid electrolysis: chlorine, hydrogen and caustic soda.
+- {THING:StructureRegolithCoronaGenerator}: oxygen in, ozone out, by corona discharge. {THING:StructureRegolithUvLamp} makes a little ozone from the room's air.
+- {THING:StructureRegolithClausConverter}: a catalytic converter for gas reactions that need a solid catalyst. {THING:StructureRegolithHighPressureConverter} is the high-pressure version.
+- {THING:StructureRegolithAcidPlant}: sulphuric acid by the contact process.
+- {THING:StructureRegolithElectrolyser}: molten-salt electrolysis for aluminium, magnesium, sodium and chlorine.
+- {THING:StructureRegolithChlorinator} and {THING:StructureRegolithKrollReactor}: titanium.
+- {THING:StructureRegolithPrecastPlant}: casts concrete and marscrete into building kits.
+
+{HEADER:The reaction chains}
+- {LINK:RegolithMakePage;What do you want to make?}
+- {LINK:RegolithSulphurPage;Sulphur and the acids}
+- {LINK:RegolithLimePage;Lime, gypsum, cement and concrete}
+- {LINK:RegolithSaltsPage;Salts, brines, chlorine and soda}
+- {LINK:RegolithMetalsPage;Metals: iron, copper, lead, nickel, aluminium, magnesium, titanium}
+- {LINK:RegolithGasPage;Ammonia, nitrogen, carbon and hydrogen}
+- {LINK:RegolithLogicPage;Logic: reading any gas or liquid}
+
+{HEADER:Logic (IC10)}
+Any device with pipes or an internal atmosphere, the game's own or Regolith's, can report the ratio or the moles of any gas or liquid, vanilla or modded, with one slot read: ls r0 d0 HASH("regolith:ammonia") 101. Every gas and liquid page shows its hash. The full list of codes, and why the hash comes first, are on {LINK:RegolithLogicPage;the logic page}.
+
+{HEADER:Reading the recipes}
+A temperature given for a kiln recipe is the lowest it will run at; some reactions are held back by their own product gas, so a hotter chamber or a lower pressure of that gas makes them faster. Quantities are not listed in these pages: the machines' tooltips and the recipe data have the exact amounts. The ground compositions are first drafts and may change.

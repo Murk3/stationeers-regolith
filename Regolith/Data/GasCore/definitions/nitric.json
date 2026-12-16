@@ -1,0 +1,665 @@
+[
+  {
+    "schemaVersion": 9,
+    "key": "regolith:nitric_acid",
+    "requires": [],
+    "display": {
+      "name": "Nitric Acid Vapour",
+      "symbol": "HNO3",
+      "descriptionKey": "Regolith_NitricAcid_Description",
+      "color": "#A32616",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "HNO3",
+        "NitricAcidVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:nitric_acid"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 54.1,
+      "molarMassGPerMol": 63.012,
+      "molarVolumeLiquidLPerMol": 0.0417,
+      "latentHeatVaporizationJPerMol": 39100,
+      "latentHeatFusionJPerMol": 10500,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0.12,
+      "freezingTemperatureK": 231.6,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 520.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6890000,
+      "vaporPressureCoefficientA": 6.8e-35,
+      "vaporPressureCoefficientB": 14.18,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_nitric_acid",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.01,
+      "plantHarmfulPartialPressureKPa": 0.02,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 69,
+      "traderSellPricePer100Moles": 86.1
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_nitric_acid",
+    "requires": [],
+    "display": {
+      "name": "Nitric Acid",
+      "symbol": "LHNO3",
+      "descriptionKey": "Regolith_LiquidNitricAcid_Description",
+      "color": "#A32616",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LHNO3",
+        "NitricAcid"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:nitric_acid"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 54.1,
+      "molarMassGPerMol": 63.012,
+      "molarVolumeLiquidLPerMol": 0.0417,
+      "latentHeatVaporizationJPerMol": 39100,
+      "latentHeatFusionJPerMol": 10500,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 231.6,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 520.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6890000,
+      "vaporPressureCoefficientA": 6.8e-35,
+      "vaporPressureCoefficientB": 14.18,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:nitric_acid",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.01,
+      "plantHarmfulPartialPressureKPa": 0.02,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 130,
+      "traderSellPricePer100Moles": 163.0
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:nitric_oxide",
+    "requires": [],
+    "display": {
+      "name": "Nitric Oxide",
+      "symbol": "NO",
+      "descriptionKey": "Regolith_NitricOxide_Description",
+      "color": "#96F0C8",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "NO",
+        "NitricOxide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:nitric_oxide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 29.9,
+      "molarMassGPerMol": 30.006,
+      "molarVolumeLiquidLPerMol": 0.0236,
+      "latentHeatVaporizationJPerMol": 13830,
+      "latentHeatFusionJPerMol": 2300,
+      "heatCapacityRatio": 1.39,
+      "thermalEfficiency": 0.12,
+      "freezingTemperatureK": 109.5,
+      "minLiquidPressurePa": 21900,
+      "maxLiquidTemperatureK": 180.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6480000,
+      "vaporPressureCoefficientA": 1.007e-20,
+      "vaporPressureCoefficientB": 10.557,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_nitric_oxide",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.01,
+      "plantHarmfulPartialPressureKPa": 0.02,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 74,
+      "traderSellPricePer100Moles": 93.1
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_nitric_oxide",
+    "requires": [],
+    "display": {
+      "name": "Liquid Nitric Oxide",
+      "symbol": "LNO",
+      "descriptionKey": "Regolith_LiquidNitricOxide_Description",
+      "color": "#96F0C8",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LNO",
+        "LiquidNitricOxide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:nitric_oxide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 29.9,
+      "molarMassGPerMol": 30.006,
+      "molarVolumeLiquidLPerMol": 0.0236,
+      "latentHeatVaporizationJPerMol": 13830,
+      "latentHeatFusionJPerMol": 2300,
+      "heatCapacityRatio": 1.39,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 109.5,
+      "minLiquidPressurePa": 21900,
+      "maxLiquidTemperatureK": 180.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6480000,
+      "vaporPressureCoefficientA": 1.007e-20,
+      "vaporPressureCoefficientB": 10.557,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:nitric_oxide",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.01,
+      "plantHarmfulPartialPressureKPa": 0.02,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 12,
+      "traderSellPricePer100Moles": 15.0
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_calcium_nitrate",
+    "requires": [],
+    "display": {
+      "name": "Molten Calcium Nitrate Tetrahydrate",
+      "symbol": "LCa(NO3)2.4H2O",
+      "descriptionKey": "Regolith_MoltenCalciumNitrate_Description",
+      "color": "#FFC8DC",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenCalciumNitrate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_calcium_nitrate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 288.0,
+      "molarMassGPerMol": 236.15,
+      "molarVolumeLiquidLPerMol": 0.137,
+      "latentHeatVaporizationJPerMol": 32000,
+      "latentHeatFusionJPerMol": 36600,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 315.85,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 600.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.414e-30,
+      "vaporPressureCoefficientB": 12.338,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 963,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_calcium_chloride_hydrate",
+    "requires": [],
+    "display": {
+      "name": "Molten Calcium Chloride Hexahydrate",
+      "symbol": "LCaCl2.6H2O",
+      "descriptionKey": "Regolith_MoltenCalciumChlorideHydrate_Description",
+      "color": "#FF6978",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenCalciumChlorideHydrate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_calcium_chloride_hydrate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 432.0,
+      "molarMassGPerMol": 219.08,
+      "molarVolumeLiquidLPerMol": 0.1404,
+      "latentHeatVaporizationJPerMol": 48000,
+      "latentHeatFusionJPerMol": 40500,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 302.15,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 600.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.414e-30,
+      "vaporPressureCoefficientB": 12.338,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 225,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_ammonium_nitrate",
+    "requires": [],
+    "display": {
+      "name": "Molten Ammonium Nitrate",
+      "symbol": "LNH4NO3",
+      "descriptionKey": "Regolith_MoltenAmmoniumNitrate_Description",
+      "color": "#A5B496",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenAmmoniumNitrate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_ammonium_nitrate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 161.0,
+      "molarMassGPerMol": 80.04,
+      "molarVolumeLiquidLPerMol": 0.0557,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 13400,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 442.75,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1000.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.414e-30,
+      "vaporPressureCoefficientB": 12.338,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 219,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:nitrogen_dioxide",
+    "requires": [],
+    "display": {
+      "name": "Nitrogen Dioxide",
+      "symbol": "NO2",
+      "descriptionKey": "Regolith_NitrogenDioxide_Description",
+      "color": "#CC4B00",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "NO2",
+        "NitrogenDioxide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:nitrogen_dioxide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 37.2,
+      "molarMassGPerMol": 46.005,
+      "molarVolumeLiquidLPerMol": 0.0319,
+      "latentHeatVaporizationJPerMol": 19060.0,
+      "latentHeatFusionJPerMol": 7300.0,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0.12,
+      "freezingTemperatureK": 261.9,
+      "minLiquidPressurePa": 24789,
+      "maxLiquidTemperatureK": 431.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 10132500,
+      "vaporPressureCoefficientA": 1.6035e-28,
+      "vaporPressureCoefficientB": 12.071,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_nitrogen_dioxide",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.0013,
+      "plantHarmfulPartialPressureKPa": 0.0005,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 126,
+      "traderSellPricePer100Moles": 157.0
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_nitrogen_dioxide",
+    "requires": [],
+    "display": {
+      "name": "Liquid Nitrogen Dioxide",
+      "symbol": "LNO2",
+      "descriptionKey": "Regolith_LiquidNitrogenDioxide_Description",
+      "color": "#CC4B00",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LNO2",
+        "LiquidNitrogenDioxide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:nitrogen_dioxide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 37.2,
+      "molarMassGPerMol": 46.005,
+      "molarVolumeLiquidLPerMol": 0.0319,
+      "latentHeatVaporizationJPerMol": 19060.0,
+      "latentHeatFusionJPerMol": 7300.0,
+      "heatCapacityRatio": 1.29,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 261.9,
+      "minLiquidPressurePa": 24789,
+      "maxLiquidTemperatureK": 431.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 10132500,
+      "vaporPressureCoefficientA": 1.6035e-28,
+      "vaporPressureCoefficientB": 12.071,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:nitrogen_dioxide",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.0013,
+      "plantHarmfulPartialPressureKPa": 0.0005,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 16,
+      "traderSellPricePer100Moles": 20.0
+    }
+  }
+]

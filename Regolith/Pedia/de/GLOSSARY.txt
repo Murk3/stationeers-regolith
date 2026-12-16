@@ -1,0 +1,75 @@
+Regolith German glossary (English term = German term). Address form: du (as in the game's own German).
+
+GAME VOCABULARY (matched to the game's german.xml / german_help.xml)
+Ingot = Barren (e.g. Barren (Aluminium))
+Ore = Erz (item names: Erz (Eisen); in prose Eisenerz, Kupfererz, Bleierz, Nickelerz, Kobalterz)
+Kit (X) = Kit (X)
+Chute = Rutsche
+Pipe = Rohr / Flüssigkeitsrohr
+Liquid inlet / outlet = Flüssigkeitseingang / -ausgang (Einlass / Auslass in machine texts)
+Gas inlet / outlet = Gaseingang / Gasausgang
+Canister = Kanister; Soil Can = Erdkanister; Dirt Canister = Schmutzkanister
+Heavy cable = schweres Kabel
+Station Battery = Station Batterie (game name)
+Electronics Printer = Elektronik-Drucker
+Glass sheets = Glasplatten
+Lever = Hebel
+Radiator = Heizkörper
+Pipe heater = Rohrheizkörper
+Power (label) = ENERGIE ; Logic (label) = Logik ; logic type names (Mode, Setting, TemperatureSetting, Progress ...) stay in English
+Item = Gegenstand (Einheit when counting units of a substance)
+
+MACHINES
+Rock Crusher = Gesteinsbrecher
+Trommel = Trommelsieb
+Spoil Tip = Halde
+Magnetic Separator = Magnetscheider
+Basic Kiln = Einfacher Brennofen
+Electric Kiln = Elektro-Brennofen
+Kiln = Brennofen
+Leach Tank = Laugungsbehälter
+Crystalliser = Kristallisator
+Gas Absorber = Gasabsorber
+Catalytic Converter = Katalytischer Konverter
+High-Pressure Catalytic Converter = Katalytischer Hochdruckkonverter
+Acid Plant = Säureanlage
+Molten-Salt Electrolyser = Schmelzflusselektrolyseur (Electrolyser = Elektrolyseur)
+Chlorinator = Chlorierungsreaktor
+Kroll Retort = Kroll-Retorte
+Condensation Chamber = Kondensationskammer
+Precast Plant = Fertigteilwerk
+Trace Gas Capture = Spurengasabscheider
+Bulk Hopper = Schüttgut-Trichter
+Silo = Silo
+Lead-Acid Battery = Blei-Säure-Batterie
+Bus Bar = Stromschiene
+Mould = Gussform
+
+BUILDING
+Slab = Platte; Window Slab = Fensterplatte; Ramp = Rampe; Block = Block; Foundation = Fundament
+Concrete = Beton; Marscrete = Marscrete (unchanged); Concrete/Marscrete Wall = Betonwand / Marscrete-Wand
+Plaster Cladding = Putzverkleidung; Smooth = Glatt; Roughcast = Rauputz
+Cell = Zelle
+
+MATERIALS AND CHEMISTRY
+Stone = Gestein; Gravel = Schotter; Sand = Sand; Tailings = Abgänge; Soil = Erde; Bag of Soil = Beutel mit Erde
+Limestone = Kalkstein; Quicklime = Branntkalk; Slaked Lime = Löschkalk
+Gypsum = Gips; Plaster (CaSO4.0.5H2O) = Stuckgips; Anhydrite = Anhydrit; Bassanite = Bassanit
+Clay = Ton; Calcined Clay = Kalzinierter Ton; Pozzolan = Puzzolan; Clinker = Klinker; Portland Cement = Portlandzement
+Alumina = Tonerde (Aluminiumoxid in prose); Magnesia = Magnesia (Magnesiumoxid)
+Sponge Iron = Eisenschwamm; Titanium Sponge = Titanschwamm
+Native Sulphur = Gediegener Schwefel; sulphur ice = Schwefeleis
+Sulphur / sulphate / sulphide = Schwefel / Sulfat / Sulfid; sulphur dioxide = Schwefeldioxid; hydrogen sulphide = Schwefelwasserstoff
+Sulphuric / hydrochloric / nitric / phosphoric acid = Schwefel- / Salz- / Salpeter- / Phosphorsäure
+Hydrogen chloride (gas) = Chlorwasserstoff(gas); hydrogen fluoride = Fluorwasserstoff
+Caustic soda = Ätznatron; caustic soda solution = Ätznatronlösung
+Soda Ash = Soda; Black Ash = Rohsoda; Water glass = Wasserglas
+Sodium Bicarbonate = Natriumhydrogencarbonat; Bleaching Powder = Chlorkalk; bleach solution = Bleichlauge
+Potash (loose) = Kali; Niter = Kalisalpeter; Urea = Harnstoff
+Brine = Sole; Residue = Rückstand
+Leach = (aus)laugen; Calcine = kalzinieren; Roast = rösten; Fire (in kiln) = brennen; Digest = aufschließen; Slake = löschen; Sinter = sintern; Reduce = reduzieren
+Catalyst = Katalysator; Bed = Bett; Steam = Dampf; water vapour = Wasserdampf
+Processes: Haber-Bosch-, Contact (Kontaktverfahren), Claus-, Deacon-, Sabatier-, Boudouard-, Hargreaves-, Mannheim-, Leblanc-, Solvay-, Raschig-, Müller-Kühne-, Pidgeon-, Kroll-, Hall-Héroult-, Ostwald-Verfahren; Downs cell = Downs-Zelle; Water-gas shift = Wassergas-Shift
+
+MINERALS
+Halite = Halit; Sylvite = Sylvin; Epsomite = Epsomit; Kieserite = Kieserit; Pyrite = Pyrit; Troilite = Troilit; Pyrrhotite = Pyrrhotin; Greigite = Greigit; Marcasite = Markasit; Chalcopyrite = Chalkopyrit; Bornite = Bornit; Malachite = Malachit; Galena = Galenit; Pentlandite = Pentlandit; Siderite = Siderit; Magnetite = Magnetit; Ilmenite = Ilmenit; Rutile = Rutil; Olivine = Olivin; Serpentine = Serpentin; Magnesite = Magnesit; Dolomite = Dolomit; Anorthite = Anorthit; Albite = Albit; Orthoclase = Orthoklas; Alunite = Alunit; Jarosite = Jarosit; Apatite = Apatit; Fluorite = Fluorit; Cryolite = Kryolith; Bischofite = Bischofit; Niningerite = Niningerit; Borax = Borax

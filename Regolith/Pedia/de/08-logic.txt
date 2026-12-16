@@ -1,0 +1,27 @@
+Key: RegolithLogicPage
+Title: Logik: ein beliebiges Gas oder eine Flüssigkeit lesen
+
+Jedes Gerät mit Rohren oder einer inneren Atmosphäre (ein Tank, ein Ofen, eine Filtermaschine, jede Regolith-Maschine) kann das Verhältnis oder die Mol eines beliebigen Gases oder einer Flüssigkeit melden, aus dem Spiel oder von einer Mod, mit einem einzigen IC10-Befehl. Es gibt kein eigenes Logikfeld für jede Chemikalie.
+
+{HEADER:Das Lesen}
+- ls r0 d0 HASH("regolith:ammonia") 101 schreibt das Verhältnis von Ammoniak am Eingangsrohr des Geräts nach r0.
+- ls r0 d0 HASH("Oxygen") 100 ist das Verhältnis von Sauerstoff im Inneren des Geräts.
+- ls r0 d0 HASH("regolith:sodium_bromide_solution") 110 sind die Mol dieser Sole im Inneren des Geräts, zum Beispiel eines Tanks.
+- Über alle Geräte einer Art: lbs r0 HASH("StructureRegolithGasAbsorber") HASH("regolith:ammonia") 103 Average.
+- Der zweite Wert ist der Name des Gases als Hash. Jede Gas- und Flüssigkeitsseite der Stationpedia zeigt diesen Hash mit Kopierlink, wie die Gegenstandsseiten, und man kann in der Pedia danach suchen. HASH("Name") ergibt dieselbe Zahl.
+- Vanilla-Gase heißen so, wie das Spiel sie nennt: Oxygen, Nitrogen, LiquidNitrogen, Steam. Jedes andere Gas heißt nach seinem GasCore-Schlüssel, dem Text in den Rezepten: regolith:sulphur_dioxide, halogens:chlorine, regolith:sodium_hydroxide_solution.
+- Ein Verhältnis sind die Mol des Gases geteilt durch alle Mol an Gasen und Flüssigkeiten in dieser Atmosphäre, wie bei den Ratio-Feldern des Spiels. Ein Gas, das das Gerät nicht enthält, oder ein Hash, der kein Gas ist, ergibt 0.
+
+{HEADER:Die Codes}
+Verhältnis: 100 im Inneren des Geräts, 101 Eingangsrohr, 102 zweites Eingangsrohr, 103 Ausgangsrohr, 104 zweites Ausgangsrohr.
+Mol: 110 im Inneren des Geräts, 111 Eingang, 112 zweiter Eingang, 113 Ausgang, 114 zweiter Ausgang.
+Um sie mit Namen zu lesen, definiere sie einmal: define RatioContained 100, define RatioInput 101, define RatioOutput 103, define MolesContained 110, define MolesInput 111, define MolesOutput 113 und so weiter.
+
+{HEADER:Warum der Hash vor dem Code steht}
+Der Slot-Lesebefehl des Spiels lautet ls Register Gerät Slotindex Slottyp, in dieser Reihenfolge, und die lässt sich nicht ändern. Der Code sieht aus wie ein Slot und der Hash wie ein Typ, deshalb würde sich ls r0 d0 101 HASH("...") natürlicher lesen. Das kann nicht funktionieren: Der Slottyp ist ein Ein-Byte-Wert (0 bis 255) und kann keinen Hash aufnehmen, der eine 32-Bit-Zahl ist. Nur der Slotindex ist eine volle Ganzzahl. Also steht der Hash an der Stelle des Slotindex und der Code an der Stelle des Slottyps. Echte Slot-Lesungen bleiben unberührt: ls r0 d0 0 Occupied liest weiterhin Slot 0, denn die Codes 100 bis 114 sind keine Slottypen, die das Spiel benutzt.
+
+{HEADER:Hinweise}
+- Ein Gerät ohne eine solche Atmosphäre scheitert mit dem üblichen Spielfehler für einen falschen Logiktyp. Ein Gerät, das sie hat, aber kein angeschlossenes Rohr, ergibt 0.
+- Die Konsolen- und Logikleser-Anzeigen des Spiels listen diese Lesungen nicht. Sie funktionieren in IC10 und in Logikgeräten, die Slots lesen.
+- GasCore bringt eigene Befehle mit, lgratio, lgmoles und lgpressure mit gas_*-Konstanten. Sie lesen nur die eigene Atmosphäre des Geräts; dieses Lesen fügt die Eingangs- und Ausgangsrohre hinzu und arbeitet mit HASH.
+- Der Partialdruck wird hier nicht angeboten.

@@ -1,0 +1,70 @@
+REGOLITH: WORLD PROFILE QUICK START (one page)
+==============================================
+Full reference: WORLD-MODDING.txt. No code needed, only a JSON file in your own mod.
+
+1. WHERE
+   <your mod>/Regolith/Profiles/<any name>.json     Regolith reads it from every enabled mod.
+   No profile: your world uses a plain generic one, so nothing breaks.
+
+2. YOUR WORLD'S ID
+   Load the world once, then look in BepInEx\LogOutput.log for:
+       [Regolith] World 'YourId' uses profile 'generic'.
+   Put YourId in "world". Other map ids on the same planet go in "aliases".
+
+3. THE RULE THAT CATCHES EVERYONE
+   A mineral is on your world only if it is in "default" or in "seeds". Regions only reshape what is
+   already there; gates only block. "The Ice ore raises kieserite" does nothing if kieserite is not
+   in your default or seeds. A seed a gate blocks is dropped without a message.
+
+4. THE SMALLEST USEFUL PROFILE (Mars, shortened)
+   {
+     "world": "Mars2",
+     "status": "draft",
+     "aliases": ["Mars", "Tutorial1"],
+     "regionSet": "MarsDeepMiningRegions",
+     "stoneColor": [0.72, 0.49, 0.31],
+     "environment": { "water": "liquid", "redox": "oxidised", "hydrothermal": "yes",
+                      "organics": "impact", "climate": "cold", "nitrogen": "trace", "sulphur": "trace" },
+     "seeds":   { "olivine": 0.02, "kieserite": 0.004, "apatite": 0.003 },
+     "default": {
+       "soil": { "silicate": 0.556, "ironOxide": 0.17, "gypsum": 0.07, "anhydrite": 0.045,
+                 "epsomite": 0.04, "halite": 0.02, "perchlorate": 0.008, "clay": 0.08,
+                 "calcite": 0.002, "nickelOre": 0.0024, "copperOre": 0.0009, "alunite": 0.004,
+                 "fluorite": 0.0015 },
+       "rock": { "silicate": 0.7959, "ironOxide": 0.15, "pyrite": 0.02, "gypsum": 0.025,
+                 "calcite": 0.005, "nickelOre": 0.0015, "alunite": 0.008, "fluorite": 0.002 }
+     }
+   }
+   Only "world" and "default" are required. The rest is optional.
+
+5. WHAT EACH PART DOES
+   default.soil   share of the soil that is each mineral (0.02 = 2 items per 100 soil items). Make it sum to 1.
+   default.rock   only the ratios between the minerals matter (silicate and ironOxide are the bulk).
+   seeds          trace minerals the default lacks. Soil gets the number, rock gets a quarter of it.
+   environment    seven flags (water, redox, hydrothermal, organics, climate, nitrogen, sulphur). They
+                  decide which gates pass. A flag you leave out blocks nothing.
+   regionSet      the id of your map's deep-mining region set. Without it, every spot uses "default".
+   regions        optional. A region you write in full (soil and rock) is used as written. Otherwise it is
+                  worked out from the default, from its ores: write "mix": {"Iron": 1, "Copper": 2} or
+                  name them in the region's id ("...RegionIronCopperSilicon").
+   traceGases     {"noble-gases:argon": 0.047}: kPa, for the Air Separator's Trace Gas Capture.
+                  Suggested: real mole fraction times the map's outdoor pressure.
+   nativeSulphurVeins  {"density": 0.05, "regions": []}: native sulphur veins (empty list = everywhere).
+   methaneClathrateVeins  {"density": 0.15, "regions": []}: veins whose nodes give Methane Clathrate (drawn as ice; Titan has them).
+
+6. NAMES
+   Minerals: calcite gypsum anhydrite epsomite halite pyrite troilite clay perchlorate anorthite
+   ilmenite fluorite alunite chalcopyrite bornite malachite galena pentlandite nitrates
+   ammoniumSulphate ammoniumChloride apatite kieserite jarosite magnetite olivine augite
+   lithiumCarbonate spodumene orthopyroxene serpentine magnesite dolomite sylvite pyrrhotite
+   greigite marcasite siderite albite orthoclase borax niningerite bassanite lautarite
+   sodiumBromide oldhamite nativeSulphur carbon copperOre leadOre nickelOre silverOre goldOre cobaltOre
+   Ices (ice items, taken out first): waterIce carbonDioxideIce methaneIce sulphurDioxideIce nitrogenIce.   Ice minerals: methaneClathrate ammoniaHydrate.
+   Bulk (no item): silicate ironOxide.   Ores for a region: Iron Silicon Copper Gold Silver
+   Lead Nickel Cobalt Hydrocarbon Uranium Ice.   Names are case sensitive.
+   Not collected yet: spodumene (neither machine outputs it), perchlorate in rock, nativeSulphur in soil.
+
+7. CHECK IT
+   Log: "[Regolith] Profile 'YourId' loaded" and "[Regolith] Region X on YourId computed ..." (it lists what
+   changed). A skipped file says "Profile <file> skipped". Then crush Stone and screen Soil to see what
+   comes out.

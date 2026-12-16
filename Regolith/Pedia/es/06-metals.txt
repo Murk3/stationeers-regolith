@@ -1,0 +1,48 @@
+Key: RegolithMetalsPage
+Title: Metales: hierro, cobre, plomo, níquel, aluminio, magnesio, titanio
+
+{HEADER:Hierro}
+- Fuentes de mineral de hierro: la magnetita (por encima de 673 K con un poco de oxígeno), la siderita (por encima de 673 K, con CO2) y los sulfuros tostados ({LINK:RegolithSulphurPage;El azufre y los ácidos}). El mineral de hierro y la ilmenita se pueden extraer de los estériles con un {THING:StructureRegolithMagneticSeparator}.
+- Reducción directa a hierro esponja, en un horno a 1.073-1.473 K: mineral de hierro + hidrógeno (sale vapor) o mineral de hierro + monóxido de carbono (sale dióxido de carbono). La magnetita se reduce igual (hidrógeno 1.073 a 1.473 K, monóxido de carbono 973 a 1.373 K).
+- Termita: mineral de hierro más lingotes de aluminio por encima de 1.273 K da alúmina, hierro esponja y mucho calor (Fe2O3 + 2 Al da Al2O3 + 2 Fe). La cámara se calienta sola.
+- El hierro esponja lleva el mismo hierro que el mineral del que se hizo, así que un horno de fundición del juego base lo funde en lingotes de hierro y, con carbono a la proporción de acero del propio juego, en acero.
+
+{HEADER:Cobre, plomo y níquel}
+Los minerales sulfurados son los minerales reales de estos metales. Tuéstelos en un horno con oxígeno por encima de 873 K: la calcopirita da mineral de cobre, mineral de hierro y dióxido de azufre; la galena da mineral de plomo; la pentlandita da mineral de níquel y mineral de hierro. Los minerales salen como los minerales propios del juego, que se funden como de costumbre. El dióxido de azufre alimenta la cadena del ácido. La bornita da sobre todo mineral de cobre. La malaquita, de mundos más húmedos, se tuesta desde 560 K a mineral de cobre, dióxido de carbono y vapor.
+
+{HEADER:Silicio}
+Arena con carbono en un horno por encima de 1.973 K da lingotes de silicio y monóxido de carbono. El mineral de silicio es cuarzo: la trituradora de rocas lo muele en arena.
+
+{HEADER:Aluminio}
+El aluminio se obtiene de la alúmina, y la alúmina tiene varias rutas, cada una desde una roca distinta:
+- Arcilla: hornee por encima de 873 K hasta arcilla calcinada, y luego lixíviela en un {THING:StructureRegolithLeachTank} con ácido clorhídrico (que da salmuera de cloruro de aluminio) o con ácido sulfúrico (sulfato de aluminio). Recupere la sal en el Cristalizador y luego tuéstela: el cloruro de aluminio por encima de 1.173 K da alúmina y cloruro de hidrógeno; el sulfato de aluminio por encima de 1.100 K da alúmina, dióxido de azufre y vapor.
+- Anortita: lixíviela con ácido clorhídrico para obtener salmueras de cloruro de aluminio y de cloruro de calcio; o sinterícela con cal viva a 1.573 K hasta sínter de aluminato y lixivie este con solución de carbonato de sodio. En un tanque de precipitación mantenido por debajo de 360 K, con agua y con dióxido de carbono en la entrada de gas, ese licor precipita entonces hidróxido de aluminio húmedo. Lávelo en un filtro de banda con agua a 343 K o más, séquelo y calcínelo por encima de 573 K hasta alúmina.
+- Alunita: tuéstela por encima de 1.100 K hasta alunita tostada y luego lixíviela con agua: alúmina más solución de sulfato de potasio.
+- Albita y ortoclasa: digiéralas en caliente con ácido sulfúrico para obtener sulfato de aluminio; queda sílice.
+Luego el {THING:StructureRegolithElectrolyser}: alúmina y carbono con un poco de criolita como fundente dan aluminio y dióxido de carbono por encima de 1.200 K (Hall-Héroult). Coloque antes una barra colectora; se desgasta mientras la celda funciona. Sin criolita la celda funciona al 40 % de velocidad. La criolita se obtiene en un horno a 573-1.000 K a partir de alúmina, halita y fluoruro de hidrógeno (que sale de la fluorita y el ácido sulfúrico).
+
+{HEADER:Magnesio}
+- La magnesia (MgO) sale de calcinar magnesita o dolomita, o del sulfato de magnesio por encima de 1.273 K, o de tostar bischofita o hidroxicloruro de magnesio por encima de 650 K bombeando fuera el cloruro de hidrógeno.
+- El cloruro de magnesio sale de la magnesia y el gas de ácido clorhídrico (673 a 1.000 K), de la bischofita, de la niningerita, o del olivino y la serpentina lixiviados con ácido clorhídrico.
+- El Electrolizador divide el cloruro de magnesio anhidro por encima de 950 K en lingotes de magnesio y cloro.
+- O el proceso Pidgeon en un horno: magnesia + cal viva + silicio por encima de 1.450 K al vacío (10 kPa o menos) da magnesio y estériles.
+
+{HEADER:Titanio}
+- La ilmenita da rutilo y hierro esponja, ya sea fundida con carbono a 1.273 K o reducida con hidrógeno a 1.073-1.473 K.
+- Clorador: rutilo, carbono y cloro gaseoso, por encima de 1.100 K, dan vapor de tetracloruro de titanio y monóxido de carbono. Enfríe la corriente por debajo de 409 K en una Cámara de condensación para obtener el líquido.
+- Retorta Kroll: el tetracloruro se reduce con lingotes de magnesio bajo argón o helio: esponja de titanio y cloruro de magnesio. El cloruro de magnesio vuelve al Electrolizador, de modo que el magnesio se recicla. El argón sale de la unidad de Captura de gases traza; el helio de un comerciante sirve igual. La esponja solo sale tras un horneado al vacío de 20 segundos (por debajo de 2 kPa) y se funde en lingotes de titanio (dos por cada unidad de esponja).
+- Los lingotes de titanio van en el revestimiento: Convertidor catalítico de alta presión.
+
+{HEADER:Zinc}
+- Mena: esfalerita (sulfuro de zinc, ZnS), una mena en trazas de Marte, Vulcano y la Antártida. Se tritura de la roca y se criba del suelo.
+- Tostado: en un horno entre 1.173 y 1.273 K con oxígeno, ZnS + 1,5 O2 da ZnO + SO2 y desprende unos 453 kJ por pieza. El óxido de zinc es un polvo blanco; el dióxido de azufre puede alimentar la cadena del ácido. Omitido: los concentrados reales llevan hierro, que forma ferrita de zinc difícil de lixiviar, y se forma algo de sulfato de zinc a temperaturas más bajas. La ventana y los calores se comprobaron el 11 de diciembre (un tostado en lecho fluidizado funciona a 900 a 950 C).
+- Depurador: un lecho de óxido de zinc en el convertidor catalítico retira el sulfuro de hidrógeno de una corriente de gas, ZnO + H2S da ZnS + vapor, 473 a 673 K (los lechos comerciales funcionan a 200 a 400 C), desprendiendo unos 77 kJ por mol. Ponga el óxido de zinc en la tolva como lecho. El lecho se gasta al trabajar, un mol de sulfuro de hidrógeno por mol de óxido de zinc (una pieza contiene 1,23 mol, la conversión total; los lechos reales se cambian al 20 a 35 % de su peso en azufre, unos 0,6 a 1,1 mol), y el sulfuro de zinc que forma no se devuelve: el zinc y el azufre se pierden. (Un lecho real no se regenera tostándolo: se sustituye cuando se agota, y el lecho usado es un residuo sólido que contiene el sulfuro.)
+
+{HEADER:Vanadio}
+- Mena: magnetita vanadífera, la mena traza de la Luna, Marte y la Antártida (magnetita con vanadio dentro de sus cristales). Se tritura de la roca y se criba del suelo. El separador magnético no la extrae.
+- Tostado con sosa, en un horno a 1.073 K o más con oxígeno: V2O3 + Na2CO3 + O2 dan 2 NaVO3 + CO2, y la magnetita se vuelve óxido de hierro pardo rojizo. El tostado real usa más sosa, convierte solo 65 a 85 % del vanadio y va seguido de una depuración de cromo, sílice y alúmina; nada de eso se modela.
+- Lixivie el tostado con agua en un tanque de lixiviación: solución de metavanadato de sodio, y el óxido de hierro queda como mineral de hierro.
+- Precipitación: la solución de metavanadato de sodio con solución de sulfato de amonio da metavanadato de amonio en un tanque de precipitación (288 a 308 K); lávelo en un filtro de banda.
+- Calcine el metavanadato de amonio en un horno a 723 K o más: pentóxido de vanadio, amoníaco (para reciclar) y vapor.
+- El catalizador: pentóxido de vanadio cocido con arena (673 K) al 7 % sobre sílice. Es el lecho catalítico de la Planta de ácido (proceso de contacto) y de la reacción del óxido nítrico con amoníaco. El catalizador real lleva también un promotor de sulfato de potasio o cesio, que no se modela.
+- El pentóxido de vanadio, el metavanadato de amonio y el polvo del catalizador son tóxicos al respirarlos.

@@ -1,0 +1,52 @@
+{
+  "world": "Europa",
+  "status": "draft",
+  "stoneColor": [
+    0.3,
+    0.29,
+    0.32
+  ],
+  "environment": {
+    "water": "frozen",
+    "redox": "oxidised",
+    "hydrothermal": "no",
+    "organics": "impact",
+    "climate": "cold",
+    "nitrogen": "none",
+    "sulphur": "rich"
+  },
+  "default": {
+    "soil": {
+      "silica": 0.002, "waterIce": 0.677,
+      "hydrogenPeroxideIce": 0.01, "sulphuricAcidIce": 0.01,
+      "sodiumSulphate": 0.01, "mirabilite": 0.01, "bischofite": 0.005,
+      "carbonDioxideIce": 0.005,
+      "sulphurDioxideIce": 0.001,
+      "epsomite": 0.06,
+      "halite": 0.14,
+      "silicate": 0.055,
+      "copperOre": 0.0012,
+      "leadOre": 0.0006,
+      "gypsum": 0.012,
+      "borax": 0.003
+    },
+    "rock": {
+      "silica": 0.002, "waterIce": 0.76825,
+      "hydrogenPeroxideIce": 0.01, "sulphuricAcidIce": 0.01,
+      "sodiumSulphate": 0.0025, "mirabilite": 0.0025, "bischofite": 0.00125,
+      "carbonDioxideIce": 0.005,
+      "sulphurDioxideIce": 0.001,
+      "epsomite": 0.05,
+      "halite": 0.11,
+      "silicate": 0.03375,
+      "copperOre": 0.0012,
+      "gypsum": 0.003,
+      "borax": 0.00075
+    }
+  },
+  "seeds": {
+    "borax": 0.003,
+    "lithiumCarbonate": 0.0001,
+    "sylvite": 0.002
+  }
+}

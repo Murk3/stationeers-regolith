@@ -1,0 +1,99 @@
+{
+  "world": "Mars2",
+  "status": "draft",
+  "aliases": [
+    "Mars",
+    "Tutorial1",
+    "Tutorial2",
+    "Tutorial3",
+    "Tutorial4",
+    "Tutorial5",
+    "Tutorial6"
+  ],
+  "stoneColor": [
+    0.72,
+    0.49,
+    0.31
+  ],
+  "regionSet": "MarsDeepMiningRegions",
+  "traceGases": {
+    "noble-gases:argon": 0.047,
+    "noble-gases:neon": 6e-06,
+    "noble-gases:krypton": 7.2e-07,
+    "noble-gases:xenon": 1.9e-07
+  },
+  "environment": {
+    "water": "liquid",
+    "redox": "oxidised",
+    "hydrothermal": "yes",
+    "organics": "impact",
+    "climate": "cold",
+    "nitrogen": "trace",
+    "sulphur": "trace"
+  },
+  "seeds": {
+    "sphalerite": 0.0005,
+    "vanadiumMagnetite": 0.002,
+    "bornite": 0.001,
+    "malachite": 0.0005,
+    "spodumene": 0.0003,
+    "jarosite": 0.006,
+    "bassanite": 0.015,
+    "siderite": 0.01,
+    "greigite": 0.004,
+    "marcasite": 0.004,
+    "borax": 0.004,
+    "albite": 0.03,
+    "orthoclase": 0.012,
+    "carbon": 0.006,
+    "nativeSulphur": 0.04,
+    "olivine": 0.02,
+    "serpentine": 0.004,
+    "magnesite": 0.004,
+    "apatite": 0.003,
+    "chalcopyrite": 0.002,
+    "kieserite": 0.004,
+    "lautarite": 0.0006,
+    "sodiumBromide": 0.0002,
+    "augite": 0.03,
+    "orthopyroxene": 0.02,
+    "lithiumCarbonate": 0.0001
+  },
+  "default": {
+    "soil": {
+      "fluorite": 0.0015,
+      "silica": 0.01, "silicate": 0.546,
+      "ironOxide": 0.17,
+      "gypsum": 0.07,
+      "anhydrite": 0.045,
+      "epsomite": 0.04,
+      "halite": 0.02,
+      "perchlorate": 0.008,
+      "clay": 0.08,
+      "calcite": 0.002,
+      "nickelOre": 0.0024,
+      "copperOre": 0.0009,
+      "alunite": 0.004
+    },
+    "rock": {
+      "fluorite": 0.002,
+      "silica": 0.01, "silicate": 0.7859,
+      "ironOxide": 0.15,
+      "pyrite": 0.02,
+      "gypsum": 0.025,
+      "calcite": 0.005,
+      "nickelOre": 0.0015,
+      "alunite": 0.008
+    }
+  },
+  "regions": {},
+  "deflections": {
+    "Hydrocarbon": {
+      "carbon": 12
+    }
+  },
+  "nativeSulphurVeins": {
+    "density": 0.04,
+    "regions": []
+  }
+}

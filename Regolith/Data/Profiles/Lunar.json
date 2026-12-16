@@ -1,0 +1,66 @@
+{
+  "world": "Lunar",
+  "status": "draft",
+  "aliases": [
+    "Moon"
+  ],
+  "stoneColor": [
+    0.5,
+    0.5,
+    0.52
+  ],
+  "traceGases": {
+    "noble-gases:argon": 3e-13,
+    "noble-gases:neon": 3e-13
+  },
+  "environment": {
+    "water": "none",
+    "redox": "reduced",
+    "hydrothermal": "no",
+    "organics": "impact",
+    "climate": "mild",
+    "nitrogen": "none",
+    "sulphur": "none"
+  },
+  "deflections": {
+    "Iron": {
+      "ilmenite": 5,
+      "magnetite": 4
+    }
+  },
+  "seeds": {
+    "vanadiumMagnetite": 0.003,
+    "bornite": 0.0005,
+    "spodumene": 0.0001,
+    "pyrrhotite": 0.005,
+    "albite": 0.02,
+    "apatite": 0.002,
+    "pentlandite": 0.001,
+    "olivine": 0.02,
+    "augite": 0.02,
+    "orthopyroxene": 0.02
+  },
+  "default": {
+    "soil": {
+      "fluorite": 0.0008,
+      "silica": 0.005, "silicate": 0.7695, "chalcopyrite": 0.0005,
+      "ironNickel": 0.005,
+      "ironOxide": 0.1,
+      "anorthite": 0.08,
+      "ilmenite": 0.03,
+      "troilite": 0.01,
+      "nickelOre": 0.0018
+    },
+    "rock": {
+      "fluorite": 0.0015,
+      "silica": 0.01, "silicate": 0.688625, "chalcopyrite": 0.000125,
+      "ironNickel": 0.00125,
+      "anorthite": 0.14,
+      "ironOxide": 0.1,
+      "ilmenite": 0.05,
+      "troilite": 0.01,
+      "nickelOre": 0.0012,
+      "copperOre": 0.0003
+    }
+  }
+}

@@ -1,0 +1,304 @@
+[
+  {
+    "schemaVersion": 9,
+    "key": "regolith:hydrogen_peroxide",
+    "requires": [],
+    "display": {
+      "name": "Hydrogen Peroxide",
+      "symbol": "H2O2",
+      "descriptionKey": "Regolith_HydrogenPeroxide_Description",
+      "color": "#D1D3FF",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "H2O2",
+        "HydrogenPeroxideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:hydrogen_peroxide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 43.1,
+      "molarMassGPerMol": 34.015,
+      "molarVolumeLiquidLPerMol": 0.0235,
+      "latentHeatVaporizationJPerMol": 51600,
+      "latentHeatFusionJPerMol": 12500,
+      "heatCapacityRatio": 1.24,
+      "thermalEfficiency": 0.12,
+      "freezingTemperatureK": 272.7,
+      "minLiquidPressurePa": 86,
+      "maxLiquidTemperatureK": 591.7,
+      "minimumLiquidPressureAtMaxTemperaturePa": 22000000,
+      "vaporPressureCoefficientA": 6.1575e-41,
+      "vaporPressureCoefficientB": 16.072,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_hydrogen_peroxide",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [
+        "Oxidizer"
+      ],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": [
+        {
+          "id": "regolith:hydrazine_peroxide",
+          "ownerGas": "regolith:hydrogen_peroxide",
+          "priority": 1000,
+          "trigger": "Hypergolic",
+          "inputs": [
+            {
+              "gas": "stationeers:hydrazine",
+              "moles": 1,
+              "role": "Hypergolic"
+            },
+            {
+              "gas": "regolith:hydrogen_peroxide",
+              "moles": 2,
+              "role": "Oxidizer"
+            }
+          ],
+          "outputs": [
+            {
+              "gas": "stationeers:nitrogen",
+              "moles": 1,
+              "kind": "Product"
+            },
+            {
+              "gas": "stationeers:steam",
+              "moles": 4,
+              "kind": "Product"
+            }
+          ],
+          "energyJPerReactionMole": 790000,
+          "thermalEfficiency": 1,
+          "constraints": {
+            "minimumTemperatureK": null,
+            "minimumTotalPressurePa": null,
+            "partialPressures": []
+          }
+        },
+        {
+          "id": "regolith:hydrazine_peroxide_liquid_fuel",
+          "ownerGas": "regolith:hydrogen_peroxide",
+          "priority": 1000,
+          "trigger": "Hypergolic",
+          "inputs": [
+            {
+              "gas": "stationeers:liquid_hydrazine",
+              "moles": 1,
+              "role": "Hypergolic"
+            },
+            {
+              "gas": "regolith:hydrogen_peroxide",
+              "moles": 2,
+              "role": "Oxidizer"
+            }
+          ],
+          "outputs": [
+            {
+              "gas": "stationeers:nitrogen",
+              "moles": 1,
+              "kind": "Product"
+            },
+            {
+              "gas": "stationeers:steam",
+              "moles": 4,
+              "kind": "Product"
+            }
+          ],
+          "energyJPerReactionMole": 790000,
+          "thermalEfficiency": 1,
+          "constraints": {
+            "minimumTemperatureK": null,
+            "minimumTotalPressurePa": null,
+            "partialPressures": []
+          }
+        }
+      ]
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.0075,
+      "plantHarmfulPartialPressureKPa": 0.02,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 24,
+      "traderSellPricePer100Moles": 30.0
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_hydrogen_peroxide",
+    "requires": [],
+    "display": {
+      "name": "Liquid Hydrogen Peroxide",
+      "symbol": "LH2O2",
+      "descriptionKey": "Regolith_LiquidHydrogenPeroxide_Description",
+      "color": "#D1D3FF",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LH2O2",
+        "HydrogenPeroxide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:hydrogen_peroxide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 43.1,
+      "molarMassGPerMol": 34.015,
+      "molarVolumeLiquidLPerMol": 0.0235,
+      "latentHeatVaporizationJPerMol": 51600,
+      "latentHeatFusionJPerMol": 12500,
+      "heatCapacityRatio": 1.24,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 272.7,
+      "minLiquidPressurePa": 86,
+      "maxLiquidTemperatureK": 591.7,
+      "minimumLiquidPressureAtMaxTemperaturePa": 22000000,
+      "vaporPressureCoefficientA": 6.1575e-41,
+      "vaporPressureCoefficientB": 16.072,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:hydrogen_peroxide",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [
+        "Oxidizer"
+      ],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": [
+        {
+          "id": "regolith:hydrazine_peroxide_liquid_oxidiser",
+          "ownerGas": "regolith:liquid_hydrogen_peroxide",
+          "priority": 1000,
+          "trigger": "Hypergolic",
+          "inputs": [
+            {
+              "gas": "stationeers:hydrazine",
+              "moles": 1,
+              "role": "Hypergolic"
+            },
+            {
+              "gas": "regolith:liquid_hydrogen_peroxide",
+              "moles": 2,
+              "role": "Oxidizer"
+            }
+          ],
+          "outputs": [
+            {
+              "gas": "stationeers:nitrogen",
+              "moles": 1,
+              "kind": "Product"
+            },
+            {
+              "gas": "stationeers:steam",
+              "moles": 4,
+              "kind": "Product"
+            }
+          ],
+          "energyJPerReactionMole": 790000,
+          "thermalEfficiency": 1,
+          "constraints": {
+            "minimumTemperatureK": null,
+            "minimumTotalPressurePa": null,
+            "partialPressures": []
+          }
+        },
+        {
+          "id": "regolith:hydrazine_peroxide_liquid",
+          "ownerGas": "regolith:liquid_hydrogen_peroxide",
+          "priority": 1000,
+          "trigger": "Hypergolic",
+          "inputs": [
+            {
+              "gas": "stationeers:liquid_hydrazine",
+              "moles": 1,
+              "role": "Hypergolic"
+            },
+            {
+              "gas": "regolith:liquid_hydrogen_peroxide",
+              "moles": 2,
+              "role": "Oxidizer"
+            }
+          ],
+          "outputs": [
+            {
+              "gas": "stationeers:nitrogen",
+              "moles": 1,
+              "kind": "Product"
+            },
+            {
+              "gas": "stationeers:steam",
+              "moles": 4,
+              "kind": "Product"
+            }
+          ],
+          "energyJPerReactionMole": 790000,
+          "thermalEfficiency": 1,
+          "constraints": {
+            "minimumTemperatureK": null,
+            "minimumTotalPressurePa": null,
+            "partialPressures": []
+          }
+        }
+      ]
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.0075,
+      "plantHarmfulPartialPressureKPa": 0.02,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": 1106,
+      "traderSellPricePer100Moles": 1383.0
+    }
+  }
+]

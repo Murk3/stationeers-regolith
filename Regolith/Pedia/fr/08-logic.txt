@@ -1,0 +1,27 @@
+Key: RegolithLogicPage
+Title: Logique : lire n'importe quel gaz ou liquide
+
+Tout appareil muni de tuyaux ou d'une atmosphère interne (un réservoir, un four, une machine de filtration, chaque machine Regolith) peut indiquer le ratio ou les moles de n'importe quel gaz ou liquide, du jeu ou ajouté, avec une seule instruction IC10. Il n'y a pas de champ logique séparé pour chaque produit chimique.
+
+{HEADER:La lecture}
+- ls r0 d0 HASH("regolith:ammonia") 101 place dans r0 le ratio d'ammoniac au tuyau d'entrée de l'appareil.
+- ls r0 d0 HASH("Oxygen") 100 est le ratio d'oxygène à l'intérieur de l'appareil.
+- ls r0 d0 HASH("regolith:sodium_bromide_solution") 110 est le nombre de moles de cette saumure à l'intérieur de l'appareil, par exemple un réservoir.
+- Sur tous les appareils d'un type : lbs r0 HASH("StructureRegolithGasAbsorber") HASH("regolith:ammonia") 103 Average.
+- La deuxième valeur est le nom du gaz sous forme de hachage. Chaque page de gaz et de liquide de la Stationpédia affiche ce hachage, avec un lien de copie, comme les pages d'objets, et on peut le chercher dans la pédie. HASH("nom") donne le même nombre.
+- Les gaz vanilla portent le nom que leur donne le jeu : Oxygen, Nitrogen, LiquidNitrogen, Steam. Tout autre gaz porte sa clé GasCore, le texte des recettes : regolith:sulphur_dioxide, halogens:chlorine, regolith:sodium_hydroxide_solution.
+- Un ratio est le nombre de moles du gaz divisé par toutes les moles de gaz et de liquides de cette atmosphère, comme les champs Ratio du jeu. Un gaz que l'appareil ne contient pas, ou un hachage qui n'est aucun gaz, donne 0.
+
+{HEADER:Les codes}
+Ratio : 100 à l'intérieur de l'appareil, 101 tuyau d'entrée, 102 deuxième tuyau d'entrée, 103 tuyau de sortie, 104 deuxième tuyau de sortie.
+Moles : 110 à l'intérieur de l'appareil, 111 entrée, 112 deuxième entrée, 113 sortie, 114 deuxième sortie.
+Pour les lire par leur nom, définissez-les une fois : define RatioContained 100, define RatioInput 101, define RatioOutput 103, define MolesContained 110, define MolesInput 111, define MolesOutput 113, et ainsi de suite.
+
+{HEADER:Pourquoi le hachage vient avant le code}
+La lecture d'emplacement du jeu est ls registre appareil indexEmplacement typeEmplacement, dans cet ordre, et cet ordre ne peut pas être changé. Le code ressemble à un emplacement et le hachage à un type, donc ls r0 d0 101 HASH("...") se lirait plus naturellement. Cela ne peut pas fonctionner : le type d'emplacement est une valeur d'un octet (0 à 255) et ne peut pas contenir un hachage, qui est un nombre de 32 bits. Seul l'index d'emplacement est un entier complet. Le hachage va donc à la place de l'index et le code à la place du type. Les lectures d'emplacements réels ne sont pas touchées : ls r0 d0 0 Occupied lit toujours l'emplacement 0, car les codes 100 à 114 ne sont pas des types d'emplacement utilisés par le jeu.
+
+{HEADER:Remarques}
+- Un appareil qui n'a pas une telle atmosphère échoue avec l'erreur habituelle du jeu, type logique incorrect. Un appareil qui l'a mais n'a aucun tuyau relié donne 0.
+- Les écrans de console et de lecteur logique du jeu n'affichent pas ces lectures. Elles fonctionnent en IC10 et dans les appareils logiques de lecture d'emplacement.
+- GasCore ajoute ses propres instructions, lgratio, lgmoles et lgpressure, avec des constantes gas_*. Elles ne lisent que l'atmosphère propre de l'appareil ; cette lecture ajoute les tuyaux d'entrée et de sortie et fonctionne avec HASH.
+- La pression partielle n'est pas proposée ici.

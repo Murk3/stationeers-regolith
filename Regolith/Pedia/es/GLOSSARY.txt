@@ -1,0 +1,71 @@
+English = Spanish (Regolith mod; game words follow the game's own Spanish; address form: usted / formal imperative)
+
+GAME VOCABULARY (as the game uses it)
+Ore = Mineral (e.g. iron ore = mineral de hierro)
+Ingot = Lingote
+Kit = Kit
+Furnace (vanilla) = Horno (horno de fundición del juego base)
+Chute = Tolva
+Pipe = Tubo ; liquid pipe = tubo de líquidos
+Heavy cable = cable grueso
+Canister/Can = Bombona / Lata ; Dirt Canister = Recipiente de residuos ; Soil Can = Lata de tierra
+Bin = contenedor
+Glass sheets = placas de vidrio
+Electronics Printer = Impresora Electrónica
+Lever = palanca
+Coal = Carbón
+Steam / water vapour = vapor / vapor de agua
+Ice (sulphur ice) = hielo de azufre
+
+MACHINES
+Precast Plant = Planta de prefabricados
+Rock Crusher = Trituradora de roca
+Trommel = Trómel
+Basic Kiln / Electric Kiln / kiln = Horno básico / Horno eléctrico / horno
+Spoil Tip = Escombrera
+Leach Tank = Tanque de lixiviación (leach = lixiviar)
+Crystalliser = Cristalizador
+Gas Absorber = Absorbedor de gas
+Catalytic Converter = Convertidor catalítico
+High-Pressure Catalytic Converter = Convertidor catalítico de alta presión
+Acid Plant = Planta de ácido
+Molten-Salt Electrolyser = Electrolizador de sales fundidas (Electrolyser = Electrolizador)
+Chlorinator = Clorador
+Kroll Retort = Retorta Kroll
+Trace Gas Capture = Captura de gases traza
+Magnetic Separator = Separador magnético
+Bulk Hopper = Depósito a granel (not "Tolva": the game uses Tolva for chute)
+Silo = Silo
+Condensation Chamber = Cámara de condensación
+Lead-Acid Battery = Batería de plomo-ácido ; Station Battery = Batería de estación
+Bus Bar = Barra colectora
+Mould = Molde
+Setting (logic type) = Setting (left in English, it is a logic name); "logic Setting" = lógica Setting
+Mode, Progress, TemperatureSetting, PressureEfficiency... = unchanged (logic names)
+
+BUILDING
+Concrete / Marscrete = Hormigón / Marscrete
+Slab = Losa ; Window Slab = Losa con ventana
+Wall = Pared ; Ramp = Rampa ; Block = Bloque
+Foundation = Cimentación
+Plaster Cladding = Revestimiento de escayola ; Smooth / Roughcast = Liso / Revoco
+cell = celda ; cast = colado
+
+MINERALS AND MATERIALS
+Stone = Piedra ; Gravel = Grava ; Sand = Arena ; Tailings = Estériles ; Bag of Soil = Saco de tierra
+Limestone = Caliza ; Quicklime = Cal viva ; Slaked Lime = Cal apagada
+Gypsum = Yeso ; Plaster = Escayola ; Anhydrite = Anhidrita ; Bassanite = Basanita
+Clay = Arcilla ; Calcined Clay = Arcilla calcinada ; Clinker = Clínker ; Portland Cement = Cemento Portland ; Pozzolan = Puzolana
+Halite = Halita ; Sylvite = Silvina ; Epsomite = Epsomita ; Kieserite = Kieserita ; Bischofite = Bischofita ; Niter = Nitro
+Pyrite = Pirita ; Troilite = Troilita ; Pyrrhotite = Pirrotita ; Greigite = Greigita ; Marcasite = Marcasita
+Chalcopyrite = Calcopirita ; Bornite = Bornita; Malachite = Malaquita; Galena = Galena ; Pentlandite = Pentlandita ; Siderite = Siderita ; Magnetite = Magnetita
+Olivine = Olivino ; Serpentine = Serpentina ; Magnesite = Magnesita ; Dolomite = Dolomita ; Jarosite = Jarosita ; Alunite = Alunita
+Anorthite = Anortita ; Albite = Albita ; Orthoclase = Ortoclasa ; Ilmenite = Ilmenita ; Rutile = Rutilo
+Fluorite = Fluorita ; Cryolite = Criolita ; Apatite = Apatito ; Niningerite = Niningerita ; Borax = Bórax
+Native Sulphur = Azufre nativo ; Perchlorate Salt = Sal de perclorato
+Sponge Iron = Hierro esponja ; Titanium Sponge = Esponja de titanio
+Alumina = Alúmina ; Magnesia = Magnesia ; Soda Ash = Ceniza de sosa ; Black Ash = Ceniza negra ; Aluminate Sinter = Sínter de aluminato ; caustic soda = sosa cáustica
+Bleaching Powder = Polvo blanqueador ; Bleach = lejía ; Brine = salmuera ; Potash = potasa ; Water glass = vidrio soluble
+Sulphur/sulphate/sulphide/sulphuric = azufre/sulfato/sulfuro/sulfúrico
+Roast = tostar ; Calcine = calcinar ; Leach = lixiviar ; Digest = digerir ; Sinter = sinterizar
+POWER: = ENERGÍA:

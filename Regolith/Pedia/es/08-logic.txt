@@ -1,0 +1,27 @@
+Key: RegolithLogicPage
+Title: Lógica: leer cualquier gas o líquido
+
+Cualquier dispositivo con tuberías o una atmósfera interna (un tanque, un horno, una máquina de filtrado, cada máquina de Regolith) puede informar de la proporción o los moles de cualquier gas o líquido, del juego o de un mod, con una sola instrucción de IC10. No hay un campo lógico aparte para cada producto químico.
+
+{HEADER:La lectura}
+- ls r0 d0 HASH("regolith:ammonia") 101 pone en r0 la proporción de amoníaco en la tubería de entrada del dispositivo.
+- ls r0 d0 HASH("Oxygen") 100 es la proporción de oxígeno dentro del dispositivo.
+- ls r0 d0 HASH("regolith:sodium_bromide_solution") 110 son los moles de esa salmuera dentro del dispositivo, por ejemplo un tanque.
+- Sobre todos los dispositivos de un tipo: lbs r0 HASH("StructureRegolithGasAbsorber") HASH("regolith:ammonia") 103 Average.
+- El segundo valor es el nombre del gas como hash. Cada página de gas y de líquido de la Stationpedia muestra ese hash, con un enlace para copiarlo, igual que las páginas de objetos, y se puede buscar en la pedia. HASH("nombre") da el mismo número.
+- Los gases vanilla se nombran como los nombra el juego: Oxygen, Nitrogen, LiquidNitrogen, Steam. Cualquier otro gas se nombra por su clave de GasCore, el texto de las recetas: regolith:sulphur_dioxide, halogens:chlorine, regolith:sodium_hydroxide_solution.
+- Una proporción es el número de moles del gas dividido por todos los moles de gases y líquidos de esa atmósfera, igual que los campos Ratio del juego. Un gas que el dispositivo no contiene, o un hash que no es de ningún gas, da 0.
+
+{HEADER:Los códigos}
+Proporción: 100 dentro del dispositivo, 101 tubería de entrada, 102 segunda tubería de entrada, 103 tubería de salida, 104 segunda tubería de salida.
+Moles: 110 dentro del dispositivo, 111 entrada, 112 segunda entrada, 113 salida, 114 segunda salida.
+Para leerlos por nombre, defínelos una vez: define RatioContained 100, define RatioInput 101, define RatioOutput 103, define MolesContained 110, define MolesInput 111, define MolesOutput 113, y así sucesivamente.
+
+{HEADER:Por qué el hash va antes del código}
+La lectura de ranura del juego es ls registro dispositivo índiceDeRanura tipoDeRanura, en ese orden, y ese orden no se puede cambiar. El código parece una ranura y el hash parece un tipo, así que ls r0 d0 101 HASH("...") se leería con más naturalidad. No puede funcionar: el tipo de ranura es un valor de un byte (0 a 255) y no puede contener un hash, que es un número de 32 bits. Solo el índice de ranura es un entero completo. Por eso el hash va en el lugar del índice y el código en el lugar del tipo. Las lecturas de ranuras reales no se ven afectadas: ls r0 d0 0 Occupied sigue leyendo la ranura 0, porque los códigos 100 a 114 no son tipos de ranura que use el juego.
+
+{HEADER:Notas}
+- Un dispositivo que no tiene esa atmósfera falla con el error habitual del juego, tipo lógico incorrecto. Un dispositivo que la tiene pero no tiene ninguna tubería conectada da 0.
+- Las pantallas de consola y de lector lógico del juego no muestran estas lecturas. Funcionan en IC10 y en los dispositivos lógicos que leen ranuras.
+- GasCore añade sus propias instrucciones, lgratio, lgmoles y lgpressure, con constantes gas_*. Solo leen la atmósfera propia del dispositivo; esta lectura añade las tuberías de entrada y de salida y funciona con HASH.
+- La presión parcial no se ofrece aquí.

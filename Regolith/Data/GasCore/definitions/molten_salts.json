@@ -1,0 +1,2484 @@
+[
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sodium_chloride",
+    "requires": [],
+    "display": {
+      "name": "Molten Sodium Chloride",
+      "symbol": "LNaCl",
+      "descriptionKey": "Regolith_MoltenSodiumChloride_Description",
+      "color": "#FFEA10",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenSodiumChloride"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:sodium_chloride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 58.44,
+      "molarVolumeLiquidLPerMol": 0.0377,
+      "latentHeatVaporizationJPerMol": 161000.0,
+      "latentHeatFusionJPerMol": 28160,
+      "heatCapacityRatio": 1.277,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1073.8,
+      "minLiquidPressurePa": 67.056,
+      "maxLiquidTemperatureK": 2273.2,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 5.602127419250648e-48,
+      "vaporPressureCoefficientB": 15.202656469612249,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 70.7
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:sodium_chloride_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_potassium_chloride",
+    "requires": [],
+    "display": {
+      "name": "Molten Potassium Chloride",
+      "symbol": "LKCl",
+      "descriptionKey": "Regolith_MoltenPotassiumChloride_Description",
+      "color": "#C30F78",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenPotassiumChloride"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:potassium_chloride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 74.55,
+      "molarVolumeLiquidLPerMol": 0.0488,
+      "latentHeatVaporizationJPerMol": 150000.0,
+      "latentHeatFusionJPerMol": 26280,
+      "heatCapacityRatio": 1.275,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1044.0,
+      "minLiquidPressurePa": 90.49,
+      "maxLiquidTemperatureK": 2278.1,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 1.0111966842970202e-44,
+      "vaporPressureCoefficientB": 14.228560568834153,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 73.6
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:potassium_chloride_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_lithium_chloride",
+    "requires": [],
+    "display": {
+      "name": "Molten Lithium Chloride",
+      "symbol": "LLiCl",
+      "descriptionKey": "Regolith_MoltenLithiumChloride_Description",
+      "color": "#103140",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenLithiumChloride"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:lithium_chloride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 42.39,
+      "molarVolumeLiquidLPerMol": 0.0282,
+      "latentHeatVaporizationJPerMol": 154000.0,
+      "latentHeatFusionJPerMol": 19830,
+      "heatCapacityRatio": 1.28,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 883.0,
+      "minLiquidPressurePa": 9.198,
+      "maxLiquidTemperatureK": 2181.8,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 2.301133831321272e-46,
+      "vaporPressureCoefficientB": 14.80052245516442,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 65.0
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:lithium_chloride_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sodium_bromide",
+    "requires": [],
+    "display": {
+      "name": "Molten Sodium Bromide",
+      "symbol": "LNaBr",
+      "descriptionKey": "Regolith_MoltenSodiumBromide_Description",
+      "color": "#F07800",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenSodiumBromide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:sodium_bromide_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 102.89,
+      "molarVolumeLiquidLPerMol": 0.0439,
+      "latentHeatVaporizationJPerMol": 157000.0,
+      "latentHeatFusionJPerMol": 26110,
+      "heatCapacityRatio": 1.275,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1020.0,
+      "minLiquidPressurePa": 80.945,
+      "maxLiquidTemperatureK": 2243.6,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 1.284785642325878e-44,
+      "vaporPressureCoefficientB": 14.225672510167039,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 62.3
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:sodium_bromide_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sodium_iodide",
+    "requires": [],
+    "display": {
+      "name": "Molten Sodium Iodide",
+      "symbol": "LNaI",
+      "descriptionKey": "Regolith_MoltenSodiumIodide_Description",
+      "color": "#C9A6FF",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenSodiumIodide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:sodium_iodide_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 149.89,
+      "molarVolumeLiquidLPerMol": 0.0547,
+      "latentHeatVaporizationJPerMol": 163000.0,
+      "latentHeatFusionJPerMol": 23600,
+      "heatCapacityRatio": 1.275,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 933.0,
+      "minLiquidPressurePa": 23.739,
+      "maxLiquidTemperatureK": 2035.7,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 1.0496063361377334e-49,
+      "vaporPressureCoefficientB": 15.944892527282438,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 64.85
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:sodium_iodide_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_magnesium_chloride",
+    "requires": [],
+    "display": {
+      "name": "Molten Magnesium Chloride",
+      "symbol": "LMgCl2",
+      "descriptionKey": "Regolith_MoltenMagnesiumChloride_Description",
+      "color": "#00A5C3",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenMagnesiumChloride"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:magnesium_chloride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 95.21,
+      "molarVolumeLiquidLPerMol": 0.0567,
+      "latentHeatVaporizationJPerMol": 174000.0,
+      "latentHeatFusionJPerMol": 43100,
+      "heatCapacityRatio": 1.155,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 987.0,
+      "minLiquidPressurePa": 25.85,
+      "maxLiquidTemperatureK": 2076.2,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 4.597748248475002e-52,
+      "vaporPressureCoefficientB": 16.61477718117567,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 92.1
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:magnesium_chloride_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_calcium_chloride",
+    "requires": [],
+    "display": {
+      "name": "Molten Calcium Chloride",
+      "symbol": "LCaCl2",
+      "descriptionKey": "Regolith_MoltenCalciumChloride_Description",
+      "color": "#FF6978",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenCalciumChloride"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:calcium_chloride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 110.98,
+      "molarVolumeLiquidLPerMol": 0.0532,
+      "latentHeatVaporizationJPerMol": 234000.0,
+      "latentHeatFusionJPerMol": 28540,
+      "heatCapacityRatio": 1.154,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1045.0,
+      "minLiquidPressurePa": 1.0,
+      "maxLiquidTemperatureK": 2768.1,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 4.385865894847185e-59,
+      "vaporPressureCoefficientB": 18.05133913543991,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 102.5
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:calcium_chloride_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_calcium_fluoride",
+    "requires": [],
+    "display": {
+      "name": "Molten Calcium Fluoride",
+      "symbol": "LCaF2",
+      "descriptionKey": "Regolith_MoltenCalciumFluoride_Description",
+      "color": "#8DD9C2",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenCalciumFluoride"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:calcium_fluoride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 78.08,
+      "molarVolumeLiquidLPerMol": 0.031,
+      "latentHeatVaporizationJPerMol": 307000.0,
+      "latentHeatFusionJPerMol": 29710,
+      "heatCapacityRatio": 1.168,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1691.0,
+      "minLiquidPressurePa": 14.451,
+      "maxLiquidTemperatureK": 3543.7,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 5.180525692118862e-59,
+      "vaporPressureCoefficientB": 17.485443703460234,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 99.9
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:calcium_fluoride_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sodium_hydroxide",
+    "requires": [],
+    "display": {
+      "name": "Molten Sodium Hydroxide",
+      "symbol": "LNaOH",
+      "descriptionKey": "Regolith_MoltenSodiumHydroxide_Description",
+      "color": "#424266",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenSodiumHydroxide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:sodium_hydroxide_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 40.0,
+      "molarVolumeLiquidLPerMol": 0.0224,
+      "latentHeatVaporizationJPerMol": 175000.0,
+      "latentHeatFusionJPerMol": 6580,
+      "heatCapacityRatio": 1.171,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 596.0,
+      "minLiquidPressurePa": 1.0,
+      "maxLiquidTemperatureK": 2383.1,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 3.902040209012195e-49,
+      "vaporPressureCoefficientB": 15.452928943759733,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 86.1
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:sodium_hydroxide_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.00061,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_lead_sulphide",
+    "requires": [],
+    "display": {
+      "name": "Molten Lead Sulphide",
+      "symbol": "LPbS",
+      "descriptionKey": "Regolith_MoltenLeadSulphide_Description",
+      "color": "#525E66",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenLeadSulphide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:lead_sulphide_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 239.27,
+      "molarVolumeLiquidLPerMol": 0.0368,
+      "latentHeatVaporizationJPerMol": 186000.0,
+      "latentHeatFusionJPerMol": 18830,
+      "heatCapacityRatio": 1.282,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1386.5,
+      "minLiquidPressurePa": 12299.733,
+      "maxLiquidTemperatureK": 2072.6,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 5.1419662867319585e-48,
+      "vaporPressureCoefficientB": 15.397835842690098,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 66.944
+    },
+    "phaseChange": {
+      "evaporatesTo": "regolith:lead_sulphide_vapour",
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.00117,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sodium_sulphate",
+    "requires": [],
+    "display": {
+      "name": "Molten Sodium Sulphate",
+      "symbol": "LNa2SO4",
+      "descriptionKey": "Regolith_MoltenSodiumSulphate_Description",
+      "color": "#789BDC",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenSodiumSulphate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_sodium_sulphate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 197.0,
+      "molarMassGPerMol": 142.04,
+      "molarVolumeLiquidLPerMol": 0.0687,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 35010,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1157.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1473.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 6.002251911901417e-150,
+      "vaporPressureCoefficientB": 47.73286764696553,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_potassium_sulphate",
+    "requires": [],
+    "display": {
+      "name": "Molten Potassium Sulphate",
+      "symbol": "LK2SO4",
+      "descriptionKey": "Regolith_MoltenPotassiumSulphate_Description",
+      "color": "#9669E1",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenPotassiumSulphate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_potassium_sulphate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 201.5,
+      "molarMassGPerMol": 174.26,
+      "molarVolumeLiquidLPerMol": 0.0932,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 42840,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1342.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1473.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 0.0,
+      "vaporPressureCoefficientB": 123.75001297813601,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_lithium_sulphate",
+    "requires": [],
+    "display": {
+      "name": "Molten Lithium Sulphate",
+      "symbol": "LLi2SO4",
+      "descriptionKey": "Regolith_MoltenLithiumSulphate_Description",
+      "color": "#D21E1E",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenLithiumSulphate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_lithium_sulphate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 205.0,
+      "molarMassGPerMol": 109.94,
+      "molarVolumeLiquidLPerMol": 0.0549,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 37030,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1132.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1400.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 2.225283260514882e-169,
+      "vaporPressureCoefficientB": 54.24392439725414,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sodium_carbonate",
+    "requires": [],
+    "display": {
+      "name": "Molten Sodium Carbonate",
+      "symbol": "LNa2CO3",
+      "descriptionKey": "Regolith_MoltenSodiumCarbonate_Description",
+      "color": "#87874B",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenSodiumCarbonate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_sodium_carbonate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 189.5,
+      "molarMassGPerMol": 105.99,
+      "molarVolumeLiquidLPerMol": 0.0552,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 29660,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1123.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1573.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 4.6225580322746734e-108,
+      "vaporPressureCoefficientB": 34.203976542189835,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_lithium_carbonate",
+    "requires": [],
+    "display": {
+      "name": "Molten Lithium Carbonate",
+      "symbol": "LLi2CO3",
+      "descriptionKey": "Regolith_MoltenLithiumCarbonate_Description",
+      "color": "#E178C3",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenLithiumCarbonate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_lithium_carbonate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 185.4,
+      "molarMassGPerMol": 73.89,
+      "molarVolumeLiquidLPerMol": 0.0403,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 44770,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 993.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1100.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 0.0,
+      "vaporPressureCoefficientB": 112.63117770095111,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_lithium_hydroxide",
+    "requires": [],
+    "display": {
+      "name": "Molten Lithium Hydroxide",
+      "symbol": "LLiOH",
+      "descriptionKey": "Regolith_MoltenLithiumHydroxide_Description",
+      "color": "#FFC396",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenLithiumHydroxide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_lithium_hydroxide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 87.0,
+      "molarMassGPerMol": 23.95,
+      "molarVolumeLiquidLPerMol": 0.0168,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 20880,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 744.3,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 900.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 5.546746663097236e-178,
+      "vaporPressureCoefficientB": 60.679405197395944,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sodium_nitrate",
+    "requires": [],
+    "display": {
+      "name": "Molten Sodium Nitrate",
+      "symbol": "LNaNO3",
+      "descriptionKey": "Regolith_MoltenSodiumNitrate_Description",
+      "color": "#00FFFF",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenSodiumNitrate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_sodium_nitrate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 140.6,
+      "molarMassGPerMol": 84.99,
+      "molarVolumeLiquidLPerMol": 0.0446,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 15900,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 581.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 870.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 1.2245183939632028e-82,
+      "vaporPressureCoefficientB": 28.548120997827247,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_potassium_nitrate",
+    "requires": [],
+    "display": {
+      "name": "Molten Potassium Nitrate",
+      "symbol": "LKNO3",
+      "descriptionKey": "Regolith_MoltenPotassiumNitrate_Description",
+      "color": "#6900A5",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenPotassiumNitrate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_potassium_nitrate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 138.4,
+      "molarMassGPerMol": 101.1,
+      "molarVolumeLiquidLPerMol": 0.0542,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 9200,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 607.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 870.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 7.622262601541571e-93,
+      "vaporPressureCoefficientB": 32.02007696380794,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sodium_sulphide",
+    "requires": [],
+    "display": {
+      "name": "Molten Sodium Sulphide",
+      "symbol": "LNa2S",
+      "descriptionKey": "Regolith_MoltenSodiumSulphide_Description",
+      "color": "#8C001C",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenSodiumSulphide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_sodium_sulphide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 92.1,
+      "molarMassGPerMol": 78.04,
+      "molarVolumeLiquidLPerMol": 0.05,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 19250,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1445.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1700.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 7.895685503360363e-228,
+      "vaporPressureCoefficientB": 70.9215134945515,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_sodium_silicate",
+    "requires": [],
+    "display": {
+      "name": "Molten Sodium Silicate",
+      "symbol": "LNa2SiO3",
+      "descriptionKey": "Regolith_MoltenSodiumSilicate_Description",
+      "color": "#007E8C",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenSodiumSilicate"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_sodium_silicate"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 177.3,
+      "molarMassGPerMol": 122.06,
+      "molarVolumeLiquidLPerMol": 0.0536,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 51800,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1362.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1673.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 2.241647391589614e-179,
+      "vaporPressureCoefficientB": 56.04323772123038,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_cryolite",
+    "requires": [],
+    "display": {
+      "name": "Molten Cryolite",
+      "symbol": "LNa3AlF6",
+      "descriptionKey": "Regolith_MoltenCryolite_Description",
+      "color": "#D9D98D",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenCryolite"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_cryolite"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 395.5,
+      "molarMassGPerMol": 209.94,
+      "molarVolumeLiquidLPerMol": 0.1004,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 110000,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1285.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1350.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 0.0,
+      "vaporPressureCoefficientB": 233.5775515375777,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_vanadium_pentoxide",
+    "requires": [],
+    "display": {
+      "name": "Molten Vanadium Pentoxide",
+      "symbol": "LV2O5",
+      "descriptionKey": "Regolith_MoltenVanadiumPentoxide_Description",
+      "color": "#B25900",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenVanadiumPentoxide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_vanadium_pentoxide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 190.8,
+      "molarMassGPerMol": 181.88,
+      "molarVolumeLiquidLPerMol": 0.0846,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 65000,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 948.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1350.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 8.725247073175512e-101,
+      "vaporPressureCoefficientB": 32.605129812641174,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:liquid_iron_sulphide",
+    "requires": [],
+    "display": {
+      "name": "Molten Iron Sulphide",
+      "symbol": "LFeS",
+      "descriptionKey": "Regolith_MoltenIronSulphide_Description",
+      "color": "#B29A74",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MoltenIronSulphide"
+      ],
+      "legacyAliases": [],
+      "matterState": "Liquid",
+      "phaseFamily": "regolith:liquid_iron_sulphide"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 62.6,
+      "molarMassGPerMol": 87.91,
+      "molarVolumeLiquidLPerMol": 0.0231,
+      "latentHeatVaporizationJPerMol": 16000,
+      "latentHeatFusionJPerMol": 31460,
+      "heatCapacityRatio": 1.33,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1463.0,
+      "minLiquidPressurePa": 1,
+      "maxLiquidTemperatureK": 1650.0,
+      "minimumLiquidPressureAtMaxTemperaturePa": 101325,
+      "vaporPressureCoefficientA": 5.003057086703499e-307,
+      "vaporPressureCoefficientB": 95.82222833107845,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:potassium_chloride_vapour",
+    "requires": [],
+    "display": {
+      "name": "Potassium Chloride Vapour",
+      "symbol": "KCl",
+      "descriptionKey": "Regolith_PotassiumChlorideVapour_Description",
+      "color": "#C30F78",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "PotassiumChlorideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:potassium_chloride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 74.55,
+      "molarVolumeLiquidLPerMol": 0.0488,
+      "latentHeatVaporizationJPerMol": 150000.0,
+      "latentHeatFusionJPerMol": 26280,
+      "heatCapacityRatio": 1.275,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1044.0,
+      "minLiquidPressurePa": 90.49,
+      "maxLiquidTemperatureK": 2278.1,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 1.0111966842970202e-44,
+      "vaporPressureCoefficientB": 14.228560568834153,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 73.6
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_potassium_chloride",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:lithium_chloride_vapour",
+    "requires": [],
+    "display": {
+      "name": "Lithium Chloride Vapour",
+      "symbol": "LiCl",
+      "descriptionKey": "Regolith_LithiumChlorideVapour_Description",
+      "color": "#103140",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LithiumChlorideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:lithium_chloride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 42.39,
+      "molarVolumeLiquidLPerMol": 0.0282,
+      "latentHeatVaporizationJPerMol": 154000.0,
+      "latentHeatFusionJPerMol": 19830,
+      "heatCapacityRatio": 1.28,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 883.0,
+      "minLiquidPressurePa": 9.198,
+      "maxLiquidTemperatureK": 2181.8,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 2.301133831321272e-46,
+      "vaporPressureCoefficientB": 14.80052245516442,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 65.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_lithium_chloride",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:sodium_bromide_vapour",
+    "requires": [],
+    "display": {
+      "name": "Sodium Bromide Vapour",
+      "symbol": "NaBr",
+      "descriptionKey": "Regolith_SodiumBromideVapour_Description",
+      "color": "#F07800",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "SodiumBromideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:sodium_bromide_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 102.89,
+      "molarVolumeLiquidLPerMol": 0.0439,
+      "latentHeatVaporizationJPerMol": 157000.0,
+      "latentHeatFusionJPerMol": 26110,
+      "heatCapacityRatio": 1.275,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1020.0,
+      "minLiquidPressurePa": 80.945,
+      "maxLiquidTemperatureK": 2243.6,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 1.284785642325878e-44,
+      "vaporPressureCoefficientB": 14.225672510167039,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 62.3
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_sodium_bromide",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:sodium_iodide_vapour",
+    "requires": [],
+    "display": {
+      "name": "Sodium Iodide Vapour",
+      "symbol": "NaI",
+      "descriptionKey": "Regolith_SodiumIodideVapour_Description",
+      "color": "#C9A6FF",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "SodiumIodideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:sodium_iodide_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 149.89,
+      "molarVolumeLiquidLPerMol": 0.0547,
+      "latentHeatVaporizationJPerMol": 163000.0,
+      "latentHeatFusionJPerMol": 23600,
+      "heatCapacityRatio": 1.275,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 933.0,
+      "minLiquidPressurePa": 23.739,
+      "maxLiquidTemperatureK": 2035.7,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 1.0496063361377334e-49,
+      "vaporPressureCoefficientB": 15.944892527282438,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 64.85
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_sodium_iodide",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:magnesium_chloride_vapour",
+    "requires": [],
+    "display": {
+      "name": "Magnesium Chloride Vapour",
+      "symbol": "MgCl2",
+      "descriptionKey": "Regolith_MagnesiumChlorideVapour_Description",
+      "color": "#00A5C3",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "MagnesiumChlorideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:magnesium_chloride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 95.21,
+      "molarVolumeLiquidLPerMol": 0.0567,
+      "latentHeatVaporizationJPerMol": 174000.0,
+      "latentHeatFusionJPerMol": 43100,
+      "heatCapacityRatio": 1.155,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 987.0,
+      "minLiquidPressurePa": 25.85,
+      "maxLiquidTemperatureK": 2076.2,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 4.597748248475002e-52,
+      "vaporPressureCoefficientB": 16.61477718117567,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 92.1
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_magnesium_chloride",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:calcium_chloride_vapour",
+    "requires": [],
+    "display": {
+      "name": "Calcium Chloride Vapour",
+      "symbol": "CaCl2",
+      "descriptionKey": "Regolith_CalciumChlorideVapour_Description",
+      "color": "#FF6978",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "CalciumChlorideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:calcium_chloride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 110.98,
+      "molarVolumeLiquidLPerMol": 0.0532,
+      "latentHeatVaporizationJPerMol": 234000.0,
+      "latentHeatFusionJPerMol": 28540,
+      "heatCapacityRatio": 1.154,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1045.0,
+      "minLiquidPressurePa": 1.0,
+      "maxLiquidTemperatureK": 2768.1,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 4.385865894847185e-59,
+      "vaporPressureCoefficientB": 18.05133913543991,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 102.5
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_calcium_chloride",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:calcium_fluoride_vapour",
+    "requires": [],
+    "display": {
+      "name": "Calcium Fluoride Vapour",
+      "symbol": "CaF2",
+      "descriptionKey": "Regolith_CalciumFluorideVapour_Description",
+      "color": "#8DD9C2",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "CalciumFluorideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:calcium_fluoride_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 78.08,
+      "molarVolumeLiquidLPerMol": 0.031,
+      "latentHeatVaporizationJPerMol": 307000.0,
+      "latentHeatFusionJPerMol": 29710,
+      "heatCapacityRatio": 1.168,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1691.0,
+      "minLiquidPressurePa": 14.451,
+      "maxLiquidTemperatureK": 3543.7,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 5.180525692118862e-59,
+      "vaporPressureCoefficientB": 17.485443703460234,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 99.9
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_calcium_fluoride",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:sodium_hydroxide_vapour",
+    "requires": [],
+    "display": {
+      "name": "Sodium Hydroxide Vapour",
+      "symbol": "NaOH",
+      "descriptionKey": "Regolith_SodiumHydroxideVapour_Description",
+      "color": "#424266",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "SodiumHydroxideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:sodium_hydroxide_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 40.0,
+      "molarVolumeLiquidLPerMol": 0.0224,
+      "latentHeatVaporizationJPerMol": 175000.0,
+      "latentHeatFusionJPerMol": 6580,
+      "heatCapacityRatio": 1.171,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 596.0,
+      "minLiquidPressurePa": 1.0,
+      "maxLiquidTemperatureK": 2383.1,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 3.902040209012195e-49,
+      "vaporPressureCoefficientB": 15.452928943759733,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 86.1
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_sodium_hydroxide",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.00061,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:lead_sulphide_vapour",
+    "requires": [],
+    "display": {
+      "name": "Lead Sulphide Vapour",
+      "symbol": "PbS",
+      "descriptionKey": "Regolith_LeadSulphideVapour_Description",
+      "color": "#525E66",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "LeadSulphideVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:lead_sulphide_vapour"
+    },
+    "thermo": {
+      "molarMassGPerMol": 239.27,
+      "molarVolumeLiquidLPerMol": 0.0368,
+      "latentHeatVaporizationJPerMol": 186000.0,
+      "latentHeatFusionJPerMol": 18830,
+      "heatCapacityRatio": 1.282,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1386.5,
+      "minLiquidPressurePa": 12299.733,
+      "maxLiquidTemperatureK": 2072.6,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 5.1419662867319585e-48,
+      "vaporPressureCoefficientB": 15.397835842690098,
+      "inWorldLiquidVolumeMultiplier": 1.0,
+      "specificHeatJPerMolK": 66.944
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": "regolith:liquid_lead_sulphide",
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": 0.00117,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:sodium_vapour",
+    "requires": [],
+    "display": {
+      "name": "Sodium Vapour",
+      "symbol": "Na",
+      "descriptionKey": "Regolith_SodiumVapour_Description",
+      "color": "#FFB300",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "SodiumVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:sodium_vapour"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 20.8,
+      "molarMassGPerMol": 22.99,
+      "molarVolumeLiquidLPerMol": 0.0248,
+      "latentHeatVaporizationJPerMol": 97000.0,
+      "latentHeatFusionJPerMol": 2603.0,
+      "heatCapacityRatio": 1.666,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 370.98,
+      "minLiquidPressurePa": 1.0,
+      "maxLiquidTemperatureK": 1579.6,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 1.1001650346600966e-40,
+      "vaporPressureCoefficientB": 13.673916131011584,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  },
+  {
+    "schemaVersion": 9,
+    "key": "regolith:sodium_tetrafluoroaluminate_vapour",
+    "requires": [],
+    "display": {
+      "name": "Sodium Tetrafluoroaluminate Vapour",
+      "symbol": "NaAlF4",
+      "descriptionKey": "Regolith_SodiumTetrafluoroaluminateVapour_Description",
+      "color": "#BFBF60",
+      "thumbnail": null
+    },
+    "identity": {
+      "vanillaGasType": null,
+      "vanillaGasTypeValue": null,
+      "gasMixtureField": null,
+      "xmlAliases": [
+        "SodiumTetrafluoroaluminateVapour"
+      ],
+      "legacyAliases": [],
+      "matterState": "Gas",
+      "phaseFamily": "regolith:sodium_tetrafluoroaluminate_vapour"
+    },
+    "thermo": {
+      "specificHeatJPerMolK": 131.25,
+      "molarMassGPerMol": 125.96,
+      "molarVolumeLiquidLPerMol": 0.05,
+      "latentHeatVaporizationJPerMol": 201872.234,
+      "latentHeatFusionJPerMol": 1.0,
+      "heatCapacityRatio": 1.068,
+      "thermalEfficiency": 0,
+      "freezingTemperatureK": 1285.0,
+      "minLiquidPressurePa": 348.792,
+      "maxLiquidTemperatureK": 2472.1,
+      "minimumLiquidPressureAtMaxTemperaturePa": 6000000,
+      "vaporPressureCoefficientA": 1.5989229524933653e-47,
+      "vaporPressureCoefficientB": 14.905172970369316,
+      "inWorldLiquidVolumeMultiplier": 1.0
+    },
+    "phaseChange": {
+      "evaporatesTo": null,
+      "evaporationRatio": 1,
+      "condensesTo": null,
+      "freezesToIcePrefab": null,
+      "genericIceAllowed": true,
+      "solidForm": "Ice"
+    },
+    "combustion": {
+      "roles": [],
+      "autoIgnitionTemperatureK": null,
+      "autoIgnitionPressurePa": null,
+      "reactions": []
+    },
+    "biology": {
+      "breathable": false,
+      "humanToxicPartialPressureKPa": null,
+      "plantHarmfulPartialPressureKPa": null,
+      "potableLiquid": false
+    },
+    "gameplay": {
+      "waterEquivalentLiquid": false,
+      "filterable": true,
+      "genericFilterAllowed": true,
+      "canisterAllowed": true,
+      "stationpedia": true,
+      "icVisible": true,
+      "spaceMineable": false,
+      "terrainOreDensity": 0
+    },
+    "trading": {
+      "traderBuyPricePer100Moles": null,
+      "traderSellPricePer100Moles": null
+    }
+  }
+]

@@ -1,0 +1,108 @@
+Key: RegolithSaltsPage
+Title: Salts, brines, chlorine and soda
+
+Salts dissolve; that is how they are moved, separated and recovered. This page follows halite and its relatives through the Leach Tank and Crystalliser, to hydrochloric acid, chlorine, caustic soda and soda ash.
+
+{HEADER:The Leach Tank and the Crystalliser}
+- Dissolving: feed a salt on the chute and water on the liquid input of a {THING:StructureRegolithLeachTank}; brine leaves on the liquid output. Salts it takes include halite, epsomite, magnesium sulphate, niter, calcium nitrate (also anhydrous), sylvite, sodium hydroxide, bischofite, ammonium chloride, sodium bromide, lautarite (very dilute), perchlorate salt, and every salt pipe scale leaves (below). Perchlorate is toxic.
+- Hydrating: water turns anhydrite and plaster to gypsum, kieserite to epsomite, bassanite to gypsum, quicklime to slaked lime.
+- Leaching: acid or water pulls the useful part out of a rock and leaves a residue. See {LINK:RegolithMetalsPage;Metals} for the aluminium and magnesium leaches.
+- Recovering: a {THING:StructureRegolithCrystalliser} boils brine dry. The water leaves as steam and the salt drops out as items. It is the way back from any brine to its solid, and it draws 5 kW while it boils. Sodium bicarbonate solution (the Belt Filter's wash liquor) breaks down as it boils: it gives soda monohydrate, with carbon dioxide in the steam. Lithium carbonate solution comes out as wet lithium carbonate, to be washed again; it takes sodium sulphate and soda solution with it, so it waits until the Crystalliser holds all three.
+
+{HEADER:Pipe scale}
+- A solution that boils anywhere but the Crystalliser leaves its salt behind: what the Crystalliser would drop, crystal water included. In pipes each piece holds its share, and shows it when you look at it. Sodium bicarbonate leaves soda monohydrate and gives off carbon dioxide.
+- Scale takes up room: it is a loose crust, and 100 g takes 0.1 L of the pipe. The pipe network holds that much less, so its pressure rises, gas condenses sooner and a liquid line reaches its limit sooner. From 10 % the pipe's hover text turns red; from 25 % the pipe is damaged, until it bursts at 95 %. Repairing the damage does not remove the scale.
+- Our salt solutions each have their own boiling and freezing point, at the strength they are made at: most boil a little above water, caustic soda and lithium chloride far above it, and the higher the pressure the hotter they stay liquid. Scale forms where they boil.
+- Every one of our liquids freezes, to a tinted ice that melts back into the same liquid, and freezing damages a pipe. Caustic soda solution freezes at 5 °C, brine at -21 °C; each liquid's page gives its figure. Free water in the same pipe freezes by itself.
+- Acid, liquid or vapour, also attacks scale that is a base or a carbonate: caustic soda, lithium hydroxide, soda ash, lithium carbonate, di- and trisodium phosphate and crude baking soda. It is as fast and as hot as in solution, and the carbonates give off carbon dioxide. Plain salts only come off with water.
+- Flushing: liquid water in the same pipe, on a tick when no brine boils there, takes 1 % of the scale back into solution each second, as far as there is enough water for that solution. Poorly soluble salts need a lot of water.
+- Taking out: a pipe that is removed or bursts drops its scale as salt items, which a {THING:StructureRegolithLeachTank} dissolves again (kieserite is first hydrated to epsomite there). Part items pass to a neighbouring pipe. Bleach scale comes out as halite and sodium chlorate.
+- Canisters and free-standing tanks keep their own scale and give it back to water. Other machines, rooms and open floor, indoors or out, drop the salt as items.
+- Pipe scale can be switched off in the mod's settings (section Pipes, PipeScale).
+
+{HEADER:Hydrochloric acid}
+- Hargreaves process, in a kiln at 773 to 1,100 K: halite + steam + sulphur dioxide + oxygen gives HCl and sodium sulphate. 4 NaCl + 2 SO2 + O2 + 2 H2O gives 2 Na2SO4 + 4 HCl.
+- Mannheim process: sylvite plus sulphuric acid vapour ({LINK:RegolithSulphurPage;Sulphur and the acids}).
+- Synthesis: hydrogen + chlorine, 500 to 1,800 K.
+- Ammonium chloride above 613 K splits into ammonia and hydrogen chloride.
+- HCl gas also frees hydrogen sulphide from calcium sulphide and niningerite in a kiln (400 to 900 K), and dissolves anorthite, olivine and serpentine in a Leach Tank ({LINK:RegolithMetalsPage;Metals}).
+- A {THING:StructureRegolithGasAbsorber} takes hydrogen chloride gas into liquid hydrochloric acid (275 to 340 K).
+
+{HEADER:Chlorine and sodium}
+- Electrolysis of halite in the {THING:StructureRegolithElectrolyser}, above 873 K: sodium and chlorine gas (the Downs cell).
+- The Deacon process in a catalytic converter: 4 HCl + O2 gives 2 Cl2 + 2 H2O, 620 to 760 K, over copper (the real catalyst).
+- Sodium + steam in a kiln gives caustic soda (sodium hydroxide) and hydrogen.
+
+{HEADER:Caustic soda and chlorine products}
+In the Gas Absorber:
+- Chlorine + sodium hydroxide solution gives bleach solution (275 to 310 K).
+- Sodium chlorate solution on the water input of the game's Electrolyzer gives sodium perchlorate solution and hydrogen (NaClO3 + H2O gives NaClO4 + H2); the hydrogen leaves on the gas outlet and the solution on the machine's liquid outlet if it has one, otherwise back into the input pipe. The Crystalliser dries it to {THING:ItemRegolithSodiumPerchlorate}, which a kiln above 763 K breaks down into oxygen and salt (NaClO4 gives NaCl + 2 O2).
+- Sodium sulphate solution on the input of the game's Electrolyzer, with a pipe on the machine's second input, splits into sulphuric acid and caustic soda: Na2SO4 + 3 H2O gives H2SO4 + 2 NaOH + H2 + 1/2 O2. The acid goes back into the first input pipe with the water the solution gives up, the sodium hydroxide solution goes into the second input pipe, and hydrogen and oxygen leave together on the gas outlet. It takes about 493 kJ a mole of sodium sulphate (the neutralisation heat run backwards, plus splitting a mole of water); a real cell needs about 1,325 kJ, the rest lost as voltage and heat, and makes 20 to 29 % acid and 15 to 30 % caustic soda where this makes pure acid. The coated electrodes and the ion-exchange membrane are not modelled. Without a pipe on the second input the machine does what it did before.
+- Lithium hydroxide: a {THING:StructureRegolithPrecipitationTank} between 268 and 283 K gives lithium hydroxide solution and {THING:ItemRegolithGlaubersSalt} from lithium sulphate solution, sodium hydroxide solution and water; a {THING:StructureRegolithLeachTank} makes the solution from slaked lime and lithium carbonate with much water. The Crystalliser gives {THING:ItemRegolithLithiumHydroxideMonohydrate}, a kiln dries it to {THING:ItemRegolithLithiumHydroxide}, which takes up carbon dioxide in a {THING:StructureRegolithGasAbsorber}. Sodium aluminate solution at 328 to 348 K in the Precipitation Tank gives half its aluminium as wet hydroxide and leaves the rest to send round again.
+- {THING:StructureRegolithCo2Rack}: a passive wall frame. Use {THING:ItemRegolithLithiumHydroxide} or {THING:ItemRegolithSodiumPeroxide} on it (up to 10, one kind at a time); it takes carbon dioxide out of the air around it, indoors or out. Lithium hydroxide (2 LiOH + CO2 gives Li2CO3 + H2O) releases water vapour and heat and hands back {THING:ItemRegolithLithiumCarbonate}; sodium peroxide (2 Na2O2 + 2 CO2 gives 2 Na2CO3 + O2) releases oxygen and heat and hands back {THING:ItemRegolithSodiumCarbonate}.
+- {THING:StructureRegolithOxygenCandle}: a reusable oxygen candle burner, no power or data. Use up to 10 {THING:ItemRegolithSodiumChlorate} and 1 iron ingot on it and press its igniter. Once lit it burns by itself and cannot be stopped: 2 NaClO3 gives 2 NaCl + 3 O2, with the iron (3 Fe + 2 O2 gives Fe3O4) burning as the fuel, about 5 minutes for a full charge, giving oxygen and about 1.1 MJ of heat, and its flame sets off flammable air. It leaves {THING:ItemRegolithHalite} and {THING:ItemRegolithMagnetite}.
+- Bleach breaks down from 343 K, wherever it is: 3 NaOCl gives NaClO3 + 2 NaCl, as sodium chlorate and sodium chloride solutions. It is slow: half is gone in about 30 hours at 343 K and 2 hours at 373 K.
+- Chlorine + sodium hydroxide solution + water in a {THING:StructureRegolithGasAbsorber} at 343 to 353 K gives sodium chlorate and sodium chloride solutions quickly (3 Cl2 + 6 NaOH gives NaClO3 + 5 NaCl + 3 H2O). It gives off much heat. The Crystalliser dries the chlorate solution to {THING:ItemRegolithSodiumChlorate}.
+- Bleach in a {THING:StructureRegolithGasAbsorber} with cobalt ore in the bin gives oxygen, sodium chloride solution and water (2 NaOCl gives 2 NaCl + O2), 273 to 373 K; one ore lasts 400 moles of bleach.
+- Chlorine + slaked lime gives bleaching powder.
+- Bleach + ammonia gives hydrazine and brine (the Raschig process).
+- Urea + bleach + sodium hydroxide in a {THING:StructureRegolithGasAbsorber} at 330 to 373 K also gives hydrazine, with salt and soda solutions.
+- {THING:ItemRegolithSodiumPeroxide}: burn sodium in oxygen in a kiln at 523 to 673 K (2 Na + O2 gives Na2O2). In a Gas Absorber it takes carbon dioxide and gives soda ash and oxygen (2 Na2O2 + 2 CO2 gives 2 Na2CO3 + O2).
+- Hydrogen peroxide: sodium peroxide with cold sulphuric acid and water in a Gas Absorber (273 to 295 K) gives sodium sulphate solution and, on the same outlet, liquid hydrogen peroxide mixed with water to 30 percent. Water boils off first: hold the gas pressure below water's boiling pressure and above the peroxide's (at 330 K, between about 2 and 30 kPa). At 101 kPa the peroxide boils at 423 K. With silver ore in the bin it breaks down into water and oxygen; one ore lasts 400 moles.
+- Carbon dioxide or sulphur dioxide into sodium hydroxide solution gives sodium carbonate or sodium sulphate solution.
+
+{HEADER:Soda ash}
+Two real routes, both here:
+- Leblanc: sodium sulphate (from Hargreaves) is reduced with carbon in a kiln above 1,273 K to sodium sulphide; with quicklime and carbon dioxide above 1,223 K that becomes black ash. Leach the black ash in a Leach Tank: soda solution comes out, calcium sulphide is left. Calcium sulphide gives hydrogen sulphide with HCl and feeds the Claus process.
+- Solvay: sodium chloride brine + ammonia + carbon dioxide in the Gas Absorber gives wet sodium bicarbonate and ammonium chloride solution. Wash it with water on a Belt Filter (cold will do; about a tenth dissolves and is lost) and dry the filter cake; dried unwashed it becomes crude, which has to be wetted in a Leach Tank and washed. Calcine the bicarbonate above 450 K to soda ash. The ammonia is recovered from the ammonium chloride with quicklime (420 to 600 K).
+Soda ash and soda monohydrate dissolve in a Leach Tank with water, back into soda solution.
+Soda ash is the flux for glass and the base for sodium silicate (soda ash + sand above 1,273 K), the water glass used in geopolymer concrete.
+
+{HEADER:Potassium and magnesium salts}
+- Potassium sulphate is a by-product of the Mannheim and niter routes and of roasting jarosite and alunite.
+- Epsomite: a kiln at 400 to 600 K takes it to kieserite. Above 600 K epsomite and kieserite give dry magnesium sulphate; above 1,273 K that calcines to magnesia and sulphur dioxide. Steam in the chamber holds back the step to kieserite, so vent it: with 100 kPa of steam that step stops below 450 K, with 500 kPa below 495 K. From 600 K the limit on epsomite is far above any normal kiln pressure.
+- Bischofite: above 600 K in hydrogen chloride that outweighs the steam at least two to one (and 1 mol or more) it dries to anhydrous magnesium chloride, the feed for magnesium electrolysis. Otherwise it hydrolyses and gives off hydrogen chloride: to magnesium hydroxychloride at 510 to 650 K, to magnesia above 650 K. The roast to magnesia is stopped by its own hydrogen chloride, so keep pumping it away: with 10 kPa in the chamber it stops below 705 K, with 100 kPa below 810 K, with 500 kPa below 905 K.
+- Magnesium hydroxychloride: roast it above 650 K for magnesia and hydrogen chloride, or dry it above 600 K in the same hydrogen chloride atmosphere for anhydrous magnesium chloride. The roast to magnesia stops as its hydrogen chloride builds up, at the same pressures and temperatures as bischofite above.
+
+{HEADER:Bromine and iodine}
+- Bromine: sodium bromide ({THING:ItemRegolithSodiumBromide}) is a soluble salt carried into Martian soil and veins by thin films of water. Dissolve it in a {THING:StructureRegolithLeachTank}, then in a {THING:StructureRegolithGasAbsorber} at 293 to 373 K chlorine displaces the bromine: 2 NaBr + Cl2 gives 2 NaCl + Br2, with liquid bromine leaving and sodium chloride solution left. This is the net reaction; industry also acidifies the brine (about pH 3.5) and steams the bromine out, which is not modelled.
+- Iodine: lautarite ({THING:ItemRegolithLautarite}) is calcium iodate, the iodine mineral of Chilean caliche. It dissolves only 0.24 g per 100 mL, so a {THING:StructureRegolithLeachTank} needs about 42 litres of water for each item to make calcium iodate solution. The water is not used up: it comes back out of the {THING:StructureRegolithGasAbsorber}, so a closed loop recycles it. In the absorber at 275 to 373 K it takes two steps, as in the caliche mills. First a measured amount of sulphur dioxide reduces the solution to hydroiodic acid: Ca(IO3)2 + 6 SO2 + 8 H2O gives 2 HI + CaSO4.2H2O + 5 H2SO4. Then that acid, more solution and the sulphuric acid just made give iodine gas: Ca(IO3)2 + 10 HI + H2SO4 gives 6 I2 + CaSO4.2H2O + 4 H2O. Five parts of the first and one of the second add up to Ca(IO3)2 + 5 SO2 + 6 H2O giving I2 + CaSO4.2H2O + 4 H2SO4. Too much sulphur dioxide turns iodine gas back to hydroiodic acid (I2 + SO2 + 2 H2O gives 2 HI + H2SO4), and the absorber does that as well. The solution is dilute, so the plumbing, not the chemistry, sets the pace. The gypsum from both steps comes out as {THING:ItemRegolithWetGypsum}: dry it in warm air above 323 K or in a kiln.
+- Hydroiodic acid is the concentrated acid, 57 percent: it boils unchanged at about 400 K at 101 kPa and condenses back. From a weaker mix the water boils off first. Its vapour is toxic.
+- Iodate is not measured on Mars: it is placed on Antarctica and Mars by analogy with caliche. Bromide on Mars is measured.
+- Both gases then reach the Halogens pack's own reactions (hydrogen bromide, hydrogen iodide, the interhalogens).
+
+{HEADER:Lithium}
+- Spodumene ({THING:ItemRegolithSpodumene}) is the lithium ore, a rare trace in the ground of a few worlds (see the minerals by world page).
+- Calcining: a kiln at 1,273 K or more turns it into {THING:ItemRegolithBetaSpodumene}.
+- Acid roast: a kiln holding sulphuric acid gas at 448 to 573 K makes {THING:ItemRegolithRoastedSpodumene}: 2 LiAlSi2O6 + H2SO4 gives Li2SO4 + 2 HAlSi2O6.
+- Water leach: a {THING:StructureRegolithLeachTank} with water gives lithium sulphate solution and tailings.
+- The {THING:StructureRegolithCrystalliser} dries lithium sulphate solution to {THING:ItemRegolithLithiumSulphate}, and sodium aluminate solution to {THING:ItemRegolithSodiumAluminate}.
+- Precipitation: a {THING:StructureRegolithPrecipitationTank} at 353 to 373 K, fed lithium sulphate solution, soda ash solution (12 % more than the equation needs) and water, gives {THING:ItemRegolithWetLithiumCarbonate} and a sodium sulphate liquor: Li2SO4 + Na2CO3 gives Li2CO3 + Na2SO4. About 8 % of the lithium stays dissolved in the liquor.
+- Washing: a {THING:StructureRegolithBeltFilter} with water at 333 K or more turns the wet carbonate into {THING:ItemRegolithLithiumCarbonateFilterCake}.
+- Drying: washed filter cake dries in air above 323 K, or in a kiln, into {THING:ItemRegolithLithiumCarbonate}. Wet carbonate dried without washing becomes {THING:ItemRegolithCrudeLithiumCarbonate} instead, with the salts of its liquor dried into it, and the water is lost.
+- Recovering crude: a {THING:StructureRegolithLeachTank} with water turns {THING:ItemRegolithCrudeLithiumCarbonate} back into {THING:ItemRegolithWetLithiumCarbonate}, ready to wash.
+
+{HEADER:Acids and bases}
+- Mix an acid and a base and they react, wherever they meet: a pipe, a tank, a canister or a room, as long as at least one of them is a liquid. Two gases do not react, and a machine's own chamber is left to the machine.
+- Acids: hydrochloric, sulphuric, nitric, phosphoric, hydroiodic and sulphurous. Bases: caustic soda, lithium hydroxide, ammonia, soda ash, baking soda and lithium carbonate. Each pair gives its own salt solution; where there is none (nitric acid and lithium hydroxide, for one) nothing happens.
+- Heat: it all comes out within seconds. Caustic soda or ammonia with a strong acid can boil the contents and burst the pipe. More water in the pipe soaks the heat up: hydrochloric acid and caustic soda need about seventeen extra moles of water for each mole of acid to peak near 100 °C.
+- Gas: acid on soda ash, baking soda or lithium carbonate gives carbon dioxide. Acid on bleach or calcium hypochlorite gives chlorine, and on sodium sulphite sulphur dioxide: both toxic.
+- Water: a salt takes the water its solution needs. Short of water, the rest is left as pipe scale.
+- Phosphoric acid takes one, two or three measures of caustic soda, giving mono-, di- or trisodium phosphate; with ammonia, one or two. The mix in the pipe decides which, and adding more of either moves it on.
+- The controlled way is a machine, or a pipe you meter yourself: feed one side in slowly, keep plenty of water and give any gas somewhere to go.
+
+{HEADER:Gases in pipes}
+- A liquid takes up a gas it reacts with, in a pipe, tank, canister or room. It is slow, since they hardly touch: the Gas Absorber is at least ten times faster, and a machine's own chamber is left to the machine.
+- Caustic soda takes carbon dioxide (soda ash; more gas turns that into baking soda), sulphur dioxide (sodium sulphite) and chlorine (bleach, which when hot slowly turns to chlorate). Feed chlorine past the caustic soda and the bleach breaks down and heats itself, giving off oxygen, or turning to chlorate above 70 °C. Lithium hydroxide takes carbon dioxide.
+- Water takes hydrogen chloride (as far as 1 mole for each 2.9 of water), sulphur dioxide, and nitric oxide with oxygen (nitric acid). Chlorine passes bromine out of sodium bromide, and cleans polluted water.
+- Brine with ammonia and carbon dioxide drops baking soda, and carbon dioxide into sodium aluminate drops aluminium hydroxide. In a pipe the solid comes out crude and water does not shift it: take the piece out.
+- Ammonia with hydrogen chloride, sulphuric or nitric acid vapour needs no liquid: the salt forms at once as pipe scale. Water washes it out.
+
+{HEADER:Molten salts}
+- 23 salts melt into liquids of their own when they are heated above their melting point in a room, on the floor or in a furnace chamber (Molten Sodium Chloride, Molten Potassium Sulphate and so on). Melting takes the heat of fusion from the air; cooled below the melting point the liquid sets back into the item. An item that a kiln recipe works on stays solid inside the kiln and keeps that recipe.
+- Ten of them also boil into a vapour of their own: the chlorides of sodium, potassium, lithium, magnesium and calcium, sodium bromide and iodide, calcium fluoride, sodium hydroxide (boiling at 1,830 K, the evaluated figure; the handbook's 1,661 K is uncertain) and lead sulphide. The curves are fitted to JANAF tables: exact at the boiling point and up to about twice off between melting and boiling. Each vapour is one substance here; real alkali halide vapours are 20 to 40 % dimers.
+- A vapour and its liquid share one specific heat (a GasCore rule). The molten salt's real value is used for both, so the vapour holds about 1.6 to 1.8 times its real heat per mole.
+- The others never boil. Pushed past the highest temperature the liquid is stable at (870 K for the nitrates, 900 K for lithium hydroxide, up to 1,700 K for sodium sulphide) they break down, taking the heat from the air, so a room stays near that temperature while it lasts: the sulphates give an oxide, sulphur dioxide and oxygen; the carbonates give an oxide and carbon dioxide; lithium hydroxide gives lithium oxide and steam; the nitrates give a nitrite and oxygen; vanadium pentoxide gives vanadium tetroxide and oxygen; cryolite gives sodium fluoride and a vapour; sodium sulphide gives sodium and sulphur vapour; sodium silicate gives sodium vapour, oxygen and Silicon Ore (silica); iron sulphide gives sulphur vapour and sponge iron. Real sulphates mostly boil off as whole molecules, and the lithium carbonate figure is uncertain by a wide margin. Sodium peroxide, sodium nitrite and potassium nitrite also break down as solids in a hot room or kiln, into sodium oxide and potassium oxide.
+- Hydrates melt in their own water far below the boiling point of water: Molten Calcium Nitrate Tetrahydrate and Molten Calcium Chloride Hexahydrate carry a blue stripe on their icon.
+- The game's own molten salt freezes at 606 K and boils on a curve far from the real one. Regolith swaps it for Molten Sodium Chloride (melts at 1,074 K, boils at 1,738 K) unless the RealMoltenSalt switch in the config is turned off.
+- Estimated, not measured: the liquid density of sodium sulphide and sodium silicate, the heat capacity of liquid sodium nitrate (140.6, real up to 10 % higher) and of sodium iodide vapour.

@@ -1,0 +1,38 @@
+Key: RegolithSulphurPage
+Title: Schwefel und die Säuren
+
+Schwefel ist die Drehscheibe der Mod. Schwefeldioxid (SO2) ergibt Schwefelsäure; Schwefelsäure ergibt die meisten anderen Säuren und viele Salze; und elementarer Schwefel bindet Marscrete. Diese Seite folgt dem Schwefel vom Boden bis zu den Säuren.
+
+{HEADER:Woher Schwefel kommt}
+- Gediegener Schwefel ({THING:ItemRegolithNativeSulphur}): das Element selbst. Direkt in ein {THING:StructureRegolithPrecastPlant} für Marscrete. Im Brennofen schmilzt und verdampft er (über 720 K), verbrennt mit Sauerstoff zu Schwefeldioxid (über 520 K) oder ergibt mit Wasserstoff Schwefelwasserstoff (600 bis 850 K).
+- Sulfidminerale, im Brennofen mit Sauerstoff über 873 K geröstet: Pyrit und Markasit (FeS2) ergeben Eisenerz und SO2; Troilit, Pyrrhotin und Greigit ergeben Eisenerz und SO2; Chalkopyrit, Galenit und Pentlandit ergeben ihre Metallerze, Eisenerz und SO2. Ohne Luft ergibt Pyrit über 874 K Troilit und Schwefeldampf. Bornit, ein reicheres Kupfersulfid, röstet wie Chalkopyrit.
+- Anhydrit (CaSO4): über 1.473 K mit Kohlenstoff im Brennofen (das Müller-Kühne-Verfahren, 2 CaSO4 + C ergibt 2 CaO + 2 SO2 + CO2) ergibt er SO2 und Branntkalk. Eine Welt mit Sulfatgestein und ohne Sulfide hat also trotzdem Schwefel.
+- Jarosit und Alunit setzen beim Rösten SO2 und Dampf frei; Calciumsulfid und Niningerit ergeben Schwefelwasserstoff, wenn sie mit Salzsäuregas behandelt werden (400 bis 900 K).
+
+{HEADER:Schwefelsäure}
+- Kontaktverfahren in der {THING:StructureRegolithAcidPlant}: 2 SO2 + O2 + 2 H2O ergibt 2 H2SO4-Dampf, 700 bis 780 K. In der Industrie ist der Katalysator Vanadium(V)-oxid; die Säureanlage hält ein Bett aus {THING:ItemRegolithVanadiumCatalyst}, das über ihren Einfülltrichter geladen wird, und läuft ohne ihn nicht. Es verschleißt langsam. Kondensiere den Dampf stromabwärts in einer Kondensationskammer. Die Reaktion gibt mehr Wärme ab, als die Heizung liefert, daher wird die Anlage mit Wasser gekühlt und gibt Dampf ab.
+- Bleikammerverfahren, ohne Vanadium, im {THING:StructureRegolithGasAbsorber}: SO2 + NO2 + flüssiges Wasser ergibt flüssiges H2SO4 + NO, 313 bis 353 K, mit 174 kJ je Mol Wärmeabgabe. Das Stickstoffmonoxid geht in einem zweiten Absorber (NO + O2, das Oxidationsrezept) wieder zu Stickstoffdioxid über und kehrt zurück, die Stickoxide tragen also nur den Sauerstoff. Es braucht flüssiges Wasser, weil die Reaktion in den Tröpfchen abläuft. Die echten Kammern lieferten nur 62 bis 70 % Säure und verloren etwa 1 % der Stickoxide je Durchgang; hier ist die Säure rein und der Träger geht nie aus, und es ist in Wirklichkeit viel langsamer als das Kontaktverfahren (etwa das 1.000-fache Volumen).
+- Peroxidweg, ohne Vanadium und ohne Katalysatormetall, im {THING:StructureRegolithGasAbsorber}: SO2 + flüssiges H2O2 ergibt flüssiges H2SO4, 273 bis 353 K, mit 329 kJ je Mol Wärmeabgabe (viel: die Kammer erwärmt sich schnell). Die echte Reaktion läuft in Lösung und wird nur von Säure beschleunigt, was nicht nachgebildet ist, weil die Säure das Produkt ist. Echte Anlagen reinigen damit Rauchgas mit 0,1 bis 50 % Peroxid und erzeugen 30 bis 74 % Säure; hier ergibt reines Peroxid reine Säure, die Verdünnungswärme fehlt. Wasserstoffperoxid kommt aus Europas Peroxideis oder aus Natriumperoxid und Säure (das verbraucht Säure und kann die Kette daher nicht starten). Das echte Mimas-Eis enthält nur eine Spur.
+- Ammoniumsulfat zerfällt über 600 K im Brennofen in Ammoniak und Schwefelsäuredampf.
+- Verbrauchtes Schwefeldioxid kann mit Branntkalk zurück zu Anhydrit ausgewaschen werden (600 bis 1.473 K) oder mit Ätznatronlösung im {THING:StructureRegolithGasAbsorber}.
+
+{HEADER:Was Schwefelsäure herstellt}
+- Salzsäure: Mannheim-Verfahren, Sylvin plus Schwefelsäuredampf, 773 bis 1.000 K, mit Kaliumsulfat als Nebenprodukt.
+- Salpetersäure: Kalisalpeter plus Schwefelsäuredampf, 480 bis 700 K, mit Kaliumsulfat.
+- Salpetersäure ohne Kalisalpeter: Ammoniak und Sauerstoff über Kobalterz im Katalysatorkonverter (1.000 bis 1.150 K) ergeben Stickstoffmonoxid, das mit Sauerstoff und Wasser im {THING:StructureRegolithGasAbsorber} zu Salpetersäure wird. Kalkstein im Behälter des Absorbers macht daraus Calciumnitratlösung, der Kristallisator Calciumnitrat. Über 405 K treibt ein Ofen das Wasser aus Calciumnitrat aus, zurück bleibt wasserfreies Calciumnitrat; die Schmelze tut das auch in einem heißen Raum. Ab 775 K geröstet gibt dieses Branntkalk, Stickstoffmonoxid und Sauerstoff, die der Absorber wieder zu Salpetersäure machen kann. Beide Ofenschritte stoppen, wenn sich ihr eigenes Gas anstaut, also zwischendurch ablassen. Trocknen: Bei 200 kPa Dampf stoppt es unter 425 K, bei 500 kPa unter 455 K. Rösten: Bei 100 kPa Stickstoffmonoxid stoppt es unter 835 K, bei 500 kPa unter 910 K.
+- Fluorwasserstoff: Fluorit plus Schwefelsäuredampf, 600 bis 1.000 K, mit Anhydrit. Der Beginn der Kryolith-Versorgung (siehe {LINK:RegolithMetalsPage;Metalle}).
+- Phosphorsäure: Apatit, im {THING:StructureRegolithLeachTank} mit Schwefelsäure und Wasser aufgeschlossen, ergibt Phosphorsäure mit Wasser daneben und flüssigen Fluorwasserstoff; Gips bleibt übrig. Das Wasser verdampft und die Säure bleibt.
+- Heiße Phosphorsäure zerfällt überall: über 486 K gibt sie Wasser ab und wird zu Pyrophosphorsäure, über 590 K zu Metaphosphorsäure, etwa 1 Prozent davon je Sekunde. Flüssiges Wasser macht beides bei niedrigerer Temperatur rückgängig.
+- Magnesiumsulfat: Magnesit plus Schwefelsäuredampf, 400 bis 700 K, oder Olivin und Serpentin, mit der Säure im Laugungsbehälter ausgelaugt. Ein Kristallisator kocht Magnesiumsulfatsole zu Kieserit ein, dem Kristall mit einem Wasser; ein Brennofen über 600 K trocknet ihn.
+- Aluminiumsulfat: Albit und Orthoklas, heiß mit der Säure aufgeschlossen, wobei Siliciumdioxid zurückbleibt ({LINK:RegolithMetalsPage;Metalle}).
+- Eine {THING:StructureRegolithLeadAcidBattery} enthält Schwefelsäure als Arbeitsflüssigkeit.
+
+{HEADER:Schwefelwasserstoff und der Claus-Prozess}
+Schwefelwasserstoff (H2S) ist eine Schwefelquelle und eine Gefahr. Der echte Claus-Prozess macht daraus in zwei Stufen Schwefel:
+- Ein Drittel davon verbrennen: H2S + 1,5 O2 ergibt SO2 + H2O, 1.000 bis 1.800 K, kein Katalysator.
+- Dann 2 H2S + SO2 ergibt 3 S + 2 H2O: zuerst die thermische Stufe im Brennofen bei 1.100 bis 1.600 K, dann die katalytische Stufe über Tonerde in einem {THING:StructureRegolithClausConverter}, 480 bis 620 K. Tonerde ist der echte Katalysator, und er ist modelliert: Ein Bett fasst gleichzeitig einen Katalysator und verschleißt langsam.
+
+{HEADER:Schwefeldioxid zurück zu Schwefel}
+- Mit Wasserstoff, Kohlenmonoxid oder Methan. Im Brennofen, bei 1.000 K und darüber mit Wasserstoff (1.100 K mit Methan), ohne Katalysator, etwa 65 % Umsatz. In einem katalytischen Konverter geht der Umsatz weiter. Der echte Katalysator ist Kobalt-Molybdän auf Tonerde; Kobalterz steht dafür bei Wasserstoff oder Methan, und Kupfer ist der Katalysator bei Kohlenmonoxid.
+- Zu Schwefelwasserstoff mit Wasserstoff bei 523 bis 673 K (Kobalterz-Bett).
+- Schwefeldampf plus Wasserstoff über einem Kobalterz-Bett (500 bis 700 K) ergibt Schwefelwasserstoff.

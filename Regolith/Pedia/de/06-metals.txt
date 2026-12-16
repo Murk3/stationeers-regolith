@@ -1,0 +1,48 @@
+Key: RegolithMetalsPage
+Title: Metalle: Eisen, Kupfer, Blei, Nickel, Aluminium, Magnesium, Titan
+
+{HEADER:Eisen}
+- Quellen für Eisenerz: Magnetit (über 673 K mit etwas Sauerstoff), Siderit (über 673 K, ergibt CO2) und die gerösteten Sulfide ({LINK:RegolithSulphurPage;Schwefel und die Säuren}). Eisenerz und Ilmenit können mit einem {THING:StructureRegolithMagneticSeparator} aus Abgängen gezogen werden.
+- Direktreduktion zu Eisenschwamm, im Brennofen bei 1.073 bis 1.473 K: Eisenerz + Wasserstoff (Dampf entweicht) oder Eisenerz + Kohlenmonoxid (Kohlendioxid entweicht). Magnetit wird genauso reduziert (Wasserstoff 1.073 bis 1.473 K, Kohlenmonoxid 973 bis 1.373 K).
+- Thermit: Eisenerz plus Aluminiumbarren über 1.273 K ergibt Tonerde und Eisenschwamm und viel Wärme (Fe2O3 + 2 Al ergibt Al2O3 + 2 Fe). Die Kammer heizt sich selbst.
+- Eisenschwamm enthält dasselbe Eisen wie das Erz, aus dem er gemacht wurde, daher schmilzt ihn ein spieleigener Ofen zu Eisenbarren und, mit Kohlenstoff im spieleigenen Stahlverhältnis, zu Stahl.
+
+{HEADER:Kupfer, Blei und Nickel}
+Die Sulfidminerale sind die echten Erze dieser Metalle. Röste sie im Brennofen mit Sauerstoff über 873 K: Chalkopyrit ergibt Kupfererz, Eisenerz und Schwefeldioxid; Galenit ergibt Bleierz; Pentlandit ergibt Nickelerz und Eisenerz. Die Erze kommen als die spieleigenen Erze heraus und werden wie gewohnt geschmolzen. Das Schwefeldioxid speist die Säurekette. Bornit gibt vor allem Kupfererz. Malachit aus feuchteren Welten röstet ab 560 K zu Kupfererz, Kohlendioxid und Wasserdampf.
+
+{HEADER:Silizium}
+Sand mit Kohlenstoff im Brennofen über 1.973 K ergibt Siliziumbarren und Kohlenmonoxid. Siliziumerz ist Quarz: Der Steinbrecher mahlt es zu Sand.
+
+{HEADER:Aluminium}
+Aluminium wird aus Tonerde gemacht, und Tonerde hat mehrere Routen, jede aus einem anderen Gestein:
+- Ton: Backe ihn über 873 K zu kalziniertem Ton und laug ihn dann in einem {THING:StructureRegolithLeachTank} mit Salzsäure (ergibt Aluminiumchlorid-Sole) oder Schwefelsäure (Aluminiumsulfat) aus. Gewinne das Salz im Kristallisator zurück und röste es dann: Aluminiumchlorid ergibt über 1.173 K Tonerde und Chlorwasserstoff; Aluminiumsulfat ergibt über 1.100 K Tonerde, Schwefeldioxid und Dampf.
+- Anorthit: Laug ihn mit Salzsäure zu Aluminiumchlorid- und Calciumchlorid-Solen aus; oder sintere ihn mit Branntkalk bei 1.573 K zu Aluminat-Sinter und laug diesen mit Natriumcarbonat-Lösung aus. In einem Fällungstank unter 360 K fällt diese Lauge dann mit Wasser und mit Kohlendioxid am Gaseingang feuchtes Aluminiumhydroxid aus. Wasche es in einem Bandfilter mit mindestens 343 K warmem Wasser, trockne es und kalziniere es über 573 K zu Tonerde.
+- Alunit: Röste ihn über 1.100 K zu geröstetem Alunit und laug ihn dann mit Wasser aus: Tonerde plus Kaliumsulfat-Lösung.
+- Albit und Orthoklas: heiß mit Schwefelsäure zu Aluminiumsulfat aufschließen; Siliciumdioxid bleibt zurück.
+Dann der {THING:StructureRegolithElectrolyser}: Tonerde und Kohlenstoff mit etwas Kryolith als Flussmittel ergeben über 1.200 K Aluminium und Kohlendioxid (Hall-Héroult). Setze zuerst eine Stromschiene ein; sie verschleißt, während die Zelle läuft. Ohne Kryolith läuft die Zelle mit 40 % Geschwindigkeit. Kryolith wird im Brennofen bei 573 bis 1.000 K aus Tonerde, Halit und Fluorwasserstoff hergestellt (der aus Fluorit und Schwefelsäure kommt).
+
+{HEADER:Magnesium}
+- Magnesia (MgO) stammt aus dem Kalzinieren von Magnesit oder Dolomit oder aus Magnesiumsulfat über 1.273 K, oder aus dem Rösten von Bischofit oder Magnesiumhydroxychlorid über 650 K bei abgepumptem Chlorwasserstoff.
+- Magnesiumchlorid stammt aus Magnesia und Salzsäuregas (673 bis 1.000 K), aus Bischofit, aus Niningerit oder aus Olivin und Serpentin, die mit Salzsäure ausgelaugt wurden.
+- Der Elektrolyseur spaltet wasserfreies Magnesiumchlorid über 950 K in Magnesiumbarren und Chlor.
+- Oder das Pidgeon-Verfahren im Brennofen: Magnesia + Branntkalk + Silizium über 1.450 K im Vakuum (10 kPa oder weniger) ergibt Magnesium und Abgänge.
+
+{HEADER:Titan}
+- Ilmenit ergibt Rutil und Eisenschwamm, entweder bei 1.273 K mit Kohlenstoff geschmolzen oder bei 1.073 bis 1.473 K mit Wasserstoff reduziert.
+- Chlorierungsreaktor: Rutil, Kohlenstoff und Chlorgas ergeben über 1.100 K Titantetrachlorid-Dampf und Kohlenmonoxid. Kühle den Strom in einer Kondensationskammer unter 409 K, um die Flüssigkeit zu erhalten.
+- Kroll-Retorte: Das Tetrachlorid wird mit Magnesiumbarren unter Argon oder Helium reduziert: Titanschwamm und Magnesiumchlorid. Das Magnesiumchlorid geht zurück zum Elektrolyseur, das Magnesium wird also im Kreislauf geführt. Argon kommt vom Spurengasabscheider; Helium vom Händler tut es ebenso. Der Schwamm verlässt die Retorte erst nach einem 20 Sekunden langen Vakuumbacken (unter 2 kPa) und wird zu Titanbarren geschmolzen (zwei aus jedem Stück Schwamm).
+- Titanbarren stecken in der Auskleidung: Katalytischer Hochdruckkonverter.
+
+{HEADER:Zink}
+- Erz: Sphalerit (Zinksulfid, ZnS), ein Spurenerz von Mars, Vulkan und Antarktis. Es wird aus Fels gebrochen und aus Boden gesiebt.
+- Rösten: im Ofen bei 1.173 bis 1.273 K mit Sauerstoff ergibt ZnS + 1,5 O2 dann ZnO + SO2 und gibt etwa 453 kJ je Stück ab. Das Zinkoxid ist ein weißes Pulver; das Schwefeldioxid kann die Säurekette speisen. Weggelassen: echte Konzentrate enthalten Eisen, das schwer lösliches Zinkferrit bildet, und bei niedrigeren Temperaturen entsteht etwas Zinksulfat. Fenster und Wärmen wurden am 11. Dezember geprüft (ein Wirbelschichtrösten läuft bei 900 bis 950 C).
+- Wäscher: ein Bett aus Zinkoxid im katalytischen Konverter nimmt Schwefelwasserstoff aus einem Gasstrom auf, ZnO + H2S ergibt ZnS + Dampf, 473 bis 673 K (handelsübliche Betten laufen bei 200 bis 400 C), mit etwa 77 kJ je Mol Wärmeabgabe. Das Zinkoxid wird als Bett in den Behälter gegeben. Das Bett nutzt sich ab, ein Mol Schwefelwasserstoff je Mol Zinkoxid (ein Stück enthält 1,23 mol, die volle Umsetzung; echte Betten werden bei 20 bis 35 % ihres Gewichts an Schwefel gewechselt, etwa 0,6 bis 1,1 mol), und das entstehende Zinksulfid wird nicht zurückgegeben: Zink und Schwefel gehen verloren. (Ein echtes Bett wird nicht zurückgeröstet: es wird ersetzt, wenn es verbraucht ist, und das verbrauchte Bett ist fester Abfall mit dem Sulfid.)
+
+{HEADER:Vanadium}
+- Erz: vanadiumhaltiger Magnetit, das Spurenerz von Mond, Mars und Antarktis (Magnetit mit Vanadium in den Kristallen). Er wird aus Gestein gebrochen und aus Boden gesiebt. Der Magnetscheider zieht ihn nicht heraus.
+- Rösten mit Soda im Ofen bei 1.073 K oder mehr mit Sauerstoff: V2O3 + Na2CO3 + O2 ergibt 2 NaVO3 + CO2, und der Magnetit wird zu rotbraunem Eisenoxid. Die echte Röstung braucht mehr Soda, setzt nur 65 bis 85 % des Vanadiums um und wird von einer Reinigung von Chrom, Kieselsäure und Tonerde gefolgt; nichts davon ist nachgebildet.
+- Laugen Sie die Röstung mit Wasser im Laugungsbehälter aus: Natriummetavanadatlösung, das Eisenoxid bleibt als Eisenerz zurück.
+- Fällen: Natriummetavanadatlösung mit Ammoniumsulfatlösung ergibt im Fällungstank (288 bis 308 K) Ammoniummetavanadat; im Bandfilter waschen.
+- Ammoniummetavanadat im Ofen bei 723 K oder mehr kalzinieren: Vanadiumpentoxid, Ammoniak (zur Wiederverwendung) und Dampf.
+- Der Katalysator: Vanadiumpentoxid, mit Sand gebrannt (673 K), als 7 % auf Siliziumdioxid. Er ist das Katalysatorbett der Säureanlage (Kontaktverfahren) und der Reaktion von Stickstoffmonoxid mit Ammoniak. Der echte Katalysator trägt auch einen Promotor aus Kalium- oder Cäsiumsulfat, der hier fehlt.
+- Vanadiumpentoxid, Ammoniummetavanadat und der Katalysatorstaub sind beim Einatmen giftig.
