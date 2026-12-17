@@ -19,9 +19,14 @@ namespace Murk.Regolith.Patches
         private static readonly Color Pale = new Color(0xE8 / 255f, 0xF4 / 255f, 1f, 1f);
         private static readonly Dictionary<string, Color> Ours = new Dictionary<string, Color>();
 
+        // Looked up once. AccessTools.TypeByName searches every class of the game and of every mod, which takes most of a second with a full mod list.
+        private static Type _factory;
+        private static MethodInfo _applyColor;
+        private static Type FactoryType => _factory ?? (_factory = AccessTools.TypeByName(Factory));
+
         public static MethodBase Method(string name)
         {
-            var type = AccessTools.TypeByName(Factory);
+            var type = FactoryType;
             var method = type == null ? null : AccessTools.Method(type, name);
             if (method == null) Plugin.Log.LogWarning($"[Regolith] Ice colour: GasCore's {name} was not found; custom ices keep GasCore's own colour.");
             return method;
@@ -50,7 +55,7 @@ namespace Murk.Regolith.Patches
                     if (key == null || !key.StartsWith("regolith:", StringComparison.Ordinal)) return;
                     var lighter = Lighter(color);
                     Ours[clone.gameObject.name] = lighter;
-                    AccessTools.Method(AccessTools.TypeByName(Factory), "ApplyColor")?.Invoke(null, new object[] { clone.gameObject, color });   // the prefix below lightens it
+                    (_applyColor ?? (_applyColor = AccessTools.Method(FactoryType, "ApplyColor")))?.Invoke(null, new object[] { clone.gameObject, color });   // the prefix below lightens it
                     color = lighter;                                                                                                             // the picture
                 }
                 catch (Exception e) { Plugin.Log.LogWarning("[Regolith] Ice colour failed: " + e.Message); }

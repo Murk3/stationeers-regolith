@@ -2,7 +2,7 @@
 <ModMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Name>Regolith</Name>
   <Author>Murk</Author>
-  <Version>0.1.33</Version>
+  <Version>0.1.34</Version>
   <Description>[h1]Live off the land with real chemistry[/h1]
 [list]
 [*]Extract regolith, rock and ice from the ground as you dig. 
@@ -64,50 +64,28 @@ Beware that the concrete structures are great for laying down large flat areas b
 [h2]Work In Progress[/h2]
 [b]Mod is very much work in progress. Use at your own risk, backup your save etc. [/b]
 [list]
-[*]Removing the mod from a save that uses it is not supported; back up first but expect it to brick your save. Basically just don't do that.
-[*]Likely to break horribly in multiplayer - not yet tested. As a minimum every player is going to need to have the mod.
+[*]Partially functional in multiplayer - not yet heavily tested. Every player is must have the mod.
 [*]All vanilla planets plus Titan and Antarctica maps are supported. Instructions for modded worlds to integrate are included in the mod. 
 [*]Mars is most heavily tested in survival right now and probably the most balanced as a result.
 [/list]
   
+[h2]Removing Regolith[/h2]
+Your save should still load without the mod, but everything from the mod will be gone, including any walls keeping your air in. If you want to take it out:
+[olist]
+[*]Copy your save folder first.
+[*]Before uninstalling, replace any Regolith walls, doors, windows and pipes with vanilla ones, and switch to a vanilla air supply.
+[*]Empty anything you want to keep out of Regolith machines and silos.
+[*]Uninstall, load the save and check it over [b]before you save[/b]. Once it saves (autosave included), reinstalling won't bring anything back.
+[/olist]
 [i]Requires Gascore plus supporting packs (GC is used to support the additional gasses, liquids and ices and also to avoid reimplementing any of the gasses it adds but Regolith turns off GC vein spawning by default since it renders many of the realistic production chains in Regolith pointless)[/i]</Description>
-  <ChangeLog>0.1.33, everything since 0.1.32.
+  <ChangeLog>0.1.34, everything since 0.1.33.
 
-[b]Trading[/b]
-- Fixed exploits where you could buy a gas or liquid from a trader, condense it, boil it or add water, and sell it back for many times the price. A gas and its liquid are now priced as one thing, which has moved some other chemical prices too.
-- Stone from another world now costs 10% more to buy than the Stone of the world you are on. What traders pay you for it is unchanged.
-- Concrete slabs, windows, ramps and blocks are worth more. Casting them from bought Portland cement lost up to 30% and now about breaks even; the cheaper lime and pozzolan mix earns a good margin.
-- Removed a listing for Cobalt Ingot, which is not an item in the game.
-
-[b]Machine fixes[/b]
-- Part items are no longer rounded up to whole ones when you pull an emptying lever or when a Leach Tank, Crystalliser or Precipitation Tank runs dry. They stay in the machine for the next batch.
-- Taking down a Silo or Bulk Hopper drops what was in it, instead of deleting it.
-- The Rock Crusher, Trommel and Magnetic Separator put out what they are holding when you switch them off.
-- The Rock Crusher and Trommel now separate spodumene, which was in the ground and never came out. Emptying a Rock Crusher gives back its gypsum or anhydrite.
-- Precast Plant: its tooltip shows again, and it can be emptied if it was switched off mid-batch.
-- Temperature dials on the reactors start from that machine's own default temperature.
-- The Precipitation Tank's dial goes down to 268 K, so lithium hydroxide can be made.
-- A lead-acid battery bank only draws acid while it is switched on, so you can drain one.
-- IC10 can close the Crystalliser and Precipitation Tank levers. A kiln's CompletionRatio reaches 1 when it is about to put out a stack.
-- The Labeller works on the Magnetic Separator's field dial.
-- The Kroll Retort remembers its vacuum bake through a save and reload.
-- Things can be mounted on all four squares of an aluminium or titanium 2x2 wall.
-- Recycling light-metal sheets and kits no longer returns the ingots once too often.
-- Starting a new game without restarting can no longer give new machines the previous world's contents.
-- Fixed an error that could stop Precipitation Tanks seeing the pipes on their ports.
-- Removed an invisible solid box on the bus bar port, and fixed a run-together line on the Oxygen Candle Burner's tooltip.
-
-[b]Recipes[/b]
-- Soda-lime glass and clinker now form properly: while a kiln holds everything they need, other recipes leave their ingredients alone.
-- Caustic soda in a Gas Absorber neutralises hydrochloric acid, instead of the acid being absorbed first.
-- Diammonium phosphate forms when there are two parts ammonia to the acid, monoammonium phosphate below that.
-- The ozone and hydrazine reaction is balanced (it used to lose a third of its mass), and gives a little less heat to match.
-- Sodium chlorate now needs 673 K to break down in a kiln (was 573 K), in line with the measured temperature without a catalyst.
+[b]Loading time[/b]
+- Fixed a bug that added a long pause to the loading screen when the game starts. It got worse the more mods you had installed.
+- The mod's 3D models now ship ready to load, instead of being read from text on every launch.
 
 [b]Other[/b]
-- Corrected about twenty in-game descriptions and guide pages that had wrong figures, missing temperature limits or old behaviour, in all four languages.
-- Iron-nickel metal now shows on the Moon's list in the minerals by world guide.
-- If one of the mod's machines hits an error it now says so in the log, and no longer stops the other machines' updates. Far fewer lines written to the log on startup.
+- The Workshop description now explains how to take the mod out of a save.
 </ChangeLog>
   <WorkshopHandle>3849313987</WorkshopHandle>
   <IsBetaProgramMod>false</IsBetaProgramMod>

@@ -607,9 +607,15 @@ namespace Murk.Regolith.Content
                 for (int i = 0; i < prefab.Thumbnails.Length; i++) prefab.Thumbnails[i] = sprite;
         }
 
-        /// <summary>Minimal Wavefront OBJ reader: v, vt, vn and f (fans for polygons). Blender writes right-handed Y-up; Unity wants x mirrored and the winding reversed.</summary>
+        /// <summary>
+        /// Read one of the mod's models. A released build holds them already converted (Tools/pack_models.py, run by the release script, under the same file names);
+        /// a model straight from the art folder is Wavefront text. The text reader is minimal: v, vt, vn and f (fans for polygons). Blender writes right-handed Y-up;
+        /// Unity wants x mirrored and the winding reversed. The converter does the same, so both give the same mesh.
+        /// </summary>
         internal static Mesh ReadObj(string path, string name)
         {
+            var packed = ReadPackedModel(path, name);
+            if (packed != null) return packed;
             var pos = new List<Vector3>();
             var uv = new List<Vector2>();
             var nrm = new List<Vector3>();
@@ -650,6 +656,37 @@ namespace Murk.Regolith.Content
                 }
             }
 
+            return BuildModel(name, verts, uvs, norms, tris);
+        }
+
+        /// <summary>"RGLM1", a zero, two int32 counts (vertices, indices), then positions, uvs and normals as float32 and the triangle indices as int32, little endian. Null if the file is not one.</summary>
+        private static Mesh ReadPackedModel(string path, string name)
+        {
+            using (var file = File.OpenRead(path))
+            {
+                var head = new byte[6];
+                if (file.Read(head, 0, 6) != 6 || head[0] != 'R' || head[1] != 'G' || head[2] != 'L' || head[3] != 'M' || head[4] != '1' || head[5] != 0) return null;
+            }
+            var data = File.ReadAllBytes(path);
+            int count = BitConverter.ToInt32(data, 6), indices = BitConverter.ToInt32(data, 10);
+            if (count < 0 || indices < 0 || 14L + 32L * count + 4L * indices != data.Length) throw new InvalidDataException($"{Path.GetFileName(path)} is not a whole packed model");
+            var f = new float[8 * count];
+            Buffer.BlockCopy(data, 14, f, 0, 32 * count);
+            var t = new int[indices];
+            Buffer.BlockCopy(data, 14 + 32 * count, t, 0, 4 * indices);
+            var verts = new List<Vector3>(count); var uvs = new List<Vector2>(count); var norms = new List<Vector3>(count);
+            int u = 3 * count, n = 5 * count;
+            for (int i = 0; i < count; i++)
+            {
+                verts.Add(new Vector3(f[3 * i], f[3 * i + 1], f[3 * i + 2]));
+                uvs.Add(new Vector2(f[u + 2 * i], f[u + 2 * i + 1]));
+                norms.Add(new Vector3(f[n + 3 * i], f[n + 3 * i + 1], f[n + 3 * i + 2]));
+            }
+            return BuildModel(name, verts, uvs, norms, new List<int>(t));
+        }
+
+        private static Mesh BuildModel(string name, List<Vector3> verts, List<Vector2> uvs, List<Vector3> norms, List<int> tris)
+        {
             var mesh = new Mesh { name = name };
             if (verts.Count > 65000) mesh.indexFormat = UnityEngine.Rendering.IndexFormat.UInt32;
             mesh.SetVertices(verts);
