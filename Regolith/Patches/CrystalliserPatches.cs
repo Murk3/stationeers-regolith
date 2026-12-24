@@ -193,7 +193,7 @@ namespace Murk.Regolith.Patches
 
             [JsonIgnore] public float Kelvin => BrineKelvin > 1f ? BrineKelvin : AssumedBrineKelvin;
 
-            [JsonIgnore] public float StoredHeatCapacity { get { float c = 0f; foreach (var b in Brines) if (Stored.TryGetValue(b.Key, out var m)) c += m * GasCoreGas.SpecificHeat(b.Key); return c; } }
+            [JsonIgnore] public float StoredHeatCapacity { get { lock (this) { float c = 0f; foreach (var b in Brines) if (Stored.TryGetValue(b.Key, out var m)) c += m * GasCoreGas.SpecificHeat(b.Key); return c; } } }
             [JsonIgnore] public bool Boiling;     // true on a tick that boiled brine (drives the heater power draw)
 
             [JsonIgnore]
@@ -201,9 +201,12 @@ namespace Murk.Regolith.Patches
             {
                 get
                 {
-                    float litres = 0f;
-                    foreach (var b in Brines) if (Stored.TryGetValue(b.Key, out var m)) litres += m * b.LitresPerBrine;
-                    return litres;
+                    lock (this)
+                    {
+                        float litres = 0f;
+                        foreach (var b in Brines) if (Stored.TryGetValue(b.Key, out var m)) litres += m * b.LitresPerBrine;
+                        return litres;
+                    }
                 }
             }
         }
@@ -303,7 +306,7 @@ namespace Murk.Regolith.Patches
                 int qty = RegolithExport.Send(machine, prefab, items);
                 if (qty <= 0) continue;
                 FullStacks.Sent(machine, salt);
-                lock (state) state.Pending[salt] = items - qty;
+                lock (state) { state.Pending.TryGetValue(salt, out var now); state.Pending[salt] = Mathf.Max(0f, now - qty); }   // off what waits now: the chemistry may have added since
                 Plugin.Debug($"Crystalliser {kv.Key}: sent out {qty} {prefab.PrefabName}.");
             }
         }

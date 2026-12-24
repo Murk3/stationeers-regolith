@@ -144,7 +144,7 @@ namespace Murk.Regolith.Patches
             {
                 Atmosphere atmosphere = null;
                 var parent = _item.ParentSlot?.Parent;
-                if (parent == null) atmosphere = AtmosphericsController.World?.SampleGlobalAtmosphere(_item.WorldGrid);
+                if (parent == null) atmosphere = AtmosphericsController.World?.SampleAir(_item.WorldGrid);
                 else if (parent is FurnaceBase furnace) atmosphere = furnace.InternalAtmosphere;
                 if (atmosphere == null || atmosphere.Temperature.ToFloat() <= MeltKelvin) return;
                 GasCoreGas.QueueAdd(atmosphere, "regolith:liquid_sulphur", RockCrusher.MolSulphurPerItem, MeltKelvin, _item.WorldGrid);

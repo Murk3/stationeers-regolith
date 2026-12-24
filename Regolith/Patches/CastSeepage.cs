@@ -49,8 +49,8 @@ namespace Murk.Regolith.Patches
         private void Seep(AtmosphericsController c, Vector3 spotA, ref float worst, ref float rate, ref int pressed, ref int covered)
         {
             Vector3 spotB = spotA + _st.ThingTransform.forward * 2f;
-            var a = c.SampleGlobalAtmosphere(new WorldGrid(spotA));
-            var b = c.SampleGlobalAtmosphere(new WorldGrid(spotB));
+            var a = c.SampleAir(new WorldGrid(spotA));
+            var b = c.SampleAir(new WorldGrid(spotB));
             if (a == null || b == null || ReferenceEquals(a, b)) return;
             float pa, pb;
             lock (a) pa = a.PressureGassesAndLiquids.ToFloat();

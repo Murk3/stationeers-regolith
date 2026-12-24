@@ -71,9 +71,10 @@ namespace Murk.Regolith.Patches
             [JsonIgnore] public Dictionary<int, float> Stuck = new Dictionary<int, float>();                 // input hash -> seconds it has been unable to react
             [JsonIgnore] public bool Lit;                                                                   // set by the Activate button, cleared when the fire goes out
 
-            [JsonIgnore] public float ChargeTotal => Charges.Values.Sum();
-            [JsonIgnore] public float PendingTotal => Pending.Values.Sum();
-            [JsonIgnore] public float PendingBest => Pending.Count == 0 ? 0f : Pending.Values.Max();
+            // Locked: the chemistry changes these on the atmosphere thread while the tooltip and logic read the totals.
+            [JsonIgnore] public float ChargeTotal { get { lock (this) return Charges.Values.Sum(); } }
+            [JsonIgnore] public float PendingTotal { get { lock (this) return Pending.Values.Sum(); } }
+            [JsonIgnore] public float PendingBest { get { lock (this) return Pending.Count == 0 ? 0f : Pending.Values.Max(); } }
         }
 
         private static readonly Dictionary<long, State> States = new Dictionary<long, State>();
@@ -119,8 +120,11 @@ namespace Murk.Regolith.Patches
             if (!waiting && __instance.CanBeginImport) OnServer.Interact(__instance.InteractImport, 1);
 
             var state = Kiln.For(__instance);
-            if (Kiln.Group(__instance) == "electrolyser") BusBar.Tick(__instance, state);
-            if (__instance.IsNextExportReady) EmitPending(__instance, state);
+            // The chemistry changes what is in the kiln on the atmosphere thread, holding the chamber and then the state; items go in and out here on
+            // the main thread, so the same two are taken, in the same order (the other order could freeze the game).
+            object chamber = (object)__instance.InternalAtmosphere ?? state;
+            if (Kiln.Group(__instance) == "electrolyser") lock (state) BusBar.Tick(__instance, state);
+            if (__instance.IsNextExportReady) lock (chamber) lock (state) EmitPending(__instance, state);
 
             if (__instance.IsImportClosed)
             {
@@ -128,7 +132,7 @@ namespace Murk.Regolith.Patches
                 if (waiting) OnServer.Interact(__instance.InteractImport, 0);
                 else if (thing != null)
                 {
-                    TakeItem(__instance, state, thing);
+                    lock (chamber) lock (state) TakeItem(__instance, state, thing);
                 }
                 else
                 {
@@ -912,7 +916,7 @@ namespace Murk.Regolith.Patches
         /// <summary>Absolute pressure difference between the chamber and the air outside, kPa.</summary>
         public static float Delta(FurnaceBase kiln)
         {
-            var outside = Controller(kiln)?.SampleGlobalAtmosphere(kiln.WorldGrid);
+            var outside = Controller(kiln)?.SampleAir(kiln.WorldGrid);
             float outsideKPa = outside != null ? outside.PressureGassesAndLiquids.ToFloat() : 0f;
             return Mathf.Abs(outsideKPa - kiln.InternalAtmosphere.PressureGassesAndLiquids.ToFloat());
         }

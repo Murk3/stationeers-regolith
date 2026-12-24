@@ -55,58 +55,64 @@ namespace Murk.Regolith.Patches
 
         public static float[] For(Thing t)
         {
-            if (!Totals.TryGetValue(t.ReferenceId, out var a)) Totals[t.ReferenceId] = a = new float[Outputs.Length + 3]; // the slot after the outputs is the gypsum credit, the last the sulphur recovered from kits (moles); neither is an output item
-            return a;
+            lock (Totals)   // the logic tick reads through here while the main thread adds machines
+            {
+                if (!Totals.TryGetValue(t.ReferenceId, out var a)) Totals[t.ReferenceId] = a = new float[Outputs.Length + 3]; // the slot after the outputs is the gypsum credit, the last the sulphur recovered from kits (moles); neither is an output item
+                return a;
+            }
         }
 
         public static Dictionary<long, float[]> Snapshot()
         {
             var copy = new Dictionary<long, float[]>();
-            foreach (var kv in Totals) copy[kv.Key] = (float[])kv.Value.Clone();
+            lock (Totals) foreach (var kv in Totals) copy[kv.Key] = (float[])kv.Value.Clone();
             return copy;
         }
 
         public static void Restore(Dictionary<long, float[]> saved)
         {
-            Totals.Clear();
-            if (saved == null) return;
-            foreach (var kv in saved)
-                if (kv.Value != null && kv.Value.Length > 0)
-                {
-                    var padded = new float[Outputs.Length + 3]; // older saves had fewer slots
-                    const int BeforeSpodumene = 66;             // the outputs before spodumene was added; saves of then have no anhydrite slot
-                    const int BeforeSphalerite = 65;            // the outputs before sphalerite was added
-                    const int BeforeVanadium = 64;              // the outputs before vanadiferous magnetite was added
-                    const int BeforeEuropaSalts = 61;           // the outputs before sodium sulphate, Glauber's salt and bischofite were added
-                    const int BeforeDirtyOre = 60;              // the outputs before Dirty Ore (iron-nickel metal) was added
-                    const int BeforeSilica = 59;                // the outputs before silicon ore (ground silica) was added
-                    const int BeforeIceItems = 57;              // the outputs before methane clathrate and ammonia hydrate were added; the gypsum credit and the sulphur slot sat right after them
-                    const int BeforeNative = 49;                // the outputs before native sulphur became an item of its own (it used to go to the sulphur slot, which waits for 50 mol)
-                    const int BeforeMore = 39;                  // the outputs before pyrrhotite and the other later minerals were added
-                    const int BeforeCompounds = 24;             // the outputs before the compound minerals were added; the gypsum credit and the sulphur slot sat right after them
-                    const int BeforeAlunite = 22;               // the outputs before alunite and coal were added; the gypsum credit and the sulphur slot sat right after them
-                    const int BeforeFluorite = 21;              // the outputs before fluorite was added; the gypsum credit sat right after them
-                    if (kv.Value.Length == BeforeSpodumene + 2) { System.Array.Copy(kv.Value, padded, BeforeSpodumene); padded[Outputs.Length] = kv.Value[BeforeSpodumene]; padded[Outputs.Length + 1] = kv.Value[BeforeSpodumene + 1]; }
-                    else if (kv.Value.Length == BeforeSphalerite + 2) { System.Array.Copy(kv.Value, padded, BeforeSphalerite); padded[Outputs.Length] = kv.Value[BeforeSphalerite]; padded[Outputs.Length + 1] = kv.Value[BeforeSphalerite + 1]; }
-                    else if (kv.Value.Length == BeforeVanadium + 2) { System.Array.Copy(kv.Value, padded, BeforeVanadium); padded[Outputs.Length] = kv.Value[BeforeVanadium]; padded[Outputs.Length + 1] = kv.Value[BeforeVanadium + 1]; }
-                    else if (kv.Value.Length == BeforeEuropaSalts + 2) { System.Array.Copy(kv.Value, padded, BeforeEuropaSalts); padded[Outputs.Length] = kv.Value[BeforeEuropaSalts]; padded[Outputs.Length + 1] = kv.Value[BeforeEuropaSalts + 1]; }
-                    else if (kv.Value.Length == BeforeDirtyOre + 2) { System.Array.Copy(kv.Value, padded, BeforeDirtyOre); padded[Outputs.Length] = kv.Value[BeforeDirtyOre]; padded[Outputs.Length + 1] = kv.Value[BeforeDirtyOre + 1]; }
-                    else if (kv.Value.Length == BeforeSilica + 2) { System.Array.Copy(kv.Value, padded, BeforeSilica); padded[Outputs.Length] = kv.Value[BeforeSilica]; padded[Outputs.Length + 1] = kv.Value[BeforeSilica + 1]; }
-                    else if (kv.Value.Length == BeforeIceItems + 2) { System.Array.Copy(kv.Value, padded, BeforeIceItems); padded[Outputs.Length] = kv.Value[BeforeIceItems]; padded[Outputs.Length + 1] = kv.Value[BeforeIceItems + 1]; }
-                    else if (kv.Value.Length == BeforeNative + 2)
+            lock (Totals)
+            {
+                Totals.Clear();
+                if (saved == null) return;
+                foreach (var kv in saved)
+                    if (kv.Value != null && kv.Value.Length > 0)
                     {
-                        System.Array.Copy(kv.Value, padded, BeforeNative);
-                        // The sulphur slot held native sulphur and recovered kit sulphur together; all of it becomes native sulphur items, 100 g (3.119 mol) each, so nothing is locked below the old 50 mol.
-                        padded[BeforeNative] = kv.Value[BeforeNative + 1] / MolSulphurPerItem;
-                        padded[Outputs.Length] = kv.Value[BeforeNative];
+                        var padded = new float[Outputs.Length + 3]; // older saves had fewer slots
+                        const int BeforeSpodumene = 66;             // the outputs before spodumene was added; saves of then have no anhydrite slot
+                        const int BeforeSphalerite = 65;            // the outputs before sphalerite was added
+                        const int BeforeVanadium = 64;              // the outputs before vanadiferous magnetite was added
+                        const int BeforeEuropaSalts = 61;           // the outputs before sodium sulphate, Glauber's salt and bischofite were added
+                        const int BeforeDirtyOre = 60;              // the outputs before Dirty Ore (iron-nickel metal) was added
+                        const int BeforeSilica = 59;                // the outputs before silicon ore (ground silica) was added
+                        const int BeforeIceItems = 57;              // the outputs before methane clathrate and ammonia hydrate were added; the gypsum credit and the sulphur slot sat right after them
+                        const int BeforeNative = 49;                // the outputs before native sulphur became an item of its own (it used to go to the sulphur slot, which waits for 50 mol)
+                        const int BeforeMore = 39;                  // the outputs before pyrrhotite and the other later minerals were added
+                        const int BeforeCompounds = 24;             // the outputs before the compound minerals were added; the gypsum credit and the sulphur slot sat right after them
+                        const int BeforeAlunite = 22;               // the outputs before alunite and coal were added; the gypsum credit and the sulphur slot sat right after them
+                        const int BeforeFluorite = 21;              // the outputs before fluorite was added; the gypsum credit sat right after them
+                        if (kv.Value.Length == BeforeSpodumene + 2) { System.Array.Copy(kv.Value, padded, BeforeSpodumene); padded[Outputs.Length] = kv.Value[BeforeSpodumene]; padded[Outputs.Length + 1] = kv.Value[BeforeSpodumene + 1]; }
+                        else if (kv.Value.Length == BeforeSphalerite + 2) { System.Array.Copy(kv.Value, padded, BeforeSphalerite); padded[Outputs.Length] = kv.Value[BeforeSphalerite]; padded[Outputs.Length + 1] = kv.Value[BeforeSphalerite + 1]; }
+                        else if (kv.Value.Length == BeforeVanadium + 2) { System.Array.Copy(kv.Value, padded, BeforeVanadium); padded[Outputs.Length] = kv.Value[BeforeVanadium]; padded[Outputs.Length + 1] = kv.Value[BeforeVanadium + 1]; }
+                        else if (kv.Value.Length == BeforeEuropaSalts + 2) { System.Array.Copy(kv.Value, padded, BeforeEuropaSalts); padded[Outputs.Length] = kv.Value[BeforeEuropaSalts]; padded[Outputs.Length + 1] = kv.Value[BeforeEuropaSalts + 1]; }
+                        else if (kv.Value.Length == BeforeDirtyOre + 2) { System.Array.Copy(kv.Value, padded, BeforeDirtyOre); padded[Outputs.Length] = kv.Value[BeforeDirtyOre]; padded[Outputs.Length + 1] = kv.Value[BeforeDirtyOre + 1]; }
+                        else if (kv.Value.Length == BeforeSilica + 2) { System.Array.Copy(kv.Value, padded, BeforeSilica); padded[Outputs.Length] = kv.Value[BeforeSilica]; padded[Outputs.Length + 1] = kv.Value[BeforeSilica + 1]; }
+                        else if (kv.Value.Length == BeforeIceItems + 2) { System.Array.Copy(kv.Value, padded, BeforeIceItems); padded[Outputs.Length] = kv.Value[BeforeIceItems]; padded[Outputs.Length + 1] = kv.Value[BeforeIceItems + 1]; }
+                        else if (kv.Value.Length == BeforeNative + 2)
+                        {
+                            System.Array.Copy(kv.Value, padded, BeforeNative);
+                            // The sulphur slot held native sulphur and recovered kit sulphur together; all of it becomes native sulphur items, 100 g (3.119 mol) each, so nothing is locked below the old 50 mol.
+                            padded[BeforeNative] = kv.Value[BeforeNative + 1] / MolSulphurPerItem;
+                            padded[Outputs.Length] = kv.Value[BeforeNative];
+                        }
+                        else if (kv.Value.Length == BeforeMore + 2) { System.Array.Copy(kv.Value, padded, BeforeMore); padded[Outputs.Length] = kv.Value[BeforeMore]; padded[Outputs.Length + 1] = kv.Value[BeforeMore + 1]; }
+                        else if (kv.Value.Length == BeforeCompounds + 2) { System.Array.Copy(kv.Value, padded, BeforeCompounds); padded[Outputs.Length] = kv.Value[BeforeCompounds]; padded[Outputs.Length + 1] = kv.Value[BeforeCompounds + 1]; }
+                        else if (kv.Value.Length == BeforeFluorite + 1) { System.Array.Copy(kv.Value, padded, BeforeFluorite); padded[Outputs.Length] = kv.Value[BeforeFluorite]; }
+                        else if (kv.Value.Length == BeforeAlunite + 2) { System.Array.Copy(kv.Value, padded, BeforeAlunite); padded[Outputs.Length] = kv.Value[BeforeAlunite]; padded[Outputs.Length + 1] = kv.Value[BeforeAlunite + 1]; } // alunite and coal were added after the fluorite
+                        else System.Array.Copy(kv.Value, padded, System.Math.Min(kv.Value.Length, padded.Length));
+                        Totals[kv.Key] = padded;
                     }
-                    else if (kv.Value.Length == BeforeMore + 2) { System.Array.Copy(kv.Value, padded, BeforeMore); padded[Outputs.Length] = kv.Value[BeforeMore]; padded[Outputs.Length + 1] = kv.Value[BeforeMore + 1]; }
-                    else if (kv.Value.Length == BeforeCompounds + 2) { System.Array.Copy(kv.Value, padded, BeforeCompounds); padded[Outputs.Length] = kv.Value[BeforeCompounds]; padded[Outputs.Length + 1] = kv.Value[BeforeCompounds + 1]; }
-                    else if (kv.Value.Length == BeforeFluorite + 1) { System.Array.Copy(kv.Value, padded, BeforeFluorite); padded[Outputs.Length] = kv.Value[BeforeFluorite]; }
-                    else if (kv.Value.Length == BeforeAlunite + 2) { System.Array.Copy(kv.Value, padded, BeforeAlunite); padded[Outputs.Length] = kv.Value[BeforeAlunite]; padded[Outputs.Length + 1] = kv.Value[BeforeAlunite + 1]; } // alunite and coal were added after the fluorite
-                    else System.Array.Copy(kv.Value, padded, System.Math.Min(kv.Value.Length, padded.Length));
-                    Totals[kv.Key] = padded;
-                }
+            }
         }
 
         /// <summary>Sulphur recovered from marscrete kits, in moles (the last slot); it leaves as ice items once a whole item (PrecastTuning.SulphurIceMoles) has built up.</summary>

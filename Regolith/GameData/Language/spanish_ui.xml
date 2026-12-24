@@ -719,6 +719,7 @@ Sin sal</Value></Record>
 		<Record><Key>RegolithRecipesKPaRange</Key><Value>{0:0}-{1:0} kPa</Value></Record>
 		<Record><Key>RegolithRecipesKPaUnder</Key><Value>menos de {0:0} kPa</Value></Record>
 		<Record><Key>RegolithRecipesCatalyst</Key><Value>catalizador {0}</Value></Record>
+		<Record><Key>RegolithRecipesNoFlux</Key><Value>sin {0}: {1:0} % de velocidad</Value></Record>
 		<Record><Key>RegolithRecipesMinerals</Key><Value>Para qué sirven los minerales de este mundo</Value></Record>
 		<Record><Key>RegolithRecipesLeads</Key><Value>{0}: sirve para llegar a {1}</Value></Record>
 		<Record><Key>RegolithRecipesTurns</Key><Value>{0}: se convierte en {1}</Value></Record>

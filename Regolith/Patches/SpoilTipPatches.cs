@@ -316,17 +316,23 @@ namespace Murk.Regolith.Patches
 
         public static State For(Thing t)
         {
-            if (!States.TryGetValue(t.ReferenceId, out var s)) States[t.ReferenceId] = s = new State();
-            return s;
+            lock (States)   // the logic tick reads through here while the main thread adds tips
+            {
+                if (!States.TryGetValue(t.ReferenceId, out var s)) States[t.ReferenceId] = s = new State();
+                return s;
+            }
         }
 
-        public static Dictionary<long, State> Snapshot() => new Dictionary<long, State>(States);
+        public static Dictionary<long, State> Snapshot() { lock (States) return new Dictionary<long, State>(States); }
 
         public static void Restore(Dictionary<long, State> saved)
         {
-            States.Clear();
-            if (saved == null) return;
-            foreach (var kv in saved) if (kv.Value != null) States[kv.Key] = kv.Value;
+            lock (States)
+            {
+                States.Clear();
+                if (saved == null) return;
+                foreach (var kv in saved) if (kv.Value != null) States[kv.Key] = kv.Value;
+            }
         }
     }
 

@@ -32,28 +32,34 @@ namespace Murk.Regolith.Patches
 
         public static float[] For(Thing t)
         {
-            if (!Totals.TryGetValue(t.ReferenceId, out var a)) Totals[t.ReferenceId] = a = new float[Outputs.Length];
-            return a;
+            lock (Totals)   // the logic tick reads through here while the main thread adds machines
+            {
+                if (!Totals.TryGetValue(t.ReferenceId, out var a)) Totals[t.ReferenceId] = a = new float[Outputs.Length];
+                return a;
+            }
         }
 
         public static Dictionary<long, float[]> Snapshot()
         {
             var copy = new Dictionary<long, float[]>();
-            foreach (var kv in Totals) copy[kv.Key] = (float[])kv.Value.Clone();
+            lock (Totals) foreach (var kv in Totals) copy[kv.Key] = (float[])kv.Value.Clone();
             return copy;
         }
 
         public static void Restore(Dictionary<long, float[]> saved)
         {
-            Totals.Clear();
-            if (saved == null) return;
-            foreach (var kv in saved)
-                if (kv.Value != null && kv.Value.Length > 0)
-                {
-                    var padded = new float[Outputs.Length]; // older saves had three totals
-                    System.Array.Copy(kv.Value, padded, System.Math.Min(kv.Value.Length, padded.Length));
-                    Totals[kv.Key] = padded;
-                }
+            lock (Totals)
+            {
+                Totals.Clear();
+                if (saved == null) return;
+                foreach (var kv in saved)
+                    if (kv.Value != null && kv.Value.Length > 0)
+                    {
+                        var padded = new float[Outputs.Length]; // older saves had three totals
+                        System.Array.Copy(kv.Value, padded, System.Math.Min(kv.Value.Length, padded.Length));
+                        Totals[kv.Key] = padded;
+                    }
+            }
         }
 
         public static readonly string[] Outputs =

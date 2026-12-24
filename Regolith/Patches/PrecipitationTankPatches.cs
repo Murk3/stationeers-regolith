@@ -48,9 +48,9 @@ namespace Murk.Regolith.Patches
             [JsonIgnore] public float Reacted;            // moles of reaction per second on the last tick
             [JsonIgnore] public volatile Atmosphere ReagentNet, OutNet, GasNet; // the pipe networks on the reagent inlet, the mother-liquor outlet and the gas inlet, looked up on the main thread (see Tick)
 
-            [JsonIgnore] public float Litres { get { float l = 0f; foreach (var kv in Stored.Concat(Leaving)) l += kv.Value * LitresPerMole(kv.Key); return l; } }
-            [JsonIgnore] public float Moles => Stored.Values.Sum() + Leaving.Values.Sum();
-            [JsonIgnore] public float HeatCapacity { get { float c = 0f; foreach (var kv in Stored.Concat(Leaving)) c += kv.Value * HeatPerMole(kv.Key); return c; } }
+            [JsonIgnore] public float Litres { get { lock (this) { float l = 0f; foreach (var kv in Stored.Concat(Leaving)) l += kv.Value * LitresPerMole(kv.Key); return l; } } }
+            [JsonIgnore] public float Moles { get { lock (this) return Stored.Values.Sum() + Leaving.Values.Sum(); } }
+            [JsonIgnore] public float HeatCapacity { get { lock (this) { float c = 0f; foreach (var kv in Stored.Concat(Leaving)) c += kv.Value * HeatPerMole(kv.Key); return c; } } }
         }
 
         private static readonly Dictionary<long, State> States = new Dictionary<long, State>();
@@ -174,7 +174,7 @@ namespace Murk.Regolith.Patches
                 int qty = RegolithExport.Send(machine, prefab, items);
                 if (qty <= 0) continue;
                 FullStacks.Sent(machine, item);
-                lock (state) state.Pending[item] = items - qty;
+                lock (state) { state.Pending.TryGetValue(item, out var now); state.Pending[item] = Mathf.Max(0f, now - qty); }   // off what waits now: the chemistry may have added since
                 Plugin.Debug($"Precipitation Tank {kv.Key}: sent out {qty} {prefab.PrefabName}.");
             }
         }
@@ -389,7 +389,7 @@ namespace Murk.Regolith.Patches
                     var grid = thing.WorldGrid;
                     if (thing.GridController != null && thing.GridController.CanContainAtmos(grid))
                     {
-                        var air = AtmosphericsController.World.SampleGlobalAtmosphere(grid);
+                        var air = AtmosphericsController.World.SampleAir(grid);
                         if (air != null)
                         {
                             float tAir, ratio;

@@ -719,6 +719,7 @@ Out of salt</Value></Record>
 		<Record><Key>RegolithRecipesKPaRange</Key><Value>{0:0}-{1:0} kPa</Value></Record>
 		<Record><Key>RegolithRecipesKPaUnder</Key><Value>under {0:0} kPa</Value></Record>
 		<Record><Key>RegolithRecipesCatalyst</Key><Value>catalyst {0}</Value></Record>
+		<Record><Key>RegolithRecipesNoFlux</Key><Value>without {0}: {1:0} % speed</Value></Record>
 		<Record><Key>RegolithRecipesMinerals</Key><Value>What this world's minerals are for</Value></Record>
 		<Record><Key>RegolithRecipesLeads</Key><Value>{0}: on the way to {1}</Value></Record>
 		<Record><Key>RegolithRecipesTurns</Key><Value>{0}: turns into {1}</Value></Record>

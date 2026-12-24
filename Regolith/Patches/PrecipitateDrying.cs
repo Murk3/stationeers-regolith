@@ -43,7 +43,7 @@ namespace Murk.Regolith.Patches
                     else if (!Precipitates.TryGetCake(_item.PrefabHash, out _precipitate)) return;
                 }
                 if (_item.ParentSlot?.Parent != null) return; // in a pack, a slot, a chute or a machine: not in the open
-                var atmosphere = AtmosphericsController.World?.SampleGlobalAtmosphere(_item.WorldGrid);
+                var atmosphere = AtmosphericsController.World?.SampleAir(_item.WorldGrid);
                 if (atmosphere == null) return;
                 float kelvin = atmosphere.Temperature.ToFloat();
                 if (!(kelvin > DryingKelvin)) return;

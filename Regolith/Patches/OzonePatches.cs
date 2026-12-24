@@ -167,7 +167,7 @@ namespace Murk.Regolith.Patches
         {
             if (!_thing.OnOff) return "";
             if (!_thing.Powered) return "";
-            var room = AtmosphericsController.World?.SampleGlobalAtmosphere(_thing.WorldGrid);
+            var room = AtmosphericsController.World?.SampleAir(_thing.WorldGrid);
             if (room == null || room.IsGlobalAtmosphere || room.Mode == AtmosphereHelper.AtmosphereMode.Global)
                 return Loc.T("RegolithUvLampOutside", "In the open: no ozone collects");
             float make = Watts * dt / JoulesPerMole;                   // moles of ozone this step, at full power

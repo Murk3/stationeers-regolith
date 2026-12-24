@@ -52,7 +52,7 @@ namespace Murk.Regolith.Patches
             [JsonIgnore] public long RefusedId, RefusedUntilTicks;
             [JsonIgnore] public float AirKPa = -1f, AirNeedKPa; public bool AirHot; // the room's pressure when a hot-mixed batch was last held back for too little air; -1 when not held
             [JsonIgnore] public string RefusedName, RefusedWhy;
-            [JsonIgnore] public float PendingTotal => Pending.Values.Sum();
+            [JsonIgnore] public float PendingTotal { get { lock (this) return Pending.Values.Sum(); } }
         }
 
         private static readonly Dictionary<long, State> States = new Dictionary<long, State>();
@@ -145,7 +145,7 @@ namespace Murk.Regolith.Patches
                 int qty = RegolithExport.Send(machine, prefab, most);
                 if (qty <= 0) continue;
                 FullStacks.Sent(machine, Animator.StringToHash(best));
-                lock (state) state.Pending[best] = most - qty;
+                lock (state) { state.Pending.TryGetValue(best, out var now); state.Pending[best] = Mathf.Max(0f, now - qty); }   // off what waits now: the chemistry may have added since
                 Plugin.Debug($"Precast Plant {kv.Key}: sent out {qty} {best}.");
             }
         }
@@ -193,7 +193,7 @@ namespace Murk.Regolith.Patches
             kPa = 0f;
             try
             {
-                var room = AirController(plant)?.SampleGlobalAtmosphere(plant.WorldGrid);
+                var room = AirController(plant)?.SampleAir(plant.WorldGrid);
                 if (room == null) return false;
                 lock (room) kPa = room.PressureGassesAndLiquids.ToFloat();
                 return kPa < needKPa;
@@ -452,7 +452,7 @@ namespace Murk.Regolith.Patches
             if (state.JobSeconds <= 0f) return;
             float part = Mathf.Min(dt, state.JobLeft) / state.JobSeconds;
             if (part <= 0f) return;
-            var room = Controller(plant)?.SampleGlobalAtmosphere(plant.WorldGrid);
+            var room = Controller(plant)?.SampleAir(plant.WorldGrid);
             if (room == null) return;
             lock (room)
             {

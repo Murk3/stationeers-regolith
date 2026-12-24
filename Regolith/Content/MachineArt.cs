@@ -1318,6 +1318,30 @@ namespace Murk.Regolith.Content
         }
 
         /// <summary>
+        /// Adds a solid upright octagonal drum (root space, y up) to a machine whose body has grown below the donor's own colliders (the Basic
+        /// Kiln's brick base, which runs down to the floor where the Furnace stops 0.75 above it). The donor's colliders are left as they are.
+        /// The boxes go on the donor's solid collider's layer, so the cursor, the analyser tablet and thrown items meet the base as they
+        /// meet the rest of the machine. An octagon of apothem <paramref name="apothem"/> is two boxes, one turned 45 degrees.
+        /// </summary>
+        public static void AddDrumCollision(Structure st, float y0, float y1, float apothem)
+        {
+            try
+            {
+                if (st == null) return;
+                var donor = st.GetComponentsInChildren<Collider>(true).FirstOrDefault(c => !c.isTrigger);
+                var go = new GameObject("RegolithDrumCollision"); go.transform.SetParent(st.transform, false);
+                go.layer = donor != null ? donor.gameObject.layer : st.gameObject.layer;
+                var size = new Vector3(2f * apothem, y1 - y0, 2f * apothem); var centre = new Vector3(0f, (y0 + y1) / 2f, 0f);
+                var a = go.AddComponent<BoxCollider>(); a.center = centre; a.size = size;
+                var turned = new GameObject("RegolithDrumCollision45"); turned.transform.SetParent(go.transform, false);
+                turned.layer = go.layer; turned.transform.localRotation = Quaternion.Euler(0f, 45f, 0f);
+                var b = turned.AddComponent<BoxCollider>(); b.center = centre; b.size = size;
+                Plugin.Debug($"Machine art: {st.PrefabName} drum collision added: y {y0:0.00}..{y1:0.00}, apothem {apothem:0.00}, layer {LayerMask.LayerToName(go.layer)} (copied from '{(donor != null ? donor.name : "root")}').");
+            }
+            catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Machine art: drum collision of {st?.PrefabName} not added: {e.GetType().Name}: {e.Message}"); }
+        }
+
+        /// <summary>
         /// A second liquid port for a machine on a DeviceInputOutput body that takes a liquid IN as well as giving one out (the Gas Absorber on
         /// the Advanced Furnace). The donor keeps its liquid OUTPUT (PipeLiquid/Output2, OutputConnection2); a new liquid connection is added,
         /// PipeLiquid/Input2, held in InputConnection2, so the game resolves InputNetwork2 from it (DeviceInputOutput.CheckConnections reads

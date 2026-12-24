@@ -312,7 +312,7 @@ namespace Murk.Regolith.Patches
             foreach (var s in pile)
             {
                 if (!Spent.Add(s)) continue;
-                var air = AtmosphericsController.World?.SampleGlobalAtmosphere(s.WorldGrid);
+                var air = AtmosphericsController.World?.SampleAir(s.WorldGrid);
                 Blasts.Add((s, s.ThingTransformPosition, s.Quantity, s.WorldGrid, air, air == null ? 0f : air.Temperature.ToFloat()));
             }
         }
@@ -384,7 +384,7 @@ namespace Murk.Regolith.Patches
                     _looked = true;
                     if (!ItemHeat.HasAnything(_item.PrefabName, _item.PrefabHash)) { enabled = false; return; }
                 }
-                var air = _item.ParentSlot?.Parent == null ? AtmosphericsController.World?.SampleGlobalAtmosphere(_item.WorldGrid) : null;
+                var air = _item.ParentSlot?.Parent == null ? AtmosphericsController.World?.SampleAir(_item.WorldGrid) : null;
                 float kelvin = air == null ? 0f : air.Temperature.ToFloat();
                 if (air == null || kelvin < 140f) { Drop(); return; }
                 if (_item.PrefabName == ContentRegistry.AmmoniumNitrateName)

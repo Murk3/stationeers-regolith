@@ -172,7 +172,7 @@ namespace Murk.Regolith.Patches
                 ShowPouches(s.Charge);
                 // the air of the rack's own cell: its position is on the cell's face, which could read the cell behind
                 var grid = new Assets.Scripts.GridSystem.WorldGrid(_rack.ThingTransformPosition + _rack.ThingTransform.forward);
-                var air = AtmosphericsController.World?.SampleGlobalAtmosphere(grid);
+                var air = AtmosphericsController.World?.SampleAir(grid);
                 if (air == null) { s.LastKPa = 0f; return; }
                 // in the open it works just the same (the chemistry does not depend on a sealed room): the planet's air is not drawn down,
                 // and what comes off is let out at the rack, as the mod already does for solids reacting with the open air

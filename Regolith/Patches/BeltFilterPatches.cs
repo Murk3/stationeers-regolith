@@ -37,7 +37,7 @@ namespace Murk.Regolith.Patches
             [JsonProperty("pending")] public Dictionary<int, float> Pending = new Dictionary<int, float>();
             [JsonProperty("owed")] public Dictionary<int, float> Owed = new Dictionary<int, float>();   // by cake hash: product dissolved into the wash liquor so far, in cakes; a whole one is taken from a finished cake
             [JsonIgnore] public float LogClock;
-            [JsonIgnore] public float Total => Charges.Values.Sum();
+            [JsonIgnore] public float Total { get { lock (this) return Charges.Values.Sum(); } }
         }
 
         private static readonly Dictionary<long, State> States = new Dictionary<long, State>();
@@ -71,7 +71,7 @@ namespace Murk.Regolith.Patches
                 int qty = RegolithExport.Send(machine, prefab, items);   // 0 means the output is busy, so it waits
                 if (qty <= 0) continue;
                 FullStacks.Sent(machine, product);
-                lock (state) state.Pending[product] = items - qty;
+                lock (state) { state.Pending.TryGetValue(product, out var now); state.Pending[product] = Mathf.Max(0f, now - qty); }   // off what waits now: the chemistry may have added since
                 Plugin.Debug($"Belt Filter {kv.Key}: sent out {qty} {prefab.PrefabName}.");
             }
         }

@@ -96,7 +96,7 @@ namespace Murk.Regolith.Patches
             if (_item == null || _item.ReferenceId == 0L || _item.Quantity <= 0) return;
             try
             {
-                var air = _item.ParentSlot?.Parent == null ? AtmosphericsController.World?.SampleGlobalAtmosphere(_item.WorldGrid) : null;
+                var air = _item.ParentSlot?.Parent == null ? AtmosphericsController.World?.SampleAir(_item.WorldGrid) : null;
                 bool wet = air != null && !air.IsGlobalAtmosphere && air.GasMixture.Water.Quantity.ToDouble() > 1e-3;
                 if (wet) { SodiumWater.Ask(_item.ReferenceId, air); _asked = true; }
                 else if (_asked) { SodiumWater.Ask(_item.ReferenceId, null); _asked = false; }

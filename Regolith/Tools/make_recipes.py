@@ -77,7 +77,7 @@ GROUP_MACHINE = {'': 'kiln', 'kiln': 'kiln', 'absorber': 'StructureRegolithGasAb
 
 def kiln_recipes():
     for r in load('Data', 'Recipes', 'kiln.json'):
-        inputs = ([r['input']] if r.get('input') else []) + list(r.get('with', {})) + list(r.get('flux', {}))
+        inputs = ([r['input']] if r.get('input') else []) + list(r.get('with', {}))   # a flux is not an input: the recipe runs without it, slower (x and fr below)
         if r.get('fuel'):
             inputs.append('ItemCoalOre')
         inputs += [fluid(k) for k in r.get('gasIn', {})]
@@ -88,7 +88,8 @@ def kiln_recipes():
             machine = GROUP_MACHINE[group.strip()]
             if machine == 'StructureRegolithClausConverter' and r.get('minRating', 0) >= 15000:
                 machine = 'StructureRegolithHighPressureConverter'
-            add(machine, inputs, outputs, _id=r['id'], t0=r.get('minKelvin'), t1=r.get('maxKelvin'), p0=r.get('minKPa'), p1=r.get('maxKPa'), c=list(r.get('catalyst', {})))
+            add(machine, inputs, outputs, _id=r['id'], t0=r.get('minKelvin'), t1=r.get('maxKelvin'), p0=r.get('minKPa'), p1=r.get('maxKPa'), c=list(r.get('catalyst', {})),
+                x=list(r.get('flux', {})), fr=round(r.get('fluxRate', 0.4) * 100) if r.get('flux') else None)
 
 
 def table(source, start, end):
@@ -513,11 +514,11 @@ def minerals(data, world):
             if end == m or end in here['none']:
                 continue
             path = [data['processes'][i] for i in here['routes'].get(end, [])] or [p for p in live if end in p['o']]
-            if any(m in p['i'] or m in p.get('c', []) for p in path):
+            if any(m in p['i'] or m in p.get('c', []) or m in p.get('x', []) for p in path):
                 leads.append(end)
         turns = []
         for p in live:
-            if m in p['i'] or m in p.get('c', []):
+            if m in p['i'] or m in p.get('c', []) or m in p.get('x', []):
                 turns += [o for o in p['o'] if o not in turns and o != m]
         out.append((m, leads, turns))
     return out
@@ -555,6 +556,8 @@ def line(p, name):
         when.append('under %g kPa' % p['p1'])
     if p.get('c'):
         when.append('catalyst ' + ', '.join(name(c) for c in p['c']))
+    if p.get('x'):
+        when.append('without %s: %g %% speed' % (', '.join(name(x) for x in p['x']), p['fr']))
     return '%s%s: %s -> %s' % (name(p['m']), ' (%s)' % '; '.join(when) if when else '', ' + '.join(name(x) for x in p['i']), ' + '.join(name(x) for x in p['o']))
 
 
@@ -565,7 +568,7 @@ def show(data, world, things):
     for t in things:
         print('=== %s (%s)' % (name(t), world))
         gets = [p for p in data['processes'] if t in p['o'] and (p.get('w') is None or world in p['w'])]
-        uses = [p for p in data['processes'] if (t in p['i'] or t in p.get('c', [])) and (p.get('w') is None or world in p['w'])]
+        uses = [p for p in data['processes'] if (t in p['i'] or t in p.get('c', []) or t in p.get('x', [])) and (p.get('w') is None or world in p['w'])]
         print(' How to get it:')
         for p in gets:
             print('  - ' + line(p, name))

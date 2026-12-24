@@ -127,7 +127,7 @@ namespace Murk.Regolith.Patches
                 if (!s.Lit || dt <= 0f) return;
                 float burn = Mathf.Min(OxygenCandles.Burnable(s), OxygenCandles.ChlorateBurnedPerSecond * dt);
                 if (burn <= 1e-6f) { Finish(s); return; }
-                var air = AtmosphericsController.World?.SampleGlobalAtmosphere(new Assets.Scripts.GridSystem.WorldGrid(_burner.ThingTransformPosition + _burner.ThingTransform.forward));
+                var air = AtmosphericsController.World?.SampleAir(new Assets.Scripts.GridSystem.WorldGrid(_burner.ThingTransformPosition + _burner.ThingTransform.forward));
                 s.Outside = air == null || air.IsGlobalAtmosphere;   // in the open the oxygen and heat are lost in the planet's air; the candle burns just the same
                 if (!s.Outside)
                 {

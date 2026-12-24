@@ -419,7 +419,7 @@ namespace Murk.Regolith.Patches
             {
                 Atmosphere air = null;
                 var parent = _item.ParentSlot?.Parent;
-                if (parent == null) air = AtmosphericsController.World?.SampleGlobalAtmosphere(_item.WorldGrid);
+                if (parent == null) air = AtmosphericsController.World?.SampleAir(_item.WorldGrid);
                 else if (parent is FurnaceBase furnace) air = furnace.InternalAtmosphere;
                 if (!Melts(_item, parent)) air = null;
                 if (air == null ||!(air.Temperature.ToFloat() > Salt.MeltKelvin))

@@ -48,28 +48,34 @@ namespace Murk.Regolith.Mining
 
             public float[] For(Thing t)
             {
-                if (!_d.TryGetValue(t.ReferenceId, out var a)) _d[t.ReferenceId] = a = new float[All.Length];
-                return a;
+                lock (_d)   // the logic tick reads through here while the main thread adds machines
+                {
+                    if (!_d.TryGetValue(t.ReferenceId, out var a)) _d[t.ReferenceId] = a = new float[All.Length];
+                    return a;
+                }
             }
 
             public Dictionary<long, float[]> Snapshot()
             {
                 var copy = new Dictionary<long, float[]>();
-                foreach (var kv in _d) copy[kv.Key] = (float[])kv.Value.Clone();
+                lock (_d) foreach (var kv in _d) copy[kv.Key] = (float[])kv.Value.Clone();
                 return copy;
             }
 
             public void Restore(Dictionary<long, float[]> saved)
             {
-                _d.Clear();
-                if (saved == null) return;
-                foreach (var kv in saved)
-                    if (kv.Value != null && kv.Value.Length > 0)
-                    {
-                        var padded = new float[All.Length];
-                        System.Array.Copy(kv.Value, padded, System.Math.Min(kv.Value.Length, padded.Length));
-                        _d[kv.Key] = padded;
-                    }
+                lock (_d)
+                {
+                    _d.Clear();
+                    if (saved == null) return;
+                    foreach (var kv in saved)
+                        if (kv.Value != null && kv.Value.Length > 0)
+                        {
+                            var padded = new float[All.Length];
+                            System.Array.Copy(kv.Value, padded, System.Math.Min(kv.Value.Length, padded.Length));
+                            _d[kv.Key] = padded;
+                        }
+                }
             }
         }
 

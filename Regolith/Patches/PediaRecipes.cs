@@ -29,6 +29,8 @@ namespace Murk.Regolith.Patches
             [JsonProperty("i")] public List<string> In = new List<string>();
             [JsonProperty("o")] public List<string> Out = new List<string>();
             [JsonProperty("c")] public List<string> Catalyst;
+            [JsonProperty("x")] public List<string> Extra;       // a flux: not needed, the recipe runs slower without it
+            [JsonProperty("fr")] public float? ExtraSpeed;       // per cent of full speed without it
             [JsonProperty("w")] public List<string> Worlds;      // null: every world
             [JsonProperty("t0")] public float? MinKelvin;
             [JsonProperty("t1")] public float? MaxKelvin;
@@ -124,6 +126,7 @@ namespace Murk.Regolith.Patches
             if (p.MinKPa.HasValue) when.Add(Loc.T("RegolithRecipesKPaRange", "{0:0}-{1:0} kPa", p.MinKPa.Value, p.MaxKPa ?? 0f));
             else if (p.MaxKPa.HasValue) when.Add(Loc.T("RegolithRecipesKPaUnder", "under {0:0} kPa", p.MaxKPa.Value));
             if (p.Catalyst != null && p.Catalyst.Count > 0) when.Add(Loc.T("RegolithRecipesCatalyst", "catalyst {0}", Names(p.Catalyst, ", ")));
+            if (p.Extra != null && p.Extra.Count > 0) when.Add(Loc.T("RegolithRecipesNoFlux", "without {0}: {1:0} % speed", Names(p.Extra, ", "), p.ExtraSpeed ?? 0f));
             string conditions = when.Count > 0 ? " (" + string.Join("; ", when) + ")" : "";
             return Name(p.Machine) + conditions + ": " + Names(p.In, " + ") + " -> " + Names(p.Out, " + ");
         }
@@ -157,7 +160,7 @@ namespace Murk.Regolith.Patches
             book.Worlds.TryGetValue(world ?? "", out var here);
             bool Here(Process p) => here == null || p.Worlds == null || p.Worlds.Contains(world);
             var gets = here != null && here.Raws.Contains(id) ? new List<string>() : book.Processes.Where(p => Here(p) && p.Out.Contains(id)).Select(Line).Distinct().ToList();
-            var uses = book.Processes.Where(p => Here(p) && (p.In.Contains(id) || p.Catalyst != null && p.Catalyst.Contains(id))).Select(Line).Distinct().ToList();
+            var uses = book.Processes.Where(p => Here(p) && (p.In.Contains(id) || p.Catalyst != null && p.Catalyst.Contains(id) || p.Extra != null && p.Extra.Contains(id))).Select(Line).Distinct().ToList();
             var heat = HeatStore(id);
             if (heat != null) uses.Insert(0, heat);
             var text = new StringBuilder();
@@ -184,7 +187,7 @@ namespace Murk.Regolith.Patches
             if (book == null || !book.Worlds.TryGetValue(world ?? "", out var here)) return null;
             var live = book.Processes.Where(p => p.Worlds == null || p.Worlds.Contains(world)).ToList();
             var dug = live.Where(p => p.In.All(i => i == "ItemRegolithStone" || i == "ItemDirtCanister")).SelectMany(p => p.Out).Distinct().ToList();
-            bool Uses(Process p, string id) => p.In.Contains(id) || p.Catalyst != null && p.Catalyst.Contains(id);
+            bool Uses(Process p, string id) => p.In.Contains(id) || p.Catalyst != null && p.Catalyst.Contains(id) || p.Extra != null && p.Extra.Contains(id);
             var text = new StringBuilder();
             text.Append("\n\n{HEADER:").Append(Loc.T("RegolithRecipesMinerals", "What this world's minerals are for")).Append('}');
             foreach (var m in dug)

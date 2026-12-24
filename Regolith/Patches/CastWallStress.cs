@@ -36,8 +36,8 @@ namespace Murk.Regolith.Patches
                 var ahead = _wall.ThingTransform.forward * 2f;
                 foreach (var face in WallFaces.Spots(_wall))
                 {
-                    var a = c.SampleGlobalAtmosphere(new WorldGrid(face));
-                    var b = c.SampleGlobalAtmosphere(new WorldGrid(face + ahead));
+                    var a = c.SampleAir(new WorldGrid(face));
+                    var b = c.SampleAir(new WorldGrid(face + ahead));
                     if (a == null || b == null) return;   // cannot tell: leave the flag as the game has it
                     worst = Mathf.Max(worst, Mathf.Abs(a.PressureGassesAndLiquids.ToFloat() - b.PressureGassesAndLiquids.ToFloat()));
                 }

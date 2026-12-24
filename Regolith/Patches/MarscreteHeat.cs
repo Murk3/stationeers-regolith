@@ -39,7 +39,7 @@ namespace Murk.Regolith.Patches
                 var ahead = _st.ThingTransform.forward * 2f;
                 foreach (var face in WallFaces.Spots(_st)) foreach (var spot in new[] { face, face + ahead }) // a 2x2 wall softens from whichever face is hottest
                 {
-                    var atm = c.SampleGlobalAtmosphere(new WorldGrid(spot));
+                    var atm = c.SampleAir(new WorldGrid(spot));
                     if (atm == null) continue;
                     lock (atm) { if (atm.PressureGassesAndLiquids.ToFloat() > 0.5f) hottest = Mathf.Max(hottest, atm.Temperature.ToFloat()); }
                 }

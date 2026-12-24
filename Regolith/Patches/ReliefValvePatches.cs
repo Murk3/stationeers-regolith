@@ -31,7 +31,7 @@ namespace Murk.Regolith.Patches
         {
             var chamber = kiln.InternalAtmosphere;
             if (chamber == null || !kiln.IsStructureCompleted) return;
-            var outside = Controller(kiln)?.SampleGlobalAtmosphere(kiln.WorldGrid);
+            var outside = Controller(kiln)?.SampleAir(kiln.WorldGrid);
             float outsideKPa = outside != null ? outside.PressureGassesAndLiquids.ToFloat() : 0f;
             float inside = chamber.PressureGassesAndLiquids.ToFloat();
             float over = inside - outsideKPa, burst = KilnTuning.BurstFor(kiln);

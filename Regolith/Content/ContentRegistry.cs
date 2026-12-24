@@ -882,6 +882,10 @@ namespace Murk.Regolith.Content
                     new[] { Box(-0.52f, 0.52f, -1.05f, 0.085f, -0.52f, 0.52f) },      // the brick base
                     new[] { Box(-0.80f, 0.56f, -1.05f, 0.600f, -0.535f, 0.535f) });  // vessel and frame: no lid, flue or housings
                 MachineArt.GhostFromBody(kiln);
+                // The brick base runs from the floor (y -1.0) to the vessel (y 0.10), below the donor Furnace's own colliders: small items fell into
+                // it and rolled under, and the analyser tablet's ray passed through it. A solid drum of the base's own size (footing radius 0.54).
+                MachineArt.AddDrumCollision(kiln, -1.0f, 0.10f, 0.52f);
+                MachineArt.DescribeColliders(kiln);   // the donor's colliders and ours, read in the log to confirm where the donor's stop
             }            var kilnKit = Clone<MultiConstructor>(sources, "ItemKitFurnace", KilnKitName, k =>
             {
                 k.Constructables = new System.Collections.Generic.List<Structure>();
@@ -2033,6 +2037,9 @@ namespace Murk.Regolith.Content
         /// <summary>Give a structure clone its own tinted materials (so the vanilla shared ones are never touched), ready for an art texture.</summary>
         internal static void TintForArt(GameObject go) => Tint(go, Color.white);
 
+        /// <summary>Hashes of every prefab the mod makes (all of them come through Clone).</summary>
+        internal static readonly System.Collections.Generic.HashSet<int> OurPrefabs = new System.Collections.Generic.HashSet<int>();
+
         internal static T Clone<T>(System.Collections.Generic.List<Thing> sources, string from, string to, Action<T> setup) where T : Thing
         {
             var src = sources.FirstOrDefault(p => p != null && p.PrefabName == from);
@@ -2052,6 +2059,7 @@ namespace Murk.Regolith.Content
             }
             thing.PrefabName = to;
             thing.PrefabHash = Animator.StringToHash(to);
+            OurPrefabs.Add(thing.PrefabHash);
             setup?.Invoke(thing);
             sources.Add(thing);
             return thing;

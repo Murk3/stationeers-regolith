@@ -719,6 +719,7 @@ Plus de sel</Value></Record>
 		<Record><Key>RegolithRecipesKPaRange</Key><Value>{0:0}-{1:0} kPa</Value></Record>
 		<Record><Key>RegolithRecipesKPaUnder</Key><Value>moins de {0:0} kPa</Value></Record>
 		<Record><Key>RegolithRecipesCatalyst</Key><Value>catalyseur {0}</Value></Record>
+		<Record><Key>RegolithRecipesNoFlux</Key><Value>sans {0} : {1:0} % de la vitesse</Value></Record>
 		<Record><Key>RegolithRecipesMinerals</Key><Value>À quoi servent les minéraux de ce monde</Value></Record>
 		<Record><Key>RegolithRecipesLeads</Key><Value>{0} : sert à obtenir {1}</Value></Record>
 		<Record><Key>RegolithRecipesTurns</Key><Value>{0} : donne {1}</Value></Record>
