@@ -538,17 +538,19 @@ namespace Murk.Regolith.Content
         /// <summary>The visible outline of a mesh: edges on its boundary or where the surface turns by more than 25 degrees, long enough to read, relative to the centre.</summary>
         internal static List<Assets.Scripts.UI.Edge> HardEdges(Vector3[] verts, int[] tris, Vector3 centre, float shortestEdge = 0.15f, int mostEdges = 400)
         {
-            string Key(Vector3 v) => $"{Mathf.Round(v.x * 100f)},{Mathf.Round(v.y * 100f)},{Mathf.Round(v.z * 100f)}";
-            var faces = new Dictionary<(string, string), List<Vector3>>();
-            var ends = new Dictionary<(string, string), (Vector3, Vector3)>();
+            // corners matched to the nearest centimetre, as whole numbers: this runs for every triangle of every preview, and text keys made it slow to load
+            (int, int, int) Key(Vector3 v) => ((int)Mathf.Round(v.x * 100f), (int)Mathf.Round(v.y * 100f), (int)Mathf.Round(v.z * 100f));
+            var order = Comparer<(int, int, int)>.Default;
+            var faces = new Dictionary<((int, int, int), (int, int, int)), List<Vector3>>();
+            var ends = new Dictionary<((int, int, int), (int, int, int)), (Vector3, Vector3)>();
             for (int t = 0; t + 2 < tris.Length; t += 3)
             {
                 var p = new[] { verts[tris[t]], verts[tris[t + 1]], verts[tris[t + 2]] };
                 var n = Vector3.Cross(p[1] - p[0], p[2] - p[0]).normalized;
                 for (int e = 0; e < 3; e++)
                 {
-                    string a = Key(p[e]), b = Key(p[(e + 1) % 3]);
-                    var key = string.CompareOrdinal(a, b) <= 0 ? (a, b) : (b, a);
+                    var a = Key(p[e]); var b = Key(p[(e + 1) % 3]);
+                    var key = order.Compare(a, b) <= 0 ? (a, b) : (b, a);
                     if (!faces.TryGetValue(key, out var list)) { faces[key] = list = new List<Vector3>(); ends[key] = (p[e], p[(e + 1) % 3]); }
                     list.Add(n);
                 }

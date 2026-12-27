@@ -1998,6 +1998,7 @@ namespace Murk.Regolith.Content
         /// <summary>Log what a copied kit builds, so a placeholder that builds the wrong thing can be diagnosed from the log.</summary>
         private static void DescribeBuilds(Thing kit, string from)
         {
+#if REGOLITH_DEV
             try
             {
                 var names = new System.Collections.Generic.List<string>();
@@ -2014,6 +2015,7 @@ namespace Murk.Regolith.Content
             {
                 Plugin.Log.LogWarning($"[Regolith] Could not describe kit {from}: {e.Message}");
             }
+#endif
         }
 
         /// <summary>
@@ -2154,10 +2156,16 @@ namespace Murk.Regolith.Content
             }
         }
 
-        /// <summary>A grey-and-tinted copy of a whole texture (via a render texture, as source textures are usually unreadable).</summary>
+        /// <summary>The tinted copies already made: many pieces start from the same vanilla texture, and each copy is slow to make.</summary>
+        private static readonly System.Collections.Generic.Dictionary<(Texture, Color, float), Texture2D> TintedTextures =
+            new System.Collections.Generic.Dictionary<(Texture, Color, float), Texture2D>();
+
+        /// <summary>A grey-and-tinted copy of a whole texture (via a render texture, as source textures are usually unreadable).
+        /// The copy is shared by everything asking for the same texture, tint and contrast, so never write into it.</summary>
         private static Texture2D TintTexture(Texture source, Color tint, float contrast = 1f)
         {
-            var rt = RenderTexture.GetTemporary(source.width, source.height, 0, RenderTextureFormat.ARGB32);
+            if (TintedTextures.TryGetValue((source, tint, contrast), out var made) && made != null) return made;
+            var rt =RenderTexture.GetTemporary(source.width, source.height, 0, RenderTextureFormat.ARGB32);
             var previous = RenderTexture.active;
             try
             {
@@ -2175,6 +2183,7 @@ namespace Murk.Regolith.Content
                 copy.SetPixels(px);
                 copy.Apply(true);
                 copy.name = source.name + "_regolith";
+                TintedTextures[(source, tint, contrast)] = copy;
                 return copy;
             }
             finally

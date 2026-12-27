@@ -13,6 +13,8 @@ namespace Murk.Regolith.Content
     /// font (GasCore's symbol mask, so it is the same RBNoBold glyphs as every other gas) with digits as lowered subscripts.
     /// Acids, solutions and bleach are two-coloured, as the game splits Hydrochloric Acid and Polluted Water (see <see cref="Splits"/>).
     /// It reaches GasCore through reflection, so GasCore stays a soft dependency; if its icon code is not found, nothing changes.
+    /// It takes over GasCore's GetSprite for these gases, so GasCore's own badge is not drawn first only to be replaced (that cost
+    /// seconds at every start). If ours cannot be drawn, GasCore's runs as usual.
     /// </summary>
     internal static class GasIconArt
     {
@@ -62,7 +64,7 @@ namespace Murk.Regolith.Content
                     return;
                 }
 
-                Plugin.HarmonyInstance.Patch(getSprite, postfix: new HarmonyMethod(typeof(GasIconArt).GetMethod(nameof(Postfix), BindingFlags.Static | BindingFlags.NonPublic)));
+                Plugin.HarmonyInstance.Patch(getSprite, prefix: new HarmonyMethod(typeof(GasIconArt).GetMethod(nameof(Prefix), BindingFlags.Static | BindingFlags.NonPublic)));
                 Plugin.Log.LogInfo("[Regolith] Our gas icons are drawn by Regolith in the game's badge style (larger symbols).");
             }
             catch (Exception e)
@@ -83,12 +85,13 @@ namespace Murk.Regolith.Content
             return obj;
         }
 
-        private static void Postfix(object entry, object registry, ref Sprite __result)
+        /// <summary>False (GasCore's method is skipped) only when we have our own badge to give.</summary>
+        private static bool Prefix(object entry, object registry, ref Sprite __result)
         {
             try
             {
                 var key = Dig(entry, "Definition", "Identity", "Key") as string ?? Dig(entry, "Definition", "Key") as string;
-                if (key == null || !(key.StartsWith("regolith:", StringComparison.Ordinal) || Splits.ContainsKey(key))) return;
+                if (key == null || !(key.StartsWith("regolith:", StringComparison.Ordinal) || Splits.ContainsKey(key))) return true;
                 if (!Cache.TryGetValue(key, out var sprite))
                 {
                     string colourText = Dig(entry, "Definition", "Display", "Color") as string ?? "#808080";
@@ -98,11 +101,14 @@ namespace Murk.Regolith.Content
                     sprite = Draw(body, liquid, symbol, key);
                     Cache[key] = sprite;
                 }
-                if (sprite != null) __result = sprite;
+                if (sprite == null) return true;
+                __result = sprite;
+                return false;
             }
             catch (Exception e)
             {
                 Plugin.Debug("Gas icon art skipped: " + e.Message);
+                return true;
             }
         }
 

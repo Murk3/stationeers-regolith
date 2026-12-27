@@ -526,12 +526,6 @@ namespace Murk.Regolith.Content
         }
 
         /// <summary>
-        /// Diagnostic, VerboseMachineLogging only. The Recycler's window pane is untouched on our crusher (enabled, vanilla material) yet shows
-        /// none of the white haze it has on a Recycler. This adds a second copy of the pane 4 cm in front of the first, clear of our body.
-        /// If the copy shows haze, our body is hiding or overdrawing the vanilla pane where it sits; if neither does, the pane's own state on
-        /// our clone is at fault. Remove once the glass is understood.
-        /// </summary>
-        /// <summary>
         /// The window glass. On the Rock Crusher the Recycler's own pane object is there, enabled, on its own material (white, about a quarter
         /// opaque: the haze), and shows nothing; why is still not known. Objects this mod
         /// adds to a prefab with nothing but a mesh and a renderer do draw (the indicator lamps), so this makes the glass again that way: a new
@@ -1056,6 +1050,7 @@ namespace Murk.Regolith.Content
         /// when something invisible blocks the player or a chute: a donor's solid colliders on its children are not switched off by SetCollision.</summary>
         public static void DescribeColliders(Structure st)
         {
+#if REGOLITH_DEV
             try
             {
                 if (st == null) return;
@@ -1074,6 +1069,7 @@ namespace Murk.Regolith.Content
                 Plugin.Log.LogInfo($"[Regolith] Colliders of {st.PrefabName}: {string.Join(" | ", st.GetComponentsInChildren<Collider>(true).Select(One))}.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Colliders of {st?.PrefabName} not listed: {e.GetType().Name}: {e.Message}"); }
+#endif
         }
 
         /// <summary>
@@ -1811,6 +1807,7 @@ namespace Murk.Regolith.Content
                 open.BlockAir = false; glazed.BlockAir = true;
                 pane.SetActive(false);
                 st.BuildStates = framed != null ? new List<BuildState> { open, framed, glazed } : new List<BuildState> { open, glazed };
+#if REGOLITH_DEV
                 try
                 {
                     // Diagnostic (a thrown item still could not pass an unglazed window): every collider left on the prefab and what each state switches on.
@@ -1818,6 +1815,7 @@ namespace Murk.Regolith.Content
                     Plugin.Log.LogInfo($"[Regolith] Window colliders on {st.PrefabName} ({all.Count}): {string.Join("; ", all)}. State 0 colliders {open.Colliders.Count}, state 1 colliders {glazed.Colliders.Count}.");
                 }
                 catch (Exception) { }
+#endif
                 Plugin.Log.LogInfo($"[Regolith] Glazed state: {st.PrefabName} now has {st.BuildStates.Count} build states; the last needs {sheets} x {(glass != null ? glass.PrefabName : glassItem + " (NOT FOUND)")}; pane {WindowPane.size:0.00} at {WindowPane.centre:0.00}, material {(glassMaterial != null ? glassMaterial.name : "none")}, pattern {density:0.00} repeats per metre ({densityFrom}); open state: four frame colliders round a {WindowClear.x:0.00} x {WindowClear.y:0.00} opening, air not blocked; glazed: + the pane's collider, air blocked.");
             }
             catch (Exception e) { Plugin.Log.LogWarning($"[Regolith] Glazed state for {st?.PrefabName} not added: {e.GetType().Name}: {e.Message}"); }
