@@ -14,6 +14,9 @@ names = dict(re.findall(r'<Key>(Item[^<]+)</Key>\s*<Value>([^<]*)</Value>', s))
 def short(k): return k.replace('ItemKitRegolith', 'K:').replace('ItemRegolith', 'R:')
 def full(k): return ('ItemKitRegolith' if k[0] == 'K' else 'ItemRegolith') + k[2:]
 have = {short(k): v for k, v in names.items()}
+# The old one-per-size Block kits are not traded: every size is built from the one Block kit, and any of these that turns up is
+# changed into ordinary Block kits (Patches/LegacyBlockKits.cs). They stay as items so that old saves load.
+have = {k: v for k, v in have.items() if not re.match(r'K:(Concrete|Marscrete)Block\d+x\d+$', k)}
 
 G = []   # (heading, explanation, [(sell, 'key key key')])
 def grp(t, why, rows): G.append((t, why, rows))
@@ -58,9 +61,7 @@ grp('11. Titanium parts', 'Ingots used times the ingot price, plus about 10%. Ha
  (1150,'K:TitaniumDynamicMKIILiquidCanister K:TitaniumDynamicGasTankAdvanced')])
 grp('12. Concrete and plaster building parts', 'Cheap materials. Near the vanilla wall kit (1.5) and frames (3), rising with size.', [
  (3,'K:PlasterCladding'),(4,'K:ConcreteSlab K:MarscreteSlab'),(5,'K:PlasterCladdingWindow K:ConcreteSlabFastSet K:ConcreteRamp K:MarscreteRamp K:ConcreteBlock K:MarscreteBlock'),
- (6,'K:ConcreteWindow K:MarscreteWindow K:FlameRetardantCladding'),(7,'K:ConcreteWindowFastSet'),
- (8,'K:ConcreteBlock1x2 K:MarscreteBlock1x2'),(12,'K:ConcreteBlock1x3 K:MarscreteBlock1x3'),(16,'K:ConcreteBlock1x4 K:MarscreteBlock1x4 K:ConcreteBlock2x2 K:MarscreteBlock2x2'),
- (20,'K:ConcreteBlock1x5 K:MarscreteBlock1x5'),(32,'K:ConcreteBlock2x4 K:MarscreteBlock2x4'),(36,'K:ConcreteBlock3x3 K:MarscreteBlock3x3'),(40,'K:ConcreteBlock1x10 K:MarscreteBlock1x10 K:ConcreteBlock2x5 K:MarscreteBlock2x5')])
+ (6,'K:ConcreteWindow K:MarscreteWindow K:FlameRetardantCladding'),(7,'K:ConcreteWindowFastSet')])
 grp('13. Tools and fittings', 'Against vanilla hand tools (6 to 15) and the fire extinguisher (200).', [
  (10,'R:MouldSlab R:MouldRamp R:MouldBlock'),(15,'R:MouldWindow'),(40,'R:BusBar'),(100,'R:DryPowderExtinguisher')])
 grp('14. Machine kits: simple', 'Against the vanilla Autolathe kit box (100) and appliances (25 to 75).', [
