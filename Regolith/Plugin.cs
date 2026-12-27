@@ -7,7 +7,7 @@ using Murk.Regolith.Profiles;
 
 namespace Murk.Regolith
 {
-    [BepInPlugin(Guid, "Regolith", "0.1.35")]
+    [BepInPlugin(Guid, "Regolith", "0.1.36")]
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "com.murk.regolith";

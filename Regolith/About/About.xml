@@ -2,7 +2,7 @@
 <ModMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Name>Regolith</Name>
   <Author>Murk</Author>
-  <Version>0.1.35</Version>
+  <Version>0.1.36</Version>
   <Description>[h1]Live off the land with real chemistry[/h1]
 [list]
 [*]Extract regolith, rock and ice from the ground as you dig. 
@@ -78,28 +78,10 @@ Your save should still load without the mod, but everything from the mod will be
 [*]Uninstall, load the save and check it over [b]before you save[/b]. Once it saves (autosave included), reinstalling won't bring anything back.
 [/olist]
 [i]Requires Gascore plus supporting packs (GC is used to support the additional gasses, liquids and ices and also to avoid reimplementing any of the gasses it adds but Regolith turns off GC vein spawning by default since it renders many of the realistic production chains in Regolith pointless)[/i]</Description>
-  <ChangeLog>0.1.35, everything since 0.1.34.
+  <ChangeLog>0.1.36, everything since 0.1.35.
 
-[b]Fix for the 18 December game update[/b]
-- The game changed how mods read the surrounding air, which broke kilns, precast, drying, ozone, the CO2 scrubber rack, the oxygen candle, heat effects on loose items and more, and filled the log with errors.
-- The mod now works with both the old and the new version of the game.
-
-[b]Centrifuge[/b]
-- Stone, sand, chemicals, ingots, sponge iron, Soil Cans and all our other items now pass straight through to the output. This goes for the Combustion Centrifuge too. Before, they destroyed most of these, and a Soil Can stayed stuck in the input.
-
-[b]Stationpedia[/b]
-- The pedia said aluminium and sodium could not be made on Titan, Mimas, Antarctica and Vulcan, because it treated the flux (cryolite, calcium chloride) as required. They run without it at 40% speed, and the pedia now shows the route and says so.
-
-[b]Basic Kiln[/b]
-- The brick base had no collision of its own, so small items could fall inside it and roll underneath, and the analyser tablet only read the kiln when aimed at the upper half. The base is now solid.
-
-[b]Machine reliability[/b]
-- Kilns could log "Collection was modified" errors when items went in or out, or when read by the tooltip or a circuit, while the chemistry was running.
-- Belt Filter, Crystalliser, Leach Tank, Paddle Dryer, Precipitation Tank and Precast Plant could lose a little of what they made while a stack was being sent out.
-- Rock Crusher, Trommel and Spoil Tip readings by circuits are made safe in the same way.
-
-[b]Multiplayer[/b]
-- 0.1.34 reported itself as 0.1.33 to the join check. Fixed: host and client versions are compared correctly.
+[b]Loading time[/b]
+- Load time optimisations: the game starts faster with the mod installed. Placement previews, building textures and gas icons are prepared with less work, and look the same as before.
 </ChangeLog>
   <WorkshopHandle>3849313987</WorkshopHandle>
   <IsBetaProgramMod>false</IsBetaProgramMod>
