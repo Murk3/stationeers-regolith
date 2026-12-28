@@ -151,7 +151,7 @@ namespace Murk.Regolith.Content
 
         private static bool HasOtherLiquid(Atmosphere a) => a.TotalMolesLiquids.ToDouble() - a.GasMixture.Water.Quantity.ToDouble() > 1e-9;
 
-        public static Analysis Read(Atmosphere a)
+        public static Analysis Read(Atmosphere a, bool storesAluminium = false)
         {
             var r = new Analysis();
             if (a == null) return r;
@@ -187,7 +187,7 @@ namespace Murk.Regolith.Content
             Add(Harm.Carbonate, carbonate * mmol);
             Add(Harm.Chlorine, chlorine * Cl2 * mmol);
             Add(Harm.Lithium, lithium * Li * mmol);
-            Add(Harm.Aluminium, aluminium * Al * mmol);
+            if (!storesAluminium) Add(Harm.Aluminium, aluminium * Al * mmol);
             Add(Harm.Iodide, iodide * I * mmol);
             Add(Harm.Iodate, iodate * I * mmol);
             Add(Harm.Perchlorate, perchlorate * ClO4 * mmol);

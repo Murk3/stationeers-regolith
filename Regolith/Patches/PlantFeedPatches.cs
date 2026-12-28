@@ -32,6 +32,8 @@ namespace Murk.Regolith.Patches
             [JsonProperty("growth")] public double GrowthSum;   // seconds weighted by the harm's growth factor
             [JsonProperty("time")] public double Time;
             [JsonProperty("owed")] public double Owed;          // water drunk whose salt has not been taken yet, moles
+            [JsonProperty("al")] public double Aluminium;       // grams a hydrangea has taken up since it last flowered
+            [JsonIgnore] public double Strain;                  // litres of water waiting to be stripped of aluminium
             [JsonIgnore] public double Feed, Growth = 1.0;      // now
         }
 
@@ -52,6 +54,19 @@ namespace Murk.Regolith.Patches
             }
         }
 
+        /// <summary>Grams of aluminium this plant has taken up, counting afresh from here. The Gardens mod colours a hydrangea by it.</summary>
+        public static double TakeAluminium(Plant p)
+        {
+            var s = Find(p);
+            if (s == null) return 0;
+            lock (s)
+            {
+                double grams = s.Aluminium;
+                s.Aluminium = 0;
+                return grams;
+            }
+        }
+
         public static Dictionary<long, State> Snapshot() { lock (States) return States.Where(kv => Thing.Find<Plant>(kv.Key) != null).ToDictionary(kv => kv.Key, kv => kv.Value); }
 
         public static void Restore(Dictionary<long, State> saved)
@@ -67,6 +82,9 @@ namespace Murk.Regolith.Patches
         public static bool DrinksWater(Plant p) => p != null && !p.AddsToWater && p.lifeRequirements?.Data?.LiquidPerTick != null && p.lifeRequirements.Data.LiquidPerTick.Type == Chemistry.GasType.Water;
 
         public static Atmosphere WaterOf(Plant p) => p != null && p.IsPlanted ? p.ParentTray?.WaterAtmosphere : null;
+
+        // a hydrangea takes aluminium up and stores it in its leaves and flowers (it is what turns them blue), so it does it no harm
+        private static bool StoresAluminium(Plant p) => p.PrefabName == "ItemGardenHydrangea";   // from the Gardens mod
 
         private static readonly Func<Plant, float> SolidBoost = AccessTools.MethodDelegate<Func<Plant, float>>(AccessTools.PropertyGetter(typeof(Plant), "FertilizerBoost"));
 
@@ -112,6 +130,41 @@ namespace Murk.Regolith.Patches
             }
         }
 
+        private const double StripLitresPerMinute = 2.0;   // water a hydrangea clears of aluminium, far more than it drinks
+        private const double StripStep = 0.5;              // litres saved up before taking, so the amounts are not vanishingly small
+        private const double GramsPerMoleAluminium = 26.982, LitresPerMoleWater = 0.018;
+
+        /// <summary>
+        /// Atmosphere tick: a hydrangea takes the aluminium out of 2 L of its water a minute, at the strength the water has. The
+        /// salt goes into the plant with it, and the solution's water goes back to the tray.
+        /// </summary>
+        private static void Strip(Plant plant, Atmosphere a, State s)
+        {
+            lock (a)
+            lock (s)
+            {
+                s.Strain += StripLitresPerMinute / 60.0 * GameManager.GameTickSpeedSeconds;
+                if (s.Strain < StripStep) return;
+                double litres = WaterChemistry.WaterMoles(a) * LitresPerMoleWater;
+                double share = litres > 0.01 ? Math.Min(1.0, s.Strain / litres) : 0;
+                s.Strain = 0;
+                if (share <= 0 || a.TotalMolesLiquids.ToDouble() - a.GasMixture.Water.Quantity.ToDouble() <= 1e-9) return;
+                foreach (var solute in WaterChemistry.Solutes)
+                {
+                    if (!(solute.Aluminium > 0)) continue;
+                    double moles = WaterChemistry.Moles(a, solute);
+                    if (!(moles > 0)) continue;
+                    var kelvin = a.Temperature;
+                    float taken = GasCoreGas.Remove(a, solute.Key, (float)(moles * share));
+                    if (taken <= 0f) continue;
+                    s.Aluminium += taken * solute.Aluminium * GramsPerMoleAluminium;
+                    if (solute.Water <= 0) continue;
+                    var back = new MoleQuantity(taken * solute.Water);
+                    a.GasMixture.Add(new Mole(Chemistry.GasType.Water, back, IdealGas.Energy(kelvin, Mole.SpecificHeat(Chemistry.GasType.Water), back)));
+                }
+            }
+        }
+
         /// <summary>Atmosphere tick: what the water is doing to the plant now.</summary>
         public static void Look(Plant plant)
         {
@@ -123,9 +176,10 @@ namespace Murk.Regolith.Patches
                 return;
             }
             WaterChemistry.Analysis found;
-            lock (a) found = WaterChemistry.Read(a);
+            lock (a) found = WaterChemistry.Read(a, StoresAluminium(plant));
             var s = For(plant);   // every planted plant is counted from the start: the harvest goes by averages over its life
             lock (s) { s.Feed = found.Feed; s.Growth = found.Growth; }
+            if (StoresAluminium(plant)) Strip(plant, a, s);
             if (found.Growth < 0.5)
                 plant.DamageState.Damage(ChangeDamageType.Increment, (float)(DryDamagePerTick * (0.5 - found.Growth) / 0.5), DamageUpdateType.Toxic);
         }
@@ -178,7 +232,7 @@ namespace Murk.Regolith.Patches
             if (!DrinksWater(plant) || plant.IsDead) return null;
             var a = WaterOf(plant);
             if (a == null) return null;
-            var found = WaterChemistry.Read(a);
+            var found = WaterChemistry.Read(a, StoresAluminium(plant));
             bool anyFeed = found.N > 0.05 || found.P > 0.05 || found.K > 0.05;
             if (!anyFeed && found.Harms.Count == 0) return null;
             var sb = new StringBuilder();
