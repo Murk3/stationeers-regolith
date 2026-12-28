@@ -9,8 +9,8 @@ using UnityEngine;
 namespace Murk.Regolith.Patches
 {
     /// <summary>
-    /// Every foundation size is now built from the one Block kit, chosen with the mouse wheel. The old one-per-size kits are no longer cast; any left in a save (or taken from the
-    /// creative menu) turns into the same number of Block kits, one per cell. Host side; each old kit sees to itself, so nothing searches for them.
+    /// Every foundation size is now built from the one Block kit, chosen with the mouse wheel. The old one-per-size kits are no longer cast or listed; any left in a
+    /// save turns into the same number of Block kits, one per cell. Host side; each old kit sees to itself, so nothing searches for them.
     /// </summary>
     internal static class LegacyBlockKits
     {

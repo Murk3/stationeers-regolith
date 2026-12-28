@@ -1493,6 +1493,7 @@ namespace Murk.Regolith.Content
                     if (piece == null || sizeKit == null) continue;
                     sizeKit.Constructables = new System.Collections.Generic.List<Structure> { piece };
                     sizeKit.HideInStationpedia = true;
+                    sizeKit.gameObject.tag = "NotSpawnable";   // out of the creative spawn menu too; the prefab is still registered, so saves load it
                     biggerFoundations[marscreteSize].Add((piece, across * along));
                     ItemArt.ApplyKit(sizeKit, ItemArt.FindPalette(sources)); // its own model: blocks laid out as the foundation it builds (make_kits.py block_kit). Every size used to wear the 1x1 kit's.
                 }

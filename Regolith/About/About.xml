@@ -49,7 +49,7 @@ Acids and bases react, and liquids take up gases. Mix them in a pipe, tank, cani
 
 Solids that form in a pipe or tank will create scale which will reduce the volume (thus increasing pressure) until redissolved with water (acid also attacks base and carbonate scale), the pipe is dismantled or it bursts. If it bursts, some of the salt scale will be expelled into the surrounding environment... possibly at speed.
 
-You can convert O2 to Ozone with UV light. Ozone decomposes at a rate that is based on heat. The reaction is exothermic so tends towards a self accelerating rate, as in real life. Above certain concentrations you should expect it to detonate spontaneously. As in real life, it's also toxic to breathe in, so that's nice too. 
+You can convert O2 to Ozone with UV light. Ozone decomposes at a rate that is based on heat. The reaction is exothermic so tends towards a self accelerating rate, as in real life. Above certain concentrations expect a spark, or heat, to detonate it. As in real life, it's also toxic to breathe in, so that's nice too. 
 
 Hypergolic mixes are implemented - ozone also spontaneously ignites on contact with alcohol, hydrazine and ammonia so handle with care. Hydrogen peroxide and hydrazine is also hypergolic.
 
@@ -84,8 +84,12 @@ Your save should still load without the mod, but everything from the mod will be
 - Ozone in a pipe no longer stops the vents and pumps on it. This showed on worlds with ozone in the air, where a vent drawing it in stopped working.
 - The Stationpedia no longer throws an error and stops partway when it is rebuilt, for example when Beef's Longer Orbital Periods changes the time scale.
 
+[b]Ozone[/b]
+- Ozone no longer explodes by itself when cold, so it can be piped and stored. A spark, or 105 C and above, still sets it off at 12 kPa of ozone or more.
+- An ozone explosion now shows flames: in open air, and at a vent or burst letting gas out of an exploding pipe.
+
 [b]Trading[/b]
-- The Metals Trader no longer buys or sells the 18 old single-size foundation Block kits: every size is built from the one Block kit. Old saves still load.
+- The 18 old single-size foundation Block kits are gone from the Metals Trader and the creative spawn menu: every size is built from the one Block kit. Old saves still load.
 </ChangeLog>
   <WorkshopHandle>3849313987</WorkshopHandle>
   <IsBetaProgramMod>false</IsBetaProgramMod>

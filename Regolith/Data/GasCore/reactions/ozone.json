@@ -488,48 +488,6 @@
       }
     },
     {
-      "id": "regolith:ozone_detonation",
-      "ownerGas": "stationeers:ozone",
-      "priority": 1000,
-      "trigger": "AutoIgnition",
-      "inputs": [
-        {
-          "gas": "stationeers:ozone",
-          "moles": 2,
-          "role": "Reactant"
-        }
-      ],
-      "outputs": [
-        {
-          "gas": "stationeers:oxygen",
-          "moles": 3,
-          "kind": "Product"
-        }
-      ],
-      "energyJPerReactionMole": 285340,
-      "thermalEfficiency": 1,
-      "constraints": {
-        "minimumTemperatureK": null,
-        "minimumTotalPressurePa": null,
-        "partialPressures": [
-          {
-            "gas": "stationeers:ozone",
-            "minimumPa": 40500
-          }
-        ]
-      },
-      "autoIgnition": {
-        "temperatureK": 0,
-        "minimumTotalPressurePa": null,
-        "partialPressures": [
-          {
-            "gas": "stationeers:ozone",
-            "minimumPa": 40500
-          }
-        ]
-      }
-    },
-    {
       "id": "regolith:liquid_ozone_explosion",
       "ownerGas": "stationeers:liquid_ozone",
       "priority": 1000,

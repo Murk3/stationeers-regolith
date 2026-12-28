@@ -1,4 +1,5 @@
 using System;
+using System.Runtime.CompilerServices;
 using Assets.Scripts;
 using Assets.Scripts.Atmospherics;
 using Assets.Scripts.Objects;
@@ -82,6 +83,101 @@ namespace Murk.Regolith.Patches
             if (!GameManager.RunSimulation) return;
             try { Ozone.Decay(__instance, AtmosphericsManager.Instance.TickSpeedSeconds); }
             catch (Exception e) { Plugin.Debug("Ozone decay failed: " + e.Message); }
+        }
+    }
+
+    /// <summary>
+    /// Flames for an ozone explosion. The game sizes a flame by the fuel burned in a cell of open air, and ozone breaking down burns none, so nothing showed. The ozone that goes
+    /// is counted the way burned fuel is (a tenth of the moles, at most 1), and a vent or burst that lets gas out of a pipe while it is exploding lights the cell it lets into.
+    /// A lit cell behaves as a burning one does: it sparks its neighbours and can set light to what is there.
+    /// </summary>
+    internal static class OzoneFlames
+    {
+        // pipes whose ozone exploded in their last combustion step, and the flame size
+        private static readonly ConditionalWeakTable<Atmosphere, StrongBox<float>> Blasting = new ConditionalWeakTable<Atmosphere, StrongBox<float>>();
+
+        private static float Moles(Atmosphere a) => a.GasMixture.Ozone.Quantity.ToFloat() + a.GasMixture.LiquidOzone.Quantity.ToFloat();
+
+        public static float Before(Atmosphere a)
+        {
+            Blasting.Remove(a);
+            return Moles(a);
+        }
+
+        public static void After(Atmosphere a, float before)
+        {
+            if (before <= 0f || !a.Inflamed || a.FuelBurnedRatio > 0f) return;   // nothing burned, or a fuel fire that has its own flame
+            float gone = before - Moles(a);
+            if (gone <= 0.001f) return;
+            float size = Mathf.Clamp01(gone / 10f);
+            a.FuelBurnedRatio = size;
+            if (a.Mode == AtmosphereHelper.AtmosphereMode.Network) Blasting.Add(a, new StrongBox<float>(size));
+        }
+
+        /// <summary>Gas has just gone from a pipe into a cell of open air.</summary>
+        public static void Vented(Atmosphere pipe, Atmosphere cell)
+        {
+            if (pipe == null || cell == null || cell.Mode != AtmosphereHelper.AtmosphereMode.World) return;
+            if (!pipe.Inflamed || !Blasting.TryGetValue(pipe, out var size)) return;
+            cell.Inflamed = true;
+            cell.FuelBurnedRatio = Mathf.Max(cell.FuelBurnedRatio, size.Value);
+        }
+    }
+
+    [HarmonyPatch(typeof(Atmosphere), nameof(Atmosphere.TryCombust))]
+    internal static class OzoneFlamePatch
+    {
+        [HarmonyPriority(Priority.First)]   // ahead of GasCore's prefix, which runs the explosion
+        private static void Prefix(Atmosphere __instance, out float __state) => __state = OzoneFlames.Before(__instance);
+
+        private static void Postfix(Atmosphere __instance, float __state) => OzoneFlames.After(__instance, __state);
+    }
+
+    // The ways gas leaves a pipe for open air: passive vents and burst pipes mix or equalise; the powered vents push it in.
+    [HarmonyPatch(typeof(AtmosphereHelper), nameof(AtmosphereHelper.Mix))]
+    internal static class OzoneFlameMixPatch
+    {
+        private static void Postfix(Atmosphere inputAtmos, Atmosphere outputAtmos)
+        {
+            OzoneFlames.Vented(inputAtmos, outputAtmos);
+            OzoneFlames.Vented(outputAtmos, inputAtmos);
+        }
+    }
+
+    [HarmonyPatch(typeof(AtmosphereHelper), nameof(AtmosphereHelper.MoveToEqualizeBidirectional))]
+    internal static class OzoneFlameEqualisePatch
+    {
+        private static void Postfix(Atmosphere inputAtmos, Atmosphere outputAtmos)
+        {
+            OzoneFlames.Vented(inputAtmos, outputAtmos);
+            OzoneFlames.Vented(outputAtmos, inputAtmos);
+        }
+    }
+
+    [HarmonyPatch(typeof(ActiveVent), "PumpGasToWorld")]
+    internal static class OzoneFlameActiveVentPatch
+    {
+        private static void Postfix(Atmosphere worldAtmosphere, Atmosphere pipeAtmosphere, PressurekPa __result)
+        {
+            if (__result > PressurekPa.Zero) OzoneFlames.Vented(pipeAtmosphere, worldAtmosphere);
+        }
+    }
+
+    [HarmonyPatch(typeof(PoweredVent), "PumpGasToWorld")]
+    internal static class OzoneFlamePoweredVentPatch
+    {
+        private static void Postfix(Atmosphere worldAtmosphere, Atmosphere targetAtmosphere, PressurekPa __result)
+        {
+            if (__result > PressurekPa.Zero) OzoneFlames.Vented(targetAtmosphere, worldAtmosphere);
+        }
+    }
+
+    [HarmonyPatch(typeof(MultiGridAtmospherics), nameof(MultiGridAtmospherics.PumpGasToWorld))]
+    internal static class OzoneFlameLargeVentPatch
+    {
+        private static void Postfix(Atmosphere worldAtmosphere, Atmosphere targetAtmosphere, PressurekPa __result)
+        {
+            if (__result > PressurekPa.Zero) OzoneFlames.Vented(targetAtmosphere, worldAtmosphere);
         }
     }
 
