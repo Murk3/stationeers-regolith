@@ -1086,7 +1086,8 @@ namespace Murk.Regolith.Patches
         private static void Postfix(FurnaceBase __instance, Assets.Scripts.Objects.Motherboards.LogicType logicType, ref bool __result)
         {
             if (__result || !Kiln.Is(__instance)) return;
-            __result = KilnLogic.TryRead(__instance, logicType, out _);
+            try { __result = KilnLogic.TryRead(__instance, logicType, out _); }
+            catch (System.Exception e) { RegolithLogic.ReadFailed(__instance, logicType, e); }
         }
     }
 

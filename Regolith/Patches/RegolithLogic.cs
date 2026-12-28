@@ -81,7 +81,8 @@ namespace Murk.Regolith.Patches
             if (type == LogicType.Open)
             {
                 if (SpoilTip.Is(thing)) { value = SpoilTip.For(thing).Tripped ? 0 : 1; return true; }
-                if (Emptiable(thing)) { value = RegolithPurge.IsOpen(thing) || (LeverStays(thing) && thing.IsOpen) ? 1 : 0; return true; }
+                // InteractOpen: a prefab has no lever yet (the Stationpedia asks prefabs), and IsOpen throws on one
+                if (Emptiable(thing)) { value = RegolithPurge.IsOpen(thing) || (LeverStays(thing) && thing.InteractOpen != null && thing.IsOpen) ? 1 : 0; return true; }
             }
 
             // Vanilla logic notes (checked against the game's code): ImportQuantity and ExportQuantity are DEPRECATED there; the donor bodies report cumulative
@@ -228,7 +229,18 @@ namespace Murk.Regolith.Patches
         {
             if (logicType == LogicType.Output && __instance is Thing tr && Trommel.Is(tr)) { __result = false; return; } // the Trommel routes by item, not by the Sorter's output selector
             if (__result || !Ours(__instance)) return;
-            __result = TryRead(__instance, logicType, out _);
+            try { __result = TryRead(__instance, logicType, out _); }
+            catch (Exception e) { ReadFailed(__instance as Thing, logicType, e); }
+        }
+
+        private static bool _readFailureLogged;
+
+        /// <summary>A "can this be read" check must never throw: the Stationpedia asks every prefab, and one error stops its whole rebuild.</summary>
+        internal static void ReadFailed(Thing thing, LogicType logicType, Exception e)
+        {
+            if (_readFailureLogged) return;
+            _readFailureLogged = true;
+            Plugin.Log.LogWarning($"[Regolith] Logic readout check failed for {thing?.PrefabName} {logicType} (further ones not logged): {e}");
         }
 
         private static void GetPostfix(object __instance, LogicType logicType, ref double __result)

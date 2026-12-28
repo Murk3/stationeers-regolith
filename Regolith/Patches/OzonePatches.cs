@@ -68,8 +68,9 @@ namespace Murk.Regolith.Patches
             {
                 a.GasMixture.Ozone.Remove(new MoleQuantity(gone));
                 a.GasMixture.Oxygen.Add(new MoleQuantity(gone * 1.5f), new MoleEnergy(gone * 1.5f * Gases.HeatPerMole(Oxygen) * kelvin));
+                // Added directly, not queued as an atmospheric event: a queued event marks the atmosphere as awaiting, and vents and pumps skip an awaiting pipe network.
+                a.GasMixture.AddEnergy(new MoleEnergy(gone * DecayJoulesPerMole));
             }
-            AtmosphericEventInstance.CreateAddEnergy(a, new MoleEnergy(gone * DecayJoulesPerMole), spark: false);
         }
     }
 
