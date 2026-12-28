@@ -680,6 +680,7 @@ Waiting for water in the pipe.</Value></Record>
 		<Record><Key>RegolithDoserRunDry</Key><Value>
 Out of salt</Value></Record>
 		<Record><Key>RegolithPlantFeed</Key><Value>Feed in the water: {0:0} % of full (N {1:0}, P {2:0.#}, K {3:0} mg/L; full is 105, 15.5, 117.5)</Value></Record>
+		<Record><Key>RegolithPlantWantsSalt</Key><Value>Wants salty water: {0:0} mmol/L (full speed from {1:0}); growth {2:0} %</Value></Record>
 		<Record><Key>RegolithPlantHarm</Key><Value>Water harms this plant: {0}, {1:0.##} {3} (harm starts at {2:0.##}); growth {4:0} %</Value></Record>
 		<Record><Key>RegolithWaterSalt</Key><Value>too much dissolved salt</Value></Record>
 		<Record><Key>RegolithWaterAmmonium</Key><Value>too much ammonium</Value></Record>

@@ -35,6 +35,7 @@ namespace Murk.Regolith.Patches
             [JsonProperty("al")] public double Aluminium;       // grams a hydrangea has taken up since it last flowered
             [JsonIgnore] public double Strain;                  // litres of water waiting to be stripped of aluminium
             [JsonIgnore] public double Feed, Growth = 1.0;      // now
+            [JsonIgnore] public double Pace = 1.0;              // how fast it grows for want of the salt it likes
         }
 
         private static readonly Dictionary<long, State> States = new Dictionary<long, State>();
@@ -86,6 +87,19 @@ namespace Murk.Regolith.Patches
         // a hydrangea takes aluminium up and stores it in its leaves and flowers (it is what turns them blue), so it does it no harm
         private static bool StoresAluminium(Plant p) => p.PrefabName == "ItemGardenHydrangea";   // from the Gardens mod
 
+        // samphire (also from Gardens) is a salt-marsh plant: it takes up sodium and chloride, stands far saltier water and grows slowly in fresh
+        private static bool LovesSalt(Plant p) => p.PrefabName == "ItemGardenSamphire";
+        private const double SaltStood = 1000, SaltWanted = 200, FreshPace = 1.0 / 3.0;   // mmol of ions per litre
+        private static readonly HashSet<string> SeaSalts = new HashSet<string>
+        {
+            "regolith:sodium_chloride_solution", "regolith:sodium_sulphate_solution", "regolith:calcium_chloride_solution",
+            "regolith:magnesium_chloride_solution", "regolith:potassium_chloride_solution",
+        };
+
+        private static WaterChemistry.Analysis ReadFor(Plant p, Atmosphere a) => WaterChemistry.Read(a, StoresAluminium(p), LovesSalt(p) ? SaltStood : 0);
+
+        private static double PaceIn(double salt) => FreshPace + (1 - FreshPace) * Math.Min(1.0, salt / SaltWanted);
+
         private static readonly Func<Plant, float> SolidBoost = AccessTools.MethodDelegate<Func<Plant, float>>(AccessTools.PropertyGetter(typeof(Plant), "FertilizerBoost"));
 
         /// <summary>What to multiply the game's growth efficiency by: the harm, and as much of the feed's boost as goes beyond solid fertiliser's.</summary>
@@ -93,12 +107,12 @@ namespace Murk.Regolith.Patches
         {
             var s = Find(p);
             if (s == null) return 1f;
-            double feed, growth;
-            lock (s) { feed = s.Feed; growth = s.Growth; }
-            if (feed <= 0 && growth >= 1) return 1f;
+            double feed, growth, pace;
+            lock (s) { feed = s.Feed; growth = s.Growth; pace = s.Pace; }
+            if (feed <= 0 && growth >= 1 && pace >= 1) return 1f;
             double solid = SolidBoost(p);
             if (!(solid > 0)) solid = 1;
-            return (float)(Math.Max(solid, 1.0 + GrowthBonus * feed) / solid * growth);
+            return (float)(Math.Max(solid, 1.0 + GrowthBonus * feed) / solid * growth * pace);
         }
 
         /// <summary>Atmosphere tick: after a drink, take the matching share of each nutrient salt; the salt's own water goes back to the tray.</summary>
@@ -138,7 +152,7 @@ namespace Murk.Regolith.Patches
         /// Atmosphere tick: a hydrangea takes the aluminium out of 2 L of its water a minute, at the strength the water has. The
         /// salt goes into the plant with it, and the solution's water goes back to the tray.
         /// </summary>
-        private static void Strip(Plant plant, Atmosphere a, State s)
+        private static void Strip(Atmosphere a, State s, Func<WaterChemistry.Solute, bool> takes)
         {
             lock (a)
             lock (s)
@@ -151,7 +165,7 @@ namespace Murk.Regolith.Patches
                 if (share <= 0 || a.TotalMolesLiquids.ToDouble() - a.GasMixture.Water.Quantity.ToDouble() <= 1e-9) return;
                 foreach (var solute in WaterChemistry.Solutes)
                 {
-                    if (!(solute.Aluminium > 0)) continue;
+                    if (!takes(solute)) continue;
                     double moles = WaterChemistry.Moles(a, solute);
                     if (!(moles > 0)) continue;
                     var kelvin = a.Temperature;
@@ -172,14 +186,15 @@ namespace Murk.Regolith.Patches
             if (a == null)
             {
                 var old = Find(plant);
-                if (old != null) lock (old) { old.Feed = 0; old.Growth = 1; }
+                if (old != null) lock (old) { old.Feed = 0; old.Growth = 1; old.Pace = 1; }
                 return;
             }
             WaterChemistry.Analysis found;
-            lock (a) found = WaterChemistry.Read(a, StoresAluminium(plant));
+            lock (a) found = ReadFor(plant, a);
             var s = For(plant);   // every planted plant is counted from the start: the harvest goes by averages over its life
-            lock (s) { s.Feed = found.Feed; s.Growth = found.Growth; }
-            if (StoresAluminium(plant)) Strip(plant, a, s);
+            lock (s) { s.Feed = found.Feed; s.Growth = found.Growth; s.Pace = LovesSalt(plant) ? PaceIn(found.Salt) : 1; }
+            if (StoresAluminium(plant)) Strip(a, s, x => x.Aluminium > 0);
+            else if (LovesSalt(plant)) Strip(a, s, x => x.Key != null && SeaSalts.Contains(x.Key));
             if (found.Growth < 0.5)
                 plant.DamageState.Damage(ChangeDamageType.Increment, (float)(DryDamagePerTick * (0.5 - found.Growth) / 0.5), DamageUpdateType.Toxic);
         }
@@ -232,16 +247,22 @@ namespace Murk.Regolith.Patches
             if (!DrinksWater(plant) || plant.IsDead) return null;
             var a = WaterOf(plant);
             if (a == null) return null;
-            var found = WaterChemistry.Read(a, StoresAluminium(plant));
+            var found = ReadFor(plant, a);
             bool anyFeed = found.N > 0.05 || found.P > 0.05 || found.K > 0.05;
-            if (!anyFeed && found.Harms.Count == 0) return null;
+            bool slow = LovesSalt(plant) && PaceIn(found.Salt) < 0.999;
+            if (!anyFeed && !slow && found.Harms.Count == 0) return null;
             var sb = new StringBuilder();
             if (anyFeed) sb.Append(Loc.T("RegolithPlantFeed", "Feed in the water: {0:0} % of full (N {1:0}, P {2:0.#}, K {3:0} mg/L; full is 105, 15.5, 117.5)", found.Feed * 100, found.N, found.P, found.K));
+            if (slow)
+            {
+                if (sb.Length > 0) sb.Append('\n');
+                sb.Append(Loc.T("RegolithPlantWantsSalt", "Wants salty water: {0:0} mmol/L (full speed from {1:0}); growth {2:0} %", found.Salt, SaltWanted, PaceIn(found.Salt) * 100));
+            }
             foreach (var h in found.Harms)
             {
                 if (sb.Length > 0) sb.Append('\n');
                 string unit = WaterChemistry.InMillimoles(h.Harm) ? "mmol/L" : "mg/L";
-                sb.Append(Loc.T("RegolithPlantHarm", "Water harms this plant: {0}, {1:0.##} {3} (harm starts at {2:0.##}); growth {4:0} %", Name(h.Harm), h.Value, WaterChemistry.Limits(h.Harm).Start, unit, h.Growth * 100));
+                sb.Append(Loc.T("RegolithPlantHarm", "Water harms this plant: {0}, {1:0.##} {3} (harm starts at {2:0.##}); growth {4:0} %", Name(h.Harm), h.Value, h.Harm == WaterChemistry.Harm.Salt && LovesSalt(plant) ? SaltStood : WaterChemistry.Limits(h.Harm).Start, unit, h.Growth * 100));
             }
             return sb.ToString();
         }

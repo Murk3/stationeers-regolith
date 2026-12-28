@@ -133,6 +133,7 @@ namespace Murk.Regolith.Content
             public double N, P, K;                  // mg per litre from the salts plants take
             public double Feed;                     // 0 to 1: the scarcest of the three
             public double Growth = 1.0;             // the harms multiplied together
+            public double Salt;                     // mmol of ions per litre
             public readonly List<Found> Harms = new List<Found>();
             public bool Plain => Feed <= 0.0 && Harms.Count == 0;
         }
@@ -151,7 +152,7 @@ namespace Murk.Regolith.Content
 
         private static bool HasOtherLiquid(Atmosphere a) => a.TotalMolesLiquids.ToDouble() - a.GasMixture.Water.Quantity.ToDouble() > 1e-9;
 
-        public static Analysis Read(Atmosphere a, bool storesAluminium = false)
+        public static Analysis Read(Atmosphere a, bool storesAluminium = false, double saltAllowed = 0)
         {
             var r = new Analysis();
             if (a == null) return r;
@@ -173,10 +174,13 @@ namespace Murk.Regolith.Content
             double mmol = 1000.0 / r.Litres;
             r.N = n * N * mmol; r.P = p * P * mmol; r.K = k * K * mmol;
             r.Feed = Math.Max(0.0, Math.Min(1.0, Math.Min(r.N / FullN, Math.Min(r.P / FullP, r.K / FullK))));
+            r.Salt = ions * mmol;
             if (!Settings.PlantWaterHarm.Value) return r;   // the feed counts either way
             void Add(Harm harm, double value)
             {
-                double g = GrowthAt(harm, value);
+                // a salt-marsh plant's harm from salt begins much higher, and rises as steeply from there
+                double from = harm == Harm.Salt && saltAllowed > 0 ? saltAllowed - Limits(harm).Start : 0;
+                double g = GrowthAt(harm, value - from);
                 if (g >= 1.0) return;
                 r.Harms.Add(new Found { Harm = harm, Value = value, Growth = g });
                 r.Growth *= g;
