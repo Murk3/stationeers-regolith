@@ -535,19 +535,9 @@
 			<Description>A solid cast marscrete foundation filling one cell.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x2</Key>
-			<Value>Kit (Concrete Foundation 1x2)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 2 Block kits.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x2</Key>
 			<Value>Concrete Foundation (1x2)</Value>
 			<Description>A solid cast concrete foundation, 2 m x 4 m. Good for roads and pads.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x3</Key>
-			<Value>Kit (Concrete Foundation 1x3)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 3 Block kits.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x3</Key>
@@ -555,19 +545,9 @@
 			<Description>A solid cast concrete foundation, 2 m x 6 m. Good for roads and pads.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x4</Key>
-			<Value>Kit (Concrete Foundation 1x4)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 4 Block kits.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x4</Key>
 			<Value>Concrete Foundation (1x4)</Value>
 			<Description>A solid cast concrete foundation, 2 m x 8 m. Good for roads and pads.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x5</Key>
-			<Value>Kit (Concrete Foundation 1x5)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 5 Block kits.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x5</Key>
@@ -575,19 +555,9 @@
 			<Description>A solid cast concrete foundation, 2 m x 10 m. Good for roads and pads.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x10</Key>
-			<Value>Kit (Concrete Foundation 1x10)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 10 Block kits.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x10</Key>
 			<Value>Concrete Foundation (1x10)</Value>
 			<Description>A solid cast concrete foundation, 2 m x 20 m. Good for roads and pads.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x2</Key>
-			<Value>Kit (Concrete Foundation 2x2)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 4 Block kits.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x2</Key>
@@ -595,29 +565,14 @@
 			<Description>A solid cast concrete foundation, 4 m x 4 m. Good for roads and pads.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x4</Key>
-			<Value>Kit (Concrete Foundation 2x4)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 8 Block kits.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x4</Key>
 			<Value>Concrete Foundation (2x4)</Value>
 			<Description>A solid cast concrete foundation, 4 m x 8 m. Good for roads and pads.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x5</Key>
-			<Value>Kit (Concrete Foundation 2x5)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 10 Block kits.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x5</Key>
 			<Value>Concrete Foundation (2x5)</Value>
 			<Description>A solid cast concrete foundation, 4 m x 10 m. Good for roads and pads.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock3x3</Key>
-			<Value>Kit (Concrete Foundation 3x3)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 9 Block kits.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation3x3</Key>
@@ -740,19 +695,9 @@
 			<Description>The Aluminium Hatch with a larger round door and a window. It works the same way. Holds 550 kPa.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x2</Key>
-			<Value>Kit (Marscrete Foundation 1x2)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 2 Block kits.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x2</Key>
 			<Value>Marscrete Foundation (1x2)</Value>
 			<Description>A solid cast marscrete foundation, 2 m x 4 m. Good for roads and pads.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x3</Key>
-			<Value>Kit (Marscrete Foundation 1x3)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 3 Block kits.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x3</Key>
@@ -760,19 +705,9 @@
 			<Description>A solid cast marscrete foundation, 2 m x 6 m. Good for roads and pads.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x4</Key>
-			<Value>Kit (Marscrete Foundation 1x4)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 4 Block kits.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x4</Key>
 			<Value>Marscrete Foundation (1x4)</Value>
 			<Description>A solid cast marscrete foundation, 2 m x 8 m. Good for roads and pads.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x5</Key>
-			<Value>Kit (Marscrete Foundation 1x5)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 5 Block kits.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x5</Key>
@@ -780,19 +715,9 @@
 			<Description>A solid cast marscrete foundation, 2 m x 10 m. Good for roads and pads.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x10</Key>
-			<Value>Kit (Marscrete Foundation 1x10)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 10 Block kits.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x10</Key>
 			<Value>Marscrete Foundation (1x10)</Value>
 			<Description>A solid cast marscrete foundation, 2 m x 20 m. Good for roads and pads.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x2</Key>
-			<Value>Kit (Marscrete Foundation 2x2)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 4 Block kits.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x2</Key>
@@ -800,29 +725,14 @@
 			<Description>A solid cast marscrete foundation, 4 m x 4 m. Good for roads and pads.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x4</Key>
-			<Value>Kit (Marscrete Foundation 2x4)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 8 Block kits.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x4</Key>
 			<Value>Marscrete Foundation (2x4)</Value>
 			<Description>A solid cast marscrete foundation, 4 m x 8 m. Good for roads and pads.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x5</Key>
-			<Value>Kit (Marscrete Foundation 2x5)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 10 Block kits.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x5</Key>
 			<Value>Marscrete Foundation (2x5)</Value>
 			<Description>A solid cast marscrete foundation, 4 m x 10 m. Good for roads and pads.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock3x3</Key>
-			<Value>Kit (Marscrete Foundation 3x3)</Value>
-			<Description>An old one-size kit, no longer made. It turns into 9 Block kits.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation3x3</Key>

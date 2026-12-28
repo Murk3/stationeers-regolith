@@ -535,19 +535,9 @@
 			<Description>Une fondation pleine en marscrete coulé qui remplit une cellule.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x2</Key>
-			<Value>Kit (Fondation en béton 1x2)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 2 kits de bloc.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x2</Key>
 			<Value>Fondation en béton (1x2)</Value>
 			<Description>Une fondation pleine en béton coulé, 2 m x 4 m. Idéale pour les routes et les aires.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x3</Key>
-			<Value>Kit (Fondation en béton 1x3)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 3 kits de bloc.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x3</Key>
@@ -555,19 +545,9 @@
 			<Description>Une fondation pleine en béton coulé, 2 m x 6 m. Idéale pour les routes et les aires.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x4</Key>
-			<Value>Kit (Fondation en béton 1x4)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 4 kits de bloc.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x4</Key>
 			<Value>Fondation en béton (1x4)</Value>
 			<Description>Une fondation pleine en béton coulé, 2 m x 8 m. Idéale pour les routes et les aires.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x5</Key>
-			<Value>Kit (Fondation en béton 1x5)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 5 kits de bloc.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x5</Key>
@@ -575,19 +555,9 @@
 			<Description>Une fondation pleine en béton coulé, 2 m x 10 m. Idéale pour les routes et les aires.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x10</Key>
-			<Value>Kit (Fondation en béton 1x10)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 10 kits de bloc.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x10</Key>
 			<Value>Fondation en béton (1x10)</Value>
 			<Description>Une fondation pleine en béton coulé, 2 m x 20 m. Idéale pour les routes et les aires.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x2</Key>
-			<Value>Kit (Fondation en béton 2x2)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 4 kits de bloc.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x2</Key>
@@ -595,29 +565,14 @@
 			<Description>Une fondation pleine en béton coulé, 4 m x 4 m. Idéale pour les routes et les aires.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x4</Key>
-			<Value>Kit (Fondation en béton 2x4)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 8 kits de bloc.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x4</Key>
 			<Value>Fondation en béton (2x4)</Value>
 			<Description>Une fondation pleine en béton coulé, 4 m x 8 m. Idéale pour les routes et les aires.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x5</Key>
-			<Value>Kit (Fondation en béton 2x5)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 10 kits de bloc.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x5</Key>
 			<Value>Fondation en béton (2x5)</Value>
 			<Description>Une fondation pleine en béton coulé, 4 m x 10 m. Idéale pour les routes et les aires.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock3x3</Key>
-			<Value>Kit (Fondation en béton 3x3)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 9 kits de bloc.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation3x3</Key>
@@ -740,19 +695,9 @@
 			<Description>L'écoutille en aluminium avec une porte ronde plus grande et un hublot. Elle fonctionne de la même façon. Tient 550 kPa.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x2</Key>
-			<Value>Kit (Fondation en marscrete 1x2)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 2 kits de bloc.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x2</Key>
 			<Value>Fondation en marscrete (1x2)</Value>
 			<Description>Une fondation pleine en marscrete coulé, 2 m x 4 m. Idéale pour les routes et les aires.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x3</Key>
-			<Value>Kit (Fondation en marscrete 1x3)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 3 kits de bloc.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x3</Key>
@@ -760,19 +705,9 @@
 			<Description>Une fondation pleine en marscrete coulé, 2 m x 6 m. Idéale pour les routes et les aires.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x4</Key>
-			<Value>Kit (Fondation en marscrete 1x4)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 4 kits de bloc.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x4</Key>
 			<Value>Fondation en marscrete (1x4)</Value>
 			<Description>Une fondation pleine en marscrete coulé, 2 m x 8 m. Idéale pour les routes et les aires.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x5</Key>
-			<Value>Kit (Fondation en marscrete 1x5)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 5 kits de bloc.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x5</Key>
@@ -780,19 +715,9 @@
 			<Description>Une fondation pleine en marscrete coulé, 2 m x 10 m. Idéale pour les routes et les aires.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x10</Key>
-			<Value>Kit (Fondation en marscrete 1x10)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 10 kits de bloc.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x10</Key>
 			<Value>Fondation en marscrete (1x10)</Value>
 			<Description>Une fondation pleine en marscrete coulé, 2 m x 20 m. Idéale pour les routes et les aires.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x2</Key>
-			<Value>Kit (Fondation en marscrete 2x2)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 4 kits de bloc.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x2</Key>
@@ -800,29 +725,14 @@
 			<Description>Une fondation pleine en marscrete coulé, 4 m x 4 m. Idéale pour les routes et les aires.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x4</Key>
-			<Value>Kit (Fondation en marscrete 2x4)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 8 kits de bloc.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x4</Key>
 			<Value>Fondation en marscrete (2x4)</Value>
 			<Description>Une fondation pleine en marscrete coulé, 4 m x 8 m. Idéale pour les routes et les aires.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x5</Key>
-			<Value>Kit (Fondation en marscrete 2x5)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 10 kits de bloc.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x5</Key>
 			<Value>Fondation en marscrete (2x5)</Value>
 			<Description>Une fondation pleine en marscrete coulé, 4 m x 10 m. Idéale pour les routes et les aires.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock3x3</Key>
-			<Value>Kit (Fondation en marscrete 3x3)</Value>
-			<Description>Un ancien kit à taille unique, qui n'est plus fabriqué. Il se transforme en 9 kits de bloc.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation3x3</Key>

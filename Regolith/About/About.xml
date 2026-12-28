@@ -81,6 +81,7 @@ Your save should still load without the mod, but everything from the mod will be
   <ChangeLog>0.1.37, everything since 0.1.36.
 
 [b]Fixes[/b]
+- A pipe no longer shows a scale readout for a trace of scale that reads 0.0.
 - Ozone in a pipe no longer stops the vents and pumps on it. This showed on worlds with ozone in the air, where a vent drawing it in stopped working.
 - The Stationpedia no longer throws an error and stops partway when it is rebuilt, for example when Beef's Longer Orbital Periods changes the time scale.
 
@@ -89,7 +90,7 @@ Your save should still load without the mod, but everything from the mod will be
 - An ozone explosion now shows flames: in open air, and at a vent or burst letting gas out of an exploding pipe.
 
 [b]Trading[/b]
-- The 18 old single-size foundation Block kits are gone from the Metals Trader and the creative spawn menu: every size is built from the one Block kit. Old saves still load.
+- The 18 old single-size foundation Block kits are removed: every size is built from the one Block kit. Built foundations stay. Any of the old kits still lying in a world will be gone when it loads.
 </ChangeLog>
   <WorkshopHandle>3849313987</WorkshopHandle>
   <IsBetaProgramMod>false</IsBetaProgramMod>

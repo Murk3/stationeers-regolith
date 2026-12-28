@@ -14,9 +14,6 @@ names = dict(re.findall(r'<Key>(Item[^<]+)</Key>\s*<Value>([^<]*)</Value>', s))
 def short(k): return k.replace('ItemKitRegolith', 'K:').replace('ItemRegolith', 'R:')
 def full(k): return ('ItemKitRegolith' if k[0] == 'K' else 'ItemRegolith') + k[2:]
 have = {short(k): v for k, v in names.items()}
-# The old one-per-size Block kits are not traded: every size is built from the one Block kit, and any of these that turns up is
-# changed into ordinary Block kits (Patches/LegacyBlockKits.cs). They stay as items so that old saves load.
-have = {k: v for k, v in have.items() if not re.match(r'K:(Concrete|Marscrete)Block\d+x\d+$', k)}
 
 G = []   # (heading, explanation, [(sell, 'key key key')])
 def grp(t, why, rows): G.append((t, why, rows))

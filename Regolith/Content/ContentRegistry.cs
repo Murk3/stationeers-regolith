@@ -175,7 +175,6 @@ namespace Murk.Regolith.Content
 
         /// <summary>Bigger solid foundations (cells across x along), built from the Block kit.</summary>
         public static readonly (int Across, int Along)[] BlockSizes = { (1, 2), (1, 3), (1, 4), (1, 5), (1, 10), (2, 2), (2, 4), (2, 5), (3, 3) };
-        public static string BlockKitName(bool marscrete, int a, int b) => $"ItemKitRegolith{(marscrete ? "Marscrete" : "Concrete")}Block{a}x{b}";
         public static string FoundationName(bool marscrete, int a, int b) => $"StructureRegolith{(marscrete ? "Marscrete" : "Concrete")}Foundation{a}x{b}";
         public const string PerchlorateName = "ItemRegolithPerchlorate";
         public const string ClayName = "ItemRegolithClay";
@@ -1474,28 +1473,16 @@ namespace Murk.Regolith.Content
                     "ItemIce", "ItemOxite", "ItemNitrice", "ItemVolatiles", "ItemBiomass", "ItemReagentMix", "ItemPureIce", "ItemFlour", "ItemCocoaPowder", "ItemWasteBagFilled", "ItemWasteBagEmpty", "ItemCerealBarBag", "ItemCannedPowderedEggs", "ItemEggCarton", "ItemWaterBottleBag", "ItemKitStairs", "ItemKitChute", "ItemKitAdvancedFurnace"
                 });
 #endif
-            // Bigger foundations: a structure per size, all built from the one Block kit (mouse wheel), one block per cell. The old per-size kits are kept only so that saves load
-            // (Patches/LegacyBlockKits.cs turns them into Block kits).
+            // Bigger foundations: a structure per size, all built from the one Block kit (mouse wheel), one block per cell.
             var biggerFoundations = new System.Collections.Generic.Dictionary<bool, System.Collections.Generic.List<(Structure Piece, int Cells)>> { { false, new System.Collections.Generic.List<(Structure, int)>() }, { true, new System.Collections.Generic.List<(Structure, int)>() } };
             foreach (var marscreteSize in new[] { false, true })
                 foreach (var (across, along) in BlockSizes)
                 {
-                    var colourCopy = marscreteSize ? marscrete : concrete;
-                    var kitName = BlockKitName(marscreteSize, across, along);
-                    Clone<Thing>(sources, "ItemKitWallFlat", kitName, k =>
-                    {
-                        DescribeBuilds(k, "ItemKitWallFlat");
-                    });
                     var piece = StructureArt.Create(sources, "StructureFrameCorner", FoundationName(marscreteSize, across, along), $"SolidBlock_{across}x{along}", marscreteSize ? "tex_marscrete" : "tex_cast", StructureArt.Align.Corner);
                     CopyAirFlags(sources, piece);
-                    if (piece != null) piece.AllowMounting = true;
-                    var sizeKit = sources.FirstOrDefault(q => q != null && q.PrefabName == kitName) as MultiConstructor;
-                    if (piece == null || sizeKit == null) continue;
-                    sizeKit.Constructables = new System.Collections.Generic.List<Structure> { piece };
-                    sizeKit.HideInStationpedia = true;
-                    sizeKit.gameObject.tag = "NotSpawnable";   // out of the creative spawn menu too; the prefab is still registered, so saves load it
+                    if (piece == null) continue;
+                    piece.AllowMounting = true;
                     biggerFoundations[marscreteSize].Add((piece, across * along));
-                    ItemArt.ApplyKit(sizeKit, ItemArt.FindPalette(sources)); // its own model: blocks laid out as the foundation it builds (make_kits.py block_kit). Every size used to wear the 1x1 kit's.
                 }
 
             // Slab kits build a cast wall panel (a vanilla floor/wall panel carries it: single state, any face); Block kits build a
@@ -1671,7 +1658,7 @@ namespace Murk.Regolith.Content
                 if (piece.BuildStates != null && piece.BuildStates.Count > 0 && piece.BuildStates[0].Tool != null) piece.BuildStates[0].Tool.ToolEntry = pieceKit;
                 foreach (var (bigger, cells) in biggerFoundations[structName == MarscreteFoundationName])
                     OnBlockKit(pieceKit, bigger, cells);
-                // 5 x 5: only ever a wheel choice, so it has no one-size kit of the old sort and is not in BlockSizes.
+                // 5 x 5: the largest choice on the wheel.
                 var pad = StructureArt.Create(sources, "StructureFrameCorner", FoundationName(structName == MarscreteFoundationName, 5, 5), "SolidBlock_5x5", tex, StructureArt.Align.Corner);
                 if (pad != null)
                 {
@@ -1979,7 +1966,6 @@ namespace Murk.Regolith.Content
             int fireproof = 0;
             foreach (var q in sources)
             {
-                Murk.Regolith.Patches.LegacyBlockKits.Attach(q);
                 if (!(q is Ore own) || own.PrefabName == null || !own.PrefabName.StartsWith("ItemRegolith")) continue;
                 if (own.PrefabName != BlackAshName) { own.flashpointTemperature = -1f; own.autoignitionTemperature = -1f; fireproof++; }
                 own.gameObject.AddComponent<Murk.Regolith.Patches.ItemHeatWatch>();

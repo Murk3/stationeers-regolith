@@ -535,19 +535,9 @@
 			<Description>Una cimentación maciza de marscrete colado que llena una celda.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x2</Key>
-			<Value>Kit (Cimentación de hormigón 1x2)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 2 kits de bloque.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x2</Key>
 			<Value>Cimentación de hormigón (1x2)</Value>
 			<Description>Una cimentación maciza de hormigón colado, 2 m x 4 m. Buena para caminos y plataformas.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x3</Key>
-			<Value>Kit (Cimentación de hormigón 1x3)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 3 kits de bloque.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x3</Key>
@@ -555,19 +545,9 @@
 			<Description>Una cimentación maciza de hormigón colado, 2 m x 6 m. Buena para caminos y plataformas.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x4</Key>
-			<Value>Kit (Cimentación de hormigón 1x4)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 4 kits de bloque.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x4</Key>
 			<Value>Cimentación de hormigón (1x4)</Value>
 			<Description>Una cimentación maciza de hormigón colado, 2 m x 8 m. Buena para caminos y plataformas.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x5</Key>
-			<Value>Kit (Cimentación de hormigón 1x5)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 5 kits de bloque.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x5</Key>
@@ -575,19 +555,9 @@
 			<Description>Una cimentación maciza de hormigón colado, 2 m x 10 m. Buena para caminos y plataformas.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x10</Key>
-			<Value>Kit (Cimentación de hormigón 1x10)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 10 kits de bloque.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x10</Key>
 			<Value>Cimentación de hormigón (1x10)</Value>
 			<Description>Una cimentación maciza de hormigón colado, 2 m x 20 m. Buena para caminos y plataformas.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x2</Key>
-			<Value>Kit (Cimentación de hormigón 2x2)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 4 kits de bloque.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x2</Key>
@@ -595,29 +565,14 @@
 			<Description>Una cimentación maciza de hormigón colado, 4 m x 4 m. Buena para caminos y plataformas.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x4</Key>
-			<Value>Kit (Cimentación de hormigón 2x4)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 8 kits de bloque.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x4</Key>
 			<Value>Cimentación de hormigón (2x4)</Value>
 			<Description>Una cimentación maciza de hormigón colado, 4 m x 8 m. Buena para caminos y plataformas.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x5</Key>
-			<Value>Kit (Cimentación de hormigón 2x5)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 10 kits de bloque.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x5</Key>
 			<Value>Cimentación de hormigón (2x5)</Value>
 			<Description>Una cimentación maciza de hormigón colado, 4 m x 10 m. Buena para caminos y plataformas.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock3x3</Key>
-			<Value>Kit (Cimentación de hormigón 3x3)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 9 kits de bloque.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation3x3</Key>
@@ -740,19 +695,9 @@
 			<Description>La escotilla de aluminio con una puerta redonda más grande y una ventana. Funciona igual. Aguanta 550 kPa.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x2</Key>
-			<Value>Kit (Cimentación de marscrete 1x2)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 2 kits de bloque.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x2</Key>
 			<Value>Cimentación de marscrete (1x2)</Value>
 			<Description>Una cimentación maciza de marscrete colado, 2 m x 4 m. Buena para caminos y plataformas.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x3</Key>
-			<Value>Kit (Cimentación de marscrete 1x3)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 3 kits de bloque.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x3</Key>
@@ -760,19 +705,9 @@
 			<Description>Una cimentación maciza de marscrete colado, 2 m x 6 m. Buena para caminos y plataformas.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x4</Key>
-			<Value>Kit (Cimentación de marscrete 1x4)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 4 kits de bloque.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x4</Key>
 			<Value>Cimentación de marscrete (1x4)</Value>
 			<Description>Una cimentación maciza de marscrete colado, 2 m x 8 m. Buena para caminos y plataformas.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x5</Key>
-			<Value>Kit (Cimentación de marscrete 1x5)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 5 kits de bloque.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x5</Key>
@@ -780,19 +715,9 @@
 			<Description>Una cimentación maciza de marscrete colado, 2 m x 10 m. Buena para caminos y plataformas.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x10</Key>
-			<Value>Kit (Cimentación de marscrete 1x10)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 10 kits de bloque.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x10</Key>
 			<Value>Cimentación de marscrete (1x10)</Value>
 			<Description>Una cimentación maciza de marscrete colado, 2 m x 20 m. Buena para caminos y plataformas.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x2</Key>
-			<Value>Kit (Cimentación de marscrete 2x2)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 4 kits de bloque.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x2</Key>
@@ -800,29 +725,14 @@
 			<Description>Una cimentación maciza de marscrete colado, 4 m x 4 m. Buena para caminos y plataformas.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x4</Key>
-			<Value>Kit (Cimentación de marscrete 2x4)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 8 kits de bloque.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x4</Key>
 			<Value>Cimentación de marscrete (2x4)</Value>
 			<Description>Una cimentación maciza de marscrete colado, 4 m x 8 m. Buena para caminos y plataformas.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x5</Key>
-			<Value>Kit (Cimentación de marscrete 2x5)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 10 kits de bloque.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x5</Key>
 			<Value>Cimentación de marscrete (2x5)</Value>
 			<Description>Una cimentación maciza de marscrete colado, 4 m x 10 m. Buena para caminos y plataformas.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock3x3</Key>
-			<Value>Kit (Cimentación de marscrete 3x3)</Value>
-			<Description>Un antiguo kit de un solo tamaño que ya no se fabrica. Se convierte en 9 kits de bloque.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation3x3</Key>

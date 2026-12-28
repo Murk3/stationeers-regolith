@@ -535,19 +535,9 @@
 			<Description>Ein massives gegossenes Marscrete-Fundament, das eine Zelle ausfüllt.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x2</Key>
-			<Value>Kit (Betonfundament 1x2)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 2 Block-Bausätzen.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x2</Key>
 			<Value>Betonfundament (1x2)</Value>
 			<Description>Ein massives gegossenes Betonfundament, 2 m x 4 m. Gut für Straßen und Plattformen.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x3</Key>
-			<Value>Kit (Betonfundament 1x3)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 3 Block-Bausätzen.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x3</Key>
@@ -555,19 +545,9 @@
 			<Description>Ein massives gegossenes Betonfundament, 2 m x 6 m. Gut für Straßen und Plattformen.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x4</Key>
-			<Value>Kit (Betonfundament 1x4)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 4 Block-Bausätzen.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x4</Key>
 			<Value>Betonfundament (1x4)</Value>
 			<Description>Ein massives gegossenes Betonfundament, 2 m x 8 m. Gut für Straßen und Plattformen.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x5</Key>
-			<Value>Kit (Betonfundament 1x5)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 5 Block-Bausätzen.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x5</Key>
@@ -575,19 +555,9 @@
 			<Description>Ein massives gegossenes Betonfundament, 2 m x 10 m. Gut für Straßen und Plattformen.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock1x10</Key>
-			<Value>Kit (Betonfundament 1x10)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 10 Block-Bausätzen.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation1x10</Key>
 			<Value>Betonfundament (1x10)</Value>
 			<Description>Ein massives gegossenes Betonfundament, 2 m x 20 m. Gut für Straßen und Plattformen.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x2</Key>
-			<Value>Kit (Betonfundament 2x2)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 4 Block-Bausätzen.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x2</Key>
@@ -595,29 +565,14 @@
 			<Description>Ein massives gegossenes Betonfundament, 4 m x 4 m. Gut für Straßen und Plattformen.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x4</Key>
-			<Value>Kit (Betonfundament 2x4)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 8 Block-Bausätzen.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x4</Key>
 			<Value>Betonfundament (2x4)</Value>
 			<Description>Ein massives gegossenes Betonfundament, 4 m x 8 m. Gut für Straßen und Plattformen.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock2x5</Key>
-			<Value>Kit (Betonfundament 2x5)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 10 Block-Bausätzen.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation2x5</Key>
 			<Value>Betonfundament (2x5)</Value>
 			<Description>Ein massives gegossenes Betonfundament, 4 m x 10 m. Gut für Straßen und Plattformen.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithConcreteBlock3x3</Key>
-			<Value>Kit (Betonfundament 3x3)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 9 Block-Bausätzen.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithConcreteFoundation3x3</Key>
@@ -740,19 +695,9 @@
 			<Description>Die Aluminiumluke mit größerer runder Tür und Fenster. Sie funktioniert genauso. Hält 550 kPa.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x2</Key>
-			<Value>Kit (Marscrete-Fundament 1x2)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 2 Block-Bausätzen.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x2</Key>
 			<Value>Marscrete-Fundament (1x2)</Value>
 			<Description>Ein massives gegossenes Marscrete-Fundament, 2 m x 4 m. Gut für Straßen und Plattformen.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x3</Key>
-			<Value>Kit (Marscrete-Fundament 1x3)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 3 Block-Bausätzen.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x3</Key>
@@ -760,19 +705,9 @@
 			<Description>Ein massives gegossenes Marscrete-Fundament, 2 m x 6 m. Gut für Straßen und Plattformen.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x4</Key>
-			<Value>Kit (Marscrete-Fundament 1x4)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 4 Block-Bausätzen.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x4</Key>
 			<Value>Marscrete-Fundament (1x4)</Value>
 			<Description>Ein massives gegossenes Marscrete-Fundament, 2 m x 8 m. Gut für Straßen und Plattformen.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x5</Key>
-			<Value>Kit (Marscrete-Fundament 1x5)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 5 Block-Bausätzen.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x5</Key>
@@ -780,19 +715,9 @@
 			<Description>Ein massives gegossenes Marscrete-Fundament, 2 m x 10 m. Gut für Straßen und Plattformen.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock1x10</Key>
-			<Value>Kit (Marscrete-Fundament 1x10)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 10 Block-Bausätzen.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation1x10</Key>
 			<Value>Marscrete-Fundament (1x10)</Value>
 			<Description>Ein massives gegossenes Marscrete-Fundament, 2 m x 20 m. Gut für Straßen und Plattformen.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x2</Key>
-			<Value>Kit (Marscrete-Fundament 2x2)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 4 Block-Bausätzen.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x2</Key>
@@ -800,29 +725,14 @@
 			<Description>Ein massives gegossenes Marscrete-Fundament, 4 m x 4 m. Gut für Straßen und Plattformen.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x4</Key>
-			<Value>Kit (Marscrete-Fundament 2x4)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 8 Block-Bausätzen.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x4</Key>
 			<Value>Marscrete-Fundament (2x4)</Value>
 			<Description>Ein massives gegossenes Marscrete-Fundament, 4 m x 8 m. Gut für Straßen und Plattformen.</Description>
 		</RecordThing>
 		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock2x5</Key>
-			<Value>Kit (Marscrete-Fundament 2x5)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 10 Block-Bausätzen.</Description>
-		</RecordThing>
-		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation2x5</Key>
 			<Value>Marscrete-Fundament (2x5)</Value>
 			<Description>Ein massives gegossenes Marscrete-Fundament, 4 m x 10 m. Gut für Straßen und Plattformen.</Description>
-		</RecordThing>
-		<RecordThing>
-			<Key>ItemKitRegolithMarscreteBlock3x3</Key>
-			<Value>Kit (Marscrete-Fundament 3x3)</Value>
-			<Description>Ein alter Bausatz für eine einzige Größe, der nicht mehr hergestellt wird. Er wird zu 9 Block-Bausätzen.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithMarscreteFoundation3x3</Key>

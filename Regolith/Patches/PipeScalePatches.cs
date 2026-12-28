@@ -537,6 +537,20 @@ namespace Murk.Regolith.Patches
                 if (!_all.Pieces.TryGetValue(pipe.ReferenceId, out var s) || s.Moles.Count == 0) return null;
                 moles = new Dictionary<string, double>(s.Moles);
             }
+            // Only salts that read 0.1 of an item or more are listed; a pipe with none shows nothing.
+            var salts = new StringBuilder();
+            foreach (var kv in moles)
+            {
+                var of = ItemsOf(kv.Key);
+                if (of == null) continue;
+                foreach (var (item, per) in of)
+                {
+                    double items = kv.Value * per;
+                    if (items < 0.05) continue;   // would read 0.0
+                    salts.Append('\n').Append("<color=white>").Append(Prefab.Find(item)?.DisplayName ?? item).Append("</color> <color=yellow>").Append(items.ToString("0.0")).Append("</color>");
+                }
+            }
+            if (salts.Length == 0) return null;
             // short lines, one salt to a line, colour by state (a red paragraph was hard to read)
             double fill = Fill(moles, pipe.Volume.ToDouble());
             string colour = fill >= DamageFill ? "#FF6B6B" : fill >= WarnFill ? "#FFC233" : "white";
@@ -544,13 +558,7 @@ namespace Murk.Regolith.Patches
             text.Append(fill >= DamageFill ? Loc.T("RegolithScaleDamaging", "Scale: {0:0} % full, damaging pipe", fill * 100.0)
                                            : Loc.T("RegolithScaleFull", "Scale: {0:0} % full", fill * 100.0));
             text.Append("</color>");
-            foreach (var kv in moles)
-            {
-                var of = ItemsOf(kv.Key);
-                if (of == null) continue;
-                foreach (var (item, per) in of)
-                    text.Append('\n').Append("<color=white>").Append(Prefab.Find(item)?.DisplayName ?? item).Append("</color> <color=yellow>").Append((kv.Value * per).ToString("0.0")).Append("</color>");
-            }
+            text.Append(salts);
             if (fill >= WarnFill) text.Append('\n').Append("<color=").Append(colour).Append('>').Append(Loc.T("RegolithScaleWarn", "Flush with water or remove")).Append("</color>");
             return text.Append("</size>").ToString();
         }
