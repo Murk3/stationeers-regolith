@@ -63,7 +63,7 @@ Beware that the concrete structures are great for laying down large flat areas b
 
 [h2]Works with[/h2]
 [list]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3866796465][b]Gardens[/b][/url]: gravel floors and planting mounds in your world's stone colour.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3866796465][b]Gardens[/b][/url]: gravel floors and planting mounds.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3866796782][b]Missions and Contracts[/b][/url]: new missions and rewards.
 [/list]
 
@@ -83,7 +83,8 @@ Your save should still load without the mod, but everything from the mod will be
 [*]Empty anything you want to keep out of Regolith machines and silos.
 [*]Uninstall, load the save and check it over [b]before you save[/b]. Once it saves (autosave included), reinstalling won't bring anything back.
 [/olist]
-[i]Requires Gascore plus supporting packs (GC is used to support the additional gasses, liquids and ices and also to avoid reimplementing any of the gasses it adds but Regolith turns off GC vein spawning by default since it renders many of the realistic production chains in Regolith pointless)[/i]</Description>
+[i]Requires Gascore plus supporting packs (GC is used to support the additional gasses, liquids and ices and also to avoid reimplementing any of the gasses it adds but Regolith turns off GC vein spawning by default since it renders many of the realistic production chains in Regolith pointless)[/i]
+[url=https://github.com/Murk3/stationeers-regolith]Source on GitHub[/url]</Description>
   <ChangeLog>0.1.38, everything since 0.1.37.
 
 [b]Deep Miner[/b]
