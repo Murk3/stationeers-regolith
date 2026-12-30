@@ -82,11 +82,11 @@ namespace Murk.Regolith.Patches
                 var s = Silo.For(m);
                 lock (s)
                 {
-                    if (s.Material == 0 || s.Items < 0.5f) { s.Items = 0f; s.Material = 0; return false; }
+                    if (s.Material == 0 || s.Items < 0.5f) { s.Items = 0f; s.Material = 0; s.Regions = null; return false; }
                     var held = new Dictionary<int, float> { { s.Material, s.Items } };
-                    bool sent = DrainHashes(m, held);
+                    bool sent = DrainHashes(m, held, Silo.Blend(s));   // soil bags leave with the mix the silo holds
                     s.Items = held.TryGetValue(s.Material, out var left) ? left : 0f;
-                    if (s.Items < 0.5f) { s.Items = 0f; s.Material = 0; }
+                    if (s.Items < 0.5f) { s.Items = 0f; s.Material = 0; s.Regions = null; }
                     s.Request = 0f;
                     return sent;
                 }
@@ -111,7 +111,7 @@ namespace Murk.Regolith.Patches
             return false;
         }
 
-        private static bool DrainHashes(Thing m, Dictionary<int, float> held)
+        private static bool DrainHashes(Thing m, Dictionary<int, float> held, Dictionary<string, float> regions = null)
         {
             foreach (var key in held.Keys.ToList())
             {
@@ -120,7 +120,7 @@ namespace Murk.Regolith.Patches
                 if (have < 1f) held[key] = have = 1f; // parts that add up to one must not stick just short of it
                 var prefab = Prefab.Find<DynamicThing>(key);
                 if (prefab == null) { held.Remove(key); continue; }
-                held[key] = have - Send(m, prefab, have);
+                held[key] = have - Send(m, prefab, have, regions);
                 return true;
             }
             return false;
@@ -156,9 +156,11 @@ namespace Murk.Regolith.Patches
         }
 
         /// <summary>One stack out of the machine's outlet; returns how many items left (0 when a chute is busy).</summary>
-        private static int Send(Thing m, DynamicThing prefab, float have)
+        private static int Send(Thing m, DynamicThing prefab, float have) => Send(m, prefab, have, null);
+
+        private static int Send(Thing m, DynamicThing prefab, float have, Dictionary<string, float> regions)
         {
-            return RegolithExport.Send(m, prefab, have); // the machine's export port where it has one, the outlet point otherwise
+            return RegolithExport.Send(m, prefab, have, regions); // the machine's export port where it has one, the outlet point otherwise
         }
     }
 

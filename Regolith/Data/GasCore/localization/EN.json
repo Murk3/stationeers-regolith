@@ -177,7 +177,7 @@
     },
     "regolith:liquid_sulphuric_acid": {
       "name": "Sulphuric Acid",
-      "description": "Concentrated sulphuric acid. Corrosive and toxic if it boils off. Used to make hydrochloric and hydrofluoric acid. It freezes to ice below 283.5 K. An Electrolyzer makes it from sulphur dioxide and water."
+      "description": "Concentrated sulphuric acid. Corrosive and toxic if it boils off. Used to make hydrochloric and hydrofluoric acid. It freezes to ice below 283.5 K. An Electrolyzer makes it from sulphur dioxide and water. The Acid Plant makes it over a vanadium catalyst. Without one, the easiest way is the Gas Absorber: dissolve sulphur dioxide in water, then oxidise that solution with oxygen over cobalt ore."
     },
     "regolith:titanium_tetrachloride": {
       "name": "Titanium Tetrachloride Vapour",

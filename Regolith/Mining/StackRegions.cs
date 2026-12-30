@@ -29,6 +29,16 @@ namespace Murk.Regolith.Mining
             Contents[stack.ReferenceId] = new Dictionary<string, float> { { tag, 1f } };
         }
 
+        /// <summary>Record the stack as a blend of regions (shares by amount; a silo hands out bags this way). Does nothing for an empty blend.</summary>
+        public static void SetBlend(Stackable stack, Dictionary<string, float> shares)
+        {
+            if (stack == null || !Tracks(stack) || shares == null || shares.Count == 0 || stack.ReferenceId == 0L) return;
+            Contents[stack.ReferenceId] = new Dictionary<string, float>(shares);
+        }
+
+        /// <summary>What a stack with no record counts as: all of it from the world's default region.</summary>
+        public static Dictionary<string, float> DefaultFractions() => new Dictionary<string, float> { { DefaultTag(), 1f } };
+
         /// <summary>Share of the stack from each region tag, summing to 1 (the world's default when nothing is recorded).</summary>
         public static Dictionary<string, float> Fractions(Thing stack)
         {
@@ -119,6 +129,10 @@ namespace Murk.Regolith.Mining
             return at >= 0 ? Murk.Regolith.Patches.Loc.T("RegolithStackRegionName", "{0} region", region.Substring(at + "Region".Length)) : region;
         }
 
+        /// <summary>The "From: …" line for a blend of regions (also used by the Silo).</summary>
+        internal static string FromText(Dictionary<string, float> fractions) =>
+            Murk.Regolith.Patches.Loc.T("RegolithStackRegionFrom", "From: {0}", string.Join(", ", fractions.OrderByDescending(kv => kv.Value).Select(kv => Murk.Regolith.Patches.Loc.T("RegolithStackRegionShare", "{0} {1:0}%", ShortName(kv.Key), kv.Value * 100f))));
+
         private static void Postfix(Thing __instance, ref PassiveTooltip __result)
         {
             bool bought = WorldStones.Is(__instance.PrefabHash); // its origin is the item itself, so there is no record to keep
@@ -127,7 +141,7 @@ namespace Murk.Regolith.Mining
             try
             {
                 var fractions = StackRegions.Fractions(__instance);
-                string text = Murk.Regolith.Patches.Loc.T("RegolithStackRegionFrom", "From: {0}", string.Join(", ", fractions.OrderByDescending(kv => kv.Value).Select(kv => Murk.Regolith.Patches.Loc.T("RegolithStackRegionShare", "{0} {1:0}%", ShortName(kv.Key), kv.Value * 100f))));
+                string text = FromText(fractions);
                 if (WorldStones.IsStone(__instance.PrefabHash))
                 {
                     float share = 0f;

@@ -177,7 +177,7 @@
     },
     "regolith:liquid_sulphuric_acid": {
       "name": "Ácido sulfúrico",
-      "description": "Ácido sulfúrico concentrado. Corrosivo y tóxico si hierve. Se usa para obtener ácido clorhídrico y fluorhídrico. Por debajo de 283,5 K se congela en hielo. Un Electrolyzer lo hace con dióxido de azufre y agua."
+      "description": "Ácido sulfúrico concentrado. Corrosivo y tóxico si hierve. Se usa para obtener ácido clorhídrico y fluorhídrico. Por debajo de 283,5 K se congela en hielo. Un Electrolyzer lo hace con dióxido de azufre y agua. La Planta de ácido lo obtiene con un catalizador de vanadio. Sin él, lo más fácil es el Absorbedor de gas: disolver dióxido de azufre en agua y oxidar esa solución con oxígeno sobre mineral de cobalto."
     },
     "regolith:titanium_tetrachloride": {
       "name": "Vapor de tetracloruro de titanio",

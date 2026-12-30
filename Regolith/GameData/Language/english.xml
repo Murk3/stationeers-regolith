@@ -1257,7 +1257,7 @@
 		<RecordThing>
 			<Key>StructureRegolithPrecipitationTank</Key>
 			<Value>Precipitation Tank</Value>
-			<Description>A stirred, electrically heated vessel for precipitating a solid out of a liquor. Feed the liquor and the reagent into the two liquid inlets at the back; the solid leaves by the chute low on the side and the mother liquor by the liquid outlet. Gases given off leave by the vent on top. The vent only needs a pipe for a reaction that gives off gas. A gas inlet low on the side feeds a reaction that takes a gas; it too only needs a pipe for such a reaction. The wheel sets the temperature it holds, from 268 to 373 K; the lever drains the tank. Each reaction runs only inside its own temperature window: set the wheel a few degrees above its lowest. It only has a heater and cannot cool: for a reaction that wants it cold, the liquor must arrive cold or the tank must stand somewhere cold. POWER: at most 5 kW in all while heating and stirring (stirring 0.1 kW, the heater the rest), the most a normal cable carries; the heater gives the same heat per watt as a Pipe Heater. Place it one step above the floor.</Description>
+			<Description>A stirred, electrically heated vessel for precipitating a solid out of a liquor. Feed the liquor into the Liquor Input and the reagent into the Reagent Input, both at the back (the liquids mix the same whichever of the two they come in on, but the tank only runs with a pipe on the Liquor Input); the solid leaves by the chute low on the side and the mother liquor by the Mother Liquor Output. Gases given off leave by the Vent Output on top, which only needs a pipe for a reaction that gives off gas. The Gas Input low on the side feeds a reaction that takes a gas; it too only needs a pipe for such a reaction. The wheel sets the temperature it holds, from 268 to 373 K; the lever drains the tank. Each reaction runs only inside its own temperature window: set the wheel a few degrees above its lowest. It only has a heater and cannot cool: for a reaction that wants it cold, the liquor must arrive cold or the tank must stand somewhere cold. POWER: at most 5 kW in all while heating and stirring (stirring 0.1 kW, the heater the rest), the most a normal cable carries; the heater gives the same heat per watt as a Pipe Heater. Place it one step above the floor.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithPrecipitationTank</Key>
@@ -1282,12 +1282,12 @@
 		<RecordThing>
 			<Key>StructureRegolithPaddleDryer</Key>
 			<Value>Paddle Dryer</Value>
-			<Description>Dries wet precipitates and filter cakes without a kiln. Feed them on the chute or in the bin: a filter cake gives its product; a wet precipitate gives the crude product, or the product where it carries only water. Heat goes through the jacket from a hot gas pipe, a hot liquid pipe or both (100 W per kelvin above 323 K on each; nothing flows into the machine), or from its own 1 kW element, switched by the orange button. The water leaves as steam on the vapour port, or into the surroundings if no pipe is joined. At most 0.5 items a second. POWER: 10 W idle, 100 W drying, plus up to 1 kW for the element.</Description>
+			<Description>Dries wet precipitates and filter cakes without a kiln. Feed them on the chute or in the bin: a filter cake gives its product; a wet precipitate gives the crude product, or the product where it carries only water. Heat goes through the jacket from a hot gas pipe on the Heating Gas Input, a hot liquid pipe on the Heating Liquid Input or both (100 W per kelvin above 323 K on each; nothing flows into the machine), or from its own 1 kW element, switched by the orange button. The water leaves as steam on the Vapour Output, or into the surroundings if no pipe is joined. At most 0.5 items a second. POWER: 10 W idle, 100 W drying, plus up to 1 kW for the element.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureRegolithPaddleDryerMirrored</Key>
 			<Value>Paddle Dryer (Mirrored)</Value>
-			<Description>Dries wet precipitates and filter cakes without a kiln. Feed them on the chute or in the bin: a filter cake gives its product; a wet precipitate gives the crude product, or the product where it carries only water. Heat goes through the jacket from a hot gas pipe, a hot liquid pipe or both (100 W per kelvin above 323 K on each; nothing flows into the machine), or from its own 1 kW element, switched by the orange button. The water leaves as steam on the vapour port, or into the surroundings if no pipe is joined. At most 0.5 items a second. POWER: 10 W idle, 100 W drying, plus up to 1 kW for the element. This is the other hand: seen from the front, the wet feed goes in on the right and the dry product leaves on the left.</Description>
+			<Description>Dries wet precipitates and filter cakes without a kiln. Feed them on the chute or in the bin: a filter cake gives its product; a wet precipitate gives the crude product, or the product where it carries only water. Heat goes through the jacket from a hot gas pipe on the Heating Gas Input, a hot liquid pipe on the Heating Liquid Input or both (100 W per kelvin above 323 K on each; nothing flows into the machine), or from its own 1 kW element, switched by the orange button. The water leaves as steam on the Vapour Output, or into the surroundings if no pipe is joined. At most 0.5 items a second. POWER: 10 W idle, 100 W drying, plus up to 1 kW for the element. This is the other hand: seen from the front, the wet feed goes in on the right and the dry product leaves on the left.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithPaddleDryer</Key>
@@ -1396,6 +1396,43 @@
 			<Description>Ammonium Metavanadate dried without washing, with the salts of its mother liquor dried into it: not usable as it is. Give it water in a Leach Tank to make it wet again, then wash it in a Belt Filter.</Description>
 		</RecordThing>
 		<!-- GENERATED precipitate items: end -->
+		<!-- GENERATED poppy items (Regolith-work/tools/make_poppy_chain.py): begin -->
+		<RecordThing>
+			<Key>ItemRegolithPoppyStraw</Key>
+			<Value>Poppy Straw</Value>
+			<Description>Poppy seeds and flowers ground together in a Rock Crusher. Leach it in sulphuric acid with water in a Leach Tank.</Description>
+		</RecordThing>
+		<RecordThing>
+			<Key>ItemRegolithStrangeCake</Key>
+			<Value>Strange Cake</Value>
+			<Description>The dry cake precipitated from poppy extract.</Description>
+		</RecordThing>
+		<RecordThing>
+			<Key>ItemRegolithWetStrangeCake</Key>
+			<Value>Wet Strange Cake</Value>
+			<Description>Strange Cake straight from a Precipitation Tank, still carrying its mother liquor. Wash it in a Belt Filter. Dried unwashed, in warm air (above 323 K) or a kiln, it becomes crude and its water is lost.</Description>
+		</RecordThing>
+		<RecordThing>
+			<Key>ItemRegolithStrangeCakeFilterCake</Key>
+			<Value>Strange Cake Filter Cake</Value>
+			<Description>Strange Cake washed in a Belt Filter. It keeps a little water and dries in warm air (above 323 K) or in a kiln.</Description>
+		</RecordThing>
+		<RecordThing>
+			<Key>ItemRegolithCrudeStrangeCake</Key>
+			<Value>Crude Strange Cake</Value>
+			<Description>Strange Cake dried without washing, with the salts of its mother liquor dried into it: not usable as it is. Give it water in a Leach Tank to make it wet again, then wash it in a Belt Filter.</Description>
+		</RecordThing>
+		<RecordThing>
+			<Key>ItemRegolithWetStrangeCakeAmmonia</Key>
+			<Value>Wet Strange Cake (ammonia)</Value>
+			<Description>Strange Cake straight from a Precipitation Tank, still carrying its mother liquor. Wash it in a Belt Filter. Dried unwashed, in warm air (above 323 K) or a kiln, it becomes crude and its water is lost.</Description>
+		</RecordThing>
+		<RecordThing>
+			<Key>ItemRegolithCrudeStrangeCakeAmmonia</Key>
+			<Value>Crude Strange Cake (ammonia)</Value>
+			<Description>Strange Cake dried without washing, with the salts of its mother liquor dried into it: not usable as it is. Give it water in a Leach Tank to make it wet again, then wash it in a Belt Filter.</Description>
+		</RecordThing>
+		<!-- GENERATED poppy items: end -->
 		<RecordThing>
 			<Key>ItemRegolithSpodumene</Key>
 			<Value>Spodumene</Value>
@@ -1534,7 +1571,7 @@
 		<RecordThing>
 			<Key>StructureRegolithKrollReactor</Key>
 			<Value>Kroll Retort</Value>
-			<Description>Reduces titanium tetrachloride with magnesium to titanium sponge. Magnesium ingots go in on the chute, liquid tetrachloride on the liquid inlet (from a Chlorinator through a Condensation Chamber), and argon or helium on the gas inlet: it blankets the chamber (keep oxygen and nitrogen out) and also runs through the cooling jacket, leaving hot on the extra gas port (take it to a radiator and back). The reaction gives off a megajoule per ingot, so without that flow the retort overheats and stalls above 1,400 K. The jacket takes heat only above the temperature set on the dial (kept within 1,050 to 1,300 K for this), so a cold retort can warm up with the gas flowing. The sponge only leaves after a vacuum bake: hold the chamber hot and under 2 kPa (a vacuum pump on the gas outlet) for 20 seconds. Magnesium chloride comes out on the chute to go back to the electrolyser. Logic: Mode is the stage (0 off, 1 reducing, 2 vacuum bake, 3 melting, 4 melt paused for lost vacuum, 5 casting). Progress is the bake progress 0 to 1. PressureEfficiency is 1 while the chamber is under the bake pressure. TemperatureDifferentialEfficiency is 1 for cooling OK, 0 for a cooling fault (a pipe missing, or neither argon nor helium). WorkingGasEfficiency is 1 while liquid tetrachloride is being fed. TemperatureSetting sets the bed target. POWER: peaks at 60 kW: 20 kW for the bed heater plus 40 kW for the melting electrodes while sponge melts. Check the cable rating and the supply.</Description>
+			<Description>Reduces titanium tetrachloride with magnesium to titanium sponge. Magnesium ingots go in on the chute, liquid tetrachloride on the Tetrachloride Input (from a Chlorinator through a Condensation Chamber), and argon or helium on the Inert Gas Input: it blankets the chamber (keep oxygen and nitrogen out) and also runs through the cooling jacket, leaving hot on the Cooling Gas Output (take it to a radiator and back). The reaction gives off a megajoule per ingot, so without that flow the retort overheats and stalls above 1,400 K. The jacket takes heat only above the temperature set on the dial (kept within 1,050 to 1,300 K for this), so a cold retort can warm up with the gas flowing. The sponge only leaves after a vacuum bake: hold the chamber hot and under 2 kPa (a vacuum pump on the Chamber Gas Output) for 20 seconds. Magnesium chloride comes out on the chute to go back to the electrolyser. Logic: Mode is the stage (0 off, 1 reducing, 2 vacuum bake, 3 melting, 4 melt paused for lost vacuum, 5 casting). Progress is the bake progress 0 to 1. PressureEfficiency is 1 while the chamber is under the bake pressure. TemperatureDifferentialEfficiency is 1 for cooling OK, 0 for a cooling fault (a pipe missing, or neither argon nor helium). WorkingGasEfficiency is 1 while liquid tetrachloride is being fed. TemperatureSetting sets the bed target. POWER: peaks at 60 kW: 20 kW for the bed heater plus 40 kW for the melting electrodes while sponge melts. Check the cable rating and the supply.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithKrollReactor</Key>
@@ -1554,7 +1591,7 @@
 		<RecordThing>
 			<Key>StructureRegolithAcidPlant</Key>
 			<Value>Acid Plant</Value>
-			<Description>Contact process: sulphur dioxide, oxygen and steam over a hot catalyst bed make sulphuric acid vapour. Condense it downstream (a Condensation Chamber). The catalyst bed works at 700 to 780 K. The reaction gives off far more heat than the heater supplies, so it is cooled by water in (the liquid inlet) and steam out (the extra gas port beside the outlet), through an internal boiler: no water or a full steam line and the bed overheats and the conversion falls. The boiler takes heat only above the temperature set on the dial (kept within 700 to 780 K for this), so a cold bed can warm up with the water on. Logic reads Mode, cooling OK and conversion. Logic: Mode reads 0 off, 1 idle, 2 heating, 3 reacting. TemperatureDifferentialEfficiency is 1 for cooling OK, 0 for a cooling fault (no water, steam line full, or a pipe missing). WorkingGasEfficiency is the conversion 0 to 1. TemperatureSetting sets the bed target. POWER: peaks at 3 kW for the bed heater (the reaction heat does the rest once it is running).</Description>
+			<Description>Contact process: sulphur dioxide, oxygen and steam over a hot catalyst bed make sulphuric acid vapour. Condense it downstream (a Condensation Chamber). The catalyst bed works at 700 to 780 K. The reaction gives off far more heat than the heater supplies, so it is cooled by water in (the Cooling Water Input) and steam out (the Steam Output, the extra gas port beside the Acid Vapour Output), through an internal boiler: no water or a full steam line and the bed overheats and the conversion falls. The boiler takes heat only above the temperature set on the dial (kept within 700 to 780 K for this), so a cold bed can warm up with the water on. Logic reads Mode, cooling OK and conversion. Logic: Mode reads 0 off, 1 idle, 2 heating, 3 reacting. TemperatureDifferentialEfficiency is 1 for cooling OK, 0 for a cooling fault (no water, steam line full, or a pipe missing). WorkingGasEfficiency is the conversion 0 to 1. TemperatureSetting sets the bed target. POWER: peaks at 3 kW for the bed heater (the reaction heat does the rest once it is running).</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithAcidPlant</Key>
@@ -1584,7 +1621,17 @@
 		<RecordThing>
 			<Key>StructureRegolithGasAbsorber</Key>
 			<Value>Gas Absorber</Value>
-			<Description>A bubble column that reacts a gas into a liquid. Gas goes in at the foot (the gas inlet) and bubbles up through the liquid; the liquid comes in high on the side (liquid inlet) and the product leaves low through the pump (liquid outlet); what is left of the gas leaves from the crown. It needs power for its pumps and runs only where a recipe fits: chlorine into polluted water gives clean water. Keep to its 1,000 kPa rating, and keep chlorine and ammonia lines tight, they are toxic.</Description>
+			<Description>A bubble column reactor with one reaction chamber of 1,000 L. Up to 100 L of it is the liquid column; the rest is gas, bubbled up through the liquid from the foot. Any part of the column that is not filled with liquid is simply more gas space. The machine reacts at any fill level: it needs only enough liquid for the reaction. The glass shows how much of the 100 L column is filled and reads 100 % when it is full.
+
+Gas: the Gas Input is at the foot and the Gas Output on the crown. The Input and Output dials set how many litres of gas a tick are moved in and out, and they move gas only.
+
+Liquid: the Column Liquid Input and Column Liquid Output belong to the liquid column alone, and the dials do not drive them. While the machine is switched on, powered and without a fault, the inlet draws water and liquid reagents (one pipe) at up to 2 L a second until the column holds 100 L, and the outlet pumps the products out.
+
+Cooling: the Cooling Coil Water Input and Output are a separate loop through a coil in the column. Its water takes heat out of the column, never touches the reaction and is not part of the chamber's contents. It takes water or any other liquid as coolant.
+
+Point an atmosphere tablet at the machine to read the whole chamber: 1,000 L capacity, the pressure of gas and liquid together, and how much of it is liquid.
+
+It runs only where a recipe fits: chlorine into polluted water gives clean water. It needs power for its pumps. Keep to its 1,000 kPa rating, and keep chlorine and ammonia lines tight, they are toxic.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithGasAbsorber</Key>
@@ -1614,7 +1661,7 @@
 		<RecordThing>
 			<Key>StructureRegolithBulkHopper</Key>
 			<Value>Bulk Hopper</Value>
-			<Description>A small store for bulk material on a site. It stores every bagged material of this mod except soil (sand, gravel, tailings, cement, plaster, pozzolan, magnesia, alumina, soda ash, calcium chloride, caustic soda, slaked lime, bleaching powder, aluminium hydroxide, sodium bicarbonate and the four fertilisers), and quicklime and clinker. Holds 800 items of one material at a time. Anything else, a second material, or what does not fit passes straight out of the outlet, so stores can be chained. Filling and discharging need no power: the discharge button sends one stack, the emptying lever all of it. Power is needed only to control it by logic: write Setting to the number of items to discharge.</Description>
+			<Description>A small store for bulk material on a site. It stores every bagged material of this mod (soil, sand, gravel, tailings, cement, plaster, pozzolan, magnesia, alumina, soda ash, calcium chloride, caustic soda, slaked lime, bleaching powder, aluminium hydroxide, sodium bicarbonate and the four fertilisers), and quicklime and clinker. Soil is kept by region of origin: bags go out with the blended mix of what went in. Holds 800 items of one material at a time. Anything else, a second material, or what does not fit passes straight out of the outlet, so stores can be chained. Filling and discharging need no power: the discharge button sends one stack, the emptying lever all of it. Power is needed only to control it by logic: write Setting to the number of items to discharge.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithBulkHopper</Key>
@@ -1624,7 +1671,7 @@
 		<RecordThing>
 			<Key>StructureRegolithSilo</Key>
 			<Value>Silo</Value>
-			<Description>A tall silo for bulk material on a site. It stores every bagged material of this mod except soil (sand, gravel, tailings, cement, plaster, pozzolan, magnesia, alumina, soda ash, calcium chloride, caustic soda, slaked lime, bleaching powder, aluminium hydroxide, sodium bicarbonate and the four fertilisers), and quicklime and clinker. Holds 4,000 items of one material at a time. Anything else, a second material, or what does not fit passes straight out of the outlet, so stores can be chained. Filling and discharging need no power: the discharge button sends one stack, the emptying lever all of it. Power is needed only to control it by logic: write Setting to the number of items to discharge.</Description>
+			<Description>A tall silo for bulk material on a site. It stores every bagged material of this mod (soil, sand, gravel, tailings, cement, plaster, pozzolan, magnesia, alumina, soda ash, calcium chloride, caustic soda, slaked lime, bleaching powder, aluminium hydroxide, sodium bicarbonate and the four fertilisers), and quicklime and clinker. Soil is kept by region of origin: bags go out with the blended mix of what went in. Holds 4,000 items of one material at a time. Anything else, a second material, or what does not fit passes straight out of the outlet, so stores can be chained. Filling and discharging need no power: the discharge button sends one stack, the emptying lever all of it. Power is needed only to control it by logic: write Setting to the number of items to discharge.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitRegolithSilo</Key>
@@ -2438,6 +2485,7 @@ Fit a mould on the {THING:StructureRegolithPrecastPlant} chute to choose the pro
 - Geopolymer: calcined clay, sodium silicate, sodium hydroxide, gravel and sand, with a little water, cured hot.
 - Magnesium oxychloride (Sorel cement): magnesia, magnesium chloride, gravel and sand.
 - Magnesium oxysulphate: magnesia, magnesium sulphate, gravel and sand.
+- Either magnesium salt can also be piped in as its solution on the liquid input, in place of the dry salt. The water it brings beyond what the batch uses is given off as steam while the batch cures.
 - Marscrete: sand, gravel and sulphur (native sulphur or sulphur ice), no water, mixed hot. The sulphur binds it. Sulphur melts at 115 C, so marscrete softens from about 85 C and gives way above 115 C: keep it out of furnace rooms.
 Curing is not clean: concrete gives off a little heat and water vapour, and hot marscrete gives off a little sulphur dioxide and hydrogen sulphide, so ventilate a closed room.
 

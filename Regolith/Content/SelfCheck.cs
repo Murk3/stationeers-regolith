@@ -63,7 +63,7 @@ namespace Murk.Regolith.Content
                     Check(ContentRegistry.StoneHash == stone.PrefabHash, "Stone hash recorded for drops");
                 }
 
-                foreach (var p in ContentRegistry.ProcessedItems)
+                foreach (var p in ContentRegistry.AllProcessed)
                 {
                     var item = Find(p.Name) as Ore;
                     Check(item != null && item.PrefabHash == Animator.StringToHash(p.Name), $"{p.Name} registered as an Ore with matching hash");

@@ -24,6 +24,7 @@ namespace Murk.Regolith.Patches
 
         private static void Add(List<Item> list, string name)
         {
+            if (Murk.Regolith.Mining.PoppyChain.IsSecretItem(name)) return;   // the secret recipe is in no Stationpedia page
             var item = Find(name);
             if (item != null && !list.Contains(item)) list.Add(item);
         }
@@ -61,7 +62,7 @@ namespace Murk.Regolith.Patches
             var list = new List<Item>();
             foreach (var s in LeachTank.Salts.Values) Add(list, s.Item);
             foreach (var h in LeachTank.Hydrations.Values) Add(list, h.Item);
-            foreach (var l in LeachTank.Leaches.Values) Add(list, l.Item);
+            foreach (var l in LeachTank.Leaches.Values) if (l.Item != Murk.Regolith.Mining.PoppyChain.StrawName) Add(list, l.Item);   // the secret recipe is in no Stationpedia page
             return list.OrderBy(i => i.DisplayName, System.StringComparer.Ordinal).ToList();
         }
 
@@ -69,7 +70,7 @@ namespace Murk.Regolith.Patches
         {
             var list = new List<Item>();
             foreach (var h in LeachTank.Hydrations.Values) Add(list, h.Product);
-            foreach (var l in LeachTank.Leaches.Values) { Add(list, l.Residue); Add(list, l.Residue2); }
+            foreach (var l in LeachTank.Leaches.Values) { if (l.Item == Murk.Regolith.Mining.PoppyChain.StrawName) continue; Add(list, l.Residue); Add(list, l.Residue2); }
             return list.OrderBy(i => i.DisplayName, System.StringComparer.Ordinal).ToList();
         }
     }

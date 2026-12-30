@@ -109,6 +109,16 @@ namespace Murk.Regolith.Patches
                     {
                         var path = Path.Combine(Profiles.ProfileStore.OwnRoot ?? "", "Regolith", "Recipes", "neutralisation.json");
                         var data = JObject.Parse(File.ReadAllText(path));
+                        if (Murk.Regolith.Mining.PoppyChain.Active)   // the secret recipe's own rows (Mining/PoppyChain.cs), added after the others so their slots do not move
+                        {
+                            var more = Path.Combine(Path.GetDirectoryName(path) ?? "", "poppy-neutralisation.json");
+                            if (File.Exists(more))
+                            {
+                                var extra = JObject.Parse(File.ReadAllText(more));
+                                foreach (var p in (JObject)extra["species"]) ((JObject)data["species"])[p.Key] = p.Value.DeepClone();
+                                foreach (var r in (JArray)extra["reactions"]) ((JArray)data["reactions"]).Add(r.DeepClone());
+                            }
+                        }
                         var species = new Dictionary<string, Species>();
                         foreach (var p in (JObject)data["species"])
                         {

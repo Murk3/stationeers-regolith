@@ -202,9 +202,8 @@ namespace Murk.Regolith.Mining
         {
             Groups.Clear(); GasRecipesByGroup.Clear(); ReagentsByGroup.Clear(); CatalystsByGroup.Clear();
             Reagents.Clear();
-            foreach (var root in modRoots.Distinct(StringComparer.OrdinalIgnoreCase))
+            foreach (var path in PoppyChain.DataFiles(modRoots, "Recipes", "kiln.json", "poppy-kiln.json"))
             {
-                var path = Path.Combine(root, "Regolith", "Recipes", "kiln.json");
                 if (!File.Exists(path)) continue;
                 try
                 {

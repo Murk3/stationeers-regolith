@@ -2,7 +2,7 @@
 <ModMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Name>Regolith</Name>
   <Author>Murk</Author>
-  <Version>0.1.37</Version>
+  <Version>0.1.38</Version>
   <Description>[h1]Live off the land with real chemistry[/h1]
 [list]
 [*]Extract regolith, rock and ice from the ground as you dig. 
@@ -78,19 +78,38 @@ Your save should still load without the mod, but everything from the mod will be
 [*]Uninstall, load the save and check it over [b]before you save[/b]. Once it saves (autosave included), reinstalling won't bring anything back.
 [/olist]
 [i]Requires Gascore plus supporting packs (GC is used to support the additional gasses, liquids and ices and also to avoid reimplementing any of the gasses it adds but Regolith turns off GC vein spawning by default since it renders many of the realistic production chains in Regolith pointless)[/i]</Description>
-  <ChangeLog>0.1.37, everything since 0.1.36.
+  <ChangeLog>0.1.38, everything since 0.1.37.
 
-[b]Fixes[/b]
-- A pipe no longer shows a scale readout for a trace of scale that reads 0.0.
-- Ozone in a pipe no longer stops the vents and pumps on it. This showed on worlds with ozone in the air, where a vent drawing it in stopped working.
-- The Stationpedia no longer throws an error and stops partway when it is rebuilt, for example when Beef's Longer Orbital Periods changes the time scale.
+[b]Deep Miner[/b]
+- It brings up less Stone and Soil per delivery: 4 Stone (was 8) and 25 Soil (was 100). Dirty Ore is unchanged.
 
-[b]Ozone[/b]
-- Ozone no longer explodes by itself when cold, so it can be piped and stored. A spark, or 105 C and above, still sets it off at 12 kPa of ozone or more.
-- An ozone explosion now shows flames: in open air, and at a vent or burst letting gas out of an exploding pipe.
+[b]Precast Plant[/b]
+- Magnesium sulphate and magnesium chloride can be piped in as their solutions on the liquid input, in place of the dry salt. The water they bring beyond what the batch uses is given off as steam while it cures.
 
-[b]Trading[/b]
-- The 18 old single-size foundation Block kits are removed: every size is built from the one Block kit. Built foundations stay. Any of the old kits still lying in a world will be gone when it loads.
+[b]Gas Absorber[/b]
+- The Gas Absorber is now made at the Pipe Bender, on tier one.
+- Its four liquid ports are named by what they carry (Column Liquid Input and Output, Cooling Coil Water Input and Output), and its entry says which one fills the column.
+- Its liquid column now holds 100 L (it held 500 L) and fills at 2 L a second; the glass reads 100 % when the column is full. The reaction chamber is still 1,000 L, the rest being gas.
+- Its entry and port tooltips now say what each port carries and what the dials drive.
+- Its cooling coil takes water or any other liquid as coolant, not only water.
+
+[b]Port names[/b]
+- The ports of the Precipitation Tank, Acid Plant, Kroll Retort and Paddle Dryer are named by what they carry, and their entries use the same names.
+
+[b]Sulphuric acid[/b]
+- Its entry points to the Gas Absorber route (sulphur dioxide in water, then oxygen over cobalt ore) as the easiest way without a vanadium catalyst, and the suggested routes from the ground use it.
+
+[b]Heat capacities[/b]
+- Ammonia, nitric acid, nitrogen dioxide, nitric oxide, hydrogen peroxide, sulphur dioxide, hydrogen sulphide, sulphuric acid and sulphur now hold the real heat capacity of their liquid, as the game does for water, so they carry realistic heat as coolants. Their gases now carry about twice what they did.
+
+[b]Silo and Bulk Hopper[/b]
+- They now take Bags of Soil. A store keeps the share of its soil from each region, and bags leave with the blended mix.
+
+[h2]Works with[/h2]
+[list]
+[*][b]Gardens[/b] (optional): adds the gravel floor and planting mound, and the hydrangea's colours.
+[*][b]Missions and Objectives[/b] (optional): new missions to manufacture specific items and new rewards.
+[/list]
 </ChangeLog>
   <WorkshopHandle>3849313987</WorkshopHandle>
   <IsBetaProgramMod>false</IsBetaProgramMod>

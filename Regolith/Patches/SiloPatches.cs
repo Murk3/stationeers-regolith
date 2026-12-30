@@ -7,6 +7,7 @@ using Assets.Scripts.Objects.Electrical;
 using Assets.Scripts.Objects.Items;
 using HarmonyLib;
 using Murk.Regolith.Content;
+using Murk.Regolith.Mining;
 using Newtonsoft.Json;
 using Objects.Items;
 using UnityEngine;
@@ -28,11 +29,13 @@ namespace Murk.Regolith.Patches
         public static float Capacity(Thing t) => t.PrefabHash == SiloHash ? SiloTuning.SiloCapacity : SiloTuning.HopperCapacity;
 
         /// <summary>
-        /// What it stores: every bagged material of the mod except the Soil Bag (a silo keeps only a count, so the bag's region of origin would be lost), plus quicklime and clinker
-        /// (lumps, taken since the first version). Anything else, a second material, or more than fits is passed on to the outlet. The bagged list is the one in ContentRegistry's item art ("sack").
+        /// What it stores: every bagged material of the mod, plus quicklime and clinker (lumps, taken since the first version). The Soil Bag is kept by region of origin
+        /// (State.Regions: the share of the held bags from each region tag, as a stack keeps it in StackRegions), and bags go out with the blended mix. Stone is not taken.
+        /// Anything else, a second material, or more than fits is passed on to the outlet. The bagged list is the one in ContentRegistry's item art ("sack").
         /// </summary>
         public static readonly HashSet<int> Accepted = new HashSet<int>(new[]
         {
+            ContentRegistry.SoilBagName,
             ContentRegistry.SandName, ContentRegistry.GravelName, ContentRegistry.TailingsName, ContentRegistry.PortlandCementName, ContentRegistry.PlasterName,
             ContentRegistry.PozzolanName, ContentRegistry.MagnesiaName, ContentRegistry.AluminaName, ContentRegistry.SodaAshName, ContentRegistry.CalciumChlorideAnhydrousName,
             ContentRegistry.SodiumHydroxideName, ContentRegistry.SlakedLimeName, ContentRegistry.BleachingPowderName, ContentRegistry.AluminiumHydroxideName, ContentRegistry.SodiumBicarbonateName,
@@ -46,7 +49,27 @@ namespace Murk.Regolith.Patches
             [JsonProperty("material")] public int Material;   // prefab hash of what it holds, 0 when empty
             [JsonProperty("items")] public float Items;
             [JsonProperty("request")] public float Request;   // items still to be discharged
+            [JsonProperty("regions", NullValueHandling = NullValueHandling.Ignore)] public Dictionary<string, float> Regions; // soil only: share of the held bags from each region tag, summing to 1
             [JsonIgnore] public string Refused;               // last item it passed on and why, for the tooltip
+        }
+
+        /// <summary>Whether the store keeps its material by region of origin (the Soil Bag).</summary>
+        public static bool KeepsRegions(int material) => material == ContentRegistry.SoilBagHash;
+
+        /// <summary>Call under the state's lock. The shares of what is held, to put on a stack taken out; null when it holds nothing region-bound or has no record (the stack then counts as the world's default).</summary>
+        public static Dictionary<string, float> Blend(State s) =>
+            KeepsRegions(s.Material) && s.Regions != null && s.Regions.Count > 0 ? new Dictionary<string, float>(s.Regions) : null;
+
+        /// <summary>Call under the state's lock, after the material is set and before the count grows: mixes <paramref name="add"/> items from <paramref name="from"/> into the <paramref name="before"/> already held.</summary>
+        public static void MixIn(State s, float before, float add, Dictionary<string, float> from)
+        {
+            if (!KeepsRegions(s.Material)) { s.Regions = null; return; }
+            var now = new Dictionary<string, float>();
+            var old = before > 1e-3f ? (Blend(s) ?? StackRegions.DefaultFractions()) : null;
+            if (old != null) foreach (var kv in old) now[kv.Key] = kv.Value * before;
+            foreach (var kv in from) now[kv.Key] = (now.TryGetValue(kv.Key, out var cur) ? cur : 0f) + kv.Value * add;
+            float sum = now.Values.Sum();
+            s.Regions = sum > 1e-6f ? now.ToDictionary(kv => kv.Key, kv => kv.Value / sum) : null;
         }
 
         private static readonly Dictionary<long, State> States = new Dictionary<long, State>();
@@ -60,11 +83,13 @@ namespace Murk.Regolith.Patches
         {
             var s = For(machine);
             int material, left;
+            Dictionary<string, float> regions;
             lock (s)
             {
                 material = s.Material; left = Mathf.FloorToInt(s.Items + 1e-3f);
                 if (material == 0 || left < 1) return;
-                s.Items = 0f; s.Material = 0; s.Request = 0f;
+                regions = Blend(s);
+                s.Items = 0f; s.Material = 0; s.Request = 0f; s.Regions = null;
             }
             var prefab = Prefab.Find<Stackable>(material);
             var box = machine.Bounds;
@@ -75,9 +100,10 @@ namespace Murk.Regolith.Patches
                 if (made == null) break;
                 int n = Mathf.Min(left, made.MaxQuantity);
                 made.SetQuantity(n);
+                if (regions != null) StackRegions.SetBlend(made, regions);
                 left -= n;
             }
-            if (left > 0) lock (s) { s.Material = material; s.Items = left; } // what could not be made stays counted
+            if (left > 0) lock (s) { s.Material = material; s.Items = left; s.Regions = regions; } // what could not be made stays counted
         }
 
         public static string Describe(Thing t)
@@ -90,6 +116,7 @@ namespace Murk.Regolith.Patches
             {
                 if (s.Material == 0) sb.Append(Loc.T("RegolithSiloEmpty", "{0}: empty (capacity {1:0} items)", name, cap));
                 else sb.Append(Loc.T("RegolithSiloHolds", "{0}: {1}, {2:0.#} / {3:0} items ({4:0} % full, about {5:0.#} kg)", name, RegolithText.NameOf(s.Material), s.Items, cap, s.Items / cap * 100f, s.Items * 100f / 1000f));
+                if (KeepsRegions(s.Material)) sb.Append("\n").Append(StackRegionTooltipPatch.FromText(Blend(s) ?? StackRegions.DefaultFractions()));
                 if (s.Request > 0.05f) sb.Append(Loc.T("RegolithSiloDischarging", "\nDischarging: {0:0.#} items still to send.", s.Request));
                 if (s.Refused != null) sb.Append(Loc.T("RegolithSiloPassedOn", "\nLast passed on: {0}.", s.Refused));
             }
@@ -159,8 +186,10 @@ namespace Murk.Regolith.Patches
                 {
                     int qty = (int)stack.Quantity;
                     int take = Mathf.Min(qty, Mathf.FloorToInt(room));
+                    float before = s.Material == 0 ? 0f : s.Items;
                     s.Material = occupant.PrefabHash;
-                    s.Items += take;
+                    if (Silo.KeepsRegions(s.Material)) Silo.MixIn(s, before, take, StackRegions.Fractions(occupant)); else s.Regions = null;
+                    s.Items = before + take;
                     s.Refused = null;
                     Plugin.Debug($"{machine.PrefabName} {machine.ReferenceId}: took {take} of {qty} {occupant.PrefabName}, now {s.Items:0.#}.");
                     if (take >= qty) OnServer.Destroy(occupant);
@@ -192,9 +221,11 @@ namespace Murk.Regolith.Patches
         {
             var s = Silo.For(machine);
             int material; int qty;
+            Dictionary<string, float> regions;
             lock (s)
             {
-                if (s.Material == 0 || s.Request < 0.5f || s.Items < 0.5f) { if (s.Items < 0.5f) { s.Items = 0f; s.Material = 0; s.Request = 0f; } return; }
+                if (s.Material == 0 || s.Request < 0.5f || s.Items < 0.5f) { if (s.Items < 0.5f) { s.Items = 0f; s.Material = 0; s.Request = 0f; s.Regions = null; } return; }
+                regions = Silo.Blend(s);
                 var prefab0 = Prefab.Find<Stackable>(s.Material);
                 if (prefab0 == null) return;
                 qty = Mathf.Min(Mathf.RoundToInt(s.Request), Mathf.RoundToInt(s.Items), (int)prefab0.MaxQuantity);
@@ -205,12 +236,13 @@ namespace Murk.Regolith.Patches
             var ore = Thing.Create<Stackable>(prefab, machine.ExportConnection.Transform);
             ore.ParentSlot = null;
             ore.SetQuantity(qty);
+            if (regions != null) StackRegions.SetBlend(ore, regions);   // the bags carry the mix the silo holds
             OnServer.MoveToSlot(ore, machine.ExportSlot);
             lock (s)
             {
                 s.Items = Mathf.Max(0f, s.Items - qty);
                 s.Request = Mathf.Max(0f, s.Request - qty);
-                if (s.Items < 0.5f) { s.Items = 0f; s.Material = 0; s.Request = 0f; }
+                if (s.Items < 0.5f) { s.Items = 0f; s.Material = 0; s.Request = 0f; s.Regions = null; }
             }
             Plugin.Debug($"{machine.PrefabName} {machine.ReferenceId}: discharged {qty} {prefab.PrefabName}.");
         }

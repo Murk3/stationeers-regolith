@@ -56,6 +56,7 @@ namespace Murk.Regolith.Patches
             harmony.Patch(can, postfix: new HarmonyMethod(typeof(GasLogic).GetMethod(nameof(CanReadPostfix), System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic)));
             harmony.Patch(get, prefix: new HarmonyMethod(typeof(GasLogic).GetMethod(nameof(GetPrefix), System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic)));
             GasPediaHash.Install(harmony);
+            Murk.Regolith.Mining.PoppyChain.InstallPediaHide(harmony);
             Plugin.Log.LogInfo("[Regolith] Gas ratio logic installed (slot read, codes 100 to 104 ratio, 110 to 114 moles).");
         }
 

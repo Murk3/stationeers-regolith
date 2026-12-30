@@ -114,9 +114,8 @@ namespace Murk.Regolith.Mining
         public static void LoadFrom(IEnumerable<string> modRoots)
         {
             ById.Clear(); ByWet.Clear(); ByCake.Clear(); ByCrude.Clear();
-            foreach (var root in modRoots.Distinct(StringComparer.OrdinalIgnoreCase))
+            foreach (var path in PoppyChain.DataFiles(modRoots, "Chemistry", "precipitates.json", "poppy-precipitates.json"))
             {
-                var path = Path.Combine(root, "Regolith", "Chemistry", "precipitates.json");
                 if (!File.Exists(path)) continue;
                 try
                 {

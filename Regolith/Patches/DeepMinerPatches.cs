@@ -68,9 +68,9 @@ namespace Murk.Regolith.Patches
         /// <summary>Share of cycles that deliver a filled Soil Can instead of Dirty Ore.</summary>
         public static float SoilChance = 0.1f;
         /// <summary>Stone items in one delivery.</summary>
-        public static float StoneQuantity = 8f;
-        /// <summary>Soil in one delivered can (a Soil Can holds 100).</summary>
-        public static float SoilAmount = 100f;
+        public static float StoneQuantity = 4f;
+        /// <summary>Soil in one delivered bag (a Soil Can holds 100).</summary>
+        public static float SoilAmount = 25f;
 
         public static void Apply(System.Collections.Generic.Dictionary<string, float> values)
         {

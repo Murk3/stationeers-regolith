@@ -93,6 +93,7 @@ namespace Murk.Regolith.Profiles
                 Plugin.Log.LogWarning("[Regolith] Could not list enabled mods; only this mod's profiles are used: " + e.Message);
             }
 
+            Murk.Regolith.Mining.PoppyChain.Detect(roots);   // read before the recipe files below
             foreach (var root in roots.Select(r => Path.GetFullPath(r)).Distinct(StringComparer.OrdinalIgnoreCase))
                 LoadFolder(root);
             Plugin.Log.LogInfo($"[Regolith] {Profiles.Count} world profiles loaded from {roots.Count} mod folders.");
@@ -102,6 +103,7 @@ namespace Murk.Regolith.Profiles
             Step("kiln recipes", () => Murk.Regolith.Mining.KilnRecipes.LoadFrom(roots));
             Step("precast recipes", () => Murk.Regolith.Mining.PrecastRecipes.LoadFrom(roots));
             Step("precipitates", () => Murk.Regolith.Mining.Precipitates.LoadFrom(roots));
+            if (Murk.Regolith.Mining.PoppyChain.Active) Step("poppy leach", Murk.Regolith.Patches.LeachTank.AddPoppy);
         }
 
         private static void Step(string what, Action load)

@@ -31,7 +31,7 @@ namespace Murk.Regolith.Patches
             machine == null ? null : machine.GetComponentInChildren<RegolithExportPort>(true);
 
         /// <summary>One stack of <paramref name="prefab"/> out of the machine; returns how many items left (0 = the output is busy, try again).</summary>
-        public static int Send(Thing machine, DynamicThing prefab, float have)
+        public static int Send(Thing machine, DynamicThing prefab, float have, Dictionary<string, float> regions = null)
         {
             if (machine == null || prefab == null) return 0;
             int max = prefab is Stackable st ? (int)st.MaxQuantity : 1;
@@ -52,7 +52,7 @@ namespace Murk.Regolith.Patches
                     var ownItem = Thing.Create<DynamicThing>(prefab, ownConnection.Transform);
                     if (ownItem == null) return 0;
                     ownItem.ParentSlot = null;
-                    if (ownItem is Stackable ownStack) ownStack.SetQuantity(qty);
+                    if (ownItem is Stackable ownStack) { ownStack.SetQuantity(qty); Murk.Regolith.Mining.StackRegions.SetBlend(ownStack, regions); }
                     OnServer.MoveToSlot(ownItem, ownSlot);
                     return qty;
                 }
@@ -65,7 +65,7 @@ namespace Murk.Regolith.Patches
                 if (slot.Get() != null) return 0; // something is still on its way out
                 var made = Thing.Create<DynamicThing>(prefab, slot.Location != null ? slot.Location.position : machine.Position, Quaternion.identity, 0L);
                 if (made == null) return 0;
-                if (made is Stackable s) s.SetQuantity(qty);
+                if (made is Stackable s) { s.SetQuantity(qty); Murk.Regolith.Mining.StackRegions.SetBlend(s, regions); }
                 OnServer.MoveToSlot(made, slot);
                 port.Arrived = Time.time;
                 return qty;
@@ -80,7 +80,7 @@ namespace Murk.Regolith.Patches
             }
             var item = Thing.Create<DynamicThing>(prefab, drop, chute != null ? Quaternion.identity : UnityEngine.Random.rotation, 0L);
             if (item == null) return 0;
-            if (item is Stackable stack) stack.SetQuantity(qty);
+            if (item is Stackable stack) { stack.SetQuantity(qty); Murk.Regolith.Mining.StackRegions.SetBlend(stack, regions); }
             if (chute != null) OnServer.MoveToSlot(item, chute.TransportSlot);
             else
             {

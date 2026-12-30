@@ -23,7 +23,7 @@
       "phaseFamily": "regolith:sulphur_dioxide"
     },
     "thermo": {
-      "specificHeatJPerMolK": 39.9,
+      "specificHeatJPerMolK": 87.5,
       "molarMassGPerMol": 64.066,
       "molarVolumeLiquidLPerMol": 0.0439,
       "latentHeatVaporizationJPerMol": 24900,
@@ -97,7 +97,7 @@
       "phaseFamily": "regolith:sulphur_dioxide"
     },
     "thermo": {
-      "specificHeatJPerMolK": 39.9,
+      "specificHeatJPerMolK": 87.5,
       "molarMassGPerMol": 64.066,
       "molarVolumeLiquidLPerMol": 0.0439,
       "latentHeatVaporizationJPerMol": 24900,
@@ -171,7 +171,7 @@
       "phaseFamily": "regolith:hydrogen_sulphide"
     },
     "thermo": {
-      "specificHeatJPerMolK": 34.2,
+      "specificHeatJPerMolK": 69.0,
       "molarMassGPerMol": 34.08,
       "molarVolumeLiquidLPerMol": 0.0357,
       "latentHeatVaporizationJPerMol": 18700,
@@ -285,7 +285,7 @@
       "phaseFamily": "regolith:hydrogen_sulphide"
     },
     "thermo": {
-      "specificHeatJPerMolK": 34.2,
+      "specificHeatJPerMolK": 69.0,
       "molarMassGPerMol": 34.08,
       "molarVolumeLiquidLPerMol": 0.0357,
       "latentHeatVaporizationJPerMol": 18700,
@@ -359,7 +359,7 @@
       "phaseFamily": "regolith:sulphur_vapour"
     },
     "thermo": {
-      "specificHeatJPerMolK": 24.0,
+      "specificHeatJPerMolK": 32.2,
       "molarMassGPerMol": 32.06,
       "molarVolumeLiquidLPerMol": 0.0178,
       "latentHeatVaporizationJPerMol": 9600,
@@ -473,7 +473,7 @@
       "phaseFamily": "regolith:sulphur_vapour"
     },
     "thermo": {
-      "specificHeatJPerMolK": 24.0,
+      "specificHeatJPerMolK": 32.2,
       "molarMassGPerMol": 32.06,
       "molarVolumeLiquidLPerMol": 0.0178,
       "latentHeatVaporizationJPerMol": 9600,

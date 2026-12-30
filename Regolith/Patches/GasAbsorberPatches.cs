@@ -85,16 +85,23 @@ namespace Murk.Regolith.Patches
             float cap = KilnTuning.AbsorberLiquidMolPerSecond * dt;
 
             var inNet = f.InputNetwork2?.Atmosphere;
-            if (inNet != null && inputs.Count > 0 && chamber.LiquidVolumeRatio < GasAbsorberArt.FullRatio)
+            bool column = group == Group; // the Gas Absorber's column holds 100 L and fills at 2 L a second; the Membrane Cell keeps its own limits
+            float fullRatio = column ? GasAbsorberArt.ColumnFullRatio(chamber) : GasAbsorberArt.FullRatio;
+            if (inNet != null && inputs.Count > 0 && chamber.LiquidVolumeRatio < fullRatio)
             {
+                // The litres still to draw this tick: the pump's share and what the column has room for, spread over the liquids in the order the recipes list them.
+                float litresLeft = column ? KilnTuning.AbsorberFillLitresPerSecond * dt : float.MaxValue;
+                if (column) litresLeft = Mathf.Min(litresLeft, Mathf.Max(0f, (fullRatio - chamber.LiquidVolumeRatio) * chamber.Volume.ToFloat()));
                 foreach (var key in inputs)
                 {
                     float avail; float kelvin;
                     lock (inNet) { avail = Gases.Moles(inNet, key); kelvin = inNet.Temperature.ToFloat(); }
-                    float n = Mathf.Min(avail, cap);
+                    float perMole = column ? Mathf.Max(0.001f, PrecipitationTank.LitresPerMole(key)) : 1f;
+                    float n = Mathf.Min(avail, column ? litresLeft / perMole : cap);
                     if (n <= 1e-4f) continue;
                     lock (inNet) Take(inNet, key, n);
                     lock (chamber) Gases.Add(chamber, key, n, kelvin);
+                    if (column) litresLeft -= n * perMole;
                 }
             }
 
@@ -132,7 +139,7 @@ namespace Murk.Regolith.Patches
         private const float WaterLitresPerMole = 0.018f; // the game's liquid water
 
         /// <summary>
-        /// The cooling water coil: draws water from the pipe on the coil's inlet, up to AbsorberCoolantMolPerSecond, warms it to
+        /// The cooling coil: draws coolant (any liquid, water or a GasCore liquid) from the pipe on the coil's inlet, up to AbsorberCoolantMolPerSecond of water's volume a second, warms it to
         /// AbsorberCoilApproachKelvin under the column and sends it out of the coil's outlet; the heat it gains leaves the column with it. It takes nothing from a column
         /// that is not warmer than the water by more than that, and never cools it closer to the water than that. Each atmosphere is locked on its own, never nested.
         /// </summary>
@@ -147,26 +154,55 @@ namespace Murk.Regolith.Patches
             }
             if (waterIn == null || waterOut == null) return;
 
-            float tin, water; lock (waterIn) { tin = waterIn.Temperature.ToFloat(); water = waterIn.GasMixture.Water.Quantity.ToFloat(); }
-            float room; // water the outlet line can still take, moles: an overfilled liquid pipe goes to enormous pressure, so a tenth of it is left free, as the Belt Filter does
+            // Whatever liquid the coil's inlet pipe carries is the coolant: each liquid in the proportions the pipe holds it, with its own heat capacity and volume.
+            var keys = CoolantKeys();
+            float tin; var share = new Dictionary<string, float>(); float have = 0f, litresPerMole = 0f, heatPerMole = 0f;
+            lock (waterIn)
+            {
+                tin = waterIn.Temperature.ToFloat();
+                foreach (var key in keys) { float m = Gases.Moles(waterIn, key); if (m > 1e-6f) { share[key] = m; have += m; } }
+            }
+            if (have < 0.05f) return;
+            foreach (var key in share.Keys.ToList())
+            {
+                float fraction = share[key] / have; share[key] = fraction;
+                float perMole = key == "Water" ? WaterLitresPerMole : Mathf.Max(0.001f, GasCoreGas.LitresPerMole(key));
+                litresPerMole += fraction * perMole;
+                heatPerMole += fraction * Gases.HeatPerMole(key);
+            }
+            float room; // coolant the outlet line can still take, moles: an overfilled liquid pipe goes to enormous pressure, so a tenth of it is left free, as the Belt Filter does
             lock (waterOut)
             {
                 if (waterOut.PressureGassesAndLiquids.ToFloat() > KilnTuning.AbsorberOutputMaxKPa) return;
-                room = (0.9f * waterOut.Volume.ToFloat() - waterOut.TotalVolumeLiquids.ToFloat()) / WaterLitresPerMole;
+                room = (0.9f * waterOut.Volume.ToFloat() - waterOut.TotalVolumeLiquids.ToFloat()) / litresPerMole;
             }
-            if (water < 0.05f || room <= 0f) return;
+            if (room <= 0f) return;
 
             float column, capacity; lock (chamber) { column = chamber.Temperature.ToFloat(); capacity = (float)chamber.GasMixture.HeatCapacity.ToDouble(); }
             float approach = KilnTuning.AbsorberCoilApproachKelvin;
             float tout = column - approach;
             if (tout <= tin) return;
-            float perMole = Gases.HeatPerMole("Water") * (tout - tin);
-            float n = Mathf.Min(KilnTuning.AbsorberCoolantMolPerSecond * dt, water * 0.95f, room, capacity * (column - tin - approach) / perMole);
+            float perMoleHeat = heatPerMole * (tout - tin);
+            float flow = KilnTuning.AbsorberCoolantMolPerSecond * WaterLitresPerMole * dt / litresPerMole; // the same litres a second as the water coil always drew
+            float n = Mathf.Min(flow, have * 0.95f, room, capacity * (column - tin - approach) / perMoleHeat);
             if (n <= 1e-4f) return;
 
-            lock (waterIn) waterIn.GasMixture.Water.Remove(new MoleQuantity(n));
-            lock (waterOut) Gases.Add(waterOut, "Water", n, tout);
-            lock (chamber) chamber.GasMixture.RemoveEnergy(new MoleEnergy(n * perMole));
+            foreach (var kv in share)
+            {
+                float moles = n * kv.Value;
+                lock (waterIn) { if (kv.Key == "Water") waterIn.GasMixture.Water.Remove(new MoleQuantity(moles)); else Gases.Remove(waterIn, kv.Key, moles); }
+                lock (waterOut) Gases.Add(waterOut, kv.Key, moles, tout);
+            }
+            lock (chamber) chamber.GasMixture.RemoveEnergy(new MoleEnergy(n * perMoleHeat));
+        }
+
+        /// <summary>The liquids a coil can carry: the game's water and every liquid GasCore lists.</summary>
+        private static List<string> CoolantKeys()
+        {
+            var keys = new List<string> { "Water" };
+            var all = GasCoreGas.LiquidNames();
+            if (all != null) keys.AddRange(all.Where(k => k != "Water"));
+            return keys;
         }
 
         /// <summary>Main thread: find the pipe networks on each absorber's coil ports (a port's collider can only be read here).</summary>
@@ -190,7 +226,7 @@ namespace Murk.Regolith.Patches
         {
             var chamber = (t as FurnaceBase)?.InternalAtmosphere;
             if (chamber == null) return "";
-            return Loc.T("RegolithAbsorberLiquid", "Liquid in the column {0:0} % (glass full at {1:0} %)", chamber.LiquidVolumeRatio * 100f, GasAbsorberArt.FullRatio * 100f);
+            return Loc.T("RegolithAbsorberLiquid", "Liquid column {0:0} % full ({1:0} of {2:0} L)", Mathf.Clamp01(chamber.LiquidVolumeRatio / GasAbsorberArt.ColumnFullRatio(chamber)) * 100f, chamber.LiquidVolumeRatio * chamber.Volume.ToFloat(), GasAbsorberArt.FullLitres);
         }
     }
 

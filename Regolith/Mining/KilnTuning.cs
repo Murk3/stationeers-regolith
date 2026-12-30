@@ -32,6 +32,8 @@ namespace Murk.Regolith.Mining
         public static float ElectrolyserRatingKPa = 1000f, KrollRatingKPa = 6000f, ChlorinatorRatingKPa = 5000f, AcidRatingKPa = 8000f, ConverterRatingKPa = 15000f, HighPressureRatingKPa = 60000f, AbsorberRatingKPa = 1000f, MembraneRatingKPa = 1000f, CoronaRatingKPa = 500f;   // corona: 6.9 mol per cent ozone at 500 kPa is 34 kPa of ozone, under the 40.5 kPa at which ozone goes off by itself
         /// <summary>The Gas Absorber's liquid pumps: moles of each reagent or product liquid moved per second.</summary>
         public static float AbsorberLiquidMolPerSecond = 50f;
+        /// <summary>The Gas Absorber's liquid inlet: litres a second drawn from the feed pipe in all (your 30 December choice, about 2.2 times the 0.9 L a second it was), while the column is below its full mark.</summary>
+        public static float AbsorberFillLitresPerSecond = 2f;
         /// <summary>The Gas Absorber will not push product liquid into a line already above this pressure (kPa).</summary>
         public static float AbsorberOutputMaxKPa = 3000f;
         /// <summary>The Gas Absorber's cooling water coil: the most water it draws, moles a second, and how far under the column temperature the water leaves it, kelvin.</summary>

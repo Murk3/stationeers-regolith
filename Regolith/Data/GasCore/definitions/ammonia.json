@@ -23,7 +23,7 @@
       "phaseFamily": "regolith:ammonia"
     },
     "thermo": {
-      "specificHeatJPerMolK": 35.1,
+      "specificHeatJPerMolK": 81.4,
       "molarMassGPerMol": 17.031,
       "molarVolumeLiquidLPerMol": 0.025,
       "latentHeatVaporizationJPerMol": 23350,
@@ -147,7 +147,7 @@
       "phaseFamily": "regolith:ammonia"
     },
     "thermo": {
-      "specificHeatJPerMolK": 35.1,
+      "specificHeatJPerMolK": 81.4,
       "molarMassGPerMol": 17.031,
       "molarVolumeLiquidLPerMol": 0.025,
       "latentHeatVaporizationJPerMol": 23350,

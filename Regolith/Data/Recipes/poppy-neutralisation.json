@@ -1,0 +1,54 @@
+{
+  "species": {
+    "PAE": {
+      "water": 80,
+      "forms": [
+        {
+          "key": "gardens:poppy_acid_extract_solution",
+          "gas": false,
+          "less": 0.0
+        }
+      ]
+    },
+    "PE": {
+      "water": 40,
+      "forms": [
+        {
+          "key": "gardens:poppy_extract_solution",
+          "gas": false,
+          "less": 0.0
+        }
+      ]
+    }
+  },
+  "reactions": [
+    {
+      "in": {
+        "PAE": 1.0,
+        "NaOH": 2.0
+      },
+      "out": {
+        "PE": 1.0,
+        "Na2SO4": 1.0
+      },
+      "gas": {},
+      "water": 2.0,
+      "joules": 206960,
+      "equation": "1 PAE + 2 NaOH > 1 PE + 1 Na2SO4"
+    },
+    {
+      "in": {
+        "PAE": 1.0,
+        "NH3": 2.0
+      },
+      "out": {
+        "PE": 1.0,
+        "AS": 1.0
+      },
+      "gas": {},
+      "water": 0.0,
+      "joules": 268080,
+      "equation": "1 PAE + 2 NH3 > 1 PE + 1 AS"
+    }
+  ]
+}

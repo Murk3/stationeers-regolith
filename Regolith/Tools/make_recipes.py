@@ -106,6 +106,7 @@ def leach_tank():
     for item, product in re.findall(r'new Hydration \{ Item = ([\w."]+), Product = ([\w."]+)', table(src, 'Hydrations = BuildHydrations(', 'SetRewets')):
         add(tank, [const(item), 'Water'], [const(product)])
     leaches = table(src, 'Leaches = BuildLeaches(', 'Dictionary<int, Leach> BuildLeaches(')
+    leaches = leaches.split('public static void AddPoppy')[0]   # the hidden Strange Cake chain's leach is never written into the pedia data
     leaches = re.sub(r'(?m)^\s*//.*$', '', leaches)
     for chunk in leaches.split('new Leach {')[1:]:
         field = lambda n: (re.search(r'\b' + n + r'\s*=\s*([\w."\-:]+)', chunk) or [None, None])[1]
@@ -320,7 +321,7 @@ PREFER = {
     'regolith:sulphur_dioxide': ['burn-native-sulphur', 'roast-pyrite', 'roast-pyrrhotite', 'roast-troilite', 'roast-marcasite', 'roast-greigite',
                                  'roast-chalcopyrite', 'roast-bornite', 'roast-pentlandite', 'roast-galena', 'muller-kuhne-anhydrite'],
     # the contact process; electrolysing SO2 (the hybrid sulphur cycle) has never left the pilot plant
-    'regolith:sulphuric_acid': ['contact-process-sulphuric-acid', 'lead-chamber-sulphuric-acid', 'peroxide-sulphuric-acid', 'StructureElectrolyzer|regolith:sulphur_dioxide'],
+    'regolith:sulphuric_acid': ['contact-process-sulphuric-acid', 'oxidise-sulphurous-acid-over-cobalt', 'lead-chamber-sulphuric-acid', 'peroxide-sulphuric-acid', 'StructureElectrolyzer|regolith:sulphur_dioxide'],
     'Hydrogen': ['StructureElectrolyzer|Water', 'steam-reform-methane', 'water-gas-shift', 'crack-methane'],
     'regolith:ammonia': ['release-ammonia-from-hydrate', 'haber-ammonia', 'lime-ammonium-sulphate', 'lime-ammonium-chloride'],
     'regolith:nitric_acid': ['absorb-nitric-oxide', 'niter-with-sulphuric-acid'],

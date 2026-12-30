@@ -247,6 +247,19 @@ namespace Murk.Regolith.Patches
             new Leach { Item = ContentRegistry.AluminateSinterName, AcidKey = "regolith:sodium_carbonate_solution", HClPerItem = 0.199f, WaterPerItem = 0.12f, ResiduePerItem = 0.8847f,
                         Brines = new[] { ("regolith:sodium_aluminate_solution", 0.398f, 0.2532f) } });
 
+        /// <summary>The poppy chain's leach (Mining/PoppyChain.cs), added once the Gardens mod is known to be there: a 100 g item of straw holds 0.10 mol of the invented base B and 70 g of plant matter; B and sulphuric acid make the
+        /// salt (2 B + H2SO4 gives (BH)2SO4, 0.05 mol, 34.9 g) and as much acid again stays free, 0.10 mol of acid in all. 0.05 mol of the acidified extract (2,237.34 g/mol, with 80 waters) carries 4 mol of water. In: 100 g
+        /// straw, 9.81 g acid, 72.06 g water = 181.87 g. Out: 111.87 g of extract and 70 g of plant matter, as 0.7 of an item of Biomass.</summary>
+        public static void AddPoppy()
+        {
+            var leach = new Leach { Item = Murk.Regolith.Mining.PoppyChain.StrawName, AcidKey = "regolith:liquid_sulphuric_acid", HClPerItem = 0.10f, WaterPerItem = 4.0f,
+                                    Residue = Murk.Regolith.Mining.PoppyChain.BiomassName, ResiduePerItem = Murk.Regolith.Mining.PoppyChain.BiomassPerStraw,
+                                    Brines = new[] { (Murk.Regolith.Mining.PoppyChain.AcidExtract, Murk.Regolith.Mining.PoppyChain.ExtractMolPerStraw, Murk.Regolith.Mining.PoppyChain.ExtractLitresPerMol) } };
+            leach.Hash = Animator.StringToHash(leach.Item);
+            leach.ResidueHash = Animator.StringToHash(leach.Residue);
+            Leaches[leach.Hash] = leach;
+        }
+
         private static Dictionary<int, Leach> BuildLeaches(params Leach[] list)
         {
             foreach (var l in list)

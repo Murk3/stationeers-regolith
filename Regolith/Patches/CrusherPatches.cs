@@ -28,7 +28,7 @@ namespace Murk.Regolith.Patches
         /// <summary>Items waiting to leave the machine; it stops taking input above this so a blocked output backs the chute up.</summary>
         public const float BufferLimit = 100f;
 
-        public static float Backlog(Thing t) { var a = For(t); float sum = 0f; for (int i = 0; i < Outputs.Length; i++) sum += a[i]; return sum + IceSpecies.ItemsWaiting(IceSpecies.Crusher.For(t)); }
+        public static float Backlog(Thing t) { var a = For(t); float sum = 0f; for (int i = 0; i < Outputs.Length; i++) sum += a[i]; return sum + IceSpecies.ItemsWaiting(IceSpecies.Crusher.For(t)) + (PoppyChain.Active ? PoppyChain.StrawWaiting(t) : 0f); }
 
         /// <summary>Gypsum the machine holds for cement: 1 gypsum is ground in with every 19 clinker (5% of the cement).</summary>
         public const float ClinkerPerGypsum = 19f;
@@ -319,6 +319,37 @@ namespace Murk.Regolith.Patches
                     __result = true;
                 }
             }
+            else if (PoppyChain.Active && PoppyChain.IsFlower(occupant) && occupant is Stackable flowers && PoppyChain.FlowerCap - PoppyChain.Flowers(__instance) >= 1f)
+            {
+                // The poppy chain (Mining/PoppyChain.cs): flowers fed in are kept, like the gypsum for cement, and each seed ground afterwards uses one.
+                int qty = (int)flowers.Quantity;
+                int take = Mathf.Min(qty, Mathf.FloorToInt(PoppyChain.FlowerCap - PoppyChain.Flowers(__instance)));
+                PoppyChain.Crusher.For(__instance)[0] += take;
+                if (take >= qty)
+                {
+                    OnServer.Destroy(occupant);
+                    __result = true;
+                }
+                else
+                {
+                    flowers.SetQuantity(qty - take);
+                    if (__instance.ExportSlot != null && __instance.ExportSlot.Occupant == null)
+                    {
+                        OnServer.MoveToSlot(occupant, __instance.ExportSlot);
+                        __result = true;
+                    }
+                }
+            }
+            else if (PoppyChain.Active && PoppyChain.IsSeed(occupant) && occupant is Stackable && PoppyChain.Flowers(__instance) >= 1f)
+            {
+                // One seed with one flower makes two items of poppy straw (the two inputs' mass kept). With no flower held the seeds pass through below.
+                if (RockCrusher.Backlog(__instance) >= RockCrusher.BufferLimit) return false;
+                var poppy = PoppyChain.Crusher.For(__instance);
+                poppy[0] -= 1f;
+                poppy[1] += PoppyChain.StrawPerPair;
+                lock (OccupantLock(__instance)) occupant.Recycle();
+                __result = true;
+            }
             else if (RockCrusher.TryKitBack(occupant.PrefabName, out var kitBack))
             {
                 // A cast kit (slab, window, block, ramp, plaster cladding): ground back to what it was made of. One kit per call, off the stack as the other branches do.
@@ -360,6 +391,23 @@ namespace Murk.Regolith.Patches
             return false;
         }
 
+        /// <summary>Poppy straw, out as a stack of whole items once it has built up.</summary>
+        private static bool EmitStraw(Recycler machine)
+        {
+            var poppy = PoppyChain.Crusher.For(machine);
+            if (poppy[1] < 1f - 1e-4f || FullStacks.Holds(machine, PoppyChain.StrawName, poppy[1], RockCrusher.Backlog(machine), RockCrusher.BufferLimit)) return false;
+            var prefab = Prefab.Find<Ore>(Animator.StringToHash(PoppyChain.StrawName));
+            if (prefab == null) { Plugin.Log.LogError($"[Regolith] Crusher cannot find prefab {PoppyChain.StrawName}."); return false; }
+            int qty = Mathf.Min(Mathf.FloorToInt(poppy[1] + 1e-4f), (int)prefab.MaxQuantity);
+            var ore = Thing.Create<Ore>(prefab, machine.ExportConnection.Transform);
+            ore.ParentSlot = null;
+            ore.SetQuantity(qty);
+            OnServer.MoveToSlot(ore, machine.ExportSlot);
+            poppy[1] -= qty;
+            Plugin.Debug($"Crusher {machine.ReferenceId}: output {qty} poppy straw.");
+            return true;
+        }
+
         /// <summary>One stack per export cycle: the biggest output that has reached a whole item and is not being held for a full stack.</summary>
         private static void EmitOne(Recycler machine)
         {
@@ -390,6 +438,7 @@ namespace Murk.Regolith.Patches
             }
             // Ice taken out of icy stone leaves as ice items, 50 mol each, once a whole item has built up.
             if (IceSpecies.Emit(machine, IceSpecies.Crusher.For(machine), machine.ExportConnection.Transform, machine.ExportSlot)) return;
+            if (PoppyChain.Active && EmitStraw(machine)) return;
             // Solid sulphur recovered from marscrete kits leaves as ice items, 50 mol each, once a whole item has built up.
             if (totals[RockCrusher.SulphurSlot] + 1e-4f >= PrecastTuning.SulphurIceMoles)
             {
@@ -421,6 +470,7 @@ namespace Murk.Regolith.Patches
             string iceWaiting = IceSpecies.Describe(IceSpecies.Crusher.For(__instance));
             if (iceWaiting.Length > 0) leaving = leaving.Length > 0 ? leaving + ", " + iceWaiting : iceWaiting;
             if (leaving.Length > 0) status += Loc.T("RegolithCrusherWaitingToLeave", "\nWaiting to leave: {0}", leaving);
+            status += PoppyChain.TooltipLine(__instance);
             var occupant = __instance.ImportSlot?.Occupant;
             if (occupant != null) status = Loc.T("RegolithCrusherWorkingOn", "Working on {0}\n", occupant.ToTooltip()) + status;
             __result.State = status;
@@ -441,6 +491,7 @@ namespace Murk.Regolith.Patches
             string iceWaiting = IceSpecies.Describe(IceSpecies.Crusher.For(__instance));
             if (iceWaiting.Length > 0) leaving = leaving.Length > 0 ? leaving + ", " + iceWaiting : iceWaiting;
             if (leaving.Length > 0) status += Loc.T("RegolithCrusherWaitingToLeave", "\nWaiting to leave: {0}", leaving);
+            status += PoppyChain.TooltipLine(__instance);
             __result.State = string.IsNullOrEmpty(__result.State) ? status : __result.State + "\n" + status;
         }
     }

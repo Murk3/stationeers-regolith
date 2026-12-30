@@ -23,7 +23,7 @@
       "phaseFamily": "regolith:sulphuric_acid"
     },
     "thermo": {
-      "specificHeatJPerMolK": 83.0,
+      "specificHeatJPerMolK": 138.6,
       "molarMassGPerMol": 98.08,
       "molarVolumeLiquidLPerMol": 0.0536,
       "latentHeatVaporizationJPerMol": 50000,
@@ -97,7 +97,7 @@
       "phaseFamily": "regolith:sulphuric_acid"
     },
     "thermo": {
-      "specificHeatJPerMolK": 83.0,
+      "specificHeatJPerMolK": 138.6,
       "molarMassGPerMol": 98.08,
       "molarVolumeLiquidLPerMol": 0.0536,
       "latentHeatVaporizationJPerMol": 50000,

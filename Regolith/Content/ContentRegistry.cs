@@ -326,6 +326,7 @@ namespace Murk.Regolith.Content
             { GlaubersSaltName, "ItemIce" },                  // own mesh
             { LithiumSulphateName, "ItemIce" },
             { SodiumAluminateName, "ItemNickelOre" },
+            { Murk.Regolith.Mining.PoppyChain.StrawName, "ItemNickelOre" }, { Murk.Regolith.Mining.PoppyChain.CakeName, "ItemNickelOre" },   // the poppy chain's own meshes (Art/blender/make_poppy_straw.py), opaque with a specular map like sodium aluminate
             { AluminateSinterName, "ItemCobaltOre" },
             { BischofiteName, "ItemSpaceIce" },
             { MagnesiumHydroxychlorideName, "ItemNickelOre" },   // a blistered kiln crust, own mesh and matte specular, on an ore lump's shader
@@ -341,6 +342,16 @@ namespace Murk.Regolith.Content
         internal struct Processed { public string Name; public Color Colour; public float Contrast; public float Scale; public bool Metal; }
 
         /// <summary>Items the Rock Crusher and Trommel make. Colour is the mid-tone; sand is pale, gravel neutral grey, tailings dark.</summary>
+        /// <summary>The poppy chain's two items that are not generated (Mining/PoppyChain.cs), registered only where Gardens is installed. Their look is a tinted ore for now: the art session is to draw them.</summary>
+        internal static readonly Processed[] PoppyItems =
+        {
+            new Processed { Name = Murk.Regolith.Mining.PoppyChain.StrawName, Colour = new Color(0.66f, 0.58f, 0.36f), Contrast = 0.4f, Scale = 0.5f },
+            new Processed { Name = Murk.Regolith.Mining.PoppyChain.CakeName,  Colour = new Color(0.80f, 0.72f, 0.58f), Contrast = 0.3f, Scale = 0.5f },
+        };
+
+        /// <summary>Every processed item to register: the list below, and the poppy chain's where Gardens is installed.</summary>
+        internal static System.Collections.Generic.IEnumerable<Processed> AllProcessed => Murk.Regolith.Mining.PoppyChain.Active ? ProcessedItems.Concat(PoppyItems) : ProcessedItems;
+
         internal static readonly Processed[] ProcessedItems =
         {
             new Processed { Name = GravelName,   Colour = new Color(0.50f, 0.49f, 0.47f), Contrast = 0.7f,  Scale = 0.55f },
@@ -631,7 +642,7 @@ namespace Murk.Regolith.Content
             }
 
             // Crusher and Trommel outputs: plain ore clones with their own dull colours (real meshes come with Phase 1b).
-            foreach (var p in ProcessedItems)
+            foreach (var p in AllProcessed)
             {
                 Clone<Ore>(sources, "ItemIronOre", p.Name, ore =>
                 {
@@ -710,7 +721,7 @@ namespace Murk.Regolith.Content
             // (Patches/PrecipitateDrying.cs); Crude X is already dry and is re-wetted in the Leach Tank.
             foreach (var prec in Murk.Regolith.Mining.Precipitates.All)
             {
-                var product = ProcessedItems.Where(q => q.Name == prec.Product).Select(q => (Color?)q.Colour).FirstOrDefault();
+                var product = AllProcessed.Where(q => q.Name == prec.Product).Select(q => (Color?)q.Colour).FirstOrDefault();
                 Color? colour = prec.Colour != null ? new Color(prec.Colour[0], prec.Colour[1], prec.Colour[2]) : product;
                 if (colour == null) { Plugin.Log.LogWarning($"[Regolith] Precipitate {prec.Id}: product {prec.Product} is not a processed item and the entry has no colour; no wet or cake item made."); continue; }
                 var made = new System.Collections.Generic.List<(string, string, bool)> { (prec.WetItem, "SharedWetPrecipitate", true) };
@@ -1822,8 +1833,8 @@ namespace Murk.Regolith.Content
             // Which printer tier makes each machine kit: any printer for the simple machines; the Precast Plant is made with steel on a tier one printer (about "tier 1.5":
             // it needs a working furnace but no upgrade; the feeder infrastructure around it is the real work), and the electrical and high-heat machines need the upgraded (tier two) printer.
             // Only tiers one and two exist.
-            var tierTwoKits = new[] { CoronaGeneratorKitName, MembraneCellKitName, GasAbsorberKitName, HighPressureConverterKitName, ElectricKilnKitName, ChlorinatorKitName, AcidPlantKitName, ElectrolyserKitName, KrollKitName, AirSeparatorKitName };
-            var tierOneKits = new[] { NutrientDoserKitName, LeadAcidBatteryKitName, ClausConverterKitName, PrecastPlantKitName, RockCrusherKitName, TrommelKitName, KilnKitName, SpoilTipKitName, LeachTankKitName, CrystalliserKitName, PrecipitationTankKitName, BeltFilterKitName, PaddleDryerKitName, MagneticSeparatorKitName, BulkHopperKitName, SiloKitName };
+            var tierTwoKits = new[] { CoronaGeneratorKitName, MembraneCellKitName, HighPressureConverterKitName, ElectricKilnKitName, ChlorinatorKitName, AcidPlantKitName, ElectrolyserKitName, KrollKitName, AirSeparatorKitName };
+            var tierOneKits = new[] { GasAbsorberKitName, NutrientDoserKitName, LeadAcidBatteryKitName, ClausConverterKitName, PrecastPlantKitName, RockCrusherKitName, TrommelKitName, KilnKitName, SpoilTipKitName, LeachTankKitName, CrystalliserKitName, PrecipitationTankKitName, BeltFilterKitName, PaddleDryerKitName, MagneticSeparatorKitName, BulkHopperKitName, SiloKitName };
             foreach (var kitName in tierTwoKits) if (sources.FirstOrDefault(q => q != null && q.PrefabName == kitName) is DynamicThing t2) t2.RecipeTier = MachineTier.TierTwo;
             foreach (var kitName in tierOneKits) if (sources.FirstOrDefault(q => q != null && q.PrefabName == kitName) is DynamicThing t1) t1.RecipeTier = MachineTier.TierOne;
 

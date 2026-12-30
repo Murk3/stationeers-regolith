@@ -93,6 +93,17 @@
       </Recipe>
     </RecipeData>
     <RecipeData>
+      <PrefabName>ItemKitRegolithGasAbsorber</PrefabName>
+      <Recipe>
+        <Time>120</Time>
+        <Energy>16000</Energy>
+        <Steel>35</Steel>
+        <Nickel>15</Nickel>
+        <Copper>10</Copper>
+        <Constantan>5</Constantan>
+      </Recipe>
+    </RecipeData>
+    <RecipeData>
       <PrefabName>ItemKitRegolithHighPressureConverter</PrefabName>
       <Recipe>
         <Time>120</Time>

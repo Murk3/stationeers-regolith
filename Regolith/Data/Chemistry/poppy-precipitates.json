@@ -1,0 +1,46 @@
+[
+  {
+    "id": "strange_cake",
+    "product": "ItemRegolithStrangeCake",
+    "productMolPerItem": 0.3333,
+    "productGramsPerMol": 300.0,
+    "cakeWaterMol": 1.85,
+    "wash": {
+      "waterMol": 11.1,
+      "minKelvin": 333
+    },
+    "entrained": [
+      {
+        "liquid": "regolith:sodium_sulphate_solution",
+        "mol": 0.043155,
+        "litresPerMol": 0.737,
+        "waterMol": 40.4,
+        "saltItem": "ItemRegolithSodiumSulphate",
+        "saltItemPerMol": 1.4204
+      }
+    ]
+  },
+  {
+    "id": "strange_cake_ammonia",
+    "product": "ItemRegolithStrangeCake",
+    "name": "StrangeCakeAmmonia",
+    "sharedCake": true,
+    "productMolPerItem": 0.3333,
+    "productGramsPerMol": 300.0,
+    "cakeWaterMol": 1.85,
+    "wash": {
+      "waterMol": 11.1,
+      "minKelvin": 333
+    },
+    "entrained": [
+      {
+        "liquid": "regolith:ammonium_sulphate_solution",
+        "mol": 0.043155,
+        "litresPerMol": 0.247,
+        "waterMol": 9.65,
+        "saltItem": "ItemRegolithAmmoniumSulphate",
+        "saltItemPerMol": 1.3213
+      }
+    ]
+  }
+]

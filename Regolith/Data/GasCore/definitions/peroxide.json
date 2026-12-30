@@ -23,7 +23,7 @@
       "phaseFamily": "regolith:hydrogen_peroxide"
     },
     "thermo": {
-      "specificHeatJPerMolK": 43.1,
+      "specificHeatJPerMolK": 89.0,
       "molarMassGPerMol": 34.015,
       "molarVolumeLiquidLPerMol": 0.0235,
       "latentHeatVaporizationJPerMol": 51600,
@@ -174,7 +174,7 @@
       "phaseFamily": "regolith:hydrogen_peroxide"
     },
     "thermo": {
-      "specificHeatJPerMolK": 43.1,
+      "specificHeatJPerMolK": 89.0,
       "molarMassGPerMol": 34.015,
       "molarVolumeLiquidLPerMol": 0.0235,
       "latentHeatVaporizationJPerMol": 51600,

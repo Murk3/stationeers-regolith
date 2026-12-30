@@ -41,6 +41,7 @@ namespace Murk.Regolith.Mining
             [JsonProperty("trommelTotals", NullValueHandling = NullValueHandling.Ignore)] public Dictionary<long, float[]> TrommelTotals;
             /// <summary>Ice (moles by kind, see IceSpecies) waiting to leave the Rock Crusher and the Trommel, by ReferenceId.</summary>
             [JsonProperty("crusherIce", NullValueHandling = NullValueHandling.Ignore)] public Dictionary<long, float[]> CrusherIce;
+            [JsonProperty("crusherPoppy", NullValueHandling = NullValueHandling.Ignore)] public Dictionary<long, float[]> CrusherPoppy;
             [JsonProperty("trommelIce", NullValueHandling = NullValueHandling.Ignore)] public Dictionary<long, float[]> TrommelIce;
             [JsonProperty("separatorTotals", NullValueHandling = NullValueHandling.Ignore)] public Dictionary<long, float[]> SeparatorTotals;
             [JsonProperty("siloStates", NullValueHandling = NullValueHandling.Ignore)] public Dictionary<long, Murk.Regolith.Patches.Silo.State> SiloStates;
@@ -110,7 +111,7 @@ namespace Murk.Regolith.Mining
         {
             try
             {
-                var file = new SidecarFile { LightMetalMark = Murk.Regolith.Patches.LightMetalRescale.Pending ? 0 : Murk.Regolith.Patches.LightMetalRescale.SaveMark, Co2Racks = Murk.Regolith.Patches.Co2Racks.Snapshot(), OxygenCandles = Murk.Regolith.Patches.OxygenCandles.Snapshot(), TankStages = Murk.Regolith.Patches.PrecipitationTankOldStagePatch.StagesNow(), SolutionHeatMark = Murk.Regolith.Patches.SolutionHeat.SaveHookPatched ? Murk.Regolith.Patches.SolutionHeat.SaveMark : 0, LeadAcidStates = Murk.Regolith.Patches.LeadAcid.Snapshot(), CanisterContents = Mining.CanisterContents.Snapshot(), CrusherTotals = Murk.Regolith.Patches.RockCrusher.Snapshot(), TrommelTotals = Murk.Regolith.Patches.Trommel.Snapshot(), CrusherIce = IceSpecies.Crusher.Snapshot(), TrommelIce = IceSpecies.Trommel.Snapshot(), SeparatorTotals = Murk.Regolith.Patches.MagneticSeparator.Snapshot(), SiloStates = Murk.Regolith.Patches.Silo.Snapshot(), AutolatheStores = Murk.Regolith.Patches.AutolatheExtras.Snapshot(), KilnStates = Murk.Regolith.Patches.Kiln.Snapshot(), SpoilVoxels = Spoil.Snapshot(), SpoilTips = Murk.Regolith.Patches.SpoilTip.Snapshot(), LeachStates = Murk.Regolith.Patches.LeachTank.Snapshot(), BeltFilterStates = Murk.Regolith.Patches.BeltFilter.Snapshot(), DryerStates = Murk.Regolith.Patches.PaddleDryer.Snapshot(), DoserStates = Murk.Regolith.Patches.NutrientDoser.Snapshot(), PlantFeedStates = Murk.Regolith.Patches.PlantFeed.Snapshot(), CalciumNitrateHeat = Murk.Regolith.Patches.SaltMelt.CalciumNitrate.Snapshot(), CalciumChlorideHeat = Murk.Regolith.Patches.SaltMelt.CalciumChloride.Snapshot(), AmmoniumNitrateHeat = Murk.Regolith.Patches.SaltMelt.AmmoniumNitrate.Snapshot(), ItemHeat = Murk.Regolith.Patches.ItemHeat.Snapshot(), PipeScale = Murk.Regolith.Patches.PipeScale.Snapshot(), CrystalliserStates = Murk.Regolith.Patches.Crystalliser.Snapshot(), PrecipitationStates = Murk.Regolith.Patches.PrecipitationTank.Snapshot(), PrecastStates = Murk.Regolith.Patches.PrecastPlant.Snapshot(), StackRegions = Mining.StackRegions.Snapshot() };
+                var file = new SidecarFile { LightMetalMark = Murk.Regolith.Patches.LightMetalRescale.Pending ? 0 : Murk.Regolith.Patches.LightMetalRescale.SaveMark, Co2Racks = Murk.Regolith.Patches.Co2Racks.Snapshot(), OxygenCandles = Murk.Regolith.Patches.OxygenCandles.Snapshot(), TankStages = Murk.Regolith.Patches.PrecipitationTankOldStagePatch.StagesNow(), SolutionHeatMark = Murk.Regolith.Patches.SolutionHeat.SaveHookPatched ? Murk.Regolith.Patches.SolutionHeat.SaveMark : 0, LeadAcidStates = Murk.Regolith.Patches.LeadAcid.Snapshot(), CanisterContents = Mining.CanisterContents.Snapshot(), CrusherTotals = Murk.Regolith.Patches.RockCrusher.Snapshot(), TrommelTotals = Murk.Regolith.Patches.Trommel.Snapshot(), CrusherIce = IceSpecies.Crusher.Snapshot(), CrusherPoppy = PoppyChain.Crusher.Snapshot(), TrommelIce = IceSpecies.Trommel.Snapshot(), SeparatorTotals = Murk.Regolith.Patches.MagneticSeparator.Snapshot(), SiloStates = Murk.Regolith.Patches.Silo.Snapshot(), AutolatheStores = Murk.Regolith.Patches.AutolatheExtras.Snapshot(), KilnStates = Murk.Regolith.Patches.Kiln.Snapshot(), SpoilVoxels = Spoil.Snapshot(), SpoilTips = Murk.Regolith.Patches.SpoilTip.Snapshot(), LeachStates = Murk.Regolith.Patches.LeachTank.Snapshot(), BeltFilterStates = Murk.Regolith.Patches.BeltFilter.Snapshot(), DryerStates = Murk.Regolith.Patches.PaddleDryer.Snapshot(), DoserStates = Murk.Regolith.Patches.NutrientDoser.Snapshot(), PlantFeedStates = Murk.Regolith.Patches.PlantFeed.Snapshot(), CalciumNitrateHeat = Murk.Regolith.Patches.SaltMelt.CalciumNitrate.Snapshot(), CalciumChlorideHeat = Murk.Regolith.Patches.SaltMelt.CalciumChloride.Snapshot(), AmmoniumNitrateHeat = Murk.Regolith.Patches.SaltMelt.AmmoniumNitrate.Snapshot(), ItemHeat = Murk.Regolith.Patches.ItemHeat.Snapshot(), PipeScale = Murk.Regolith.Patches.PipeScale.Snapshot(), CrystalliserStates = Murk.Regolith.Patches.Crystalliser.Snapshot(), PrecipitationStates = Murk.Regolith.Patches.PrecipitationTank.Snapshot(), PrecastStates = Murk.Regolith.Patches.PrecastPlant.Snapshot(), StackRegions = Mining.StackRegions.Snapshot() };
                 file.MoltenSaltHeat = Murk.Regolith.Patches.SaltMelt.SnapshotTable();
                 file.MoltenPending = Murk.Regolith.Patches.MoltenBreakdown.Snapshot();
                 var target = PathFor(savePath);
@@ -152,6 +153,7 @@ namespace Murk.Regolith.Mining
             Murk.Regolith.Patches.RockCrusher.Restore(null);
             Murk.Regolith.Patches.Trommel.Restore(null);
             IceSpecies.Crusher.Restore(null);
+            PoppyChain.Crusher.Restore(null);
             IceSpecies.Trommel.Restore(null);
             Murk.Regolith.Patches.MagneticSeparator.Restore(null);
             Murk.Regolith.Patches.Silo.Restore(null);
@@ -202,6 +204,7 @@ namespace Murk.Regolith.Mining
                 R(() => Murk.Regolith.Patches.RockCrusher.Restore(file?.CrusherTotals));
                 R(() => Murk.Regolith.Patches.Trommel.Restore(file?.TrommelTotals));
                 R(() => IceSpecies.Crusher.Restore(file?.CrusherIce));
+                R(() => PoppyChain.Crusher.Restore(file?.CrusherPoppy));
                 R(() => IceSpecies.Trommel.Restore(file?.TrommelIce));
                 R(() => Murk.Regolith.Patches.MagneticSeparator.Restore(file?.SeparatorTotals));
                 R(() => Murk.Regolith.Patches.Silo.Restore(file?.SiloStates));

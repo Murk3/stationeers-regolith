@@ -34,8 +34,8 @@
   "deepMiner": {
     "stoneChance": 0.4,
     "soilChance": 0.1,
-    "stoneQuantity": 8,
-    "soilAmount": 100
+    "stoneQuantity": 4,
+    "soilAmount": 25
   },
   "machinePower": {
     "separatorWatts": 100

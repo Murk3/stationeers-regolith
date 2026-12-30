@@ -342,6 +342,25 @@ namespace Murk.Regolith.Patches
                     }
                 }
 
+                // A magnesium salt can come as its solution on the liquid input, as it is mixed in real cement: the brine's salt and its water both go into the store, as much brine as the salt
+                // still wanted. Any water above what the batch uses leaves as steam while it cures (below). Mass is kept: a mole of the brine is a mole of the salt (its molar mass in items) and its waters.
+                foreach (var brine in PrecastBrines.All)
+                {
+                    if (!recipe.Variants.Any(v => v.Ingredients.ContainsKey(brine.Ingredient))) continue;
+                    var fromBrine = Richer(input, output, x => GasCoreGas.Moles(x, brine.Liquid));
+                    if (fromBrine == null) continue;
+                    state.Ingredients.TryGetValue(brine.Ingredient, out var saltHeld);
+                    state.Ingredients.TryGetValue(PrecastRecipes.WaterKey, out var waterHeld);
+                    float saltWanted = recipe.Variants.Where(v => v.Ingredients.ContainsKey(brine.Ingredient)).Max(v => v.Ingredients[brine.Ingredient]) - saltHeld;
+                    float waterRoom = PrecastRecipes.CapFor(PrecastRecipes.WaterKey) - waterHeld;
+                    float molesWanted = Mathf.Min(saltWanted / brine.ItemsPerMol, waterRoom / brine.WaterPerMol, GasCoreGas.Moles(fromBrine, brine.Liquid), PrecastTuning.WaterPerTick / brine.WaterPerMol);
+                    if (molesWanted <= 1e-4f) continue;
+                    float took = GasCoreGas.Remove(fromBrine, brine.Liquid, molesWanted);
+                    state.WaterKelvin = fromBrine.Temperature.ToFloat();
+                    state.Ingredients[brine.Ingredient] = saltHeld + took * brine.ItemsPerMol;
+                    state.Ingredients[PrecastRecipes.WaterKey] = waterHeld + took * brine.WaterPerMol;
+                }
+
                 // Water is drawn from the liquid input into the plant's store a few moles a tick, so a thin supply still fills it.
                 state.Ingredients.TryGetValue(PrecastRecipes.WaterKey, out var haveW);
                 float neededW = recipe.Variants.Max(v => v.Water);
@@ -362,7 +381,13 @@ namespace Murk.Regolith.Patches
                     float needKPa = variant.Heated ? PrecastTuning.MarscreteMinKPa : PrecastTuning.ConcreteMinKPa;   // molten sulphur sublimes, and a concrete mix's water boils off, in a vacuum: both need an atmosphere
                     if (needKPa > 0f && PrecastImportPatch.AirTooThin(__instance, needKPa, out var airKPa)) { state.AirKPa = airKPa; state.AirNeedKPa = needKPa; state.AirHot = variant.Heated; continue; }
 
-                    if (variant.Water > 0f) state.Ingredients[PrecastRecipes.WaterKey] = haveW - variant.Water;
+                    float surplusSteam = 0f;
+                    if (variant.Water > 0f)
+                    {
+                        float leftover = haveW - variant.Water;
+                        if (leftover > neededW + 1e-4f) { surplusSteam = leftover - neededW; leftover = neededW; }   // the water a brine brought beyond the store's usual fill goes out as steam
+                        state.Ingredients[PrecastRecipes.WaterKey] = leftover;
+                    }
                     foreach (var i in variant.Ingredients) state.Ingredients[i.Key] -= i.Value;
                     state.JobKit = variant.Kit;
                     state.JobYield = recipe.Yield;
@@ -382,6 +407,7 @@ namespace Murk.Regolith.Patches
                     state.JobSeconds = seconds;
                     state.JobHeated = variant.Heated;
                     CureOffgas.Plan(state, variant);
+                    state.JobSteam += surplusSteam;
                     Plugin.Debug($"Precast Plant {__instance.ReferenceId}: started {recipe.Id} ({variant.Name}), {recipe.Seconds:0} s{(variant.Water > 0f ? $", {variant.Water:0} mol water" : "")}.");
                     return;
                 }
@@ -395,6 +421,20 @@ namespace Murk.Regolith.Patches
                 }
             }
         }
+    }
+
+    /// <summary>The magnesium salts the plant takes as a solution on its liquid input (a mole of each solution is a mole of the salt and the waters its definition gives it).</summary>
+    internal static class PrecastBrines
+    {
+        internal struct Brine { public string Ingredient, Liquid; public float ItemsPerMol, WaterPerMol; }
+
+        public static readonly Brine[] All =
+        {
+            // MgSO4 120.37 g/mol, so 1.2037 items of 100 g to a mole; the solution is 462.7 g/mol: the salt and 19 waters
+            new Brine { Ingredient = ContentRegistry.MagnesiumSulphateName, Liquid = "regolith:magnesium_sulphate_solution", ItemsPerMol = 1.2037f, WaterPerMol = 19f },
+            // MgCl2 95.21 g/mol, so 0.9521 items to a mole; the solution is 270.5 g/mol: the salt and 9.73 waters
+            new Brine { Ingredient = ContentRegistry.MagnesiumChlorideName, Liquid = "regolith:magnesium_chloride_solution", ItemsPerMol = 0.9521f, WaterPerMol = 9.73f },
+        };
     }
 
     /// <summary>A marscrete batch is hot-mixed above 120 C: the plant models it as an electric heater, drawing extra power while it cures.</summary>

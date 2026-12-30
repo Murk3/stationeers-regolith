@@ -177,7 +177,7 @@
     },
     "regolith:liquid_sulphuric_acid": {
       "name": "Schwefelsäure",
-      "description": "Konzentrierte Schwefelsäure. Ätzend und giftig, wenn sie verdampft. Dient zur Herstellung von Salzsäure und Flusssäure. Unter 283,5 K gefriert es zu Eis. Ein Electrolyzer macht sie aus Schwefeldioxid und Wasser."
+      "description": "Konzentrierte Schwefelsäure. Ätzend und giftig, wenn sie verdampft. Dient zur Herstellung von Salzsäure und Flusssäure. Unter 283,5 K gefriert es zu Eis. Ein Electrolyzer macht sie aus Schwefeldioxid und Wasser. Die Säureanlage macht sie über einem Vanadium-Katalysator. Ohne einen ist der einfachste Weg der Gasabsorber: Schwefeldioxid in Wasser lösen und die Lösung dann mit Sauerstoff über Kobalterz oxidieren."
     },
     "regolith:titanium_tetrachloride": {
       "name": "Titantetrachlorid-Dampf",

@@ -23,7 +23,7 @@
       "phaseFamily": "regolith:nitric_acid"
     },
     "thermo": {
-      "specificHeatJPerMolK": 54.1,
+      "specificHeatJPerMolK": 110.0,
       "molarMassGPerMol": 63.012,
       "molarVolumeLiquidLPerMol": 0.0417,
       "latentHeatVaporizationJPerMol": 39100,
@@ -97,7 +97,7 @@
       "phaseFamily": "regolith:nitric_acid"
     },
     "thermo": {
-      "specificHeatJPerMolK": 54.1,
+      "specificHeatJPerMolK": 110.0,
       "molarMassGPerMol": 63.012,
       "molarVolumeLiquidLPerMol": 0.0417,
       "latentHeatVaporizationJPerMol": 39100,
@@ -171,7 +171,7 @@
       "phaseFamily": "regolith:nitric_oxide"
     },
     "thermo": {
-      "specificHeatJPerMolK": 29.9,
+      "specificHeatJPerMolK": 70.3,
       "molarMassGPerMol": 30.006,
       "molarVolumeLiquidLPerMol": 0.0236,
       "latentHeatVaporizationJPerMol": 13830,
@@ -245,7 +245,7 @@
       "phaseFamily": "regolith:nitric_oxide"
     },
     "thermo": {
-      "specificHeatJPerMolK": 29.9,
+      "specificHeatJPerMolK": 70.3,
       "molarMassGPerMol": 30.006,
       "molarVolumeLiquidLPerMol": 0.0236,
       "latentHeatVaporizationJPerMol": 13830,
@@ -538,7 +538,7 @@
       "phaseFamily": "regolith:nitrogen_dioxide"
     },
     "thermo": {
-      "specificHeatJPerMolK": 37.2,
+      "specificHeatJPerMolK": 71.3,
       "molarMassGPerMol": 46.005,
       "molarVolumeLiquidLPerMol": 0.0319,
       "latentHeatVaporizationJPerMol": 19060.0,
@@ -612,7 +612,7 @@
       "phaseFamily": "regolith:nitrogen_dioxide"
     },
     "thermo": {
-      "specificHeatJPerMolK": 37.2,
+      "specificHeatJPerMolK": 71.3,
       "molarMassGPerMol": 46.005,
       "molarVolumeLiquidLPerMol": 0.0319,
       "latentHeatVaporizationJPerMol": 19060.0,

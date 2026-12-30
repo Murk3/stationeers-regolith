@@ -122,7 +122,7 @@ Pas de tuyau à la sortie de gaz</Value></Record>
 		<!-- Source: Patches/FeedBinHold.cs -->
 		<Record><Key>RegolithFeedBinHeld</Key><Value>Dans la trémie : {0}, non pris ({1})</Value></Record>
 		<!-- Source: Patches/GasAbsorberPatches.cs -->
-		<Record><Key>RegolithAbsorberLiquid</Key><Value>Liquide dans la colonne {0:0} % (verre plein à {1:0} %)</Value></Record>
+		<Record><Key>RegolithAbsorberLiquid</Key><Value>Colonne de liquide pleine à {0:0} % ({1:0} sur {2:0} L)</Value></Record>
 		<!-- Source: Patches/KilnPatches.cs -->
 		<Record><Key>RegolithKilnAnotherCatalyst</Key><Value>un autre catalyseur</Value></Record>
 		<Record><Key>RegolithKilnRefuseFuelFull</Key><Value>le stock de combustible est plein</Value></Record>
@@ -638,7 +638,7 @@ Non alimenté : commande logique inactive</Value></Record>
 		<Record><Key>RegolithRecipe_oxidise-nitric-oxide</Key><Value>oxydation du monoxyde d'azote</Value></Record>
 		<!-- Source: Patches/PrecipitationTankPatches.cs -->
 		<Record><Key>RegolithPrecipNoLiquorInlet</Key><Value>
-Pas de tuyau à l’entrée de liqueur ('entrée de liquide')</Value></Record>
+Pas de tuyau à l’entrée de liqueur</Value></Record>
 		<Record><Key>RegolithPrecipNoReagentInlet</Key><Value>
 Pas de tuyau à l'entrée de réactif.</Value></Record>
 		<Record><Key>RegolithPrecipNoLiquorOutlet</Key><Value>
@@ -730,6 +730,32 @@ Plus de sel</Value></Record>
 		<Record><Key>RegolithUvLampMaking</Key><Value>Produit de l’ozone à {0:0.00000} mol/s</Value></Record>
 		<Record><Key>RegolithPortLiquidInput</Key><Value>Entrée de liquide</Value></Record>
 		<Record><Key>RegolithPortLiquidOutput</Key><Value>Sortie de liquide</Value></Record>
+		<Record><Key>RegolithPortColumnIn</Key><Value>Entrée de liquide de la colonne</Value></Record>
+		<Record><Key>RegolithPortColumnOut</Key><Value>Sortie de liquide de la colonne</Value></Record>
+		<Record><Key>RegolithPortCoilIn</Key><Value>Entrée d'eau du serpentin de refroidissement</Value></Record>
+		<Record><Key>RegolithPortCoilOut</Key><Value>Sortie d'eau du serpentin de refroidissement</Value></Record>
+		<Record><Key>RegolithPortGasOut</Key><Value>Sortie de gaz</Value></Record>
+		<Record><Key>RegolithNoteGasIn</Key><Value>Gaz qui monte en bulles à travers la colonne de liquide. Le cadran d'entrée règle combien de litres de gaz par cycle y entrent.</Value></Record>
+		<Record><Key>RegolithNoteGasOut</Key><Value>Ce qui reste du gaz sort par le sommet. Le cadran de sortie règle combien de litres de gaz par cycle en sortent. Le liquide ne sort jamais ici.</Value></Record>
+		<Record><Key>RegolithNoteCoilIn</Key><Value>Fluide de refroidissement pour un serpentin dans la colonne : de l'eau ou tout autre liquide. Il n'entre jamais dans la chambre et ne touche pas la réaction.</Value></Record>
+		<Record><Key>RegolithNoteCoilOut</Key><Value>L'eau de refroidissement réchauffée sort ici. Elle n'a jamais touché la réaction et ne fait pas partie du contenu de la chambre.</Value></Record>
+		<Record><Key>RegolithNoteColumnIn</Key><Value>L'eau et les réactifs liquides, dans un seul tuyau. Remplit la colonne de liquide de 100 L à 2 L par seconde au plus, tant que la machine est allumée et alimentée. Les cadrans ne la commandent pas.</Value></Record>
+		<Record><Key>RegolithNoteColumnOut</Key><Value>Les produits sont pompés hors de la colonne de liquide ici, tant que la machine est allumée et alimentée. Les cadrans ne la commandent pas.</Value></Record>
+		<Record><Key>RegolithPortReagentIn</Key><Value>Entrée de réactif</Value></Record>
+		<Record><Key>RegolithPortMotherLiquorOut</Key><Value>Sortie des eaux mères</Value></Record>
+		<Record><Key>RegolithPortLiquorIn</Key><Value>Entrée de liqueur</Value></Record>
+		<Record><Key>RegolithPortGasIn</Key><Value>Entrée de gaz</Value></Record>
+		<Record><Key>RegolithPortVentOut</Key><Value>Sortie d'évent</Value></Record>
+		<Record><Key>RegolithPortCoolWaterIn</Key><Value>Entrée d'eau de refroidissement</Value></Record>
+		<Record><Key>RegolithPortAcidVapourOut</Key><Value>Sortie de vapeur d'acide</Value></Record>
+		<Record><Key>RegolithPortSteamOut</Key><Value>Sortie de vapeur d'eau</Value></Record>
+		<Record><Key>RegolithPortTetrachlorideIn</Key><Value>Entrée de tétrachlorure</Value></Record>
+		<Record><Key>RegolithPortInertGasIn</Key><Value>Entrée de gaz inerte</Value></Record>
+		<Record><Key>RegolithPortChamberGasOut</Key><Value>Sortie de gaz de la chambre</Value></Record>
+		<Record><Key>RegolithPortCoolingGasOut</Key><Value>Sortie de gaz de refroidissement</Value></Record>
+		<Record><Key>RegolithPortHeatLiquidIn</Key><Value>Entrée de liquide de chauffage</Value></Record>
+		<Record><Key>RegolithPortHeatGasIn</Key><Value>Entrée de gaz de chauffage</Value></Record>
+		<Record><Key>RegolithPortVapourOut</Key><Value>Sortie des vapeurs</Value></Record>
 		<Record><Key>RegolithPortGasUnused</Key><Value>Entrée de gaz (inutilisée)</Value></Record>
 		<Record><Key>RegolithPortHydrogen</Key><Value>Sortie d'hydrogène</Value></Record>
 		<Record><Key>RegolithPortChlorine</Key><Value>Sortie de chlore</Value></Record>

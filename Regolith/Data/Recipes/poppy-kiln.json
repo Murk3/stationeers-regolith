@@ -1,0 +1,43 @@
+[
+  {
+    "id": "precipitate-poppy-extract-soda-ash",
+    "group": "precipitation",
+    "gasOnly": true,
+    "minKelvin": 300,
+    "maxKelvin": 340,
+    "rate": 0.2,
+    "enthalpy": -97480.0,
+    "gasIn": {
+      "gardens:poppy_extract_solution": 1.0,
+      "regolith:sodium_carbonate_solution": 1.0
+    },
+    "gasOut": {
+      "regolith:sodium_sulphate_solution": 0.74107,
+      "CarbonDioxide": 1.0,
+      "Water": 28.0
+    },
+    "solidOut": {
+      "ItemRegolithWetStrangeCake": 6.0
+    }
+  },
+  {
+    "id": "precipitate-poppy-extract-ammonia",
+    "group": "precipitation",
+    "gasOnly": true,
+    "minKelvin": 300,
+    "maxKelvin": 340,
+    "rate": 0.2,
+    "enthalpy": -203880.0,
+    "gasIn": {
+      "gardens:poppy_extract_solution": 1.0,
+      "regolith:ammonia_solution": 2.0
+    },
+    "gasOut": {
+      "regolith:ammonium_sulphate_solution": 0.74107,
+      "Water": 34.7618
+    },
+    "solidOut": {
+      "ItemRegolithWetStrangeCakeAmmonia": 6.0
+    }
+  }
+]

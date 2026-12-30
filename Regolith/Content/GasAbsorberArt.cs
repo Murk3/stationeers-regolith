@@ -34,6 +34,14 @@ namespace Murk.Regolith.Content
         public const string CoolInName = "RegolithAbsorberCoolIn", CoolOutName = "RegolithAbsorberCoolOut";
         /// <summary>The share of the chamber's volume that liquid fills when the glass reads full. For the behaviour side to tune.</summary>
         public static float FullRatio = 0.5f;
+        /// <summary>The Gas Absorber's column: the litres of liquid it holds when the glass reads full (100 %). Its chamber is the Advanced Furnace's 1,000 L, so the rest is gas space.</summary>
+        public static float FullLitres = 100f;
+        /// <summary>The share of a chamber the column's liquid fills when full: FullLitres over the chamber's volume.</summary>
+        public static float ColumnFullRatio(Assets.Scripts.Atmospherics.Atmosphere a)
+        {
+            float volume = a != null ? a.Volume.ToFloat() : 0f;
+            return volume > 1f ? Mathf.Min(1f, FullLitres / volume) : 0.1f;
+        }
         private static readonly Vector3 LevelCentre = new Vector3(0f, 0.98f, 0.399f);
         private const float LevelHeight = 0.48f;
 
@@ -112,7 +120,7 @@ namespace Murk.Regolith.Content
             _next = Time.time + 0.25f;
             // The chamber's atmosphere is the game's own state, which the game sends to clients too (FurnaceBase.OnAtmosphereClient): no host-only guard.
             if (_machine == null || _machine.ReferenceId == 0L || _machine.InternalAtmosphere == null) return;
-            float fill = _machine.InternalAtmosphere.LiquidVolumeRatio / Mathf.Max(0.01f, GasAbsorberArt.FullRatio);
+            float fill = _machine.InternalAtmosphere.LiquidVolumeRatio / Mathf.Max(0.01f, GasAbsorberArt.ColumnFullRatio(_machine.InternalAtmosphere));
             if (float.IsNaN(fill) || Mathf.Abs(fill - _shown) < 0.002f) return;
             _shown = fill; Set(fill);
         }

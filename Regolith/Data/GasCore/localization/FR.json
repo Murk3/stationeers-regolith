@@ -177,7 +177,7 @@
     },
     "regolith:liquid_sulphuric_acid": {
       "name": "Acide sulfurique",
-      "description": "Acide sulfurique concentré. Corrosif et toxique s'il s'évapore. Sert à fabriquer l'acide chlorhydrique et l'acide fluorhydrique. Il gèle en glace en dessous de 283,5 K. Un Electrolyzer le fait à partir de dioxyde de soufre et d'eau."
+      "description": "Acide sulfurique concentré. Corrosif et toxique s'il s'évapore. Sert à fabriquer l'acide chlorhydrique et l'acide fluorhydrique. Il gèle en glace en dessous de 283,5 K. Un Electrolyzer le fait à partir de dioxyde de soufre et d'eau. L'Usine d'acide le produit sur un catalyseur au vanadium. Sans lui, le plus simple est l'Absorbeur de gaz : dissoudre du dioxyde de soufre dans l'eau, puis oxyder cette solution avec de l'oxygène sur du minerai de cobalt."
     },
     "regolith:titanium_tetrachloride": {
       "name": "Vapeur de tétrachlorure de titane",
