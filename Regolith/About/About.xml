@@ -13,7 +13,7 @@
 [*]Many other useful compounds exist that serve as useful coolants, sources of ores, provide alternative production paths for existing (vanilla) chemicals etc. 
 [*] Build factories with end to end production chains, importing or mining raw materials and selling the end product for a profit
 [*] Six new traders, including buying rock from other worlds to get minerals yours doesn't have
-[*]Feed your plants with liquid fertiliser you make yourself: the Nutrient Doser dissolves salts into the water line. A full feed of nitrogen, phosphorus and potassium gives up to a quarter faster growth and a bigger harvest, but too much salt or other chemicals in the water will harm your plants (a setting turns the harm off).
+[*]Feed your plants with liquid fertiliser you make yourself: the Nutrient Doser dissolves salts into the water line. A full feed of nitrogen, phosphorus and potassium gives up to a quarter faster growth and a bigger harvest.
 [*] If you have some polluted water and you can figure out how to make bleach ([i]hint: start with halite and water[/i]) then you can literally science the **** out of it :)
 [*] 27 new machines
 [*] 144 new building pieces
@@ -36,7 +36,7 @@ Regolith also corrects some of the base game's own chemistry. Each fix has its o
 [/list]
 Corrected burns give the same heat as the game does. For the real (much hotter) figures turn on [i]RealCombustionHeat[/i], which is off by default. If you also run the Methane Combustion Fix mod, whatever it handles is left to it.
 
-I built this because it was something I wanted to play with and because I wondered if it could be done... It was originally intended to make concrete structures only but then I started wondering what we could do with all these byproducts. So it grew a bit out of control. I'm publishing it here because after playing about 40 hours with it and tweaking a few things I've quite enjoyed some of the engineering challenges it brings and thought others will too.
+I built this because it was something I wanted to play with and because I wondered if it could be done... It was originally intended to make concrete structures only but then I started wondering what we could do with all these byproducts. So it grew a bit out of control.
 
 I've done a machine translation of Stationpedia to a few languages and can add more if needed. There are articles in there which should tell you about the reaction chains and machines.
 
@@ -62,10 +62,9 @@ Sodium peroxide granules in the air rack, or Sodium Chlorate Candles are great w
 Beware that the concrete structures are great for laying down large flat areas but have lower pressure tolerances than metal walls (and Marscrete softens from about 85C and gives way above about 115C as the sulphur melts - it's not "ideal" for Venus or Vulcan!)
 
 [h2]Works with[/h2]
-Optional mods by the same author, none of them needed:
 [list]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3866796465][b]Gardens[/b][/url]: a gravel floor and planting mounds in your world's stone colour (they need Regolith), plus plants that take aluminium and salt out of your water.
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3866796782][b]Missions and Contracts[/b][/url]: new missions to manufacture specific Regolith items, and new rewards.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3866796465][b]Gardens[/b][/url]: gravel floors and planting mounds in your world's stone colour.
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3866796782][b]Missions and Contracts[/b][/url]: new missions and rewards.
 [/list]
 
 [h2]Work In Progress[/h2]
