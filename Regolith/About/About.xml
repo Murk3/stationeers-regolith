@@ -3,7 +3,7 @@
   <Name>Regolith</Name>
   <ModID>com.murk.regolith</ModID>
   <Author>Murk</Author>
-  <Version>0.1.38</Version>
+  <Version>0.1.39</Version>
   <Description>[h1]Live off the land with real chemistry[/h1]
 [list]
 [*]Extract regolith, rock and ice from the ground as you dig. 
@@ -86,39 +86,19 @@ Your save should still load without the mod, but everything from the mod will be
 [/olist]
 [i]Requires Gascore plus supporting packs (GC is used to support the additional gasses, liquids and ices and also to avoid reimplementing any of the gasses it adds but Regolith turns off GC vein spawning by default since it renders many of the realistic production chains in Regolith pointless)[/i]
 [url=https://github.com/Murk3/stationeers-regolith]Source on GitHub[/url]</Description>
-  <ChangeLog>0.1.38, everything since 0.1.37.
+  <ChangeLog>0.1.39, everything since 0.1.38.
 
-[b]Deep Miner[/b]
-- It brings up less Stone and Soil per delivery: 4 Stone (was 8) and 25 Soil (was 100). Dirty Ore is unchanged.
-
-[b]Precast Plant[/b]
-- Magnesium sulphate and magnesium chloride can be piped in as their solutions on the liquid input, in place of the dry salt. The water they bring beyond what the batch uses is given off as steam while it cures.
-
-[b]Gas Absorber[/b]
-- The Gas Absorber is now made at the Pipe Bender, on tier one.
-- Its four liquid ports are named by what they carry (Column Liquid Input and Output, Cooling Coil Water Input and Output), and its entry says which one fills the column.
-- Its liquid column now holds 100 L (it held 500 L) and fills at 2 L a second; the glass reads 100 % when the column is full. The reaction chamber is still 1,000 L, the rest being gas.
-- Its entry and port tooltips now say what each port carries and what the dials drive.
-- Its cooling coil takes water or any other liquid as coolant, not only water.
-
-[b]Port names[/b]
-- The ports of the Precipitation Tank, Acid Plant, Kroll Retort and Paddle Dryer are named by what they carry, and their entries use the same names.
-
-[b]Sulphuric acid[/b]
-- Its entry points to the Gas Absorber route (sulphur dioxide in water, then oxygen over cobalt ore) as the easiest way without a vanadium catalyst, and the suggested routes from the ground use it.
+[b]World Creator[/b]
+- Regolith now ships the settings World Creator reads, so a world made there can include a Regolith profile and, optionally, mineral associations, Belt Filter precipitates, kiln and precast recipes and translations.
 
 [b]Heat capacities[/b]
-- Ammonia, nitric acid, nitrogen dioxide, nitric oxide, hydrogen peroxide, sulphur dioxide, hydrogen sulphide, sulphuric acid and sulphur now hold the real heat capacity of their liquid, as the game does for water, so they carry realistic heat as coolants. Their gases now carry about twice what they did.
-
-[b]Silo and Bulk Hopper[/b]
-- They now take Bags of Soil. A store keeps the share of its soil from each region, and bags leave with the blended mix.
+- Sodium now holds the real heat capacity of its liquid, as the substances listed in 0.1.38 do, so it carries more heat as a coolant.
 
 [h2]Works with[/h2]
 [list]
 [*][b]Gardens[/b] (optional): adds the gravel floor and planting mound, and the hydrangea's colours.
 [*][b]Missions and Objectives[/b] (optional): new missions to manufacture specific items and new rewards.
-[/list]
-</ChangeLog>
+[/list]</ChangeLog>
   <WorkshopHandle>3849313987</WorkshopHandle>
   <IsBetaProgramMod>false</IsBetaProgramMod>
   <InGameDescription><![CDATA[Build factories in Stationeers! Mining yields Stone and Soil, tagged by world and region. Refine them with realistic chemistry to make concrete, advanced metals, industrial chemicals and much more. Use them to build parts for your base, improve your survival, or sell them for profit!]]></InGameDescription>
