@@ -65,6 +65,7 @@
     <Copy SourceFiles="@(AudioFiles)" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith\Audio" />
     <Copy SourceFiles="$(MSBuildProjectDirectory)\WORLD-MODDING.txt" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith" />
     <Copy SourceFiles="$(MSBuildProjectDirectory)\WORLD-MODDING-QUICKSTART.txt" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\WorldCreatorSettings.json" DestinationFolder="$(MSBuildProjectDirectory)\dist\Regolith" />
     <Copy SourceFiles="@(GasCoreFiles)" DestinationFiles="@(GasCoreFiles->'$(MSBuildProjectDirectory)\dist\Regolith\GasCore\%(RecursiveDir)%(Filename)%(Extension)')" />
   </Target>
 

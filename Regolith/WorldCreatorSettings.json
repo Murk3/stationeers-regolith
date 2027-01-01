@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 2,
+  "modId": "com.murk.regolith",
+  "name": "Regolith",
+  "description": "Start with a world profile to customize what players get from soil and rock. The other files are optional. Choose existing files here, then export the world and restart Stationeers with Regolith and the exported world mod enabled.",
+  "xmlElement": "RegolithWorldFiles",
+  "groups": [
+    {
+      "id": "profile",
+      "title": "World profile",
+      "description": "Choose a starter JSON from the installed Regolith mod's Regolith/Profiles folder, such as Mars2.json for a Mars-based world. Open its values to edit minerals in soil and rock, regions, trace gases, and Stone appearance for this world.",
+      "fields": [
+        {
+          "id": "profileFile",
+          "attribute": "Profile",
+          "label": "Regolith profile JSON",
+          "type": "file",
+          "extensions": [
+            "json"
+          ],
+          "default": "",
+          "package": {
+            "path": "Regolith/Profiles/{worldId}.json",
+            "profile": {
+              "worldId": "world",
+              "requiredObject": "default",
+              "regionSet": "regionSet",
+              "regionKeys": "regions",
+              "regionLists": [
+                "nativeSulphurVeins.regions",
+                "methaneClathrateVeins.regions"
+              ],
+              "relativeImages": [
+                "stone.texture",
+                "stone.icon"
+              ]
+            }
+          },
+          "tooltip": "Choose a JSON profile from Regolith's Profiles folder or a profile you made. World Creator updates the exported world and deep-mining IDs. Keep referenced Stone images beside the profile or in its subfolders."
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "title": "Chemistry (optional)",
+      "fields": [
+        {
+          "id": "associationsFile",
+          "attribute": "Associations",
+          "label": "Mineral associations JSON",
+          "type": "file",
+          "extensions": [
+            "json"
+          ],
+          "default": "",
+          "package": {
+            "path": "Regolith/Chemistry/associations.json"
+          },
+          "tooltip": "Choose an associations.json file to add or change how deep-mining ores affect mineral amounts and which environments allow those minerals."
+        },
+        {
+          "id": "precipitatesFile",
+          "attribute": "Precipitates",
+          "label": "Belt Filter precipitates JSON",
+          "type": "file",
+          "extensions": [
+            "json"
+          ],
+          "default": "",
+          "package": {
+            "path": "Regolith/Chemistry/precipitates.json"
+          },
+          "tooltip": "Choose a precipitates.json file to add or replace the solid outputs the Belt Filter can collect."
+        }
+      ],
+      "description": "Examples are in the installed Regolith mod's Regolith/Chemistry folder. Attach a file only if you are shipping custom mineral associations or Belt Filter outputs."
+    },
+    {
+      "id": "recipes",
+      "title": "Recipes (optional)",
+      "fields": [
+        {
+          "id": "kilnFile",
+          "attribute": "KilnRecipes",
+          "label": "Kiln and machine recipes JSON",
+          "type": "file",
+          "extensions": [
+            "json"
+          ],
+          "default": "",
+          "package": {
+            "path": "Regolith/Recipes/kiln.json"
+          },
+          "tooltip": "Choose a kiln.json file for custom kiln and other Regolith machine recipes."
+        },
+        {
+          "id": "precastFile",
+          "attribute": "PrecastRecipes",
+          "label": "Precast recipes JSON",
+          "type": "file",
+          "extensions": [
+            "json"
+          ],
+          "default": "",
+          "package": {
+            "path": "Regolith/Recipes/precast.json"
+          },
+          "tooltip": "Choose a precast.json file for custom Precast Plant recipes."
+        }
+      ],
+      "description": "Examples are in the installed Regolith mod's Regolith/Recipes folder. Attach files to add recipes or replace recipes with matching IDs."
+    },
+    {
+      "id": "languages",
+      "title": "Translations (optional)",
+      "description": "Examples are in the installed Regolith mod's GameData/Language folder. Add a row per custom language file, using the game's filenames such as english.xml. Matching files are merged on export.",
+      "element": "LanguageFile",
+      "minItems": 0,
+      "maxItems": 64,
+      "fields": [
+        {
+          "id": "languageFile",
+          "attribute": "File",
+          "label": "Stationeers language XML",
+          "type": "file",
+          "extensions": [
+            "xml"
+          ],
+          "default": "",
+          "package": {
+            "path": "GameData/Language/{fileName}",
+            "mergeLanguage": true
+          },
+          "tooltip": "Choose a Stationeers language XML file containing names or descriptions used by your profile or recipes. Leave this empty if you aren't adding text."
+        }
+      ]
+    }
+  ]
+}
