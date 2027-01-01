@@ -2358,7 +2358,7 @@
       "phaseFamily": "regolith:sodium_vapour"
     },
     "thermo": {
-      "specificHeatJPerMolK": 20.8,
+      "specificHeatJPerMolK": 29.7,
       "molarMassGPerMol": 22.99,
       "molarVolumeLiquidLPerMol": 0.0248,
       "latentHeatVaporizationJPerMol": 97000.0,
